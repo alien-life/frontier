@@ -1,0 +1,9976 @@
+{
+ "_source": "XeniaDestiny/research/bounties/bounties_disc_360.json (B1, the 360 disc)",
+ "_made_by": "destiny_re/server/research/make_bounties.py",
+ "_made_unix": 1791418508,
+ "bucket": 26,
+ "first_slot": 220,
+ "slots": 5,
+ "turn_in_items": {
+  "620": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 592
+  },
+  "621": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 593
+  },
+  "622": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 594
+  },
+  "623": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 595
+  },
+  "624": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 596
+  },
+  "625": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 597
+  },
+  "626": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 598
+  },
+  "627": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 599
+  },
+  "628": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 600
+  },
+  "629": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 601
+  },
+  "630": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 602
+  },
+  "631": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 603
+  },
+  "632": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 604
+  },
+  "633": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 605
+  },
+  "634": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 606
+  },
+  "635": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 607
+  },
+  "636": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 608
+  },
+  "637": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 609
+  },
+  "638": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 610
+  },
+  "639": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 611
+  },
+  "640": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 612
+  },
+  "641": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 613
+  },
+  "642": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 614
+  },
+  "643": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 615
+  },
+  "644": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 616
+  },
+  "645": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 617
+  },
+  "646": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 618
+  },
+  "647": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 619
+  },
+  "732": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 690
+  },
+  "733": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 691
+  },
+  "734": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 692
+  },
+  "735": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 693
+  },
+  "736": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 694
+  },
+  "737": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 695
+  },
+  "738": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 696
+  },
+  "739": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 697
+  },
+  "740": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 698
+  },
+  "741": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 699
+  },
+  "742": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 700
+  },
+  "743": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 701
+  },
+  "744": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 702
+  },
+  "745": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 703
+  },
+  "746": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 704
+  },
+  "747": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 705
+  },
+  "748": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 706
+  },
+  "749": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 707
+  },
+  "750": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 708
+  },
+  "751": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 709
+  },
+  "752": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 710
+  },
+  "753": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 711
+  },
+  "754": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 712
+  },
+  "755": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 713
+  },
+  "756": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 714
+  },
+  "757": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 715
+  },
+  "758": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 716
+  },
+  "759": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 717
+  },
+  "760": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 718
+  },
+  "761": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 719
+  },
+  "762": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 720
+  },
+  "763": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 721
+  },
+  "765": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 723
+  },
+  "766": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 724
+  },
+  "767": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 725
+  },
+  "768": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 726
+  },
+  "769": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 727
+  },
+  "770": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 728
+  },
+  "771": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 729
+  },
+  "772": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 730
+  },
+  "773": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 731
+  },
+  "1493": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1481
+  },
+  "1494": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1482
+  },
+  "1495": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1483
+  },
+  "1496": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1484
+  },
+  "1497": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1485
+  },
+  "1499": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1487
+  },
+  "1500": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1488
+  },
+  "1501": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1489
+  },
+  "1502": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1490
+  },
+  "1503": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1491
+  },
+  "1529": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1517
+  },
+  "1530": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1518
+  },
+  "1531": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1519
+  },
+  "1532": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1520
+  },
+  "1533": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1521
+  },
+  "1534": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1522
+  },
+  "1535": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1523
+  },
+  "1536": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1524
+  },
+  "1537": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1525
+  },
+  "1538": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1526
+  },
+  "1539": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1527
+  },
+  "1540": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 1528
+  },
+  "2541": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 2537
+  },
+  "2542": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 2538
+  },
+  "2543": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 2539
+  },
+  "2544": {
+   "bucket": 19,
+   "bucket_source": "INFERRED (2015 table: BUCKET_TEMPORARY = the bucket-19 single slot, B1-2)",
+   "for_token": 2540
+  }
+ },
+ "counts": {
+  "Crucible/active": 28,
+  "Crucible/completed": 28,
+  "Exotic/active": 50,
+  "Iron Banner/active": 12,
+  "Iron Banner/completed": 12,
+  "Reef/active": 18,
+  "Reef/completed": 16,
+  "Vanguard/active": 42,
+  "Vanguard/completed": 42,
+  "other/active": 2,
+  "other/unknown": 4
+ },
+ "count": 254,
+ "bounties": [
+  {
+   "index": 564,
+   "hash": "4BD1D46E",
+   "name": "item_564",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 20,
+   "target": 25,
+   "steps": [
+    25
+   ],
+   "completes_to": 592,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 75,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 125,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1045"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 565,
+   "hash": "4BD1D46F",
+   "name": "item_565",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 21,
+   "target": 25,
+   "steps": [
+    25
+   ],
+   "completes_to": 593,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 75,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 126,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1046"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 566,
+   "hash": "4BD1D46C",
+   "name": "item_566",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 32,
+   "target": 25,
+   "steps": [
+    25
+   ],
+   "completes_to": 594,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 75,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 127,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1057"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 567,
+   "hash": "4BD1D46D",
+   "name": "item_567",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 41,
+   "target": 3,
+   "steps": [
+    3
+   ],
+   "completes_to": 595,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 128,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1066"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 568,
+   "hash": "4BD1D46A",
+   "name": "item_568",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 42,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 596,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 129,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1067",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 569,
+   "hash": "4BD1D46B",
+   "name": "item_569",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 43,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 597,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 130,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1068",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 570,
+   "hash": "4BD1D468",
+   "name": "item_570",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 44,
+   "target": 3,
+   "steps": [
+    3
+   ],
+   "completes_to": 598,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 131,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1069"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 571,
+   "hash": "4BD1D469",
+   "name": "item_571",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 45,
+   "target": 50,
+   "steps": [
+    50
+   ],
+   "completes_to": 599,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 132,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1070"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 572,
+   "hash": "4BD1D466",
+   "name": "item_572",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 46,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 600,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 133,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1071"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 573,
+   "hash": "4BD1D467",
+   "name": "item_573",
+   "type": "Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 47,
+   "target": 20,
+   "steps": [
+    20
+   ],
+   "completes_to": 601,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 134,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1072"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 574,
+   "hash": "CA516A8D",
+   "name": "item_574",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 22,
+   "target": 15,
+   "steps": [
+    15
+   ],
+   "completes_to": 602,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 135,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1047",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 575,
+   "hash": "CA516A8C",
+   "name": "item_575",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 23,
+   "target": 15,
+   "steps": [
+    15
+   ],
+   "completes_to": 603,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 136,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1048",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 576,
+   "hash": "CA516A8F",
+   "name": "item_576",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 24,
+   "target": 20,
+   "steps": [
+    20
+   ],
+   "completes_to": 604,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 137,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1049"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 577,
+   "hash": "CA516A8E",
+   "name": "item_577",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 25,
+   "target": 50,
+   "steps": [
+    50
+   ],
+   "completes_to": 605,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 138,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1050"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 578,
+   "hash": "CA516A89",
+   "name": "item_578",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 26,
+   "target": 15,
+   "steps": [
+    15
+   ],
+   "completes_to": 606,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 50,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 139,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1051"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 579,
+   "hash": "CA516A88",
+   "name": "item_579",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 27,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 607,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 140,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1052",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 580,
+   "hash": "CA516A8B",
+   "name": "item_580",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 28,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 608,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 141,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1053",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 581,
+   "hash": "CA516A8A",
+   "name": "item_581",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 29,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 609,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 142,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1054",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 582,
+   "hash": "CA516A85",
+   "name": "item_582",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 30,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 610,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 143,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1055",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 583,
+   "hash": "CA516A84",
+   "name": "item_583",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 31,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 611,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 144,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1056",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 584,
+   "hash": "C7516634",
+   "name": "item_584",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 33,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 612,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 200,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 10000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 145,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1058"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 585,
+   "hash": "C7516635",
+   "name": "item_585",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 34,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 613,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 146,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1059",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 586,
+   "hash": "C7516636",
+   "name": "item_586",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 35,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 614,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 147,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1060",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 587,
+   "hash": "C7516637",
+   "name": "item_587",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 36,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 615,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 148,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1061",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 588,
+   "hash": "C7516630",
+   "name": "item_588",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 37,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 616,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 149,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1062",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 589,
+   "hash": "C7516631",
+   "name": "item_589",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 38,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 617,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 150,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1063"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 590,
+   "hash": "C7516632",
+   "name": "item_590",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 39,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 618,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 151,
+     "category": 5,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1064"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 591,
+   "hash": "C7516633",
+   "name": "item_591",
+   "type": "Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": 40,
+   "target": 5,
+   "steps": [
+    5
+   ],
+   "completes_to": 619,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 74,
+     "value": 100,
+     "meaning": "reputation (INFERRED from 1.00 values, B1-4)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 152,
+     "category": 6,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1065",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 592,
+   "hash": "F7783F14",
+   "name": "item_592",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 564,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 26,
+     "category": 13,
+     "gives": 620
+    }
+   ]
+  },
+  {
+   "index": 593,
+   "hash": "725EE6CF",
+   "name": "item_593",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 565,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 27,
+     "category": 13,
+     "gives": 621
+    }
+   ]
+  },
+  {
+   "index": 594,
+   "hash": "D22B3CEA",
+   "name": "item_594",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 566,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 28,
+     "category": 13,
+     "gives": 622
+    }
+   ]
+  },
+  {
+   "index": 595,
+   "hash": "E79E2825",
+   "name": "item_595",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 567,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 29,
+     "category": 13,
+     "gives": 623
+    }
+   ]
+  },
+  {
+   "index": 596,
+   "hash": "9B7C7BB0",
+   "name": "item_596",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 568,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 30,
+     "category": 13,
+     "gives": 624
+    }
+   ]
+  },
+  {
+   "index": 597,
+   "hash": "7537E57B",
+   "name": "item_597",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 569,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 31,
+     "category": 13,
+     "gives": 625
+    }
+   ]
+  },
+  {
+   "index": 598,
+   "hash": "8C57F056",
+   "name": "item_598",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 570,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 32,
+     "category": 13,
+     "gives": 626
+    }
+   ]
+  },
+  {
+   "index": 599,
+   "hash": "D3A216E1",
+   "name": "item_599",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 571,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 33,
+     "category": 13,
+     "gives": 627
+    }
+   ]
+  },
+  {
+   "index": 600,
+   "hash": "036AFBBC",
+   "name": "item_600",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 572,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 34,
+     "category": 13,
+     "gives": 628
+    }
+   ]
+  },
+  {
+   "index": 601,
+   "hash": "066E8FB7",
+   "name": "item_601",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 573,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 35,
+     "category": 13,
+     "gives": 629
+    }
+   ]
+  },
+  {
+   "index": 602,
+   "hash": "4F974D05",
+   "name": "item_602",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 574,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 36,
+     "category": 13,
+     "gives": 630
+    }
+   ]
+  },
+  {
+   "index": 603,
+   "hash": "E42DFBCA",
+   "name": "item_603",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 575,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 37,
+     "category": 13,
+     "gives": 631
+    }
+   ]
+  },
+  {
+   "index": 604,
+   "hash": "C30AB12F",
+   "name": "item_604",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 576,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 38,
+     "category": 13,
+     "gives": 632
+    }
+   ]
+  },
+  {
+   "index": 605,
+   "hash": "BA28FC74",
+   "name": "item_605",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 577,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 39,
+     "category": 13,
+     "gives": 633
+    }
+   ]
+  },
+  {
+   "index": 606,
+   "hash": "CB18D8C1",
+   "name": "item_606",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 578,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 40,
+     "category": 13,
+     "gives": 634
+    }
+   ]
+  },
+  {
+   "index": 607,
+   "hash": "F6506FB6",
+   "name": "item_607",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 579,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 41,
+     "category": 13,
+     "gives": 635
+    }
+   ]
+  },
+  {
+   "index": 608,
+   "hash": "73F8E7DB",
+   "name": "item_608",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 580,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 42,
+     "category": 13,
+     "gives": 636
+    }
+   ]
+  },
+  {
+   "index": 609,
+   "hash": "0EDCC890",
+   "name": "item_609",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 581,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 43,
+     "category": 13,
+     "gives": 637
+    }
+   ]
+  },
+  {
+   "index": 610,
+   "hash": "19DABA6D",
+   "name": "item_610",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 582,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 44,
+     "category": 13,
+     "gives": 638
+    }
+   ]
+  },
+  {
+   "index": 611,
+   "hash": "73986FD2",
+   "name": "item_611",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 583,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 45,
+     "category": 13,
+     "gives": 639
+    }
+   ]
+  },
+  {
+   "index": 612,
+   "hash": "A8CF8582",
+   "name": "item_612",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 584,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 46,
+     "category": 13,
+     "gives": 640
+    }
+   ]
+  },
+  {
+   "index": 613,
+   "hash": "9EE8435D",
+   "name": "item_613",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 585,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 47,
+     "category": 13,
+     "gives": 641
+    }
+   ]
+  },
+  {
+   "index": 614,
+   "hash": "66B5178C",
+   "name": "item_614",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 586,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 48,
+     "category": 13,
+     "gives": 642
+    }
+   ]
+  },
+  {
+   "index": 615,
+   "hash": "FC0B3787",
+   "name": "item_615",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 587,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 49,
+     "category": 13,
+     "gives": 643
+    }
+   ]
+  },
+  {
+   "index": 616,
+   "hash": "0D911B4E",
+   "name": "item_616",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 588,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 50,
+     "category": 13,
+     "gives": 644
+    }
+   ]
+  },
+  {
+   "index": 617,
+   "hash": "D9442259",
+   "name": "item_617",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 589,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 51,
+     "category": 13,
+     "gives": 645
+    }
+   ]
+  },
+  {
+   "index": 618,
+   "hash": "B0E72108",
+   "name": "item_618",
+   "type": "Completed Crucible Bounty",
+   "description": null,
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 590,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 52,
+     "category": 13,
+     "gives": 646
+    }
+   ]
+  },
+  {
+   "index": 619,
+   "hash": "7763BF73",
+   "name": "item_619",
+   "type": "Completed Crucible Bounty",
+   "description": "",
+   "class": "Crucible",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 591,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 53,
+     "category": 13,
+     "gives": 647
+    }
+   ]
+  },
+  {
+   "index": 648,
+   "hash": "AB5382FC",
+   "name": "item_648",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 60,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 690,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 201,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1073",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 649,
+   "hash": "AB5382FD",
+   "name": "item_649",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 61,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 691,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 202,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1074",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 650,
+   "hash": "AB5382FE",
+   "name": "item_650",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 72,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 692,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 203,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1085",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 651,
+   "hash": "AB5382FF",
+   "name": "item_651",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 83,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 693,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 204,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1096",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 652,
+   "hash": "AB5382F8",
+   "name": "item_652",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 96,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 694,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 205,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1109",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 653,
+   "hash": "AB5382F9",
+   "name": "item_653",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 97,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 695,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 206,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1110"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 654,
+   "hash": "AB5382FA",
+   "name": "item_654",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 98,
+   "target": 200,
+   "steps": [
+    200
+   ],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 250,
+   "layout": "other-250",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 207,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1111",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 655,
+   "hash": "AB5382FB",
+   "name": "item_655",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 99,
+   "target": 200,
+   "steps": [
+    200
+   ],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 250,
+   "layout": "other-250",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 208,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1112",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 656,
+   "hash": "AB5382F4",
+   "name": "item_656",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 100,
+   "target": 200,
+   "steps": [
+    200
+   ],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 250,
+   "layout": "other-250",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 209,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1113",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 657,
+   "hash": "AB5382F5",
+   "name": "item_657",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 101,
+   "target": 200,
+   "steps": [
+    200
+   ],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 250,
+   "layout": "other-250",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 210,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1114",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 658,
+   "hash": "B1773477",
+   "name": "item_658",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 62,
+   "target": 100,
+   "steps": [
+    100
+   ],
+   "completes_to": 700,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 211,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1075"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 659,
+   "hash": "B1773476",
+   "name": "item_659",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 63,
+   "target": 3,
+   "steps": [
+    3
+   ],
+   "completes_to": 701,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 212,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1076"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 660,
+   "hash": "B1773475",
+   "name": "item_660",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 64,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 702,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 213,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1077",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 661,
+   "hash": "B1773474",
+   "name": "item_661",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 65,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 703,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 214,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1078"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 662,
+   "hash": "B1773473",
+   "name": "item_662",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 66,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 704,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 215,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1079"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 663,
+   "hash": "B1773472",
+   "name": "item_663",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 67,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 705,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 216,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1080",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 664,
+   "hash": "B1773471",
+   "name": "item_664",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 68,
+   "target": 20000,
+   "steps": [
+    20000
+   ],
+   "completes_to": 706,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 217,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1081",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 665,
+   "hash": "B1773470",
+   "name": "item_665",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 69,
+   "target": 20,
+   "steps": [
+    20
+   ],
+   "completes_to": 707,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 218,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1082"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 666,
+   "hash": "B177347F",
+   "name": "item_666",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 70,
+   "target": 100,
+   "steps": [
+    100
+   ],
+   "completes_to": 708,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 219,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1083"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 667,
+   "hash": "B177347E",
+   "name": "item_667",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 71,
+   "target": 30,
+   "steps": [
+    30
+   ],
+   "completes_to": 709,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 220,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1084"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 668,
+   "hash": "B27735EA",
+   "name": "item_668",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 73,
+   "target": 9000,
+   "steps": [
+    9000
+   ],
+   "completes_to": 710,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 221,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1086"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 669,
+   "hash": "B27735EB",
+   "name": "item_669",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 74,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 711,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 222,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1087",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 670,
+   "hash": "B27735E8",
+   "name": "item_670",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 75,
+   "target": 20,
+   "steps": [
+    20
+   ],
+   "completes_to": 712,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 223,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1088"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 671,
+   "hash": "B27735E9",
+   "name": "item_671",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 76,
+   "target": 20,
+   "steps": [
+    20
+   ],
+   "completes_to": 713,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 224,
+     "category": 10,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1089"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 672,
+   "hash": "B27735EE",
+   "name": "item_672",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 77,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 714,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 225,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1090",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 673,
+   "hash": "B27735EF",
+   "name": "item_673",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 78,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 715,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 226,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1091",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 674,
+   "hash": "B27735EC",
+   "name": "item_674",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 79,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 716,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 227,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1092",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 675,
+   "hash": "B27735ED",
+   "name": "item_675",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 80,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 717,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 228,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1093",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 676,
+   "hash": "B27735E2",
+   "name": "item_676",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 81,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 718,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 229,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1094",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 677,
+   "hash": "B27735E3",
+   "name": "item_677",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 82,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 719,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 230,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1095",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 678,
+   "hash": "B377375D",
+   "name": "item_678",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 84,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 720,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 231,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1097",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 679,
+   "hash": "B377375C",
+   "name": "item_679",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 85,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 721,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 232,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1098",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 680,
+   "hash": "B377375F",
+   "name": "item_680",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 86,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 722,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 681,
+   "hash": "B377375E",
+   "name": "item_681",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 87,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 723,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 233,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1100",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 682,
+   "hash": "B3773759",
+   "name": "item_682",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 88,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 724,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 234,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1101",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 683,
+   "hash": "B3773758",
+   "name": "item_683",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 89,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 725,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 235,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1102",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 684,
+   "hash": "B377375B",
+   "name": "item_684",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 90,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 726,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 236,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1103",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 685,
+   "hash": "B377375A",
+   "name": "item_685",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 91,
+   "target": 1,
+   "steps": [
+    1
+   ],
+   "completes_to": 727,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 237,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1104",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 686,
+   "hash": "B3773755",
+   "name": "item_686",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 92,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 728,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 238,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1105",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 687,
+   "hash": "B3773754",
+   "name": "item_687",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 93,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 729,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 239,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1106",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 688,
+   "hash": "AC772C58",
+   "name": "item_688",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 94,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 730,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 240,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1107",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 689,
+   "hash": "AC772C59",
+   "name": "item_689",
+   "type": "Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": 95,
+   "target": 10,
+   "steps": [
+    10
+   ],
+   "completes_to": 731,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 80,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 241,
+     "category": 11,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1108",
+      "n1671"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 690,
+   "hash": "0A21D07A",
+   "name": "item_690",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 648,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 74,
+     "category": 13,
+     "gives": 732
+    }
+   ]
+  },
+  {
+   "index": 691,
+   "hash": "71F7B335",
+   "name": "item_691",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 649,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 75,
+     "category": 13,
+     "gives": 733
+    }
+   ]
+  },
+  {
+   "index": 692,
+   "hash": "DDC652E4",
+   "name": "item_692",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 650,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 76,
+     "category": 13,
+     "gives": 734
+    }
+   ]
+  },
+  {
+   "index": 693,
+   "hash": "72973F5F",
+   "name": "item_693",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 651,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 77,
+     "category": 13,
+     "gives": 735
+    }
+   ]
+  },
+  {
+   "index": 694,
+   "hash": "92D4EF26",
+   "name": "item_694",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 652,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 78,
+     "category": 13,
+     "gives": 736
+    }
+   ]
+  },
+  {
+   "index": 695,
+   "hash": "F360AD31",
+   "name": "item_695",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 653,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 79,
+     "category": 13,
+     "gives": 737
+    }
+   ]
+  },
+  {
+   "index": 696,
+   "hash": "AE728800",
+   "name": "item_696",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 80,
+     "category": 13,
+     "gives": 738
+    }
+   ]
+  },
+  {
+   "index": 697,
+   "hash": "6CDF778B",
+   "name": "item_697",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 81,
+     "category": 13,
+     "gives": 739
+    }
+   ]
+  },
+  {
+   "index": 698,
+   "hash": "0D05E742",
+   "name": "item_698",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 82,
+     "category": 13,
+     "gives": 740
+    }
+   ]
+  },
+  {
+   "index": 699,
+   "hash": "A162A71D",
+   "name": "item_699",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 83,
+     "category": 13,
+     "gives": 741
+    }
+   ]
+  },
+  {
+   "index": 700,
+   "hash": "87FA69C7",
+   "name": "item_700",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 658,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 84,
+     "category": 13,
+     "gives": 742
+    }
+   ]
+  },
+  {
+   "index": 701,
+   "hash": "8BE94DCC",
+   "name": "item_701",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 659,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 85,
+     "category": 13,
+     "gives": 743
+    }
+   ]
+  },
+  {
+   "index": 702,
+   "hash": "A664239D",
+   "name": "item_702",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 660,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 86,
+     "category": 13,
+     "gives": 744
+    }
+   ]
+  },
+  {
+   "index": 703,
+   "hash": "120763C2",
+   "name": "item_703",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 661,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 87,
+     "category": 13,
+     "gives": 745
+    }
+   ]
+  },
+  {
+   "index": 704,
+   "hash": "7E99C4B3",
+   "name": "item_704",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 662,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 88,
+     "category": 13,
+     "gives": 746
+    }
+   ]
+  },
+  {
+   "index": 705,
+   "hash": "BF477848",
+   "name": "item_705",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 663,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 89,
+     "category": 13,
+     "gives": 747
+    }
+   ]
+  },
+  {
+   "index": 706,
+   "hash": "3714D799",
+   "name": "item_706",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 664,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 90,
+     "category": 13,
+     "gives": 748
+    }
+   ]
+  },
+  {
+   "index": 707,
+   "hash": "0B86D18E",
+   "name": "item_707",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 665,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 91,
+     "category": 13,
+     "gives": 749
+    }
+   ]
+  },
+  {
+   "index": 708,
+   "hash": "7798BBDF",
+   "name": "item_708",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 666,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 92,
+     "category": 13,
+     "gives": 750
+    }
+   ]
+  },
+  {
+   "index": 709,
+   "hash": "E2C7CF64",
+   "name": "item_709",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 667,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 93,
+     "category": 13,
+     "gives": 751
+    }
+   ]
+  },
+  {
+   "index": 710,
+   "hash": "FF980830",
+   "name": "item_710",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 668,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 94,
+     "category": 13,
+     "gives": 752
+    }
+   ]
+  },
+  {
+   "index": 711,
+   "hash": "D95371FB",
+   "name": "item_711",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 669,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 95,
+     "category": 13,
+     "gives": 753
+    }
+   ]
+  },
+  {
+   "index": 712,
+   "hash": "F0737CD6",
+   "name": "item_712",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 670,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 96,
+     "category": 13,
+     "gives": 754
+    }
+   ]
+  },
+  {
+   "index": 713,
+   "hash": "37BDA361",
+   "name": "item_713",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 671,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 97,
+     "category": 13,
+     "gives": 755
+    }
+   ]
+  },
+  {
+   "index": 714,
+   "hash": "5B93CB94",
+   "name": "item_714",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 672,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 98,
+     "category": 13,
+     "gives": 756
+    }
+   ]
+  },
+  {
+   "index": 715,
+   "hash": "D67A734F",
+   "name": "item_715",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 673,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 99,
+     "category": 13,
+     "gives": 757
+    }
+   ]
+  },
+  {
+   "index": 716,
+   "hash": "3646C96A",
+   "name": "item_716",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 674,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 100,
+     "category": 13,
+     "gives": 758
+    }
+   ]
+  },
+  {
+   "index": 717,
+   "hash": "4BB9B4A5",
+   "name": "item_717",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 675,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 101,
+     "category": 13,
+     "gives": 759
+    }
+   ]
+  },
+  {
+   "index": 718,
+   "hash": "FF40C278",
+   "name": "item_718",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 676,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 102,
+     "category": 13,
+     "gives": 760
+    }
+   ]
+  },
+  {
+   "index": 719,
+   "hash": "316843A3",
+   "name": "item_719",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 677,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 103,
+     "category": 13,
+     "gives": 761
+    }
+   ]
+  },
+  {
+   "index": 720,
+   "hash": "7EF76755",
+   "name": "item_720",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 678,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 104,
+     "category": 13,
+     "gives": 762
+    }
+   ]
+  },
+  {
+   "index": 721,
+   "hash": "4FA13A1A",
+   "name": "item_721",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 679,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 105,
+     "category": 13,
+     "gives": 763
+    }
+   ]
+  },
+  {
+   "index": 722,
+   "hash": "32C27FFF",
+   "name": "item_722",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 680,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 723,
+   "hash": "19BB2E04",
+   "name": "item_723",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 681,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 106,
+     "category": 13,
+     "gives": 765
+    }
+   ]
+  },
+  {
+   "index": 724,
+   "hash": "9A3F38D1",
+   "name": "item_724",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 682,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 107,
+     "category": 13,
+     "gives": 766
+    }
+   ]
+  },
+  {
+   "index": 725,
+   "hash": "FDA334C6",
+   "name": "item_725",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 683,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 108,
+     "category": 13,
+     "gives": 767
+    }
+   ]
+  },
+  {
+   "index": 726,
+   "hash": "9F6C862B",
+   "name": "item_726",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 684,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 109,
+     "category": 13,
+     "gives": 768
+    }
+   ]
+  },
+  {
+   "index": 727,
+   "hash": "23057720",
+   "name": "item_727",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 685,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 110,
+     "category": 13,
+     "gives": 769
+    }
+   ]
+  },
+  {
+   "index": 728,
+   "hash": "E6E211BD",
+   "name": "item_728",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 686,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 111,
+     "category": 13,
+     "gives": 770
+    }
+   ]
+  },
+  {
+   "index": 729,
+   "hash": "7539D462",
+   "name": "item_729",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 687,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 112,
+     "category": 13,
+     "gives": 771
+    }
+   ]
+  },
+  {
+   "index": 730,
+   "hash": "3858C3C6",
+   "name": "item_730",
+   "type": "Completed Vanguard Bounty",
+   "description": "",
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 688,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 113,
+     "category": 13,
+     "gives": 772
+    }
+   ]
+  },
+  {
+   "index": 731,
+   "hash": "D4F4C7D1",
+   "name": "item_731",
+   "type": "Completed Vanguard Bounty",
+   "description": null,
+   "class": "Vanguard",
+   "pve_pvp": "PvE",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 689,
+   "rewards": [],
+   "length": 152,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 114,
+     "category": 13,
+     "gives": 773
+    }
+   ]
+  },
+  {
+   "index": 1413,
+   "hash": "25431AC3",
+   "name": "item_1413",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 0,
+     "category": 14,
+     "price_item": 1431,
+     "price": 1,
+     "requirements": [
+      "not n1439"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 1,
+     "category": 16,
+     "price_item": 1433,
+     "price": 1,
+     "requirements": [
+      "not n1439"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1414,
+   "hash": "25431AC2",
+   "name": "item_1414",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1415,
+   "hash": "25431AC1",
+   "name": "item_1415",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 30,
+     "offer": 0,
+     "category": 0,
+     "gives": 1416
+    }
+   ]
+  },
+  {
+   "index": 1416,
+   "hash": "25431AC0",
+   "name": "item_1416",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [
+    {
+     "vendor": 30,
+     "offer": 0,
+     "category": 0,
+     "price_item": 1415,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 8,
+     "category": 0,
+     "gives": 1417
+    }
+   ]
+  },
+  {
+   "index": 1417,
+   "hash": "25431AC7",
+   "name": "item_1417",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 26,
+     "offer": 8,
+     "category": 0,
+     "price_item": 1416,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1419,
+   "hash": "25431AC6",
+   "name": "item_1419",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 9,
+     "category": 1,
+     "gives": 1420
+    }
+   ]
+  },
+  {
+   "index": 1420,
+   "hash": "25431AC5",
+   "name": "item_1420",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 26,
+     "offer": 9,
+     "category": 1,
+     "price_item": 1419,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1421,
+   "hash": "25431AC4",
+   "name": "item_1421",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 10,
+     "category": 2,
+     "gives": 2066
+    }
+   ]
+  },
+  {
+   "index": 1422,
+   "hash": "E959F147",
+   "name": "item_1422",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 2,
+     "category": 15,
+     "price_item": 1432,
+     "price": 1,
+     "requirements": [
+      "not n1442"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 3,
+     "category": 16,
+     "price_item": 1433,
+     "price": 1,
+     "requirements": [
+      "not n1442"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1423,
+   "hash": "7D8B2337",
+   "name": "item_1423",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1424,
+   "hash": "7D8B2336",
+   "name": "item_1424",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1425,
+   "hash": "7D8B2335",
+   "name": "item_1425",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 30,
+     "offer": 2,
+     "category": 1,
+     "gives": 1426
+    }
+   ]
+  },
+  {
+   "index": 1426,
+   "hash": "7D8B2334",
+   "name": "item_1426",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1428,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 30,
+     "offer": 2,
+     "category": 1,
+     "price_item": 1425,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1428,
+   "hash": "7D8B2333",
+   "name": "item_1428",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 1,
+     "category": 0,
+     "gives": 1429
+    }
+   ]
+  },
+  {
+   "index": 1429,
+   "hash": "7D8B2332",
+   "name": "item_1429",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 1,
+     "category": 0,
+     "price_item": 1428,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1430,
+   "hash": "7D8B2331",
+   "name": "item_1430",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 30,
+     "offer": 3,
+     "category": 3,
+     "gives": 2069
+    }
+   ]
+  },
+  {
+   "index": 1431,
+   "hash": "CE9744C0",
+   "name": "item_1431",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 194,
+   "layout": "other-194",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 0,
+     "category": 14,
+     "gives": 1413
+    },
+    {
+     "vendor": 8,
+     "offer": 4,
+     "category": 14,
+     "gives": 1434
+    },
+    {
+     "vendor": 8,
+     "offer": 6,
+     "category": 14,
+     "gives": 1441
+    },
+    {
+     "vendor": 8,
+     "offer": 10,
+     "category": 14,
+     "gives": 1451
+    }
+   ]
+  },
+  {
+   "index": 1432,
+   "hash": "CE9744C1",
+   "name": "item_1432",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 194,
+   "layout": "other-194",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 2,
+     "category": 15,
+     "gives": 1422
+    },
+    {
+     "vendor": 8,
+     "offer": 7,
+     "category": 15,
+     "gives": 1441
+    },
+    {
+     "vendor": 8,
+     "offer": 8,
+     "category": 15,
+     "gives": 1459
+    },
+    {
+     "vendor": 8,
+     "offer": 11,
+     "category": 15,
+     "gives": 1451
+    }
+   ]
+  },
+  {
+   "index": 1433,
+   "hash": "CE9744C2",
+   "name": "item_1433",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 194,
+   "layout": "other-194",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 1,
+     "category": 16,
+     "gives": 1413
+    },
+    {
+     "vendor": 8,
+     "offer": 3,
+     "category": 16,
+     "gives": 1422
+    },
+    {
+     "vendor": 8,
+     "offer": 5,
+     "category": 16,
+     "gives": 1434
+    },
+    {
+     "vendor": 8,
+     "offer": 9,
+     "category": 16,
+     "gives": 1459
+    }
+   ]
+  },
+  {
+   "index": 1434,
+   "hash": "0E104FBF",
+   "name": "item_1434",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 4,
+     "category": 14,
+     "price_item": 1431,
+     "price": 1,
+     "requirements": [
+      "not n1445"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 5,
+     "category": 16,
+     "price_item": 1433,
+     "price": 1,
+     "requirements": [
+      "not n1445"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1436,
+   "hash": "0E104FBE",
+   "name": "item_1436",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 11,
+     "category": 3,
+     "gives": 1437
+    }
+   ]
+  },
+  {
+   "index": 1437,
+   "hash": "0E104FBD",
+   "name": "item_1437",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1439,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 26,
+     "offer": 11,
+     "category": 3,
+     "price_item": 1436,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1439,
+   "hash": "0E104FBC",
+   "name": "item_1439",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1440,
+   "hash": "0E104FBB",
+   "name": "item_1440",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 12,
+     "category": 4,
+     "gives": 2072
+    }
+   ]
+  },
+  {
+   "index": 1441,
+   "hash": "E832F681",
+   "name": "item_1441",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 6,
+     "category": 14,
+     "price_item": 1431,
+     "price": 1,
+     "requirements": [
+      "not n1448"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 7,
+     "category": 15,
+     "price_item": 1432,
+     "price": 1,
+     "requirements": [
+      "not n1448"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1442,
+   "hash": "B56C97AD",
+   "name": "item_1442",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 2,
+     "category": 1,
+     "gives": 1443
+    }
+   ]
+  },
+  {
+   "index": 1443,
+   "hash": "B56C97AC",
+   "name": "item_1443",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 2,
+     "category": 1,
+     "price_item": 1442,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1444,
+   "hash": "B56C97AF",
+   "name": "item_1444",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 3,
+     "category": 2,
+     "gives": 1445
+    }
+   ]
+  },
+  {
+   "index": 1445,
+   "hash": "B56C97AE",
+   "name": "item_1445",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 3,
+     "category": 2,
+     "price_item": 1444,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 13,
+     "category": 5,
+     "gives": 1446
+    }
+   ]
+  },
+  {
+   "index": 1446,
+   "hash": "B56C97A9",
+   "name": "item_1446",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1448,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 26,
+     "offer": 13,
+     "category": 5,
+     "price_item": 1445,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1448,
+   "hash": "B56C97A8",
+   "name": "item_1448",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 14,
+     "category": 6,
+     "gives": 1449
+    }
+   ]
+  },
+  {
+   "index": 1449,
+   "hash": "B56C97AB",
+   "name": "item_1449",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 26,
+     "offer": 14,
+     "category": 6,
+     "price_item": 1448,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1450,
+   "hash": "B56C97AA",
+   "name": "item_1450",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 26,
+     "offer": 15,
+     "category": 7,
+     "gives": 2073
+    }
+   ]
+  },
+  {
+   "index": 1451,
+   "hash": "D86300E3",
+   "name": "item_1451",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 10,
+     "category": 14,
+     "price_item": 1431,
+     "price": 1,
+     "requirements": [
+      "not n1451"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 11,
+     "category": 15,
+     "price_item": 1432,
+     "price": 1,
+     "requirements": [
+      "not n1451"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1452,
+   "hash": "8C61DDAB",
+   "name": "item_1452",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 12,
+     "category": 0,
+     "gives": 1453
+    }
+   ]
+  },
+  {
+   "index": 1453,
+   "hash": "8C61DDAA",
+   "name": "item_1453",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 12,
+     "category": 0,
+     "price_item": 1452,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1454,
+   "hash": "8C61DDA9",
+   "name": "item_1454",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 13,
+     "category": 1,
+     "gives": 1455
+    }
+   ]
+  },
+  {
+   "index": 1455,
+   "hash": "8C61DDA8",
+   "name": "item_1455",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 234,
+   "layout": "other-234",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 13,
+     "category": 1,
+     "price_item": 1454,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1456,
+   "hash": "8C61DDAF",
+   "name": "item_1456",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 14,
+     "category": 2,
+     "gives": 1457
+    }
+   ]
+  },
+  {
+   "index": 1457,
+   "hash": "8C61DDAE",
+   "name": "item_1457",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 14,
+     "category": 2,
+     "price_item": 1456,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1458,
+   "hash": "8C61DDAD",
+   "name": "item_1458",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 15,
+     "category": 3,
+     "gives": 2078
+    }
+   ]
+  },
+  {
+   "index": 1459,
+   "hash": "DE906277",
+   "name": "item_1459",
+   "type": "Exotic Weapon Bounty",
+   "description": null,
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 8,
+     "category": 15,
+     "price_item": 1432,
+     "price": 1,
+     "requirements": [
+      "not n1452"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 9,
+     "category": 16,
+     "price_item": 1433,
+     "price": 1,
+     "requirements": [
+      "not n1452"
+     ]
+    }
+   ],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 4,
+     "category": 3,
+     "gives": 1460
+    }
+   ]
+  },
+  {
+   "index": 1460,
+   "hash": "4E6ACEC7",
+   "name": "item_1460",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 4,
+     "category": 3,
+     "price_item": 1459,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1461,
+   "hash": "4E6ACEC6",
+   "name": "item_1461",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 5,
+     "category": 4,
+     "gives": 1462
+    }
+   ]
+  },
+  {
+   "index": 1462,
+   "hash": "4E6ACEC5",
+   "name": "item_1462",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 5,
+     "category": 4,
+     "price_item": 1461,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1463,
+   "hash": "4E6ACEC4",
+   "name": "item_1463",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 6,
+     "category": 5,
+     "gives": 1464
+    }
+   ]
+  },
+  {
+   "index": 1464,
+   "hash": "4E6ACEC3",
+   "name": "item_1464",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 202,
+   "layout": "other-202",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 6,
+     "category": 5,
+     "price_item": 1463,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1465,
+   "hash": "4E6ACEC2",
+   "name": "item_1465",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 7,
+     "category": 6,
+     "gives": 1466
+    }
+   ]
+  },
+  {
+   "index": 1466,
+   "hash": "4E6ACEC1",
+   "name": "item_1466",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1468,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 12,
+     "offer": 7,
+     "category": 6,
+     "price_item": 1465,
+     "price": 1,
+     "requirements": []
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1468,
+   "hash": "4E6ACEC0",
+   "name": "item_1468",
+   "type": "Exotic Weapon Bounty",
+   "description": "",
+   "class": "Exotic",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 196,
+   "layout": "other-196",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 12,
+     "offer": 8,
+     "category": 7,
+     "gives": 2079
+    }
+   ]
+  },
+  {
+   "index": 1469,
+   "hash": "A2A3DADE",
+   "name": "item_1469",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1481,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 115,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1194",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1470,
+   "hash": "A2A3DADF",
+   "name": "item_1470",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1482,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 116,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1195",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1471,
+   "hash": "A2A3DADC",
+   "name": "item_1471",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1483,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 117,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1198",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1472,
+   "hash": "A2A3DADD",
+   "name": "item_1472",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1484,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 118,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1199",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1473,
+   "hash": "A2A3DADA",
+   "name": "item_1473",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1485,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 119,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1200",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1474,
+   "hash": "A2A3DADB",
+   "name": "item_1474",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1486,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1475,
+   "hash": "A2A3DAD8",
+   "name": "item_1475",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1487,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 120,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1202",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1476,
+   "hash": "A2A3DAD9",
+   "name": "item_1476",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1488,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 121,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1203",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1477,
+   "hash": "A2A3DAD6",
+   "name": "item_1477",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1489,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 122,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1204",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1478,
+   "hash": "A2A3DAD7",
+   "name": "item_1478",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1490,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 123,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1205",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1479,
+   "hash": "E6F18D3D",
+   "name": "item_1479",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1491,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 124,
+     "category": 4,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1196",
+      "n243"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1480,
+   "hash": "E6F18D3C",
+   "name": "item_1480",
+   "type": "Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1492,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 73,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1481,
+   "hash": "17BA6084",
+   "name": "item_1481",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1469,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 16,
+     "category": 13,
+     "gives": 1493
+    }
+   ]
+  },
+  {
+   "index": 1482,
+   "hash": "30C1B27F",
+   "name": "item_1482",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1470,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 17,
+     "category": 13,
+     "gives": 1494
+    }
+   ]
+  },
+  {
+   "index": 1483,
+   "hash": "4DA06C9A",
+   "name": "item_1483",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1471,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 18,
+     "category": 13,
+     "gives": 1495
+    }
+   ]
+  },
+  {
+   "index": 1484,
+   "hash": "7CF699D5",
+   "name": "item_1484",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1472,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 19,
+     "category": 13,
+     "gives": 1496
+    }
+   ]
+  },
+  {
+   "index": 1485,
+   "hash": "2104A9A0",
+   "name": "item_1485",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1473,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 20,
+     "category": 13,
+     "gives": 1497
+    }
+   ]
+  },
+  {
+   "index": 1486,
+   "hash": "9D6BB8AB",
+   "name": "item_1486",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1474,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1487,
+   "hash": "FBA26746",
+   "name": "item_1487",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1475,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 21,
+     "category": 13,
+     "gives": 1499
+    }
+   ]
+  },
+  {
+   "index": 1488,
+   "hash": "983E6B51",
+   "name": "item_1488",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1476,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 22,
+     "category": 13,
+     "gives": 1500
+    }
+   ]
+  },
+  {
+   "index": 1489,
+   "hash": "251E05EC",
+   "name": "item_1489",
+   "type": "Completed Iron Banner Bounty",
+   "description": "",
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1477,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 23,
+     "category": 13,
+     "gives": 1501
+    }
+   ]
+  },
+  {
+   "index": 1490,
+   "hash": "E92C0CE7",
+   "name": "item_1490",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1478,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 24,
+     "category": 13,
+     "gives": 1502
+    }
+   ]
+  },
+  {
+   "index": 1491,
+   "hash": "ABFA3575",
+   "name": "item_1491",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1479,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 25,
+     "category": 13,
+     "gives": 1503
+    }
+   ]
+  },
+  {
+   "index": 1492,
+   "hash": "A6E22BBA",
+   "name": "item_1492",
+   "type": "Completed Iron Banner Bounty",
+   "description": null,
+   "class": "Iron Banner",
+   "pve_pvp": "PvP",
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1480,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": []
+  },
+  {
+   "index": 1505,
+   "hash": "970BE0C3",
+   "name": "item_1505",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1517,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 153,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1206",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 165,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1206",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 181,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1206",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1506,
+   "hash": "970BE0C2",
+   "name": "item_1506",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1518,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 154,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1207",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 166,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1207",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 182,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1207",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1507,
+   "hash": "970BE0C1",
+   "name": "item_1507",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1519,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 75,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 3750,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 155,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1210",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 167,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1210",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 183,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1210",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1508,
+   "hash": "970BE0C0",
+   "name": "item_1508",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1520,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 156,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1211",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 168,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1211",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 184,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1211",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1509,
+   "hash": "970BE0C7",
+   "name": "item_1509",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1521,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 157,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1212",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 169,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1212",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 185,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1212",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1510,
+   "hash": "970BE0C6",
+   "name": "item_1510",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1522,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 158,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1213",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 170,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1213",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 186,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1213",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1511,
+   "hash": "970BE0C5",
+   "name": "item_1511",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1523,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 159,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1214",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 171,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1214",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 187,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1214",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1512,
+   "hash": "970BE0C4",
+   "name": "item_1512",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1524,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 160,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1215",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 172,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1215",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 188,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1215",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1513,
+   "hash": "970BE0CB",
+   "name": "item_1513",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1525,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 161,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1216",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 173,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1216",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 189,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1216",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1514,
+   "hash": "970BE0CA",
+   "name": "item_1514",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1526,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 162,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1217",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 174,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1217",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 190,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1217",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1515,
+   "hash": "89B2D156",
+   "name": "item_1515",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1527,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 100,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 5000,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 163,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1208",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 175,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1208",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 191,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1208",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1516,
+   "hash": "89B2D157",
+   "name": "item_1516",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 1528,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 50,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 2500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 164,
+     "category": 7,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1209",
+      "(n244 or n245)",
+      "n247"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 176,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1209",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 192,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1209",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 1517,
+   "hash": "C7709643",
+   "name": "item_1517",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1505,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 54,
+     "category": 13,
+     "gives": 1529
+    }
+   ]
+  },
+  {
+   "index": 1518,
+   "hash": "D85C0418",
+   "name": "item_1518",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1506,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 55,
+     "category": 13,
+     "gives": 1530
+    }
+   ]
+  },
+  {
+   "index": 1519,
+   "hash": "1A6A34E9",
+   "name": "item_1519",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1507,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 56,
+     "category": 13,
+     "gives": 1531
+    }
+   ]
+  },
+  {
+   "index": 1520,
+   "hash": "21297D5E",
+   "name": "item_1520",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1508,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 57,
+     "category": 13,
+     "gives": 1532
+    }
+   ]
+  },
+  {
+   "index": 1521,
+   "hash": "D0CE8E57",
+   "name": "item_1521",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1509,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 58,
+     "category": 13,
+     "gives": 1533
+    }
+   ]
+  },
+  {
+   "index": 1522,
+   "hash": "FB1471DC",
+   "name": "item_1522",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1510,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 59,
+     "category": 13,
+     "gives": 1534
+    }
+   ]
+  },
+  {
+   "index": 1523,
+   "hash": "1EA563AD",
+   "name": "item_1523",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1511,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 60,
+     "category": 13,
+     "gives": 1535
+    }
+   ]
+  },
+  {
+   "index": 1524,
+   "hash": "77C81B12",
+   "name": "item_1524",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1512,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 61,
+     "category": 13,
+     "gives": 1536
+    }
+   ]
+  },
+  {
+   "index": 1525,
+   "hash": "A289CC1B",
+   "name": "item_1525",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1513,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 62,
+     "category": 13,
+     "gives": 1537
+    }
+   ]
+  },
+  {
+   "index": 1526,
+   "hash": "85CF25D0",
+   "name": "item_1526",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1514,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 63,
+     "category": 13,
+     "gives": 1538
+    }
+   ]
+  },
+  {
+   "index": 1527,
+   "hash": "8532016C",
+   "name": "item_1527",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1515,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 64,
+     "category": 13,
+     "gives": 1539
+    }
+   ]
+  },
+  {
+   "index": 1528,
+   "hash": "49400867",
+   "name": "item_1528",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 1516,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 65,
+     "category": 13,
+     "gives": 1540
+    }
+   ]
+  },
+  {
+   "index": 2533,
+   "hash": "7ADC99F6",
+   "name": "item_2533",
+   "type": "Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2537,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 177,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1233",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 193,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1233",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2534,
+   "hash": "7ADC99F7",
+   "name": "item_2534",
+   "type": "Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2538,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 178,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1234",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 194,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1234",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2535,
+   "hash": "7ADC99F4",
+   "name": "item_2535",
+   "type": "Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2539,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 179,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1235",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 195,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1235",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2536,
+   "hash": "7ADC99F5",
+   "name": "item_2536",
+   "type": "Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": "PvE",
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2540,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 180,
+     "category": 8,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1236",
+      "(n244 or n245)",
+      "n249"
+     ]
+    },
+    {
+     "vendor": 8,
+     "offer": 196,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1236",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2537,
+   "hash": "CF48A64C",
+   "name": "item_2537",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 2533,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 66,
+     "category": 13,
+     "gives": 2541
+    }
+   ]
+  },
+  {
+   "index": 2538,
+   "hash": "CB59C247",
+   "name": "item_2538",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 2534,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 67,
+     "category": 13,
+     "gives": 2542
+    }
+   ]
+  },
+  {
+   "index": 2539,
+   "hash": "5566BC42",
+   "name": "item_2539",
+   "type": "Completed Reef Bounty",
+   "description": "",
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 2535,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 68,
+     "category": 13,
+     "gives": 2543
+    }
+   ]
+  },
+  {
+   "index": 2540,
+   "hash": "E9C37C1D",
+   "name": "item_2540",
+   "type": "Completed Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "completed",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": 2536,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 69,
+     "category": 13,
+     "gives": 2544
+    }
+   ]
+  },
+  {
+   "index": 2796,
+   "hash": "C232FD6D",
+   "name": "item_2796",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2800,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 197,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1237",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2797,
+   "hash": "C232FD6C",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2801,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 198,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1238",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2798,
+   "hash": "C232FD6F",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2802,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 199,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1239",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2799,
+   "hash": "C232FD6E",
+   "name": "item_2799",
+   "type": "Reef Bounty",
+   "description": null,
+   "class": "Reef",
+   "pve_pvp": null,
+   "state": "active",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": 2803,
+   "turns_in_for": null,
+   "rewards": [
+    {
+     "kind": 3,
+     "id": 75,
+     "value": 150,
+     "meaning": "unknown (INFERRED: a reward kind of its own)"
+    },
+    {
+     "kind": 3,
+     "id": 76,
+     "value": 7500,
+     "meaning": "experience (INFERRED from 1.00 values, B1-4)"
+    }
+   ],
+   "length": 206,
+   "layout": "active-206",
+   "instanced": true,
+   "sold_at": [
+    {
+     "vendor": 8,
+     "offer": 200,
+     "category": 9,
+     "price_item": 899,
+     "price": 0,
+     "requirements": [
+      "not n1240",
+      "(n244 or n245)",
+      "n251"
+     ]
+    }
+   ],
+   "turn_in_at": []
+  },
+  {
+   "index": 2800,
+   "hash": "AC981325",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "unknown",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 70,
+     "category": 13,
+     "gives": 2804
+    }
+   ]
+  },
+  {
+   "index": 2801,
+   "hash": "972527EA",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "unknown",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 71,
+     "category": 13,
+     "gives": 2805
+    }
+   ]
+  },
+  {
+   "index": 2802,
+   "hash": "3758D1CF",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "unknown",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 72,
+     "category": 13,
+     "gives": 2806
+    }
+   ]
+  },
+  {
+   "index": 2803,
+   "hash": "BC722A14",
+   "name": null,
+   "type": null,
+   "description": null,
+   "class": "other",
+   "pve_pvp": null,
+   "state": "unknown",
+   "progression": null,
+   "target": null,
+   "steps": [],
+   "completes_to": null,
+   "turns_in_for": null,
+   "rewards": [],
+   "length": 148,
+   "layout": "completed-152/148",
+   "instanced": false,
+   "sold_at": [],
+   "turn_in_at": [
+    {
+     "vendor": 8,
+     "offer": 73,
+     "category": 13,
+     "gives": 2807
+    }
+   ]
+  }
+ ]
+}

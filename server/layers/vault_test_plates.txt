@@ -1,0 +1,7 @@
+# V1 VAULT SPINE, TEST PLATES (never a play default): solo overlay + plates A and B are the monitors a single player sets off at the spawn (/56, /57), plate C is the real
+# plate /59 (walk the H95 route, 78 s on the pad), so a test needs no walk to the platform level. Compose AFTER layers/vault.txt.
+# ---- BEGIN GENERATED (tools/vog360/make_vault_sandbox.py) ----
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/vault/sandbox_vault_test.json"]
+bap-gateway.xdr_vault+={"solo":true,"players":1,"gate_min_level":0,"test_plates":true}
+bap-gateway.xdr_venus_vault+={"players":1}
+# ---- END GENERATED ----

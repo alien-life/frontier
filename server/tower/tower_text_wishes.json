@@ -1,0 +1,29 @@
+{
+ "_about": "P2 TOWER: what a text pack should say for the Tower's custom shells (P4's compiler / the text overlay); until then the disc's own text shows",
+ "items": {
+  "649": {
+   "name": "Boss of the Frontier",
+   "description": "Defeat an area boss on Venus."
+  },
+  "688": {
+   "name": "Patrol Venus",
+   "description": "Complete 10 public events on Venus."
+  },
+  "659": {
+   "name": "Hold the Line",
+   "description": "Complete 3 public events on Venus."
+  },
+  "2533": {
+   "name": "A Perfect Run",
+   "description": "Extract from the contested zone."
+  },
+  "584": {
+   "name": "The Undying",
+   "description": "Win a Crucible match without dying."
+  },
+  "672": {
+   "name": "The Weekly Hunt",
+   "description": "Defeat an area boss."
+  }
+ }
+}

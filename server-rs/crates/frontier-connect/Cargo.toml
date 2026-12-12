@@ -1,0 +1,29 @@
+[package]
+name = "frontier-connect"
+description = "Sans-IO protocols before the world: SRX1, sniffing, BAP framing + sign-in + AES-128-GCM, HTTP sign-on / Demonware auth / content manifest, the Demonware lobby"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+# Crypto (NOTES_W1 W1-2): RustCrypto, the versions the launcher workspace already uses (aes 0.9, cbc 0.2, hmac 0.13, sha1 0.11,
+# sha2 0.11, base64 0.23) plus aes-gcm 0.11 on the same aes. No getrandom: randomness is an input (Entropy).
+aes = "0.9.3"
+aes-gcm = { version = "0.11.1", default-features = false, features = ["aes", "alloc"] }
+hmac = "0.13.0"
+sha1 = "0.11.0"
+sha2 = "0.11.1"
+base64 = "0.23.1"
+
+[dev-dependencies]
+serde_json = { workspace = true }
+# tests/corpus.rs streams the gzip corpus (server-rs/corpus/connect, git-ignored)
+flate2 = "1.1.10"

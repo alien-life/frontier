@@ -1,0 +1,133 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "the W3 god-mode cave as a boot patch with live switches (admin / test sessions; default off)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "god_cave",
+      "group": "god",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x826CD858",
+          "orig": "4BFFFF18",
+          "new": "48C578A8"
+        },
+        {
+          "addr": "0x83325100",
+          "orig": "00000000",
+          "new": "2B030001"
+        },
+        {
+          "addr": "0x83325104",
+          "orig": "00000000",
+          "new": "4199002C"
+        },
+        {
+          "addr": "0x83325108",
+          "orig": "00000000",
+          "new": "2F060001"
+        },
+        {
+          "addr": "0x8332510C",
+          "orig": "00000000",
+          "new": "409A0024"
+        },
+        {
+          "addr": "0x83325110",
+          "orig": "00000000",
+          "new": "2F040001"
+        },
+        {
+          "addr": "0x83325114",
+          "orig": "00000000",
+          "new": "419A001C"
+        },
+        {
+          "addr": "0x83325118",
+          "orig": "00000000",
+          "new": "3D808370"
+        },
+        {
+          "addr": "0x8332511C",
+          "orig": "00000000",
+          "new": "816C1DA4"
+        },
+        {
+          "addr": "0x83325120",
+          "orig": "00000000",
+          "new": "2F0B0000"
+        },
+        {
+          "addr": "0x83325124",
+          "orig": "00000000",
+          "new": "419A000C"
+        },
+        {
+          "addr": "0x83325128",
+          "orig": "00000000",
+          "new": "C02C1DA0"
+        },
+        {
+          "addr": "0x8332512C",
+          "orig": "00000000",
+          "new": "4E800020"
+        },
+        {
+          "addr": "0x83325130",
+          "orig": "00000000",
+          "new": "4B3A8640"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/admin/NOTES_W3.md W3-5",
+        "research/scripts/run_kill_x360.py (cave in Unicorn)"
+      ],
+      "notes": "The W3 god-mode cave: the level-factor wrapper's tail branch (0x826CD858) goes to a 13-word cave in the zero padding after the import thunks. For an AI attacker and a player victim the cave returns the scale word instead of the level factor, but only while the enable word is non-zero, so installing it changes nothing until god_on is applied.",
+      "from": {
+        "platform": "ps3",
+        "patch": "Admin: god mode, no damage from AI (ADMIN)",
+        "addr": "0x3FDEBC",
+        "ref": "PS3 patch 26 ported by W3"
+      }
+    },
+    {
+      "name": "god_on",
+      "group": "god",
+      "trigger": "manual",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83701DA4",
+          "orig": "00000000",
+          "new": "00000001"
+        }
+      ],
+      "status": "VERIFIED",
+      "notes": "Switches the cave on (enable word = 1). With the scale word at its zero this is god mode (no damage from AI). Apply / revert it live with xpatch.py; before P10 the word could only be set at boot because the PINE server refuses the XEX heap.",
+      "evidence": [
+        "research/admin/NOTES_W3.md W3-5"
+      ]
+    },
+    {
+      "name": "god_scale_tenth",
+      "group": "god",
+      "trigger": "manual",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83701DA0",
+          "orig": "00000000",
+          "new": "3DCCCCCD"
+        }
+      ],
+      "status": "INFERRED",
+      "notes": "Scale word 0.1: with god_on, damage from AI is multiplied by 0.1 instead of removed."
+    }
+  ]
+}

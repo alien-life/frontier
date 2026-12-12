@@ -1,0 +1,2864 @@
+{
+ "_comment": [
+  "The Last Array (rows 144 / 145), XeniaDestiny M5 (W4); written by research/map/m5/gen_act_cosmo_m4_dome_c.py - edit the generator.",
+  "The flow is the real host's (V230 capture 20260726-224401 link 6): research/map/m5/d/flow_last_array.md. Slots are the disc's, found by name.",
+  "Every beat that waits for a client report has a fall-back event (a chained delay on another beat; never under 90 s).",
+  "Beats carry \"requires\": the events of a beat only count after those beats fired (the overlay's gate, handlers/m4_earth_x360.py)."
+ ],
+ "beats": [
+  {
+   "name": "a_intro",
+   "on": {
+    "event": "spawn"
+   },
+   "delay": 0.5,
+   "note": "capture 35.7 s (Lifetime 3): seq_m_intro and the two volume-gated lines o1_s02 / o1_s04 start together; the dialogue trigger pt_d_o1_s03_start is armed in every snapshot of the capture",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 18
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 3
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 29,
+      "index": 22
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": 1
+     }
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_banner",
+   "on": {
+    "event": "beat",
+    "name": "a_intro"
+   },
+   "delay": 1.5,
+   "note": "capture 37.2 s: o1a, the 21-bit state-1 row ('NEW MISSION')",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_l_o1_s01",
+   "on": {
+    "event": "beat",
+    "name": "a_banner"
+   },
+   "delay": 1.1,
+   "note": "capture 38.3 s: the first Ghost line (no volume)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 0
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_o1a_show",
+   "on": {
+    "event": "beat",
+    "name": "a_banner"
+   },
+   "delay": 5.1,
+   "note": "capture 42.3 s: o1a shown (2481 bits), its trigger armed with the activity time as `since` (428 = 42.8 s)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 29,
+      "index": 21
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_b8_squads",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "41D61611/28/11",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.45
+    },
+    {
+     "event": "bubble",
+     "bubble": 8,
+     "delay": 90.0
+    },
+    {
+     "event": "beat",
+     "name": "a_o1a_show",
+     "delay": 450.0
+    }
+   ],
+   "note": "capture 136.4 s (0.45 s after the monitor pm_players_domea_upper02 sensed the player, 28 s after he entered bubble 8): dome A's upper level, squads sq_hive_upper01-03, sq_fallen_upper_front01 / back01 / sniper01 / anchors01, with the capture's cells, hashes, AI objectives and tasks",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 3
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+195639",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 1
+       },
+       4,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 4
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+260852",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 1
+       },
+       5,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+326065",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 1
+       },
+       6,
+       3
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+391278",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 2
+       },
+       4,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 7
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+456491",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 2
+       },
+       5,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+521704",
+      "hashes": [
+       "C1EEC284",
+       "DD8ADC08"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 2
+       },
+       6,
+       3
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+586917",
+      "hashes": [
+       "C1EEC284"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1104549393,
+        "0x4": 3,
+        "0x6": 2
+       },
+       1,
+       5
+      ]
+     }
+    }
+   ],
+   "requires": "a_o1a_show",
+   "step": "S1"
+  },
+  {
+   "name": "a_b8_orders1",
+   "on": {
+    "event": "beat",
+    "name": "a_b8_squads",
+    "delay": 13.2
+   },
+   "note": "capture 149.6 s: sq_hive_upper01 to its next task (host clock)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 3
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       3,
+       1
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_b8_orders2",
+   "on": {
+    "event": "beat",
+    "name": "a_b8_squads",
+    "delay": 27.7
+   },
+   "note": "capture 164.1 s: three squads and a fourth to their next task",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       3,
+       1
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 3
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       4
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 4
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       4
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       4
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_b8_orders3",
+   "on": {
+    "event": "beat",
+    "name": "a_b8_squads",
+    "delay": 49.4
+   },
+   "note": "capture 185.8 s: the last orders of the dome fight",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       5
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 7
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       5
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "41D61611",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       5
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "step": "S1"
+  },
+  {
+   "name": "a_l_o1_s03",
+   "on": [
+    {
+     "event": "squad_wiped",
+     "slot": "41D61611/1/9",
+     "delay": 3.0
+    },
+    {
+     "event": "beat",
+     "name": "a_b8_squads",
+     "delay": 195.0
+    }
+   ],
+   "note": "capture 201.2 s (65 s after the placement): the third line, gated by the dialogue trigger / volume the client fires at 207.7 s",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 2
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "requires": "a_b8_squads",
+   "step": "S1"
+  },
+  {
+   "name": "a_o1a_done",
+   "on": [
+    {
+     "event": "bubble",
+     "bubble": 0,
+     "delay": 1.0
+    },
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "EAD551EB/29/21",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_o1a_show",
+     "delay": 520.0
+    }
+   ],
+   "note": "capture 213.3 s: 1.0 s after the snapshot of bubble 0 the host ended o1a and announced o1b (state 2) in the same update; no client trigger preceded it",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "a_o1a_show",
+   "step": "S1"
+  },
+  {
+   "name": "a_o1b_show",
+   "on": {
+    "event": "beat",
+    "name": "a_o1a_done"
+   },
+   "delay": 1.7,
+   "note": "capture 215.0 s: o1b shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ],
+   "step": "S2"
+  },
+  {
+   "name": "a_o1b_l047",
+   "on": [
+    {
+     "event": "incident",
+     "match": "recover",
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "a_o1b_show",
+     "delay": 150.0
+    }
+   ],
+   "note": "capture 241.4 s: the Ghost line 2.0 s before the objective ends (28 s after it was shown). The client event that ended the capture's o1b is not decodable (no trigger, no monitor sense); INFERRED the Ghost pickup, which the client names `recover` (incident word 620)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 5
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "requires": "a_o1b_show",
+   "step": "S2"
+  },
+  {
+   "name": "a_o1b_done",
+   "on": {
+    "event": "beat",
+    "name": "a_o1b_l047"
+   },
+   "delay": 2.0,
+   "note": "capture 243.4 s: o1b off, the last Ghost line",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 6
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S2"
+  },
+  {
+   "name": "a_o2_show",
+   "on": {
+    "event": "beat",
+    "name": "a_o1b_done"
+   },
+   "delay": 3.2,
+   "note": "capture 246.6 s: o2 announced (state 2), the music cue 1 and the three o2 lines (volume-gated) started together",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 19
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 7
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 8
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 9
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S3"
+  },
+  {
+   "name": "a_o2_show3",
+   "on": {
+    "event": "beat",
+    "name": "a_o2_show"
+   },
+   "delay": 2.2,
+   "note": "capture 248.8 s: o2 shown (the 21-bit state-3 row)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ],
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_objects",
+   "on": {
+    "event": "bubble",
+    "bubble": 9,
+    "delay": 0.3
+   },
+   "note": "capture 289.63 s (the snapshot of bubble 9): o_auto_door02 4/2 open (device channel C serial 1, snap 1, 1.0), the satellites 4/0 / 4/1 (channel C serial 1, 0.0), the terminal 4/3 (not created), the control console 4/68 and the finish object 4/69 (created, each with an interaction record naming its filter) and those filters 33/81 / 33/82",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 33,
+      "index": 81
+     },
+     "auth": "80800750",
+     "has_sense": false,
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x4": 1287431547
+         },
+         "definition": 2155874642
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 33,
+      "index": 82
+     },
+     "auth": "80800750",
+     "has_sense": false,
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x4": 1016583029
+         },
+         "definition": 2155874642
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 1
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 2
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 1,
+          "0x20": 1.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 3
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 0,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 0,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 68
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 2,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 1,
+          "0x10": 0,
+          "0x4": {
+           "0x0": 2237895767,
+           "0x4": 33,
+           "0x6": 81
+          },
+          "0xC": 0
+         },
+         "definition": 2155880768
+        },
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 69
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 2,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 1,
+          "0x10": 0,
+          "0x4": {
+           "0x0": 2237895767,
+           "0x4": 33,
+           "0x6": 82
+          },
+          "0xC": 0
+         },
+         "definition": 2155880768
+        },
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ],
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_enter",
+   "on": [
+    {
+     "event": "bubble",
+     "bubble": 9,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_o2_show3",
+     "delay": 500.0
+    }
+   ],
+   "note": "capture 289.6 s (the snapshot of bubble 9): the two squads already placed, sq_fallen_corridor01a / 01b; the finish trigger (the control station's volume) is armed, as in every snapshot of the capture",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+717343",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       3,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+782556",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       5,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 29,
+      "index": 23
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": 1
+     }
+    }
+   ],
+   "requires": "a_o2_show",
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_c",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/70",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_b9_enter",
+     "delay": 100.0
+    }
+   ],
+   "note": "capture 299.8 s (0.47 s after the monitor pm_corridor01c_spawn): sq_fallen_corridor01c1 / 01d / 02a / 02b",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+847769",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       6,
+       3
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 14
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1108621",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       7,
+       4
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 18
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1173834",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       10,
+       6
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 19
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1239047",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       9,
+       7
+      ]
+     }
+    }
+   ],
+   "requires": "a_b9_enter",
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_outdoor",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/72",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_b9_c",
+     "delay": 90.0
+    }
+   ],
+   "note": "capture 329.4 s (0.5 s after pm_outdoor_enc_start): the landing, flank and raised squads, and every corridor squad re-tasked to the outdoor objective (task 10)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 22
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1434686",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       16,
+       12
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 24
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1565112",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       15,
+       13
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 25
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1630325",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       14,
+       11
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 18
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 19
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       1,
+       10
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "requires": "a_b9_c",
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_ctrl",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/73",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_b9_outdoor",
+     "delay": 120.0
+    }
+   ],
+   "note": "capture 336.3 s (0.5 s after pm_outdoor_enc_wave02): the control entrance, its Shanks and guards",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 27
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1760751",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       21,
+       18
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 29
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1891177",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       19,
+       17
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 30
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1956390",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       18,
+       20
+      ]
+     }
+    }
+   ],
+   "requires": "a_b9_outdoor",
+   "step": "S3"
+  },
+  {
+   "name": "a_b9_ambush",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/74",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "a_b9_ctrl",
+     "delay": 90.0
+    }
+   ],
+   "note": "capture 347.8-348.8 s (0.5 s after pm_spawn_guards01): the three ambush squads, then the control entrance re-tasked (350.2 s)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 32
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2086816",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 33
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 36
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2347668",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 37
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 34
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2217242",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 35
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 27
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       20,
+       19
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "requires": "a_b9_ctrl",
+   "step": "S3"
+  },
+  {
+   "name": "a_o2_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "EAD551EB/29/23",
+     "delay": 9.0
+    },
+    {
+     "event": "beat",
+     "name": "a_b9_enter",
+     "delay": 700.0
+    }
+   ],
+   "note": "capture 499.4 s: the client used the console (its Object 8563/4/68 Sense row) 9.4 s after the trigger of the control station fired; o2 off, the line 'o2_s02' started. OUR event is the trigger's firing + 9 s: the 1.00 client's object Sense is not modelled",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 10
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "requires": "a_b9_enter",
+   "step": "S3"
+  },
+  {
+   "name": "a_o3a_show",
+   "on": {
+    "event": "beat",
+    "name": "a_o2_done"
+   },
+   "delay": 9.4,
+   "note": "capture 508.9 s: o3a announced (state 2), line o2_s023",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 11
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_o3a_show3",
+   "on": {
+    "event": "beat",
+    "name": "a_o3a_show"
+   },
+   "delay": 2.2,
+   "note": "capture 511.0 s: o3a shown (21-bit row)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_o3_l01",
+   "on": {
+    "event": "beat",
+    "name": "a_o3a_show"
+   },
+   "delay": 7.5,
+   "note": "capture 516.3 s",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 14
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_o3_l032",
+   "on": {
+    "event": "beat",
+    "name": "a_o3_l01"
+   },
+   "delay": 5.9,
+   "note": "capture 522.2 s",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 13
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w1",
+   "on": {
+    "event": "beat",
+    "name": "a_o2_done"
+   },
+   "delay": 35.2,
+   "note": "capture 534.6 s: seq_hive_wave_announce, thrall_first1 / first2 (cells [3], held in the dropship there, on the ground here)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 5,
+      "index": 67
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 43
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2804159",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 44
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2869372",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w1b",
+   "on": {
+    "event": "beat",
+    "name": "a_w1"
+   },
+   "delay": 4.2,
+   "note": "capture 538.8 s: sq_hive_assault_heavy01a (a Hive Knight)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 53
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3456289",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       8,
+       5
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w2",
+   "on": {
+    "event": "beat",
+    "name": "a_w1b"
+   },
+   "delay": 22.5,
+   "note": "capture 561.3 s: sq_hive_assault_thrall[0] with cells [2, 2] (its count grows every ~21 s)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w2b",
+   "on": {
+    "event": "beat",
+    "name": "a_w2"
+   },
+   "delay": 4.3,
+   "note": "capture 565.6 s: sq_hive_assault_trooper02a",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2999798",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w2c",
+   "on": {
+    "event": "beat",
+    "name": "a_w2b"
+   },
+   "delay": 2.0,
+   "note": "capture 567.6 s: trooper02b",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3065011",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w2d",
+   "on": {
+    "event": "beat",
+    "name": "a_w2c"
+   },
+   "delay": 3.3,
+   "note": "capture 570.9 s: sq_hive_assault_heavy02a",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 55
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3586715",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       4,
+       3
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w3",
+   "on": {
+    "event": "beat",
+    "name": "a_w2d"
+   },
+   "delay": 11.3,
+   "note": "capture 582.2 s: thrall[0] cells [4, 4]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4,
+       4
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w3b",
+   "on": {
+    "event": "beat",
+    "name": "a_w3"
+   },
+   "delay": 3.6,
+   "note": "capture 585.8 s: the troopers and the first Knight re-tasked",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       5,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       10,
+       6
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 53
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       5,
+       10
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w4",
+   "on": {
+    "event": "beat",
+    "name": "a_w3b"
+   },
+   "delay": 18.0,
+   "note": "capture 603.8 s: thrall[0] cells [6, 6]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       6,
+       6
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w4b",
+   "on": {
+    "event": "beat",
+    "name": "a_w4"
+   },
+   "delay": 11.9,
+   "note": "capture 615.7 s: sq_hive_assault_trooper03a",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 49
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3195437",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w4c",
+   "on": {
+    "event": "beat",
+    "name": "a_w4b"
+   },
+   "delay": 3.3,
+   "note": "capture 619.0 s: trooper03b",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 50
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3260650",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w4d",
+   "on": {
+    "event": "beat",
+    "name": "a_w4c"
+   },
+   "delay": 2.8,
+   "note": "capture 621.8 s: trooper03c",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 51
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3325863",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w5",
+   "on": {
+    "event": "beat",
+    "name": "a_w4d"
+   },
+   "delay": 1.8,
+   "note": "capture 623.6 s: thrall[0] cells [8, 8]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       8,
+       8
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_w5b",
+   "on": {
+    "event": "beat",
+    "name": "a_w5"
+   },
+   "delay": 2.3,
+   "note": "capture 625.9 s: the last squad, sq_hive_assault_heavy03a",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 57
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3717141",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       3,
+       1
+      ]
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_o3_l03",
+   "on": [
+    {
+     "event": "squad_wiped",
+     "slot": "85639457/1/57",
+     "delay": 1.5
+    },
+    {
+     "event": "beat",
+     "name": "a_w5b",
+     "delay": 230.0
+    }
+   ],
+   "note": "capture 641.3 s (the music cue's last variant at 639.8 s): the line after the last Hive squad fell",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 15
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "requires": "a_w5b",
+   "step": "S4"
+  },
+  {
+   "name": "a_o3a_done",
+   "on": {
+    "event": "beat",
+    "name": "a_o3_l03"
+   },
+   "delay": 1.9,
+   "note": "capture 643.2 s: o3a off, the line o3_s04, the finish objective announced (state 2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 16
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ],
+   "step": "S4"
+  },
+  {
+   "name": "a_fin_show",
+   "on": {
+    "event": "beat",
+    "name": "a_o3a_done"
+   },
+   "delay": 2.2,
+   "note": "capture 645.4 s: the finish objective shown and the control station's trigger armed anew (since = the activity time)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 29,
+      "index": 23
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    }
+   ],
+   "step": "S5"
+  },
+  {
+   "name": "a_fin_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "EAD551EB/29/23",
+     "delay": 0.3
+    },
+    {
+     "event": "beat",
+     "name": "a_fin_show",
+     "delay": 300.0
+    }
+   ],
+   "note": "capture 649.4 s (0.3 s after the client's trigger incident): the 30 s clock 4786C0E0/17/2, Lifetime 6, the finish objective off, seq_m_outro and the Rasputin sequence together",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 17,
+      "index": 2
+     },
+     "auth": "80800725",
+     "has_sense": false,
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x4": 0,
+       "0x8": 300,
+       "0xC": 0,
+       "0x10": 300,
+       "0x14": "$time",
+       "0x18": 1.0
+      },
+      "0x1C": 0,
+      "0x20": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 6
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 20
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 21
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "requires": "a_fin_show",
+   "step": "S5"
+  },
+  {
+   "name": "a_end_line",
+   "on": {
+    "event": "beat",
+    "name": "a_fin_done"
+   },
+   "delay": 1.7,
+   "note": "capture 651.1 s: the Ghost's last line (Rasputin controls the Array)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "F9E600A7",
+      "type": 5,
+      "index": 17
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ],
+   "step": "S5"
+  },
+  {
+   "name": "a_end_post",
+   "on": {
+    "event": "beat",
+    "name": "a_fin_done"
+   },
+   "delay": 1.0,
+   "note": "M4 bookkeeping (C4): Lifetime 7 = the post-game screen (live in the Crucible, X464); the mission is recorded and its reward table rolled",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 7
+     }
+    }
+   ],
+   "loot": "m4_mission_144",
+   "m4_complete": {
+    "activity": 144,
+    "rows": [
+     144,
+     145
+    ],
+    "name": "The Last Array"
+   },
+   "step": "S5"
+  },
+  {
+   "name": "a_end_leave",
+   "on": {
+    "event": "beat",
+    "name": "a_end_post"
+   },
+   "delay": 120.0,
+   "note": "safety net: Lifetime 8 (leave) two minutes after the post-game screen if the player has not pressed continue",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 8
+     }
+    }
+   ],
+   "step": "S5"
+  }
+ ]
+}

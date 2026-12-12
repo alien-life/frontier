@@ -1,0 +1,45 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "halt_policy",
+  "about": "A1 halt policy mode on (DESIGN_RESILIENCE A1, PLAN_CX1 WP G), stacked on halt_policy.json (listed after it): three mode words of its cave go from 1 (log) to 2 (on). Then three replication asserts (0x8204FFC4 / 0x8204FF78 inject blank update mask, 0x8204BCC0 receive blank update mask: TVH1) return to the call site's own continue path (0x82BF3EC8 / 0x82BF3F20 / 0x82B95F44) instead of halting, counted per message in the guard block; every other message halts as in log mode. research/playtest/pt_20261030/NOTES_CX1_G.md. Only with XDR_HALT_POLICY=on.",
+  "default_on": false,
+  "stacks_on": [
+    "halt_policy.json"
+  ],
+  "patches": [
+    {
+      "name": "halt_policy_on",
+      "group": "halt_policy",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332C610",
+          "orig": "39800001",
+          "new": "39800002",
+          "notes_site": "li 1 -> li 2 (install stub: I5 +0x3C at boot)"
+        },
+        {
+          "addr": "0x8332C664",
+          "orig": "38000001",
+          "new": "38000002",
+          "notes_site": "li 1 -> li 2 (handler: the first-use header's +0x3C)"
+        },
+        {
+          "addr": "0x8332C6FC",
+          "orig": "38000001",
+          "new": "38000002",
+          "notes_site": "li 1 -> li 2 (handler: the gate before the allow list)"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261030/NOTES_CX1_G.md",
+        "research/playtest/pt_20261030/cx1g/test_halt_policy.py (Unicorn)"
+      ],
+      "notes": "Three words of halt_policy.json's cave (its orig is that file's new bytes: applied after it, refused without it). Install stub: I5 +0x3C = 2 at boot; handler: the first-use header's mode and the gate before the allow list {0x8204FFC4, 0x8204FF78, 0x8204BCC0}."
+    }
+  ]
+}

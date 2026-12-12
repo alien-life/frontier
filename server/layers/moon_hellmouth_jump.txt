@@ -1,0 +1,22 @@
+# HELL-1 / HELL-2 HELLMOUTH JUMP layer (HELL-1 2026-10-23, HELL-2 2026-10-25; research/crota/NOTES_HELL1.md, NOTES_HELL2.md, RAID_DESIGN.md
+# section 9). The user 2026-10-25: "if someone jumps into the hellmouth from the surface and dies it should transition them in to the raid"; then:
+# ANYONE's death in the pit launches THEIR WHOLE FIRETEAM (the members in the same Moon instance) into the raid together, a solo player alone.
+# OPT-IN; compose AFTER moon.txt, moon_beacons.txt and moon_raid.txt (it adds to their xdr_instance_beacon with `+=`):
+#   play_x360.sh ... --layer server/layers/moon.txt --layer server/layers/moon_beacons.txt --layer server/layers/moon_raid.txt \
+#                    --layer server/layers/moon_hellmouth_jump.txt
+#   staging: XDR_AWS_EXTRA_LAYERS=moon.txt,moon_beacons.txt,moon_raid.txt,moon_hellmouth_jump.txt
+# What it turns on (handlers/instance_beacon_x360.py, server/instances/moon_beacons.json beacon "hellmouth_jump"):
+#  * the Hellmouth jump: a player DEATH in Patrol the Moon's Hellmouth bubble (2) counts as a jump into the pit when
+#      - its incident ints are a death by the map (510 / 1187, and none of 649 kill, 239 / 1273 suicide, 1336 the netops kill): a player shot
+#        dead at the rim, or while falling, is not taken;
+#      - one of the player's own `where` reads in the 3 s before it lies in the pit (xy within 70 m of (0, -20), z -20 .. -5.26: below the rim)
+#        at least 2 m below the highest read of that window (it fell in);
+#    then the dying player's fireteam members live in this Moon instance (any bubble of it; a stranger in the same instance is not taken; a solo
+#    player alone) are launched into the raid's first phase (row 177, the same launch as CHAMBER OF FLIES, chain 0 s: the load starts at the
+#    death), with no text and no marker. A fall through the old HELL-1 band without a death fires nothing; near the band (P, the CHAMBER OF
+#    FLIES mark) the server polls `where` every 0.1 s instead of 0.4 s so the death check has 4+ reads of the fall;
+#  * CHAMBER OF FLIES (the hold-X beacon on the mark) is OFF (its "unless_setting": "hellmouth_jump"). Without this layer: CHAMBER OF FLIES as
+#    before, and the jump is inert (no fast poll, no death check).
+# Needs the raid layer and the raid client overlay (world_consoles gate, as CHAMBER OF FLIES: a console of the instance not on world_consoles
+# blocks the launch; "*" = every console).
+bap-gateway.xdr_instance_beacon+={"hellmouth_jump": true}

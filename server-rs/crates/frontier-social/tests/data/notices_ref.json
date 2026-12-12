@@ -1,0 +1,1566 @@
+{
+ "about": "crucible_notice / mission_notice reference (frontier-social tools/notices_ref.py)",
+ "beats": {
+  "d_end_post": {
+   "end": true,
+   "kind": "mission",
+   "name": "A Stranger's Call",
+   "scenario": "earth_m1"
+  },
+  "lr_end_post": {
+   "end": true,
+   "kind": "strike",
+   "name": "THE DEVILS' LAIR",
+   "scenario": "cosmo_portal_lair"
+  },
+  "lr_sepiks_loot": {
+   "end": false,
+   "kind": "strike",
+   "name": "THE DEVILS' LAIR",
+   "scenario": "cosmo_portal_lair"
+  }
+ },
+ "outputs": [
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "beat": "xdr_match_end",
+      "character_id": 36864,
+      "entries": 5,
+      "player": "0009000000A10001",
+      "table": "pvp_end",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "beat": "xdr_match_end_bonus",
+      "character_id": 36864,
+      "entries": 3,
+      "player": "0009000000A10001",
+      "table": "pvp_bonus",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "character_id": 36864,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "LEGENDARY: EXODUS HELM / PLAIN ENGRAM / +10 CRUCIBLE MARKS / +120 REPUTATION / +3 MORE",
+      "tables": [
+       "pvp_end",
+       "pvp_bonus"
+      ],
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "crucible_rewards",
+      "sub": "LEGENDARY: EXODUS HELM / PLAIN ENGRAM / +10 CRUCIBLE MARKS / +120 REPUTATION / +3 MORE",
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [],
+   "sent": []
+  },
+  {
+   "logs": [],
+   "reached": 0,
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "beat": "xdr_match_end",
+      "character_id": 36864,
+      "entries": 0,
+      "player": "0009000000A10001",
+      "table": "pvp_end",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "character_id": 36864,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "NOTHING WAS GRANTED",
+      "tables": [
+       "pvp_end"
+      ],
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "crucible_rewards",
+      "sub": "NOTHING WAS GRANTED",
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "beat": "xdr_match_end",
+      "character_id": 36864,
+      "entries": 7,
+      "player": "0009000000A10001",
+      "table": "pvp_end",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "crucible_notice",
+     {
+      "character_id": 36864,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "LEGENDARY: EXODUS HELM / EXOTIC: THORN / LEGENDARY: VANQUISHER VIII / PLAIN ENGRAM / +3 MORE",
+      "tables": [
+       "pvp_end"
+      ],
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "crucible_rewards",
+      "sub": "LEGENDARY: EXODUS HELM / EXOTIC: THORN / LEGENDARY: VANQUISHER VIII / PLAIN ENGRAM / +3 MORE",
+      "title": "MATCH REWARDS",
+      "ttl_s": 10.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "entries": 2,
+      "player": "0009000000A10001",
+      "table": "econ_strike",
+      "what": "income_held"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "beat": "lr_end_post",
+      "character_id": 36864,
+      "entries": 3,
+      "kind": "strike",
+      "lost": [
+       "DECOHERENT ENGRAM (HEAVY)",
+       "LEGENDARY ENGRAM"
+      ],
+      "player": "0009000000A10001",
+      "table": "m5_strike_lair",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "entries": 1,
+      "player": "0009000000A10001",
+      "table": "econ_more",
+      "what": "income_joined"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "character_id": 36864,
+      "mission": "THE DEVILS' LAIR",
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "LEGENDARY: VANQUISHER VIII (VAULT) / LOST, NO ROOM: DECOHERENT ENGRAM (HEAVY) / +5 MORE",
+      "tables": [
+       "econ_strike",
+       "m5_strike_lair",
+       "econ_more"
+      ],
+      "title": "STRIKE REWARDS",
+      "ttl_s": 12.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "mission_rewards",
+      "sub": "LEGENDARY: VANQUISHER VIII (VAULT) / LOST, NO ROOM: DECOHERENT ENGRAM (HEAVY) / +5 MORE",
+      "title": "STRIKE REWARDS",
+      "ttl_s": 12.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "entries": 1,
+      "player": "0009000000A10001",
+      "table": "econ_old",
+      "what": "income_held"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "beat": "d_end_post",
+      "character_id": 36864,
+      "entries": 2,
+      "kind": "mission",
+      "lost": [],
+      "player": "0009000000A10001",
+      "table": "m4_d",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "character_id": 36864,
+      "mission": "A Stranger's Call",
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "EXOTIC: THORN (POSTMASTER) / +10 CRUCIBLE REP",
+      "tables": [
+       "m4_d"
+      ],
+      "title": "MISSION REWARDS",
+      "ttl_s": 12.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "mission_rewards",
+      "sub": "EXOTIC: THORN (POSTMASTER) / +10 CRUCIBLE REP",
+      "title": "MISSION REWARDS",
+      "ttl_s": 12.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "beat": "lr_sepiks_loot",
+      "character_id": 36864,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "LEGENDARY: VANQUISHER VIII (VAULT) / LOST, NO ROOM: DECOHERENT ENGRAM (HEAVY)",
+      "table": "boss",
+      "title": "BOSS LOOT",
+      "ttl_s": 8.0,
+      "what": "lost"
+     }
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "loot_lost",
+      "sub": "LEGENDARY: VANQUISHER VIII (VAULT) / LOST, NO ROOM: DECOHERENT ENGRAM (HEAVY)",
+      "title": "BOSS LOOT",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "beat": "lr_sepiks_loot",
+      "character_id": 36864,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "LOST, NO ROOM: AN ITEM",
+      "table": "boss",
+      "title": "LOOT LOST",
+      "ttl_s": 8.0,
+      "what": "lost"
+     }
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "loot_lost",
+      "sub": "LOST, NO ROOM: AN ITEM",
+      "title": "LOOT LOST",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "beat": "econ_income:d3.public_event_shack",
+      "character_id": 36864,
+      "entries": 3,
+      "kind": "event",
+      "lost": [],
+      "player": "0009000000A10001",
+      "table": "pe",
+      "what": "grant"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "entries": 1,
+      "player": "0009000000A10001",
+      "table": "pe2",
+      "what": "income_joined"
+     }
+    ]
+   ],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "mission_notice",
+     {
+      "character_id": 36864,
+      "mission": null,
+      "player": "0009000000A10001",
+      "reached": 1,
+      "sub": "+10 VANGUARD MARKS / +50 VANGUARD REP / +1500 XP / +2 SPINMETAL",
+      "tables": [
+       "pe",
+       "pe2"
+      ],
+      "title": "EVENT REWARDS",
+      "ttl_s": 12.0,
+      "what": "show"
+     }
+    ]
+   ],
+   "reached": 1,
+   "sent": [
+    [
+     "0009000000A10001",
+     {
+      "id": "mission_rewards",
+      "sub": "+10 VANGUARD MARKS / +50 VANGUARD REP / +1500 XP / +2 SPINMETAL",
+      "title": "EVENT REWARDS",
+      "ttl_s": 12.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [],
+   "sent": []
+  },
+  {
+   "logs": [],
+   "reached": 0,
+   "sent": []
+  },
+  {
+   "fit": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA / BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB / +2 MORE",
+   "fit_m": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA / BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB / +2 MORE"
+  },
+  {
+   "fit": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX / +1 MORE",
+   "fit_m": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX / +1 MORE"
+  },
+  {
+   "short": "DECOHERENT ENGRAM (HEAVY)"
+  },
+  {
+   "short": "ODD NAME"
+  }
+ ],
+ "player": "0009000000A10001",
+ "steps": [
+  {
+   "g": {
+    "beat": "xdr_match_end",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 901,
+      "quantity": 8,
+      "what": "currency"
+     },
+     {
+      "amount": 120,
+      "progression": 120,
+      "what": "xp"
+     },
+     {
+      "index": 899,
+      "quantity": 105,
+      "what": "currency"
+     },
+     {
+      "amount": 1200,
+      "progression": 109,
+      "what": "xp"
+     },
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pvp_end",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "crucible",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "xdr_match_end_bonus",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 901,
+      "quantity": 2,
+      "what": "currency"
+     },
+     {
+      "index": 1006,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "what": "other"
+     },
+     {
+      "index": 1004,
+      "quantity": 3,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pvp_bonus",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "crucible",
+   "op": "grant"
+  },
+  {
+   "layer": "crucible",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "not_a_match_beat",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 901,
+      "quantity": 8,
+      "what": "currency"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pvp_end",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "crucible",
+   "op": "grant"
+  },
+  {
+   "layer": "crucible",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "xdr_match_end",
+    "character_id": 36864,
+    "granted": [],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pvp_end",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "crucible",
+   "op": "grant"
+  },
+  {
+   "layer": "crucible",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "xdr_match_end",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 1005,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 1003,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 1006,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 1002,
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 901,
+      "quantity": 1,
+      "what": "currency"
+     },
+     {
+      "amount": 5,
+      "progression": 109,
+      "what": "xp"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pvp_end",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "crucible",
+   "op": "grant"
+  },
+  {
+   "layer": "crucible",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "econ_income:d1.strike_done",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 900,
+      "quantity": 8,
+      "what": "currency"
+     },
+     {
+      "amount": 100,
+      "progression": 119,
+      "what": "xp"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "econ_strike",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "advance",
+   "s": 2
+  },
+  {
+   "g": {
+    "beat": "lr_end_post",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1003,
+      "overflow": "vault",
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 899,
+      "quantity": 292,
+      "what": "currency"
+     },
+     {
+      "amount": 2000,
+      "progression": 109,
+      "what": "xp"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [
+     {
+      "entry": {
+       "engram": null,
+       "index": 1002
+      },
+      "what": "drop"
+     },
+     {
+      "entry": {
+       "engram": "legendary",
+       "index": null
+      },
+      "what": "drop"
+     }
+    ],
+    "table": "m5_strike_lair",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "econ_income:d2.more",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 899,
+      "quantity": 8,
+      "what": "currency"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "econ_more",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "econ_income:d1.old",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 900,
+      "quantity": 1,
+      "what": "currency"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "econ_old",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "advance",
+   "s": 9
+  },
+  {
+   "g": {
+    "beat": "d_end_post",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1005,
+      "overflow": "postmaster:lost",
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "amount": 10,
+      "progression": 120,
+      "what": "xp"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "m4_d",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "lr_sepiks_loot",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1003,
+      "overflow": "vault",
+      "quantity": 1,
+      "what": "drop"
+     },
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [
+     {
+      "entry": {
+       "engram": null,
+       "index": 1002
+      },
+      "what": "drop"
+     }
+    ],
+    "table": "boss",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "lr_sepiks_loot",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [
+     {
+      "entry": {
+       "engram": null,
+       "index": null
+      },
+      "what": "drop"
+     }
+    ],
+    "table": "boss",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "lr_sepiks_loot",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "boss",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "econ_income:d3.public_event_shack",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 900,
+      "quantity": 10,
+      "what": "currency"
+     },
+     {
+      "amount": 50,
+      "progression": 119,
+      "what": "xp"
+     },
+     {
+      "amount": 1500,
+      "progression": 109,
+      "what": "xp"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pe",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "g": {
+    "beat": "econ_income:d3.other",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1004,
+      "quantity": 2,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "pe2",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "flush"
+  },
+  {
+   "g": {
+    "beat": "some_other_beat",
+    "character_id": 36864,
+    "granted": [
+     {
+      "index": 1001,
+      "quantity": 1,
+      "what": "drop"
+     }
+    ],
+    "items": {
+     "1001": {
+      "instanced": true,
+      "name": "Exodus Helm",
+      "tier": "Legendary"
+     },
+     "1002": {
+      "instanced": true,
+      "name": "Decoherent Engram (heavy, second set)",
+      "tier": "Rare"
+     },
+     "1003": {
+      "instanced": true,
+      "name": "Vanquisher VIII",
+      "tier": "legendary "
+     },
+     "1004": {
+      "instanced": false,
+      "name": "Spinmetal",
+      "tier": "Common"
+     },
+     "1005": {
+      "instanced": true,
+      "name": "Thorn",
+      "tier": "Exotic"
+     },
+     "1006": {
+      "instanced": true,
+      "name": "Plain Engram",
+      "tier": null
+     },
+     "900": {
+      "instanced": false,
+      "name": "x"
+     }
+    },
+    "not_granted": [],
+    "table": "unknown",
+    "xuid": "0009000000A10001"
+   },
+   "layer": "mission",
+   "op": "grant"
+  },
+  {
+   "layer": "mission",
+   "op": "flush"
+  },
+  {
+   "layer": "fit",
+   "max": 100,
+   "parts": [
+    "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "D"
+   ]
+  },
+  {
+   "layer": "fit",
+   "max": 100,
+   "parts": [
+    "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+    "Y"
+   ]
+  },
+  {
+   "layer": "short",
+   "name": "Decoherent Engram (Heavy, Second Set)"
+  },
+  {
+   "layer": "short",
+   "name": "  odd   SECOND set  name "
+  }
+ ]
+}

@@ -1,0 +1,1555 @@
+{
+"_about": "FR6 (XeniaDestiny/research/frontier/fr6): the talent grid each bounty item tag names itself (s16 after class 0x808017BD, tag +0xCC in the 206-byte layout) with its progression and steps, read from the 360 disc. Used by bounties.py when ws_bounty_grids_file is set.",
+"grids": {
+"564": {
+"grid_row": 60,
+"grid_hash": "4BD1D46E",
+"progression": 20,
+"steps": [
+25
+],
+"target": 25,
+"name": "Shake the Pillars",
+"class": "Crucible",
+"state": "active"
+},
+"565": {
+"grid_row": 61,
+"grid_hash": "4BD1D46F",
+"progression": 21,
+"steps": [
+25
+],
+"target": 25,
+"name": "The Wild Hunt",
+"class": "Crucible",
+"state": "active"
+},
+"566": {
+"grid_row": 72,
+"grid_hash": "4BD1D46C",
+"progression": 32,
+"steps": [
+25
+],
+"target": 25,
+"name": "Broken Scholar",
+"class": "Crucible",
+"state": "active"
+},
+"567": {
+"grid_row": 81,
+"grid_hash": "4BD1D46D",
+"progression": 41,
+"steps": [
+3
+],
+"target": 3,
+"name": "First Blood",
+"class": "Crucible",
+"state": "active"
+},
+"568": {
+"grid_row": 82,
+"grid_hash": "4BD1D46A",
+"progression": 42,
+"steps": [
+10
+],
+"target": 10,
+"name": "In the Zone",
+"class": "Crucible",
+"state": "active"
+},
+"569": {
+"grid_row": 83,
+"grid_hash": "4BD1D46B",
+"progression": 43,
+"steps": [
+10
+],
+"target": 10,
+"name": "Relic Hunter",
+"class": "Crucible",
+"state": "active"
+},
+"570": {
+"grid_row": 84,
+"grid_hash": "4BD1D468",
+"progression": 44,
+"steps": [
+3
+],
+"target": 3,
+"name": "Forged in Fire",
+"class": "Crucible",
+"state": "active"
+},
+"571": {
+"grid_row": 85,
+"grid_hash": "4BD1D469",
+"progression": 45,
+"steps": [
+50
+],
+"target": 50,
+"name": "Back Scratcher",
+"class": "Crucible",
+"state": "active"
+},
+"572": {
+"grid_row": 86,
+"grid_hash": "4BD1D466",
+"progression": 46,
+"steps": [
+10
+],
+"target": 10,
+"name": "Never See You Coming",
+"class": "Crucible",
+"state": "active"
+},
+"573": {
+"grid_row": 87,
+"grid_hash": "4BD1D467",
+"progression": 47,
+"steps": [
+20
+],
+"target": 20,
+"name": "Throw Down",
+"class": "Crucible",
+"state": "active"
+},
+"574": {
+"grid_row": 62,
+"grid_hash": "CA516A8D",
+"progression": 22,
+"steps": [
+15
+],
+"target": 15,
+"name": "Longshot",
+"class": "Crucible",
+"state": "active"
+},
+"575": {
+"grid_row": 63,
+"grid_hash": "CA516A8C",
+"progression": 23,
+"steps": [
+15
+],
+"target": 15,
+"name": "Ash and Dust",
+"class": "Crucible",
+"state": "active"
+},
+"576": {
+"grid_row": 64,
+"grid_hash": "CA516A8F",
+"progression": 24,
+"steps": [
+20
+],
+"target": 20,
+"name": "Pull the Pin",
+"class": "Crucible",
+"state": "active"
+},
+"577": {
+"grid_row": 65,
+"grid_hash": "CA516A8E",
+"progression": 25,
+"steps": [
+50
+],
+"target": 50,
+"name": "Headhunter",
+"class": "Crucible",
+"state": "active"
+},
+"578": {
+"grid_row": 66,
+"grid_hash": "CA516A89",
+"progression": 26,
+"steps": [
+15
+],
+"target": 15,
+"name": "Light the Way",
+"class": "Crucible",
+"state": "active"
+},
+"579": {
+"grid_row": 67,
+"grid_hash": "CA516A88",
+"progression": 27,
+"steps": [
+5
+],
+"target": 5,
+"name": "Dominion",
+"class": "Crucible",
+"state": "active"
+},
+"580": {
+"grid_row": 68,
+"grid_hash": "CA516A8B",
+"progression": 28,
+"steps": [
+5
+],
+"target": 5,
+"name": "Reclamation",
+"class": "Crucible",
+"state": "active"
+},
+"581": {
+"grid_row": 69,
+"grid_hash": "CA516A8A",
+"progression": 29,
+"steps": [
+5
+],
+"target": 5,
+"name": "Stay Golden",
+"class": "Crucible",
+"state": "active"
+},
+"582": {
+"grid_row": 70,
+"grid_hash": "CA516A85",
+"progression": 30,
+"steps": [
+5
+],
+"target": 5,
+"name": "Death or Glory",
+"class": "Crucible",
+"state": "active"
+},
+"583": {
+"grid_row": 71,
+"grid_hash": "CA516A84",
+"progression": 31,
+"steps": [
+5
+],
+"target": 5,
+"name": "All For One",
+"class": "Crucible",
+"state": "active"
+},
+"584": {
+"grid_row": 73,
+"grid_hash": "C7516634",
+"progression": 33,
+"steps": [
+1
+],
+"target": 1,
+"name": "The Undying",
+"class": "Crucible",
+"state": "active"
+},
+"585": {
+"grid_row": 74,
+"grid_hash": "C7516635",
+"progression": 34,
+"steps": [
+10
+],
+"target": 10,
+"name": "Stopping Power",
+"class": "Crucible",
+"state": "active"
+},
+"586": {
+"grid_row": 75,
+"grid_hash": "C7516636",
+"progression": 35,
+"steps": [
+10
+],
+"target": 10,
+"name": "Target Practice",
+"class": "Crucible",
+"state": "active"
+},
+"587": {
+"grid_row": 76,
+"grid_hash": "C7516637",
+"progression": 36,
+"steps": [
+10
+],
+"target": 10,
+"name": "Electrocutioner",
+"class": "Crucible",
+"state": "active"
+},
+"588": {
+"grid_row": 77,
+"grid_hash": "C7516630",
+"progression": 37,
+"steps": [
+10
+],
+"target": 10,
+"name": "No Riding Zone",
+"class": "Crucible",
+"state": "active"
+},
+"589": {
+"grid_row": 78,
+"grid_hash": "C7516631",
+"progression": 38,
+"steps": [
+5
+],
+"target": 5,
+"name": "Party's Over",
+"class": "Crucible",
+"state": "active"
+},
+"590": {
+"grid_row": 79,
+"grid_hash": "C7516632",
+"progression": 39,
+"steps": [
+5
+],
+"target": 5,
+"name": "That's How I Roll",
+"class": "Crucible",
+"state": "active"
+},
+"591": {
+"grid_row": 80,
+"grid_hash": "C7516633",
+"progression": 40,
+"steps": [
+5
+],
+"target": 5,
+"name": "Revengeance",
+"class": "Crucible",
+"state": "active"
+},
+"648": {
+"grid_row": 88,
+"grid_hash": "AB5382FC",
+"progression": 60,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Sepiks Prime",
+"class": "Vanguard",
+"state": "active"
+},
+"649": {
+"grid_row": 89,
+"grid_hash": "AB5382FD",
+"progression": 61,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Aksor, Archon Priest",
+"class": "Vanguard",
+"state": "active"
+},
+"650": {
+"grid_row": 100,
+"grid_hash": "AB5382FE",
+"progression": 72,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Valus Ta'aurc",
+"class": "Vanguard",
+"state": "active"
+},
+"651": {
+"grid_row": 111,
+"grid_hash": "AB5382FF",
+"progression": 83,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Phogoth",
+"class": "Vanguard",
+"state": "active"
+},
+"652": {
+"grid_row": 122,
+"grid_hash": "AB5382F8",
+"progression": 96,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Sekrion",
+"class": "Vanguard",
+"state": "active"
+},
+"653": {
+"grid_row": 125,
+"grid_hash": "AB5382F9",
+"progression": 97,
+"steps": [
+1
+],
+"target": 1,
+"name": "Walking Tall",
+"class": "Vanguard",
+"state": "active"
+},
+"654": {
+"grid_row": 126,
+"grid_hash": "AB5382FA",
+"progression": 98,
+"steps": [
+200
+],
+"target": 200,
+"name": "Relic Harvest - Cosmodrome",
+"class": "Vanguard",
+"state": "active"
+},
+"655": {
+"grid_row": 127,
+"grid_hash": "AB5382FB",
+"progression": 99,
+"steps": [
+200
+],
+"target": 200,
+"name": "Relic Harvest - Moon",
+"class": "Vanguard",
+"state": "active"
+},
+"656": {
+"grid_row": 128,
+"grid_hash": "AB5382F4",
+"progression": 100,
+"steps": [
+200
+],
+"target": 200,
+"name": "Relic Harvest - Venus",
+"class": "Vanguard",
+"state": "active"
+},
+"657": {
+"grid_row": 129,
+"grid_hash": "AB5382F5",
+"progression": 101,
+"steps": [
+200
+],
+"target": 200,
+"name": "Relic Harvest - Mars",
+"class": "Vanguard",
+"state": "active"
+},
+"658": {
+"grid_row": 90,
+"grid_hash": "B1773477",
+"progression": 62,
+"steps": [
+100
+],
+"target": 100,
+"name": "It's All in the Head",
+"class": "Vanguard",
+"state": "active"
+},
+"659": {
+"grid_row": 91,
+"grid_hash": "B1773476",
+"progression": 63,
+"steps": [
+3
+],
+"target": 3,
+"name": "One For All",
+"class": "Vanguard",
+"state": "active"
+},
+"660": {
+"grid_row": 92,
+"grid_hash": "B1773475",
+"progression": 64,
+"steps": [
+10
+],
+"target": 10,
+"name": "Cabal Command",
+"class": "Vanguard",
+"state": "active"
+},
+"661": {
+"grid_row": 93,
+"grid_hash": "B1773474",
+"progression": 65,
+"steps": [
+10
+],
+"target": 10,
+"name": "Fallen Leaders",
+"class": "Vanguard",
+"state": "active"
+},
+"662": {
+"grid_row": 94,
+"grid_hash": "B1773473",
+"progression": 66,
+"steps": [
+10
+],
+"target": 10,
+"name": "Exalted Hive",
+"class": "Vanguard",
+"state": "active"
+},
+"663": {
+"grid_row": 95,
+"grid_hash": "B1773472",
+"progression": 67,
+"steps": [
+10
+],
+"target": 10,
+"name": "Vex Minds",
+"class": "Vanguard",
+"state": "active"
+},
+"664": {
+"grid_row": 96,
+"grid_hash": "B1773471",
+"progression": 68,
+"steps": [
+20000
+],
+"target": 20000,
+"name": "Battle Scars",
+"class": "Vanguard",
+"state": "active"
+},
+"665": {
+"grid_row": 97,
+"grid_hash": "B1773470",
+"progression": 69,
+"steps": [
+20
+],
+"target": 20,
+"name": "Cleansing Light",
+"class": "Vanguard",
+"state": "active"
+},
+"666": {
+"grid_row": 98,
+"grid_hash": "B177347F",
+"progression": 70,
+"steps": [
+100
+],
+"target": 100,
+"name": "Body Dropper",
+"class": "Vanguard",
+"state": "active"
+},
+"667": {
+"grid_row": 99,
+"grid_hash": "B177347E",
+"progression": 71,
+"steps": [
+30
+],
+"target": 30,
+"name": "Knuckleduster",
+"class": "Vanguard",
+"state": "active"
+},
+"668": {
+"grid_row": 101,
+"grid_hash": "B27735EA",
+"progression": 73,
+"steps": [
+9000
+],
+"target": 9000,
+"name": "Unstoppable",
+"class": "Vanguard",
+"state": "active"
+},
+"669": {
+"grid_row": 102,
+"grid_hash": "B27735EB",
+"progression": 74,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Banuk, Ur Prince",
+"class": "Vanguard",
+"state": "active"
+},
+"670": {
+"grid_row": 103,
+"grid_hash": "B27735E8",
+"progression": 75,
+"steps": [
+20
+],
+"target": 20,
+"name": "Predator and Prey",
+"class": "Vanguard",
+"state": "active"
+},
+"671": {
+"grid_row": 104,
+"grid_hash": "B27735E9",
+"progression": 76,
+"steps": [
+20
+],
+"target": 20,
+"name": "Overcharge",
+"class": "Vanguard",
+"state": "active"
+},
+"672": {
+"grid_row": 105,
+"grid_hash": "B27735EE",
+"progression": 77,
+"steps": [
+1
+],
+"target": 1,
+"name": "The Bigger They Are",
+"class": "Vanguard",
+"state": "active"
+},
+"673": {
+"grid_row": 106,
+"grid_hash": "B27735EF",
+"progression": 78,
+"steps": [
+1
+],
+"target": 1,
+"name": "The Harder They Fall",
+"class": "Vanguard",
+"state": "active"
+},
+"674": {
+"grid_row": 107,
+"grid_hash": "B27735EC",
+"progression": 79,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Sardok, Eye of Oryx",
+"class": "Vanguard",
+"state": "active"
+},
+"675": {
+"grid_row": 108,
+"grid_hash": "B27735ED",
+"progression": 80,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Zydron, Gate Lord",
+"class": "Vanguard",
+"state": "active"
+},
+"676": {
+"grid_row": 109,
+"grid_hash": "B27735E2",
+"progression": 81,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Primus Sha'aull",
+"class": "Vanguard",
+"state": "active"
+},
+"677": {
+"grid_row": 110,
+"grid_hash": "B27735E3",
+"progression": 82,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Merok, Eir Prince",
+"class": "Vanguard",
+"state": "active"
+},
+"678": {
+"grid_row": 112,
+"grid_hash": "B377375D",
+"progression": 84,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Telthor, Unborn",
+"class": "Vanguard",
+"state": "active"
+},
+"679": {
+"grid_row": 113,
+"grid_hash": "B377375C",
+"progression": 85,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Frigoris, Exiled Baron",
+"class": "Vanguard",
+"state": "active"
+},
+"680": {
+"grid_row": 114,
+"grid_hash": "B377375F",
+"progression": 86,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Corrective Mind",
+"class": "Vanguard",
+"state": "active"
+},
+"681": {
+"grid_row": 115,
+"grid_hash": "B377375E",
+"progression": 87,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Grayliks, Winter Baron",
+"class": "Vanguard",
+"state": "active"
+},
+"682": {
+"grid_row": 116,
+"grid_hash": "B3773759",
+"progression": 88,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Simiks-3",
+"class": "Vanguard",
+"state": "active"
+},
+"683": {
+"grid_row": 117,
+"grid_hash": "B3773758",
+"progression": 89,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Bracus Tha'aurn",
+"class": "Vanguard",
+"state": "active"
+},
+"684": {
+"grid_row": 118,
+"grid_hash": "B377375B",
+"progression": 90,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Prohibitive Mind",
+"class": "Vanguard",
+"state": "active"
+},
+"685": {
+"grid_row": 119,
+"grid_hash": "B377375A",
+"progression": 91,
+"steps": [
+1
+],
+"target": 1,
+"name": "TARGET: Divisive Mind",
+"class": "Vanguard",
+"state": "active"
+},
+"686": {
+"grid_row": 120,
+"grid_hash": "B3773755",
+"progression": 92,
+"steps": [
+10
+],
+"target": 10,
+"name": "Patrol Cosmodrome",
+"class": "Vanguard",
+"state": "active"
+},
+"687": {
+"grid_row": 121,
+"grid_hash": "B3773754",
+"progression": 93,
+"steps": [
+10
+],
+"target": 10,
+"name": "Patrol the Moon",
+"class": "Vanguard",
+"state": "active"
+},
+"688": {
+"grid_row": 123,
+"grid_hash": "AC772C58",
+"progression": 94,
+"steps": [
+10
+],
+"target": 10,
+"name": "Patrol Venus",
+"class": "Vanguard",
+"state": "active"
+},
+"689": {
+"grid_row": 124,
+"grid_hash": "AC772C59",
+"progression": 95,
+"steps": [
+10
+],
+"target": 10,
+"name": "Patrol Mars",
+"class": "Vanguard",
+"state": "active"
+},
+"1413": {
+"grid_row": 257,
+"grid_hash": "167F479C",
+"progression": 126,
+"steps": [
+1
+],
+"target": 1,
+"name": "Shattered Memory Fragment",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1414,
+"completes_to_source": "name"
+},
+"1414": {
+"grid_row": 258,
+"grid_hash": "167F479D",
+"progression": 127,
+"steps": [
+1
+],
+"target": 1,
+"name": "Damaged Ghost",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1415,
+"completes_to_source": "name"
+},
+"1417": {
+"grid_row": 259,
+"grid_hash": "167F4798",
+"progression": 128,
+"steps": [
+10
+],
+"target": 10,
+"name": "Depleted Exotic Weapon Core",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1419,
+"completes_to_source": "offer"
+},
+"1420": {
+"grid_row": 260,
+"grid_hash": "167F479A",
+"progression": 129,
+"steps": [
+200
+],
+"target": 200,
+"name": "Unstable Prototype Fusion Rifle Frame",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1421,
+"completes_to_source": "offer"
+},
+"1422": {
+"grid_row": 261,
+"grid_hash": "D4063200",
+"progression": 130,
+"steps": [
+1
+],
+"target": 1,
+"name": "A Light in the Dark",
+"class": "Exotic",
+"state": "active"
+},
+"1423": {
+"grid_row": 262,
+"grid_hash": "DD4A6930",
+"progression": 131,
+"steps": [
+500
+],
+"target": 500,
+"name": "Depleted Hand Cannon",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1425,
+"completes_to_source": "offer"
+},
+"1424": {
+"grid_row": 263,
+"grid_hash": "DD4A6931",
+"progression": 132,
+"steps": [
+500
+],
+"target": 500,
+"name": "Depleted Hand Cannon",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1425,
+"completes_to_source": "offer"
+},
+"1426": {
+"grid_row": 264,
+"grid_hash": "DD4A6933",
+"progression": 133,
+"steps": [
+1
+],
+"target": 1,
+"name": "Corrupted Hand Cannon",
+"class": "Exotic",
+"state": "active"
+},
+"1429": {
+"grid_row": 265,
+"grid_hash": "DD4A6935",
+"progression": 134,
+"steps": [
+1
+],
+"target": 1,
+"name": "Corrupted Thorn",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1430,
+"completes_to_source": "offer"
+},
+"1434": {
+"grid_row": 266,
+"grid_hash": "DDDAC758",
+"progression": 135,
+"steps": [
+1
+],
+"target": 1,
+"name": "A Voice in the Wilderness",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1436,
+"completes_to_source": "name"
+},
+"1437": {
+"grid_row": 267,
+"grid_hash": "DDDAC75A",
+"progression": 136,
+"steps": [
+1
+],
+"target": 1,
+"name": "A Mournful Gun",
+"class": "Exotic",
+"state": "active"
+},
+"1439": {
+"grid_row": 268,
+"grid_hash": "DDDAC75B",
+"progression": 137,
+"steps": [
+500
+],
+"target": 500,
+"name": "A pleased Machine Gun frame.",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1440,
+"completes_to_source": "offer"
+},
+"1441": {
+"grid_row": 269,
+"grid_hash": "64552EBA",
+"progression": 139,
+"steps": [
+1
+],
+"target": 1,
+"name": "Toland's Legacy",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1442,
+"completes_to_source": "name"
+},
+"1443": {
+"grid_row": 270,
+"grid_hash": "4D583C5F",
+"progression": 140,
+"steps": [
+25
+],
+"target": 25,
+"name": "Toland's Journal [Fragmented]",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1444,
+"completes_to_source": "offer"
+},
+"1446": {
+"grid_row": 271,
+"grid_hash": "4D583C5A",
+"progression": 141,
+"steps": [
+1
+],
+"target": 1,
+"name": "Black Market Coupon",
+"class": "Exotic",
+"state": "active"
+},
+"1449": {
+"grid_row": 272,
+"grid_hash": "4D583C58",
+"progression": 142,
+"steps": [
+10000
+],
+"target": 10000,
+"name": "Darkness-infused Pulse Rifle",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1450,
+"completes_to_source": "offer"
+},
+"1451": {
+"grid_row": 273,
+"grid_hash": "0ED5161C",
+"progression": 138,
+"steps": [
+5
+],
+"target": 5,
+"name": "An Unknown Patron",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1452,
+"completes_to_source": "name"
+},
+"1453": {
+"grid_row": 274,
+"grid_hash": "E7E20725",
+"progression": 143,
+"steps": [
+20
+],
+"target": 20,
+"name": "The First Test",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1454,
+"completes_to_source": "offer"
+},
+"1455": {
+"grid_row": 275,
+"grid_hash": "E7E20727",
+"progression": 144,
+"steps": [
+25
+],
+"target": 25,
+"name": "The Second Test",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1456,
+"completes_to_source": "offer"
+},
+"1457": {
+"grid_row": 276,
+"grid_hash": "E7E20721",
+"progression": 145,
+"steps": [
+500
+],
+"target": 500,
+"name": "The Third Test",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1458,
+"completes_to_source": "offer"
+},
+"1460": {
+"grid_row": 277,
+"grid_hash": "7510ED60",
+"progression": 146,
+"steps": [
+5
+],
+"target": 5,
+"name": "A request from Ikora Part I",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1461,
+"completes_to_source": "offer"
+},
+"1462": {
+"grid_row": 278,
+"grid_hash": "7510ED62",
+"progression": 147,
+"steps": [
+25
+],
+"target": 25,
+"name": "A request from Ikora Part II",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1463,
+"completes_to_source": "offer"
+},
+"1464": {
+"grid_row": 279,
+"grid_hash": "7510ED64",
+"progression": 148,
+"steps": [
+1
+],
+"target": 1,
+"name": "A request from Ikora Part III",
+"class": "Exotic",
+"state": "active",
+"completes_to": 1465,
+"completes_to_source": "offer"
+},
+"1466": {
+"grid_row": 280,
+"grid_hash": "7510ED66",
+"progression": 149,
+"steps": [
+1
+],
+"target": 1,
+"name": "Invective [Uncharged]",
+"class": "Exotic",
+"state": "active"
+},
+"1469": {
+"grid_row": 281,
+"grid_hash": "DC35C699",
+"progression": 8,
+"steps": [
+3
+],
+"target": 3,
+"name": "Of Iron Made",
+"class": "Iron Banner",
+"state": "active"
+},
+"1470": {
+"grid_row": 282,
+"grid_hash": "DC35C698",
+"progression": 9,
+"steps": [
+50
+],
+"target": 50,
+"name": "Anvil of Light",
+"class": "Iron Banner",
+"state": "active"
+},
+"1471": {
+"grid_row": 285,
+"grid_hash": "DC35C69B",
+"progression": 12,
+"steps": [
+10000
+],
+"target": 10000,
+"name": "Hard Forged",
+"class": "Iron Banner",
+"state": "active"
+},
+"1472": {
+"grid_row": 286,
+"grid_hash": "DC35C69A",
+"progression": 13,
+"steps": [
+20
+],
+"target": 20,
+"name": "Iron Embrace",
+"class": "Iron Banner",
+"state": "active"
+},
+"1473": {
+"grid_row": 287,
+"grid_hash": "DC35C69D",
+"progression": 14,
+"steps": [
+10
+],
+"target": 10,
+"name": "Iron Wrath",
+"class": "Iron Banner",
+"state": "active"
+},
+"1474": {
+"grid_row": 288,
+"grid_hash": "DC35C69C",
+"progression": 15,
+"steps": [
+15
+],
+"target": 15,
+"name": "Salvaged Hope",
+"class": "Iron Banner",
+"state": "active"
+},
+"1475": {
+"grid_row": 289,
+"grid_hash": "DC35C69F",
+"progression": 16,
+"steps": [
+1
+],
+"target": 1,
+"name": "Rise Above",
+"class": "Iron Banner",
+"state": "active"
+},
+"1476": {
+"grid_row": 290,
+"grid_hash": "DC35C69E",
+"progression": 17,
+"steps": [
+50
+],
+"target": 50,
+"name": "Focused Aggression",
+"class": "Iron Banner",
+"state": "active"
+},
+"1477": {
+"grid_row": 291,
+"grid_hash": "DC35C691",
+"progression": 18,
+"steps": [
+15
+],
+"target": 15,
+"name": "Exacting Measures",
+"class": "Iron Banner",
+"state": "active"
+},
+"1478": {
+"grid_row": 292,
+"grid_hash": "DC35C690",
+"progression": 19,
+"steps": [
+30
+],
+"target": 30,
+"name": "The Chaos and the Calm",
+"class": "Iron Banner",
+"state": "active"
+},
+"1479": {
+"grid_row": 283,
+"grid_hash": "40A7A178",
+"progression": 10,
+"steps": [
+15
+],
+"target": 15,
+"name": "Heavy Metal",
+"class": "Iron Banner",
+"state": "active"
+},
+"1480": {
+"grid_row": 284,
+"grid_hash": "40A7A179",
+"progression": 11,
+"steps": [
+3
+],
+"target": 3,
+"name": "A Challenged Claim",
+"class": "Iron Banner",
+"state": "active"
+},
+"1505": {
+"grid_row": 293,
+"grid_hash": "50504E40",
+"progression": 48,
+"steps": [
+3
+],
+"target": 3,
+"name": "For Her Honor",
+"class": "Reef",
+"state": "active"
+},
+"1506": {
+"grid_row": 294,
+"grid_hash": "50504E41",
+"progression": 49,
+"steps": [
+50
+],
+"target": 50,
+"name": "Warrior of the Reef",
+"class": "Reef",
+"state": "active"
+},
+"1507": {
+"grid_row": 297,
+"grid_hash": "50504E42",
+"progression": 52,
+"steps": [
+15
+],
+"target": 15,
+"name": "Off With Their Heads",
+"class": "Reef",
+"state": "active"
+},
+"1508": {
+"grid_row": 298,
+"grid_hash": "50504E43",
+"progression": 53,
+"steps": [
+20
+],
+"target": 20,
+"name": "Her Willful Gaze",
+"class": "Reef",
+"state": "active"
+},
+"1509": {
+"grid_row": 299,
+"grid_hash": "50504E44",
+"progression": 54,
+"steps": [
+20
+],
+"target": 20,
+"name": "By Thy Hand",
+"class": "Reef",
+"state": "active"
+},
+"1510": {
+"grid_row": 300,
+"grid_hash": "50504E45",
+"progression": 55,
+"steps": [
+200
+],
+"target": 200,
+"name": "Relic Harvest - Fallen",
+"class": "Reef",
+"state": "active"
+},
+"1511": {
+"grid_row": 301,
+"grid_hash": "50504E46",
+"progression": 56,
+"steps": [
+200
+],
+"target": 200,
+"name": "Extermination Protocol",
+"class": "Reef",
+"state": "active"
+},
+"1512": {
+"grid_row": 302,
+"grid_hash": "50504E47",
+"progression": 57,
+"steps": [
+10
+],
+"target": 10,
+"name": "No Parley",
+"class": "Reef",
+"state": "active"
+},
+"1513": {
+"grid_row": 303,
+"grid_hash": "50504E48",
+"progression": 58,
+"steps": [
+1
+],
+"target": 1,
+"name": "Archon Slayer",
+"class": "Reef",
+"state": "active"
+},
+"1514": {
+"grid_row": 304,
+"grid_hash": "50504E49",
+"progression": 59,
+"steps": [
+1
+],
+"target": 1,
+"name": "Last Days of Winter",
+"class": "Reef",
+"state": "active"
+},
+"1515": {
+"grid_row": 295,
+"grid_hash": "AF6B3063",
+"progression": 50,
+"steps": [
+1
+],
+"target": 1,
+"name": "Prime Target",
+"class": "Reef",
+"state": "active"
+},
+"1516": {
+"grid_row": 296,
+"grid_hash": "AF6B3062",
+"progression": 51,
+"steps": [
+3
+],
+"target": 3,
+"name": "Face Your Fears",
+"class": "Reef",
+"state": "active"
+},
+"2533": {
+"grid_row": 500,
+"grid_hash": "EB5FEFF1",
+"progression": 150,
+"steps": [
+1
+],
+"target": 1,
+"name": "A Perfect Strike",
+"class": "Reef",
+"state": "active"
+},
+"2534": {
+"grid_row": 501,
+"grid_hash": "EB5FEFF0",
+"progression": 151,
+"steps": [
+1
+],
+"target": 1,
+"name": "Moluk, Wormwaker",
+"class": "Reef",
+"state": "active"
+},
+"2535": {
+"grid_row": 502,
+"grid_hash": "EB5FEFF3",
+"progression": 152,
+"steps": [
+1
+],
+"target": 1,
+"name": "Nycor, Reborn",
+"class": "Reef",
+"state": "active"
+},
+"2536": {
+"grid_row": 503,
+"grid_hash": "EB5FEFF2",
+"progression": 153,
+"steps": [
+1
+],
+"target": 1,
+"name": "Watchers of Crota",
+"class": "Reef",
+"state": "active"
+},
+"2796": {
+"grid_row": 553,
+"grid_hash": "A8749342",
+"progression": 154,
+"steps": [
+1
+],
+"target": 1,
+"name": "A Perfect Strike",
+"class": "Reef",
+"state": "active"
+},
+"2797": {
+"grid_row": 554,
+"grid_hash": "A8749343",
+"progression": 155,
+"steps": [
+1
+],
+"target": 1,
+"name": null,
+"class": "other",
+"state": "active"
+},
+"2798": {
+"grid_row": 555,
+"grid_hash": "A8749340",
+"progression": 156,
+"steps": [
+1
+],
+"target": 1,
+"name": null,
+"class": "other",
+"state": "active"
+},
+"2799": {
+"grid_row": 556,
+"grid_hash": "A8749341",
+"progression": 157,
+"steps": [
+1
+],
+"target": 1,
+"name": "Skolas, Wolf Kell",
+"class": "Reef",
+"state": "active"
+}
+}
+}

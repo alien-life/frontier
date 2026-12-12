@@ -1,0 +1,196 @@
+{
+ "describe": [
+  {
+   "applied": {
+    "0009F10000000002": 1
+   },
+   "ever": [
+    "0009F10000000002"
+   ],
+   "failed": {},
+   "fields": {
+    "except": [
+     4
+    ],
+    "immune": true
+   },
+   "step": "hold",
+   "version": 1
+  },
+  {
+   "applied": {
+    "0009F10000000003": 1
+   },
+   "ever": [
+    "0009F10000000002",
+    "0009F10000000003"
+   ],
+   "failed": {},
+   "fields": {
+    "except": [
+     4
+    ],
+    "immune": true
+   },
+   "step": "holder_moves",
+   "version": 1
+  },
+  {
+   "applied": {
+    "0009F10000000003": 1
+   },
+   "ever": [
+    "0009F10000000002",
+    "0009F10000000003"
+   ],
+   "failed": {
+    "0009F10000000003": "no squad"
+   },
+   "fields": {
+    "except": [
+     4
+    ],
+    "immune": false
+   },
+   "step": "update",
+   "version": 2
+  },
+  {
+   "applied": {
+    "0009F10000000003": 2
+   },
+   "ever": [
+    "0009F10000000002",
+    "0009F10000000003"
+   ],
+   "failed": {},
+   "fields": {
+    "except": [
+     4
+    ],
+    "immune": false
+   },
+   "step": "retry_late",
+   "version": 2
+  },
+  {
+   "applied": {
+    "0009F10000000003": 2
+   },
+   "ever": [
+    "0009F10000000002",
+    "0009F10000000003"
+   ],
+   "failed": {},
+   "fields": {
+    "except": [
+     4
+    ],
+    "immune": false
+   },
+   "step": "reconnect",
+   "version": 2
+  }
+ ],
+ "sends": [
+  {
+   "payload": {
+    "except": [
+     4
+    ],
+    "immune": true,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000002",
+   "step": "hold"
+  },
+  {
+   "payload": {
+    "except": [
+     4
+    ],
+    "immune": true,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000003",
+   "step": "holder_moves"
+  },
+  {
+   "payload": {
+    "except": [
+     4
+    ],
+    "immune": false,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000003",
+   "step": "update"
+  },
+  {
+   "payload": {
+    "except": [
+     4
+    ],
+    "immune": false,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000003",
+   "step": "retry_late"
+  },
+  {
+   "payload": {
+    "except": [
+     4
+    ],
+    "immune": false,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000003",
+   "step": "reconnect"
+  },
+  {
+   "payload": {
+    "restore": true,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000002",
+   "step": "release"
+  },
+  {
+   "payload": {
+    "restore": true,
+    "squad": [
+     "502EF696",
+     1,
+     35
+    ]
+   },
+   "player": "0009F10000000003",
+   "step": "release"
+  }
+ ]
+}

@@ -1,0 +1,3536 @@
+{
+ "beats": [
+  {
+   "name": "cosmo_portal_array",
+   "on": {
+    "event": "bubble",
+    "bubble": 0
+   },
+   "delay": 12.0,
+   "stay_bubble": 0,
+   "min_level": 8,
+   "chain": {
+    "activity": 145,
+    "seconds": 3.0
+   },
+   "note": "L2 portal: staying 12 s in patrol bubble 0 sends the player to the Last Array's corridors and Hive assault (The Last Array) (row 145); the row's level test needs 8"
+  },
+  {
+   "name": "cosmo_portal_crota",
+   "on": {
+    "event": "bubble",
+    "bubble": 10
+   },
+   "delay": 12.0,
+   "stay_bubble": 10,
+   "min_level": 10,
+   "chain": {
+    "activity": 346,
+    "seconds": 3.0
+   },
+   "note": "L2 portal: staying 12 s in patrol bubble 10 sends the player to the Hive dome of the Jovian Complex and Omnigul's arena (the end of The Will of Crota) (row 346); the row's level test needs 10"
+  },
+  {
+   "name": "cosmo_portal_rasputin",
+   "on": {
+    "event": "bubble",
+    "bubble": 15
+   },
+   "delay": 12.0,
+   "stay_bubble": 15,
+   "min_level": 18,
+   "chain": {
+    "activity": 331,
+    "seconds": 3.0
+   },
+   "note": "L2 portal: staying 12 s in patrol bubble 15 sends the player to Rasputin's bunker (Siege of the Warmind, level 18) (row 331); the row's level test needs 18"
+  },
+  {
+   "name": "low_only",
+   "on": {
+    "event": "spawn"
+   },
+   "max_level": 5
+  },
+  {
+   "name": "ladder_array",
+   "on": {
+    "event": "bubble",
+    "bubble": 0
+   },
+   "ladder": {
+    "area": "array",
+    "order": [
+     "array",
+     "crota",
+     "rasputin"
+    ],
+    "levels": {
+     "array": 8,
+     "crota": 10,
+     "rasputin": 18
+    },
+    "tables": {
+     "array": "cosmo_boss_array",
+     "crota": "cosmo_boss_crota",
+     "rasputin": "cosmo_boss_rasputin"
+    }
+   }
+  },
+  {
+   "name": "ladder_crota",
+   "on": {
+    "event": "bubble",
+    "bubble": 0
+   },
+   "ladder": {
+    "area": "crota",
+    "order": [
+     "array",
+     "crota",
+     "rasputin"
+    ],
+    "levels": {
+     "array": 8,
+     "crota": 10,
+     "rasputin": 18
+    },
+    "tables": {
+     "array": "cosmo_boss_array",
+     "crota": "cosmo_boss_crota",
+     "rasputin": "cosmo_boss_rasputin"
+    }
+   }
+  },
+  {
+   "name": "ladder_rasputin",
+   "on": {
+    "event": "bubble"
+   },
+   "ladder": {
+    "area": "rasputin",
+    "order": [
+     "array",
+     "crota",
+     "rasputin"
+    ],
+    "levels": {
+     "array": 8,
+     "crota": 10,
+     "rasputin": 18
+    },
+    "tables": {
+     "array": "cosmo_boss_array",
+     "crota": "cosmo_boss_crota",
+     "rasputin": "cosmo_boss_rasputin"
+    }
+   }
+  }
+ ],
+ "match": [
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "level": 1,
+     "min_level": 8,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "level": 1,
+     "min_level": 10,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_rasputin",
+     "level": 1,
+     "min_level": 18,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_array",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "array",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_crota",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "crota",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 1,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "level": 8,
+     "min_level": 10,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_rasputin",
+     "level": 8,
+     "min_level": 18,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "low_only",
+     "level": 8,
+     "min_level": null,
+     "max_level": 5,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_crota",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "array",
+     "this": "crota",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "array",
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 8,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "level": 9,
+     "min_level": 10,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_rasputin",
+     "level": 9,
+     "min_level": 18,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "low_only",
+     "level": 9,
+     "min_level": null,
+     "max_level": 5,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_crota",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "array",
+     "this": "crota",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "array",
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 9,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_rasputin",
+     "level": 12,
+     "min_level": 18,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "low_only",
+     "level": 12,
+     "min_level": null,
+     "max_level": 5,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_array",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "crota",
+     "this": "array",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "crota",
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 12,
+   "bf": {
+    "cosmo_boss_array": 2,
+    "cosmo_boss_crota": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "low_only",
+     "level": 20,
+     "min_level": null,
+     "max_level": 5,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_array",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "rasputin",
+     "this": "array",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_crota",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "rasputin",
+     "this": "crota",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 20,
+   "bf": {
+    "cosmo_boss_array": 1,
+    "cosmo_boss_crota": 1,
+    "cosmo_boss_rasputin": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "low_only",
+     "level": 18,
+     "min_level": null,
+     "max_level": 5,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_array",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "crota",
+     "this": "array",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": "crota",
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 18,
+   "bf": {
+    "cosmo_boss_array": 1
+   },
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "level": 3,
+     "min_level": 8,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 10,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "level": 3,
+     "min_level": 10,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 10,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 15,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "cosmo_portal_rasputin",
+     "level": 3,
+     "min_level": 18,
+     "max_level": null,
+     "passed": false,
+     "hint": "P3: the portal is guarded by the character's level; the area's row stays open to chain / the director",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "cosmo_portal_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 15,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": null,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "low_only",
+   "kind": "spawn",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_array",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "array",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_array",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_crota",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "crota",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": 0,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_crota",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": 0,
+   "passed": true,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": [
+    {
+     "beat": "ladder_rasputin",
+     "ladder": [
+      "array",
+      "crota",
+      "rasputin"
+     ],
+     "target": null,
+     "this": "rasputin",
+     "passed": false,
+     "hint": "L2: the areas of this gateway are a ladder: the character goes to the first one it has not cleared (the highest when all are)",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 10,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 15,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 0,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  },
+  {
+   "level": 3,
+   "bf": {},
+   "beat": "ladder_rasputin",
+   "kind": "bubble",
+   "bubble": 3,
+   "on_bubble": null,
+   "passed": false,
+   "lines": []
+  }
+ ],
+ "tick": [
+  {
+   "here": null,
+   "src": "in",
+   "left": [
+    "cosmo_portal_array",
+    "cosmo_portal_crota",
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": []
+  },
+  {
+   "here": null,
+   "src": "refresh",
+   "left": [
+    "cosmo_portal_array",
+    "cosmo_portal_crota",
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": []
+  },
+  {
+   "here": null,
+   "src": "bubble",
+   "left": [
+    "cosmo_portal_array",
+    "cosmo_portal_crota",
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": []
+  },
+  {
+   "here": 0,
+   "src": "in",
+   "left": [
+    "cosmo_portal_array",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 0,
+   "src": "refresh",
+   "left": [
+    "cosmo_portal_array",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 0,
+   "src": "bubble",
+   "left": [
+    "cosmo_portal_array",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 0,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 10,
+   "src": "in",
+   "left": [
+    "cosmo_portal_crota",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 10,
+   "src": "refresh",
+   "left": [
+    "cosmo_portal_crota",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 10,
+   "src": "bubble",
+   "left": [
+    "cosmo_portal_crota",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 10,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 15,
+   "src": "in",
+   "left": [
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 15,
+   "src": "refresh",
+   "left": [
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 15,
+   "src": "bubble",
+   "left": [
+    "cosmo_portal_rasputin",
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 15,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 3,
+   "src": "in",
+   "left": [
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 3,
+   "src": "refresh",
+   "left": [
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  },
+  {
+   "here": 3,
+   "src": "bubble",
+   "left": [
+    "low_only",
+    "ladder_array",
+    "ladder_crota",
+    "ladder_rasputin",
+    "cosmo_portal_array"
+   ],
+   "lines": [
+    {
+     "beat": "cosmo_portal_array",
+     "stay_bubble": 0,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_crota",
+     "stay_bubble": 10,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    },
+    {
+     "beat": "cosmo_portal_rasputin",
+     "stay_bubble": 15,
+     "now_in": 3,
+     "passed": false,
+     "hint": "L2: the character left the gateway bubble before the portal's delay was over: not taken",
+     "note": "cosmo_portal"
+    }
+   ]
+  }
+ ]
+}

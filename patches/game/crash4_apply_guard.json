@@ -1,0 +1,52 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "entity_guard",
+  "about": "CRASH-4 (prod 20261027T033602Z): passes 3 (0x82B95F70) and 5 (0x82B95FF0) of the replication tick 0x82BFC170 look a peer record's entity up (0x824B1960) and use it without a NULL check; a missing entity (purged, never created, another generation) sends the record down each function's own flag-clear return. No cave. CR26-B (0x82B956D0) is NOT covered: G3 / P1 stay out (NOTES_CRASH4, skeptic review). research/playtest/pt_20261027/NOTES_CRASH4.md, NOTES_GUARDPKG.md. Only with XDR_CRASH4_GUARD=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "crash4_pass3_guard",
+      "group": "entity_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82B95F88",
+          "orig": "556a06b42b0a0000419a004c808400084b91b9c9a17f002e556a077a2b0a0000419a0010",
+          "new": "716a002041820050808400084b91b9cd2883000041860040a17f002e716a000441820010"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261027/NOTES_CRASH4.md",
+        "research/playtest/pt_20261027/crash4/test_crash4_guards.py (Unicorn)",
+        "research/playtest/pt_20261027/crash4/verify/test_adversarial.py (skeptic: 40 missing-entity cases, pass 3 / pass 5)",
+        "research/playtest/pt_20261027/NOTES_GUARDPKG.md (combined-image re-run with the staging composition)"
+      ],
+      "notes": "CRASH-4 (prod 20261027T033602Z): 0x82B95F70, pass 3 of the replication tick 0x82BFC170 (bl at 0x82BFC464), looks up the record's entity when flag 0x20 is set and writes its +2/+16 (and +60 with flag 0x04) without a NULL check. The guard sends a missing entity to the function's own return 0x82B95FDC (the flag-clear path)."
+    },
+    {
+      "name": "crash4_pass5_guard",
+      "group": "entity_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82B9600C",
+          "orig": "a17e002e7c7f1b78556a07bc2b0a0000419a00ac",
+          "new": "a17e002e7c7f1b79418200b4716a0002418200ac"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261027/NOTES_CRASH4.md",
+        "research/playtest/pt_20261027/crash4/test_crash4_guards.py (Unicorn)",
+        "research/playtest/pt_20261027/crash4/verify/test_adversarial.py (skeptic: 40 missing-entity cases, pass 3 / pass 5)",
+        "research/playtest/pt_20261027/NOTES_GUARDPKG.md (combined-image re-run with the staging composition)"
+      ],
+      "notes": "0x82B95FF0, pass 5 of the same tick (bl at 0x82BFC4E4), flag 0x02: the same lookup-then-use shape (entity +40 swap, +20/+72 bit-stream copies, the type's vtable+76 call with the entity's fields). Not seen in a report; the same record (a peer's update of an entity this console has purged) reaches it when it carries flag 0x02."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+i> 000036C8 XDR: release mode: every guest socket through the funnel at 127.0.0.1:2263/58199, udp port base 24000
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"","members":[]}
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"","members":[]}
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000003","members":["0009F10000000003"]}
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000003","members":["0009F10000000003"]}
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000003","members":["0009F10000000003"]}
+i> 00008784 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000002","members":["0009F10000000002","0009F10000000003"]}
+i> 00008784 XDR: notice where req=82160 ok=true pos=(-29.56,-632.20,10.86) datum=0x43C58840 check=agree n=435
+i> 00008784 XDR: notice where req=82165 ok=true pos=(-27.52,-633.03,10.73) datum=0x43C58840 check=agree n=436
+i> 00008784 XDR: notice where req=82169 ok=true pos=(-22.81,-633.54,10.18) datum=0x43C58840 check=agree n=437
+i> 00008784 XDR: notice where req=82174 ok=true pos=(-18.17,-632.91,9.17) datum=0x43C58840 check=agree n=438
+i> 00008784 XDR: notice where req=82179 ok=true pos=(-8.94,-628.78,14.94) datum=0x43C58840 check=agree n=439
+i> 00008784 XDR: notice where req=82183 ok=true pos=(-5.74,-627.47,13.55) datum=0x43C58840 check=agree n=440
+i> F8000004 XDR: frames swaps 99001-108000: 9000 intervals, p50 33.5 ms, p95 39.0 ms, p99 41.5 ms, max 92.6 ms; >= 40 ms 184, >= 50 ms 33, >= 100 ms 0
+i> F8000004 XDR: vram swap 108000: heap 0 local 2811 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2026 (383 MB, vma 383 / 480 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 108001-117000: 9000 intervals, p50 33.5 ms, p95 39.0 ms, p99 42.5 ms, max 91.1 ms; >= 40 ms 241, >= 50 ms 42, >= 100 ms 0
+i> F8000004 XDR: vram swap 117000: heap 0 local 3067 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2643 (520 MB, vma 520 / 736 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 117001-126000: 9000 intervals, p50 33.5 ms, p95 38.0 ms, p99 40.5 ms, max 200.0 ms; >= 40 ms 97, >= 50 ms 10, >= 100 ms 1
+i> F8000004 XDR: vram swap 126000: heap 0 local 3323 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2950 (730 MB, vma 730 / 992 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 126001-135000: 9000 intervals, p50 33.5 ms, p95 38.5 ms, p99 40.5 ms, max 84.2 ms; >= 40 ms 113, >= 50 ms 17, >= 100 ms 0
+i> F8000004 XDR: vram swap 135000: heap 0 local 3323 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2883 (709 MB, vma 709 / 992 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 135001-144000: 9000 intervals, p50 33.5 ms, p95 38.0 ms, p99 40.0 ms, max 98.5 ms; >= 40 ms 85, >= 50 ms 14, >= 100 ms 0
+i> F8000004 XDR: vram swap 144000: heap 0 local 3067 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2228 (540 MB, vma 540 / 736 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 144001-153000: 9000 intervals, p50 33.5 ms, p95 38.0 ms, p99 40.0 ms, max 100.8 ms; >= 40 ms 84, >= 50 ms 17, >= 100 ms 1
+i> F8000004 XDR: vram swap 153000: heap 0 local 3341 / 5152 MB (size 5920), heap 1 270 / 7190 MB (size 7838); render targets 143 (1542 MB, 143 created, map 143, pending free 0, trimmed 0 / 0 MB), textures 2571 (766 MB, vma 766 / 992 MB), scaled resolve 0 MB (buffers, released 0, pending free 0), shared memory 292 MB
+i> F8000004 XDR: hitch 60 ms before swap 155326
+i> F8000004 XDR: hitch 50 ms before swap 155415
+i> F8000004 XDR: hitch 84 ms before swap 155425
+i> F8000004 XDR: hitch 52 ms before swap 156764
+i> F8000004 XDR: hitch 59 ms before swap 156871
+i> F8000004 XDR: hitch 51 ms before swap 157758
+i> F8000004 XDR: hitch 59 ms before swap 156871
+i> F8000004 XDR: draw-time: 154 translations, 316 pipeline creations so far (swap 156891)
+i> F8000004 XDR: vizstat frame 156900 viz 0 begins 861 surveys 861 killed 0 predicated 230 visible 230 skipped 0 hostq 12055 zpd 24110 zpd_end 12055 resolves 35550 rbk 12091 rbk_bytes 116044800 memexport 0
+i> F80000E8 XDR: kbm: a relic in hand (weapon 80AAC028, not the sword): the mouse stays fire / aim
+i> F8000004 XDR: vizstat frame 157200 viz 0 begins 991 surveys 991 killed 0 predicated 513 visible 513 skipped 0 hostq 13585 zpd 27170 zpd_end 13585 resolves 36565 rbk 12677 rbk_bytes 123416064 memexport 0
+i> F8000004 XDR: vizstat frame 157500 viz 0 begins 976 surveys 976 killed 0 predicated 305 visible 305 skipped 0 hostq 14259 zpd 28518 zpd_end 14259 resolves 35872 rbk 12492 rbk_bytes 124168704 memexport 0
+i> F8000004 XDR: hitch 51 ms before swap 157758
+i> F8000004 XDR: draw-time: 154 translations, 317 pipeline creations so far (swap 157794)
+i> F8000004 XDR: vizstat frame 157800 viz 0 begins 890 surveys 890 killed 0 predicated 202 visible 202 skipped 0 hostq 13845 zpd 27690 zpd_end 13845 resolves 35160 rbk 11798 rbk_bytes 114959872 memexport 0
+i> F80000E8 XDR: kbm: a relic in hand (weapon FFFFFFFF, not the sword): the mouse stays fire / aim
+i> F80000E8 XDR: kbm: a relic in hand (weapon 80AAC028, not the sword): the mouse stays fire / aim
+i> F8000004 XDR: vizstat frame 158100 viz 0 begins 776 surveys 776 killed 0 predicated 900 visible 900 skipped 0 hostq 11307 zpd 22614 zpd_end 11307 resolves 36828 rbk 12648 rbk_bytes 122985984 memexport 0
+i> F8000004 XDR: vizstat frame 158400 viz 0 begins 482 surveys 482 killed 0 predicated 231 visible 231 skipped 0 hostq 8438 zpd 16876 zpd_end 8438 resolves 35349 rbk 12240 rbk_bytes 119845888 memexport 0
+i> F8000004 XDR: vizstat frame 158700 viz 0 begins 700 surveys 700 killed 0 predicated 264 visible 264 skipped 0 hostq 15398 zpd 30796 zpd_end 15398 resolves 35509 rbk 12382 rbk_bytes 120891392 memexport 0
+i> F80000E8 XDR: kbm: a relic in hand (weapon FFFFFFFF, not the sword): the mouse stays fire / aim
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> F80000E8 XDR: kbm: a relic in hand (weapon 80AAC028, not the sword): the mouse stays fire / aim
+i> F8000004 XDR: vizstat frame 159000 viz 0 begins 908 surveys 908 killed 0 predicated 1329 visible 1329 skipped 0 hostq 12942 zpd 25884 zpd_end 12942 resolves 34800 rbk 11947 rbk_bytes 115078144 memexport 0
+i> F8000004 XDR: shared memory fast path: 1000000000 RequestRange calls, 996683336 without the global lock (99.7%)
+i> F80000E8 XDR: kbm: a relic in hand (weapon FFFFFFFF, not the sword): the mouse stays fire / aim
+i> F80000E8 XDR: kbm: a relic in hand (weapon 80AAC028, not the sword): the mouse stays fire / aim
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> 000086A0 XDR: kbm: mouse released (click into the window to capture it)
+i> F8000004 XDR: vizstat frame 159300 viz 0 begins 220 surveys 220 killed 0 predicated 237 visible 237 skipped 0 hostq 6887 zpd 13774 zpd_end 6887 resolves 35088 rbk 12292 rbk_bytes 120634368 memexport 0
+i> 000086A0 XDR: kbm: mouse captured (F9 releases it)
+i> F80000E8 XDR: kbm: a relic in hand (weapon FFFFFFFF, not the sword): the mouse stays fire / aim
+i> F8000004 XDR: vizstat frame 159600 viz 0 begins 190 surveys 190 killed 0 predicated 183 visible 183 skipped 0 hostq 7087 zpd 14174 zpd_end 7087 resolves 34931 rbk 12269 rbk_bytes 121239552 memexport 0
+i> F8000004 XDR: vizstat frame 159900 viz 0 begins 436 surveys 436 killed 0 predicated 48 visible 48 skipped 0 hostq 5989 zpd 11978 zpd_end 5989 resolves 34903 rbk 12250 rbk_bytes 119453184 memexport 0
+!> F80000F0 XDR: fault host 0x0000000110100000 op write host pc 0x00000000A00279F1
+!> F80000F0 XDR: fault guest VA 0x10100000, heap type 0 base 0x00000000

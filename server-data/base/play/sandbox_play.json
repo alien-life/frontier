@@ -1,0 +1,18 @@
+{
+ "_comment": [
+  "Sandbox file of play sessions (orchestrator, 2026-10-03; format: server/README.md 'Sandbox file', server/sandbox.json).",
+  "Only switches the lights of the first hall inside the Wall (bubble 3 of the mission scenario act_cosmo_m0_highway)",
+  "and opens the gate in front of the rifle when the player enters that bubble, so the dark part is navigable.",
+  "Devices FC0E45A3/4/0 (lights) and FC0E45A3/4/4 (gate): FINDINGS F381, F426. Places no enemies.",
+  "UNVERIFIED as a sandbox section: the same device rows worked live when sent by hand (H31Ed)."
+ ],
+ "scenarios": {
+  "act_cosmo_m0_highway": {
+   "bubbles": {
+    "3": {
+     "devices": [{"slot": "FC0E45A3/4/0", "value": 1.0}, {"slot": "FC0E45A3/4/4", "value": 1.0}]
+    }
+   }
+  }
+ }
+}

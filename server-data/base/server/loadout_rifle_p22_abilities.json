@@ -1,0 +1,114 @@
+{
+ "_comment": "R94 / R105 abilities loadout: the play loadout + the subclass in slot 0 + the peer gear block's ability entries [grenade, super, melee, jump, sprint] (director ability indices) per ws_subclass_unlock (\"fresh\" / \"all\") and the base perks [45, 46, 47] at gear +0x4D8 (research F545). All three classes read from their own grid bytes (Titan F558; Hunter and Warlock tester-2's dumps, R105 reply).",
+ "titan": {
+  "equipped": {
+   "1": 199,
+   "2": 193,
+   "3": 195,
+   "4": 201,
+   "5": 197,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 776
+  },
+  "abilities": {
+   "all": [
+    30,
+    2,
+    5,
+    7,
+    11
+   ],
+   "fresh": [
+    -1,
+    -1,
+    5,
+    -1,
+    11
+   ]
+  },
+  "_abilities_basis": "from the Titan's grid bytes (research F558)",
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "hunter": {
+  "equipped": {
+   "1": 11,
+   "2": 5,
+   "3": 7,
+   "4": 13,
+   "5": 9,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 775
+  },
+  "abilities": {
+   "all": [
+    31,
+    3,
+    6,
+    1,
+    11
+   ],
+   "fresh": [
+    -1,
+    -1,
+    6,
+    -1,
+    11
+   ]
+  },
+  "_abilities_basis": "from the Hunter's grid bytes (tester-2's dump, R105 reply)",
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "warlock": {
+  "equipped": {
+   "1": 387,
+   "2": 381,
+   "3": 383,
+   "4": 389,
+   "5": 385,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 779
+  },
+  "abilities": {
+   "all": [
+    23,
+    8,
+    13,
+    4,
+    11
+   ],
+   "fresh": [
+    -1,
+    -1,
+    13,
+    -1,
+    11
+   ]
+  },
+  "_abilities_basis": "from the Warlock's grid bytes (tester-2's dump, R105 reply)",
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ }
+}

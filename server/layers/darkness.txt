@@ -1,0 +1,6 @@
+# PT9-A DARKNESS ZONES (2026-10-16; research/playtest/NOTES_PT9A.md): a dead Guardian does not respawn by the timer inside a darkness zone.
+# The zones (server/darkness/zones.json): the Weekly Nightfall (rows 356..383, 11, 12: every bubble, the wipe goes back to orbit), the Devils'
+# Lair's bubbles 2, 19 and 21 (row 234), the Restoration's hangar (row 128, bubble 13, the wipe to bubble 7). Patrol, the Tower and every row no
+# rule names are untouched. Composed by the orchestrator (play_x360.sh --layer server/layers/darkness.txt is the live-test form).
+bap-gateway.xdr_handlers+=["darkness_x360.py"]
+bap-gateway.xdr_darkness={"file": "/rpcs3/XeniaDestiny/server/darkness/zones.json"}

@@ -1,0 +1,12 @@
+# NETOPS-2 RAID MECHANICS layer (2026-10-23; research/netops/NOTES_NETOPS2.md, research/crota/RAID_DESIGN.md sections 7-8). OPT-IN; compose AFTER
+# moon.txt, moon_beacons.txt and moon_raid.txt (it adds to their xdr_instance_beacon with `+=`). It turns on the netops layer (netops_x360.py:
+# kill_player / unit_watch / unit_set / hits on the notice link) and the raid's netops forms in server/instances/moon_beacons.json:
+#  * Phogoth: the Omnigul clones come at 50 % of his health (the bubble holder's watch) instead of the 60 s timer; a missed window kills every
+#    live member (death screens) before the restart;
+#  * Crota v2: immune except the sword relic (damage type 4); a sword hit opens a 12 s gun window (its countdown only, no text), then the
+#    immunity returns, until he dies.
+# Needs the netops clients (Xenia branch xeniadestiny-netops, hello caps kill_player / unit_watch / unit_set / unit_hits) and the notice hub
+# (instance.txt). Each mechanic falls back per console to today's form (timer, restart, a Crota every weapon hurts) without the caps.
+bap-gateway.xdr_handlers+=["netops_x360.py"]
+bap-gateway.xdr_netops={"on": true}
+bap-gateway.xdr_instance_beacon+={"raid_netops": true}

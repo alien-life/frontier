@@ -1,0 +1,8 @@
+# V1 VAULT SPINE, the SOLO / accelerated TEST overlay (never a play default, PLAN_VOG360 4b): compose AFTER layers/vault.txt (and after every vault_*.txt layer).
+# The Spire runs on short clocks (120 s to form with all three plates, a Praetorian 45 s after a plate, its capture 35 s later, the entrance transfer after 6 s), a plate stays held by one player, and the gate and the
+# checkpoint rules need one guardian instead of six. The fragments' own `solo` patches are inside the sandbox file.
+# ---- BEGIN GENERATED (tools/vog360/make_vault_sandbox.py) ----
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/vault/sandbox_vault_solo.json"]
+bap-gateway.xdr_vault+={"solo":true,"players":1,"gate_min_level":0}
+bap-gateway.xdr_venus_vault+={"players":1}
+# ---- END GENERATED ----

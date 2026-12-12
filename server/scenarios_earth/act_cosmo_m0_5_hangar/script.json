@@ -1,0 +1,1489 @@
+{
+ "_comment": [
+  "Restoration, start to end (XeniaDestiny M5 W2; written by research/map/m5/gen_act_cosmo_m0_5_hangar.py - edit the generator).",
+  "From the real host's capture 20260616-161919 link 2: research/map/m5/b/flow_restoration.md. `t=` in a note is the capture's time.",
+  "Events: the client's trigger incidents, monitor Sense and squad wipes where the capture shows them; `all` / `nth` groups",
+  "(engine addition of M5: sre_server/activityhost.py); timers are the capture's own waits or safety nets (>= 3x, >= 90 s)."
+ ],
+ "beats": [
+  {
+   "name": "r_intro",
+   "on": {
+    "event": "spawn",
+    "bubble": 7
+   },
+   "delay": 0.0,
+   "note": "t=39.8: Lifetime 3 (control) with the crashed ship's flare object (1200A031/4/0 generation 1) and seq_m_intro (0DE80B0D/5/0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 4,
+      "index": 0
+     },
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 0
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_banner",
+   "on": {
+    "event": "beat",
+    "name": "r_intro"
+   },
+   "delay": 1.5,
+   "note": "t=41.3: 'NEW MISSION' - objective 1 (o1) state 1, a 21-bit row (the capture's first objective of Restoration is 1, not 2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 1
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o1_line",
+   "on": {
+    "event": "beat",
+    "name": "r_banner"
+   },
+   "delay": 1.1,
+   "note": "t=42.4: Ghost 'A Guardian's ship was recently shot down here...' (seq_d_o1_s01)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 3
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o1_show",
+   "on": {
+    "event": "beat",
+    "name": "r_banner"
+   },
+   "delay": 7.0,
+   "note": "t=48.3: o1 shown (state 3, 2481 bits): RECON THE CRASH SITE",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 1
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o1_scan",
+   "on": {
+    "event": "beat",
+    "name": "r_o1_show"
+   },
+   "delay": 51.8,
+   "note": "t=100.1: the flare object is removed (generation 2, exists 0) - the Ghost's scan is over. NO client report precedes it in the capture (nothing from the client in the 5 s before: the scan is client side); the host waited 51.8 s after showing the objective: a timer",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 4,
+      "index": 0
+     },
+     "builder": "object",
+     "args": {
+      "exists": false,
+      "generation": 2
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o1_done",
+   "on": {
+    "event": "beat",
+    "name": "r_o1_scan"
+   },
+   "delay": 1.1,
+   "note": "t=101.2: o1 ends (state 0) and the Ghost's line seq_d_o1_s02 ('The ship's avionics are completely catatonic...')",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 1
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 4
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o2_pre",
+   "on": {
+    "event": "beat",
+    "name": "r_o1_done"
+   },
+   "delay": 27.6,
+   "note": "t=128.8: o2 pending (state 2, 21 bits) with seq_d_o2_s02 and seq_d_o2_s04 (the second is the loop that is stopped at the end)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 4
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 7
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 9
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o2_show",
+   "on": {
+    "event": "beat",
+    "name": "r_o2_pre"
+   },
+   "delay": 1.8,
+   "note": "t=130.6: o2 shown: ACCESS COSMODROME NETWORK",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 4
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o2_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "r_o2_show"
+      },
+      {
+       "event": "sense",
+       "slot": "1200A031/28/23",
+       "member": "count",
+       "at_least": 1
+      }
+     ],
+     "delay": 27.9
+    },
+    {
+     "event": "beat",
+     "name": "r_o2_show",
+     "delay": 190.0
+    }
+   ],
+   "note": "t=193.1: the client entered the hub monitor pm_obj_backup at 165.2 (kind 6, count 1; VERIFIED); the host ended o2 27.9 s later with o2_s05 ('A map of the entire area.'). Waits for o2 to be shown as well (an `all` group). Safety net: 190 s after o2 was shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 4
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 9
+     },
+     "builder": "sequence",
+     "args": {
+      "start": -1,
+      "serial": 255
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 10
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_o2_line6",
+   "on": {
+    "event": "beat",
+    "name": "r_o2_done"
+   },
+   "delay": 7.8,
+   "note": "t=200.9: seq_d_o2_s06 ('What we really need to find is a warp drive...')",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 11
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_goto_pre",
+   "on": {
+    "event": "beat",
+    "name": "r_o2_done"
+   },
+   "delay": 10.7,
+   "note": "t=203.8: goto_hangar pending (state 2) with seq_d_o4_s01, seq_d_o4_s02 and the music cue seq_m_cue1",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 15
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 16
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_goto_show",
+   "on": {
+    "event": "beat",
+    "name": "r_goto_pre"
+   },
+   "delay": 2.0,
+   "note": "t=205.8: goto_hangar shown (state 3, with the volume reference 1200A031/58/38)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_b13_enter",
+   "on": {
+    "event": "bubble",
+    "bubble": 13
+   },
+   "delay": 0.5,
+   "note": "t=247.7: the client enters bubble 13 (abdicate 7, refresh 13). The capture's snapshot holds the two Fallen squads already placed (7556A7BB/1/5 north_2 cells [3, 2], task 3 / i54 5; 1/6 south_1 cells [2, 2], task 5 / i54 7) and both triggers armed",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 29,
+      "index": 24
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 29,
+      "index": 9
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+326065",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1968613307,
+        "0x4": 3,
+        "0x6": 0
+       },
+       5,
+       3
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+391278",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1968613307,
+        "0x4": 3,
+        "0x6": 0
+       },
+       7,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_b13_go",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "1200A031/29/24",
+      "7556A7BB/29/9"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "bubble",
+     "bubble": 13,
+     "delay": 3.0
+    }
+   ],
+   "note": "t=248.5: the client reported 1200A031/29/24 and 7556A7BB/29/9 at 248.0 (VERIFIED); the host restarted the music cue and sent both squads to task 8 (the attack). Fall-back: 3 s after entering bubble 13",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       8,
+       8
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       8,
+       8
+      ]
+     },
+     "reset": false
+    }
+   ]
+  },
+  {
+   "name": "r_s1_reinforce",
+   "on": {
+    "event": "squad_wiped",
+    "slot": "7556A7BB/1/6",
+    "nth": 1
+   },
+   "delay": 0.0,
+   "note": "t=270.4: south_1's first wipe -> task 7 (i54 9): the squad's second wave comes (alive 0 -> 3 in the capture)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       9,
+       7
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "reaction": true,
+   "requires": "r_b13_go"
+  },
+  {
+   "name": "r_n2_reinforce",
+   "on": {
+    "event": "squad_wiped",
+    "slot": "7556A7BB/1/5",
+    "nth": 1
+   },
+   "delay": 0.0,
+   "note": "t=294.2: north_2's wipe -> task 7 (i54 9)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7556A7BB",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       9,
+       7
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "reaction": true,
+   "requires": "r_b13_go"
+  },
+  {
+   "name": "r_ultra_audio",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "7556A7BB/1/6"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "7556A7BB/1/5"
+      }
+     ],
+     "delay": 0.9
+    },
+    {
+     "event": "beat",
+     "name": "r_b13_go",
+     "delay": 180.9
+    }
+   ],
+   "note": "t=301.4: both squads wiped (south_1 at 295.4, north_2 at 300.5: VERIFIED) -> 0.9 s later the Archon's audio object. Safety net: 180 s after the squads were sent in (3.3x the capture's 54 s)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 4,
+      "index": 0
+     },
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "r_b13_go"
+  },
+  {
+   "name": "r_goto_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "7556A7BB/1/6"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "7556A7BB/1/5"
+      }
+     ],
+     "delay": 1.9
+    },
+    {
+     "event": "beat",
+     "name": "r_b13_go",
+     "delay": 181.9
+    }
+   ],
+   "note": "t=302.4: 1.9 s after the last wipe (the same event as the audio object, which comes 1.0 s earlier): the Archon Riksis (B41E2F1D/1/2 + actor 2/3, task 2 / i54 1) is placed and goto_hangar ends",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 2
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+130426",
+      "location": [
+       null,
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 3
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 4,
+      "index": 0
+     },
+     "builder": "object",
+     "args": {
+      "exists": false,
+      "generation": 2
+     }
+    },
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "r_b13_go"
+  },
+  {
+   "name": "r_ultra_line",
+   "on": {
+    "event": "beat",
+    "name": "r_goto_done"
+   },
+   "delay": 2.2,
+   "note": "t=304.6: seq_d_o4_s03 (INFERRED: the wiki's 'I hope you're ready for this.') + the music cue again",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 17
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_loot_pre",
+   "on": {
+    "event": "beat",
+    "name": "r_goto_done"
+   },
+   "delay": 5.0,
+   "note": "t=307.4: loot objective pending (state 2) and the first Vandal squad (B41E2F1D/1/4: task 3 / i54 4 + its actor, generation 1)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 13
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 4
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       4,
+       3
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 5
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_v2",
+   "on": {
+    "event": "beat",
+    "name": "r_loot_pre"
+   },
+   "delay": 0.7,
+   "note": "t=308.1: second Vandal",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       4,
+       3
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 7
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_v3",
+   "on": {
+    "event": "beat",
+    "name": "r_v2"
+   },
+   "delay": 0.95,
+   "note": "t=309.1: third Vandal",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       4,
+       3
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 9
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_loot_show",
+   "on": {
+    "event": "beat",
+    "name": "r_v3"
+   },
+   "delay": 0.2,
+   "note": "t=309.3: loot objective shown (2536 bits with the volume reference 1200A031/58/38; the capture's loot row 1200A031/35/16 has no 1.00 decode)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 13
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_2",
+   "on": {
+    "event": "squad_wiped",
+    "slot": "B41E2F1D/1/2",
+    "nth": 1
+   },
+   "delay": 0.0,
+   "note": "t=354.3 (alive 0 at 354.7): the Archon's FIRST death -> his AI objective moves to task 1 (i54 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 2
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       3,
+       1
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "reaction": true,
+   "requires": "r_goto_done"
+  },
+  {
+   "name": "r_ultra_2_back",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_2"
+   },
+   "delay": 6.5,
+   "note": "t=361.2: the Archon is alive again 6.5 s after his death (his squad's alive count 0 -> 1 with no row of the host's in the capture: the client's AI brought him back). A live run (m5b-rest3) showed that task row alone does NOT bring him back on the 360 client, so the host spawns him again with an actor row (generation 2), as it does for the Vandals",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 3
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 2
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_2_v12",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_2"
+   },
+   "delay": 0.4,
+   "note": "t=354.7 / 355.1: Vandals 1 and 2 come back (actor generation 2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 5
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 2
+     }
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 7
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 2
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_2_v3",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_2_v12"
+   },
+   "delay": 4.0,
+   "note": "t=359.1: Vandal 3 (generation 2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 9
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 2
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_3",
+   "on": {
+    "event": "squad_wiped",
+    "slot": "B41E2F1D/1/2",
+    "nth": 2
+   },
+   "delay": 0.0,
+   "note": "t=399.1 (alive 0 at 399.5): the SECOND death -> task 0 (i54 2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 1,
+      "index": 2
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       2,
+       0
+      ]
+     },
+     "reset": false
+    }
+   ],
+   "reaction": true,
+   "requires": "r_goto_done"
+  },
+  {
+   "name": "r_ultra_3_back",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_3"
+   },
+   "delay": 0.6,
+   "note": "t=399.9: the Archon is back 0.4 s after his second death (actor generation 3, see ultra_2_back)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 3
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 3
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_3_v12",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_3"
+   },
+   "delay": 0.45,
+   "note": "t=399.6: Vandals 2 and 1 (generation 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 7
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 3
+     }
+    },
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 5
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 3
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_ultra_3_v3",
+   "on": {
+    "event": "beat",
+    "name": "r_ultra_3_v12"
+   },
+   "delay": 1.7,
+   "note": "t=401.3: Vandal 3 (generation 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "B41E2F1D",
+      "type": 2,
+      "index": 9
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 3
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_loot_done",
+   "on": [
+    {
+     "event": "squad_wiped",
+     "slot": "B41E2F1D/1/2",
+     "delay": 0.2,
+     "nth": 3
+    },
+    {
+     "event": "beat",
+     "name": "r_loot_show",
+     "delay": 900.0
+    }
+   ],
+   "note": "t=423.3: the Archon's THIRD death (alive 0 at 423.1: VERIFIED) ends the loot objective. Safety net: 900 s after it was shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 13
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "r_goto_done"
+  },
+  {
+   "name": "r_generic_pre",
+   "on": {
+    "event": "beat",
+    "name": "r_loot_done"
+   },
+   "delay": 0.1,
+   "note": "t=423.4: the last objective pending (state 2) and the music cue stopped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": -1,
+      "serial": 255
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_generic_show",
+   "on": {
+    "event": "beat",
+    "name": "r_generic_pre"
+   },
+   "delay": 2.0,
+   "note": "t=425.4: the last objective shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_generic_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "r_generic_show"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "B41E2F1D/1/4"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "B41E2F1D/1/6"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "B41E2F1D/1/8"
+      }
+     ],
+     "delay": 0.9
+    },
+    {
+     "event": "beat",
+     "name": "r_generic_show",
+     "delay": 240.0
+    }
+   ],
+   "note": "t=445.6: the Vandals of the last wave (spawned with generation 3 at the Archon's second death) wiped (the last at 444.7: VERIFIED) -> the objective ends. Counting the N-th wipe per squad (first version) failed live: a regeneration that arrives while the unit still lives does not add a wipe. Safety net: 240 s after it was shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "1200A031",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 15
+     },
+     "builder": "sequence",
+     "args": {
+      "start": -1,
+      "serial": 255
+     }
+    },
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 16
+     },
+     "builder": "sequence",
+     "args": {
+      "start": -1,
+      "serial": 255
+     }
+    }
+   ],
+   "requires": "r_ultra_3_v3"
+  },
+  {
+   "name": "r_end_success",
+   "on": {
+    "event": "beat",
+    "name": "r_generic_done"
+   },
+   "delay": 2.0,
+   "note": "t=447.6: seq_m_ascent, the end clock (30 s) and Lifetime 6 (mission success; the 30-second countdown the user's log calls 'start end mission countdown'; the capture's gateway pushes of 4.7 / 1.4 / 0.8 kB at this moment are the rewards, rolled here by the post-game beat)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 2
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 17,
+      "index": 2
+     },
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x4": 0,
+       "0x8": 300,
+       "0xC": 0,
+       "0x10": 300,
+       "0x14": "$time",
+       "0x18": 1.0
+      },
+      "0x1C": 0,
+      "0x20": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 6
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_end_line",
+   "on": {
+    "event": "beat",
+    "name": "r_end_success"
+   },
+   "delay": 1.3,
+   "note": "t=448.9: Ghost 'You just killed an Archon, and we got a warp drive!' (seq_d_o4_s05)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0DE80B0D",
+      "type": 5,
+      "index": 19
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "r_end_post",
+   "on": {
+    "event": "beat",
+    "name": "r_end_success"
+   },
+   "delay": 30.0,
+   "note": "t=477.6: the clock at 0 and Lifetime 7 = the post-game screen; the mission is recorded as completed and its reward table rolled",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 17,
+      "index": 2
+     },
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x4": 0,
+       "0x8": 0,
+       "0xC": 0,
+       "0x10": 0,
+       "0x14": "$time",
+       "0x18": 1.0
+      },
+      "0x1C": 0,
+      "0x20": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 7
+     }
+    }
+   ],
+   "loot": "m4_mission_128",
+   "m4_complete": {
+    "activity": 128,
+    "rows": [
+     128,
+     129
+    ],
+    "name": "Restoration"
+   }
+  },
+  {
+   "name": "r_end_leave",
+   "on": {
+    "event": "beat",
+    "name": "r_end_post"
+   },
+   "delay": 120.0,
+   "note": "safety net: Lifetime 8 (leave) two minutes after the post-game screen if the player has not pressed continue",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 8
+     }
+    }
+   ]
+  }
+ ]
+}

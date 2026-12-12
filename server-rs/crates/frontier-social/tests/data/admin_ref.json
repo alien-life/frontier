@@ -1,0 +1,4899 @@
+{
+ "about": "admin_x360.py reference run (frontier-social tools/admin_ref.py)",
+ "account_ids": {
+  "0009000000C00001": 72100116114343403,
+  "0009000000C00002": 72202083770655225,
+  "0009000000C0000A": 72112756743799460,
+  "0009000000D00003": 72060406086876163,
+  "0009F10000000002": 72115765276858598
+ },
+ "accounts": [
+  {
+   "char": 20480,
+   "class": 1,
+   "level": 20,
+   "name": "Hostchar",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "xuid": "0009000000C00001"
+  },
+  {
+   "char": 20481,
+   "class": 2,
+   "level": 7,
+   "name": "Alicechar",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "xuid": "0009000000C00002"
+  },
+  {
+   "char": 20482,
+   "class": 0,
+   "level": 25,
+   "name": "Testplayer",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "xuid": "0009F10000000002"
+  },
+  {
+   "char": 20483,
+   "class": 1,
+   "level": null,
+   "name": "Otheradmin",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "xuid": "0009000000C0000A"
+  },
+  {
+   "char": 20484,
+   "class": 0,
+   "level": 3,
+   "name": "Alicechar",
+   "profile_ago": 900,
+   "selected_ago": 900,
+   "xuid": "0009000000D00003"
+  }
+ ],
+ "outputs": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "who",
+    "detail": "0009000000C00001 is not an admin of this world",
+    "error": "not_admin",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "admins",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admins": [
+      {
+       "label": "testplayer2",
+       "name": "Testplayer",
+       "online": true,
+       "xuid": "0009F10000000002"
+      }
+     ]
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "admins",
+    "detail": "several admins: name one with \"as\"",
+    "error": "not_admin",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "admins",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admins": [
+      {
+       "label": "second",
+       "name": "Otheradmin",
+       "online": false,
+       "xuid": "0009000000C0000A"
+      },
+      {
+       "label": "testplayer2",
+       "name": "Testplayer",
+       "online": true,
+       "xuid": "0009F10000000002"
+      }
+     ]
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "shutdown",
+    "detail": "known: admins, who, instances, find, where, join, goto, pull, say, lead, job, mute, unmute, mutes, chatlog, chatsay",
+    "error": "unknown_command",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "who",
+    "detail": "args must be a list",
+    "error": "usage",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "who",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "consoles": [
+      {
+       "activity": 40,
+       "activity_name": "Patrol: Cosmodrome (cosmo_patrols_1)",
+       "admin": false,
+       "bubble": 7,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20480,
+       "class": "hunter",
+       "fireteam": {
+        "leader": "0009000000C00001",
+        "leader_name": "Hostchar",
+        "members": [
+         [
+          "0009000000C00001",
+          "Hostchar"
+         ],
+         [
+          "0009000000C00002",
+          "Alicechar"
+         ]
+        ],
+        "source": "server (FIRETEAM_LEADERS)"
+       },
+       "instance": [
+        "activity",
+        40
+       ],
+       "level": 20,
+       "member": 0,
+       "name": "Hostchar",
+       "online": true,
+       "state": "activity",
+       "via": [
+        "instance",
+        "notice"
+       ],
+       "xuid": "0009000000C00001"
+      },
+      {
+       "admin": false,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20481,
+       "class": "warlock",
+       "fireteam": {
+        "leader": "0009000000C00001",
+        "leader_name": "Hostchar",
+        "members": [
+         [
+          "0009000000C00001",
+          "Hostchar"
+         ],
+         [
+          "0009000000C00002",
+          "Alicechar"
+         ]
+        ],
+        "source": "server (FIRETEAM_LEADERS)"
+       },
+       "level": 7,
+       "name": "Alicechar",
+       "online": true,
+       "state": "orbit",
+       "via": [
+        "notice"
+       ],
+       "xuid": "0009000000C00002"
+      },
+      {
+       "admin": true,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20482,
+       "class": "titan",
+       "level": 25,
+       "name": "Testplayer",
+       "online": true,
+       "state": "orbit",
+       "via": [
+        "notice"
+       ],
+       "xuid": "0009F10000000002"
+      }
+     ],
+     "count": 3
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admin": false,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20481,
+     "class": "warlock",
+     "fireteam": {
+      "leader": "0009000000C00001",
+      "leader_name": "Hostchar",
+      "members": [
+       [
+        "0009000000C00001",
+        "Hostchar"
+       ],
+       [
+        "0009000000C00002",
+        "Alicechar"
+       ]
+      ],
+      "source": "server (FIRETEAM_LEADERS)"
+     },
+     "level": 7,
+     "name": "Alicechar",
+     "online": true,
+     "state": "orbit",
+     "via": [
+      "notice"
+     ],
+     "xuid": "0009000000C00002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "instances",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "count": 1,
+     "instances": [
+      {
+       "activity": 40,
+       "activity_name": "Patrol: Cosmodrome (cosmo_patrols_1)",
+       "age_s": 120.0,
+       "host_id": "0x0000000000000077",
+       "key": [
+        "activity",
+        40
+       ],
+       "members": [
+        {
+         "bubble": 7,
+         "index": 0,
+         "machine": "0200000000000000",
+         "name": "Hostchar",
+         "xuid": "0009000000C00001"
+        }
+       ],
+       "pending": 0,
+       "reserved": null
+      }
+     ]
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "activity": 40,
+     "activity_name": "Patrol: Cosmodrome (cosmo_patrols_1)",
+     "admin": false,
+     "bubble": 7,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20480,
+     "class": "hunter",
+     "instance": [
+      "activity",
+      40
+     ],
+     "level": 20,
+     "member": 0,
+     "name": "Hostchar",
+     "online": true,
+     "state": "activity",
+     "via": [
+      "instance",
+      "notice"
+     ],
+     "xuid": "0009000000C00001"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admin": false,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20481,
+     "class": "warlock",
+     "level": 7,
+     "name": "Alicechar",
+     "online": true,
+     "state": "orbit",
+     "via": [
+      "notice"
+     ],
+     "xuid": "0009000000C00002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admin": true,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20482,
+     "class": "titan",
+     "level": 25,
+     "name": "Testplayer",
+     "online": true,
+     "state": "orbit",
+     "via": [
+      "notice"
+     ],
+     "xuid": "0009F10000000002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admin": true,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20482,
+     "class": "titan",
+     "level": 25,
+     "name": "Testplayer",
+     "online": true,
+     "state": "orbit",
+     "via": [
+      "notice"
+     ],
+     "xuid": "0009F10000000002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "detail": "'0009000000C0' matches 3 players",
+    "error": "ambiguous",
+    "extra": {
+     "candidates": [
+      [
+       "0009000000C00001",
+       "Hostchar"
+      ],
+      [
+       "0009000000C00002",
+       "Alicechar"
+      ],
+      [
+       "0009000000C0000A",
+       "Otheradmin"
+      ]
+     ]
+    },
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "detail": "no console or account matches 'zz-nobody'",
+    "error": "no_such_player",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "detail": "find <name | XUID | prefix>",
+    "error": "usage",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "find",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "admin": false,
+     "caps": [
+      "ghost_light",
+      "invite",
+      "invite_send",
+      "markers",
+      "prompt",
+      "roster"
+     ],
+     "character_id": 20481,
+     "class": "warlock",
+     "level": 7,
+     "name": "Alicechar",
+     "online": true,
+     "state": "orbit",
+     "via": [
+      "notice"
+     ],
+     "xuid": "0009000000C00002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "where",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "bubble": 7,
+     "instance": [
+      "activity",
+      40
+     ],
+     "name": "Hostchar",
+     "pos": [
+      -82.0,
+      -819.0,
+      12.0
+     ],
+     "state": "activity",
+     "xuid": "0009000000C00001"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00002",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "where",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "bubble": null,
+     "instance": null,
+     "name": "Alicechar",
+     "pos": null,
+     "state": "orbit",
+     "why": "no player",
+     "xuid": "0009000000C00002"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "where",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "bubble": null,
+     "instance": null,
+     "name": "Alicechar",
+     "pos": null,
+     "state": "offline",
+     "why": "no notice link",
+     "xuid": "0009000000D00003"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "say",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "consoles": 1,
+     "reached": {
+      "0009000000C00001": 1
+     },
+     "text": "an admin is joining"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": [
+    [
+     "0009000000C00001",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "an admin is joining",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "say",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "consoles": 3,
+     "reached": {
+      "0009000000C00001": 1,
+      "0009000000C00002": 1,
+      "0009F10000000002": 1
+     },
+     "text": "server restart soon"
+    },
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": [
+    [
+     "0009000000C00001",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "server restart soon",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ],
+    [
+     "0009000000C00002",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "server restart soon",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "server restart soon",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "say",
+    "detail": "Alicechar has no notice link",
+    "error": "no_notice_link",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "say",
+    "detail": "say <player | all> <text>",
+    "error": "usage",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "Alicechar is in no activity (nothing to join; an invite into a fireteam whose host is in orbit fails, BEACON_FT-7)",
+    "error": "target_in_orbit",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "the admin console is in another activity (['activity', 0]): go to orbit first, or force",
+    "error": "admin_not_in_orbit",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000000.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "no invite broker runs (the fireteam layer xdr_fireteam.broker, or roster_x360)",
+    "error": "no_broker",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000000.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000001.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "hostc"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "join",
+      "id": "j1",
+      "result": {
+       "bubble": 7,
+       "fireteam": null,
+       "guard": true,
+       "instance": [
+        "activity",
+        40
+       ],
+       "member": 1
+      },
+      "serial": 41,
+      "state": "done",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00010002",
+        "host": "0009000000C00001",
+        "invitee": "0009F10000000002",
+        "members": 1,
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       },
+       {
+        "instance": [
+         "activity",
+         40
+        ],
+        "member": 1,
+        "step": "member",
+        "t": 1.0
+       }
+      ],
+      "t0": 1000000.0,
+      "t_end": 1000001.0
+     },
+     "serial": "41.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "notice",
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j1",
+     "name": "Hostchar",
+     "reached": 1,
+     "target": "0009000000C00001"
+    },
+    "serial": 41,
+    "t": 1000001.0
+   },
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009000000c000010009f10000000002"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "clock": 1000001.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "the admin is a member of that instance already",
+    "error": "already_in",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000001.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000151.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": false,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "join",
+      "id": "j2",
+      "result": {
+       "detail": "the admin console did not become a member of ['activity', 40] within 150 s (deliver ready); the invite record is dropped",
+       "error": "timeout",
+       "guard_before_drop": true,
+       "instance": [
+        "activity",
+        40
+       ],
+       "invite_dropped": true
+      },
+      "serial": "s-2",
+      "state": "failed",
+      "steps": [
+       {
+        "deliver": "ready",
+        "etag": "E00010002",
+        "host": "0009000000C00001",
+        "invitee": "0009F10000000002",
+        "members": 2,
+        "reached": 0,
+        "step": "invite",
+        "t": 0.0
+       }
+      ],
+      "t0": 1000001.0,
+      "t_end": 1000151.0
+     },
+     "serial": "s-2.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "ready",
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j2",
+     "name": "Hostchar",
+     "reached": 0,
+     "target": "0009000000C00001"
+    },
+    "serial": "s-2",
+    "t": 1000151.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000151.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "broker 425",
+    "error": "friend_not_in_orbit_yet",
+    "extra": {
+     "retry_after": 15
+    },
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000151.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000152.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar",
+       "force"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "join",
+      "id": "j3",
+      "result": {
+       "bubble": 7,
+       "fireteam": null,
+       "guard": true,
+       "instance": [
+        "activity",
+        40
+       ],
+       "member": 1
+      },
+      "serial": 43,
+      "state": "done",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00010002",
+        "host": "0009000000C00001",
+        "invitee": "0009F10000000002",
+        "members": 1,
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       },
+       {
+        "instance": [
+         "activity",
+         40
+        ],
+        "member": 1,
+        "step": "member",
+        "t": 1.0
+       }
+      ],
+      "t0": 1000151.0,
+      "t_end": 1000152.0
+     },
+     "serial": "43.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "notice",
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j3",
+     "name": "Hostchar",
+     "reached": 1,
+     "target": "0009000000C00001"
+    },
+    "serial": 43,
+    "t": 1000152.0
+   },
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009000000c000010009f10000000002"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000164.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j4",
+      "result": {
+       "bubble": 7,
+       "dist_to_target_xy": 2.0,
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": true,
+       "pos": [
+        -80.49,
+        -817.69,
+        12.0
+       ],
+       "target": [
+        -82.0,
+        -819.0,
+        12.0
+       ],
+       "tries": 1
+      },
+      "serial": 50,
+      "state": "done",
+      "steps": [
+       {
+        "admin": [
+         -60.0,
+         -800.0,
+         12.5
+        ],
+        "distance_m": 27.1,
+        "goal": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 6.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.48635398446169,
+         -817.6927602593078,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 6.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "step": "verify",
+        "t": 8.0
+       },
+       {
+        "at_s": 6.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "step": "verify",
+        "t": 12.0
+       }
+      ],
+      "t0": 1000152.0,
+      "t_end": 1000164.0
+     },
+     "serial": "50.job"
+    }
+   ],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 47.07350116202205,
+      "x": -80.48635398446169,
+      "y": -817.6927602593078,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j4",
+     "name": "Hostchar",
+     "route": "same instance",
+     "target": "0009000000C00001"
+    },
+    "serial": 50,
+    "t": 1000164.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000164.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "detail": "admin in bubble 13, Hostchar in bubble 7: a transfer order moves EVERY member of the instance (NOTES_BA BA-6); walk over, or goto ... force",
+    "error": "different_bubble",
+    "extra": {
+     "admin_bubble": 13,
+     "target_bubble": 7
+    },
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000164.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000178.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar",
+       "force"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j5",
+      "result": {
+       "bubble": 7,
+       "dist_to_target_xy": 2.0,
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": true,
+       "pos": [
+        -80.49,
+        -817.69,
+        12.0
+       ],
+       "target": [
+        -82.0,
+        -819.0,
+        12.0
+       ],
+       "tries": 1
+      },
+      "serial": 51,
+      "state": "done",
+      "steps": [
+       {
+        "bubble": 7,
+        "note": "moves every member of the instance (BA-6)",
+        "serial": "admin:j5:transfer",
+        "step": "transfer",
+        "t": 0.0
+       },
+       {
+        "admin": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "distance_m": 0.0,
+        "goal": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 8.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.48635398446172,
+         -817.6927602593078,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 8.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "step": "verify",
+        "t": 10.0
+       },
+       {
+        "at_s": 6.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "step": "verify",
+        "t": 14.0
+       }
+      ],
+      "t0": 1000164.0,
+      "t_end": 1000178.0
+     },
+     "serial": "51.job"
+    }
+   ],
+   "queued": {
+    "host": [
+     {
+      "args": [
+       "7"
+      ],
+      "cmd": "transfer",
+      "player": "20482",
+      "serial": "admin:j5:transfer"
+     }
+    ]
+   },
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 20.00000000000003,
+      "x": -80.48635398446172,
+      "y": -817.6927602593078,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j5",
+     "name": "Hostchar",
+     "route": "same instance",
+     "target": "0009000000C00001"
+    },
+    "serial": 51,
+    "t": 1000178.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000193.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j6",
+      "result": {
+       "bubble": 7,
+       "dist_to_target_xy": 2.0,
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": true,
+       "pos": [
+        -80.35,
+        -817.86,
+        12.0
+       ],
+       "target": [
+        -82.0,
+        -819.0,
+        12.0
+       ],
+       "tries": 1
+      },
+      "serial": 52,
+      "state": "done",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00010002",
+        "host": "0009000000C00001",
+        "invitee": "0009F10000000002",
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       },
+       {
+        "instance": [
+         "activity",
+         40
+        ],
+        "member": 1,
+        "step": "member",
+        "t": 1.0,
+        "via": "join"
+       },
+       {
+        "bubble": 7,
+        "ok": true,
+        "step": "bubble",
+        "t": 3.0
+       },
+       {
+        "admin": [
+         -40.0,
+         -790.0,
+         12.0
+        ],
+        "distance_m": 49.0,
+        "goal": [
+         -80.35,
+         -817.86,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 9.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.35420619879511,
+         -817.8636185658347,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 9.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.35,
+         -817.86,
+         12.0
+        ],
+        "step": "verify",
+        "t": 11.0
+       },
+       {
+        "at_s": 6.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.35,
+         -817.86,
+         12.0
+        ],
+        "step": "verify",
+        "t": 15.0
+       }
+      ],
+      "t0": 1000178.0,
+      "t_end": 1000193.0
+     },
+     "serial": "52.job"
+    }
+   ],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 69.03920062069938,
+      "x": -80.35420619879511,
+      "y": -817.8636185658347,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j6",
+     "name": "Hostchar",
+     "route": "join from orbit (deliver notice)",
+     "target": "0009000000C00001"
+    },
+    "serial": 52,
+    "t": 1000193.0
+   },
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009000000c000010009f10000000002"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000207.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j7",
+      "result": {
+       "bubble": 7,
+       "dist_to_target_xy": 2.0,
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": true,
+       "pos": [
+        -80.7,
+        -817.48,
+        12.0
+       ],
+       "target": [
+        -82.0,
+        -819.0,
+        12.0
+       ],
+       "tries": 1
+      },
+      "serial": 53,
+      "state": "done",
+      "steps": [
+       {
+        "activity": 40,
+        "activity_name": "Patrol: Cosmodrome (cosmo_patrols_1)",
+        "player": 20482,
+        "serial": "admin:j7:chain",
+        "step": "chain",
+        "t": 0.0
+       },
+       {
+        "instance": [
+         "activity",
+         40
+        ],
+        "member": 1,
+        "step": "member",
+        "t": 2.0
+       },
+       {
+        "ok": true,
+        "step": "spawned",
+        "t": 2.0
+       },
+       {
+        "admin": [
+         -70.0,
+         -805.0,
+         12.0
+        ],
+        "distance_m": 16.4,
+        "goal": [
+         -80.7,
+         -817.48,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 8.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.69841725308807,
+         -817.4814867952695,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 8.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.7,
+         -817.48,
+         12.0
+        ],
+        "step": "verify",
+        "t": 10.0
+       },
+       {
+        "at_s": 6.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.7,
+         -817.48,
+         12.0
+        ],
+        "step": "verify",
+        "t": 14.0
+       }
+      ],
+      "t0": 1000193.0,
+      "t_end": 1000207.0
+     },
+     "serial": "53.job"
+    }
+   ],
+   "queued": {
+    "character": [
+     {
+      "args": [
+       "40",
+       "noend",
+       "orbit"
+      ],
+      "cmd": "chain",
+      "player": "20482",
+      "serial": "admin:j7:chain"
+     }
+    ]
+   },
+   "requests": [
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 36.439088914585824,
+      "x": -80.69841725308807,
+      "y": -817.4814867952695,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j7",
+     "name": "Hostchar",
+     "route": "chain 40 from orbit",
+     "target": "0009000000C00001"
+    },
+    "serial": 53,
+    "t": 1000207.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  {
+   "clock": 1000207.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "detail": "this world shares no instances between strangers (ah_shared_instance off): goto_orbit \"join\"",
+    "error": "not_shared",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000207.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  {
+   "clock": 1000207.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "detail": "the admin console is in another activity ['activity', 0]: go to orbit first (a chain from inside a shared instance would end it for every member)",
+    "error": "admin_not_in_orbit",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000207.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000207.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "detail": "Alicechar is in no activity",
+    "error": "target_in_orbit",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000207.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000357.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": false,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j8",
+      "result": {
+       "detail": "the admin console did not join Hostchar's fireteam within 150 s (deliver notice); the invite record is dropped",
+       "error": "timeout",
+       "invite_dropped": true
+      },
+      "serial": 54,
+      "state": "failed",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00010002",
+        "host": "0009000000C00001",
+        "invitee": "0009F10000000002",
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       }
+      ],
+      "t0": 1000207.0,
+      "t_end": 1000357.0
+     },
+     "serial": "54.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j8",
+     "name": "Hostchar",
+     "route": "join from orbit (deliver notice)",
+     "target": "0009000000C00001"
+    },
+    "serial": 54,
+    "t": 1000357.0
+   },
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009000000c000010009f10000000002"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  null,
+  {
+   "clock": 1000381.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": false,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j9",
+      "result": {
+       "bubble": 7,
+       "detail": "did not hold (moved away)",
+       "error": "placement",
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": false,
+       "tries": 3,
+       "why": "did not hold (moved away)"
+      },
+      "serial": 55,
+      "state": "failed",
+      "steps": [
+       {
+        "admin": [
+         -60.0,
+         -800.0,
+         12.5
+        ],
+        "distance_m": 27.1,
+        "goal": [
+         -80.49,
+         -817.69,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 6.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.48635398446169,
+         -817.6927602593078,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 6.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 2.0,
+        "dist_to_target_xy": 0.0,
+        "ok": false,
+        "pos": [
+         -82.0,
+         -819.0,
+         12.0
+        ],
+        "step": "verify",
+        "t": 8.0
+       },
+       {
+        "admin": [
+         -82.0,
+         -819.0,
+         12.0
+        ],
+        "distance_m": 2.0,
+        "goal": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 2,
+        "step": "where",
+        "t": 14.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 2,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 14.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 2.0,
+        "dist_to_target_xy": 0.0,
+        "ok": false,
+        "pos": [
+         -82.0,
+         -819.0,
+         12.0
+        ],
+        "step": "verify",
+        "t": 16.0
+       },
+       {
+        "admin": [
+         -82.0,
+         -819.0,
+         12.0
+        ],
+        "distance_m": 2.0,
+        "goal": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 3,
+        "step": "where",
+        "t": 22.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 3,
+        "ok": true,
+        "step": "teleport",
+        "steps": null,
+        "t": 22.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 2.0,
+        "dist_to_target_xy": 0.0,
+        "ok": false,
+        "pos": [
+         -82.0,
+         -819.0,
+         12.0
+        ],
+        "step": "verify",
+        "t": 24.0
+       }
+      ],
+      "t0": 1000357.0,
+      "t_end": 1000381.0
+     },
+     "serial": "55.job"
+    }
+   ],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 47.07350116202205,
+      "x": -80.48635398446169,
+      "y": -817.6927602593078,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 22.0,
+      "x": -80.0,
+      "y": -819.0,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 22.0,
+      "x": -80.0,
+      "y": -819.0,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j9",
+     "name": "Hostchar",
+     "route": "same instance",
+     "target": "0009000000C00001"
+    },
+    "serial": 55,
+    "t": 1000381.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000393.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Hostchar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "goto",
+      "id": "j10",
+      "result": {
+       "bubble": 7,
+       "dist_to_target_xy": 2.0,
+       "instance": [
+        "activity",
+        40
+       ],
+       "ok": true,
+       "pos": [
+        -80.0,
+        -819.0,
+        12.0
+       ],
+       "target": [
+        -82.0,
+        -819.0,
+        12.0
+       ],
+       "tries": 1
+      },
+      "serial": 56,
+      "state": "done",
+      "steps": [
+       {
+        "admin": [
+         900.0,
+         -819.0,
+         12.0
+        ],
+        "distance_m": 980.0,
+        "goal": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 1,
+        "step": "where",
+        "t": 6.0,
+        "target": [
+         -82.0,
+         -819.0,
+         12.0
+        ]
+       },
+       {
+        "after": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "n": 1,
+        "ok": true,
+        "step": "teleport",
+        "steps": 2,
+        "t": 6.0,
+        "tries": 1,
+        "why": null
+       },
+       {
+        "at_s": 2.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "step": "verify",
+        "t": 8.0
+       },
+       {
+        "at_s": 6.0,
+        "dist_to_goal_xy": 0.0,
+        "dist_to_target_xy": 2.0,
+        "ok": true,
+        "pos": [
+         -80.0,
+         -819.0,
+         12.0
+        ],
+        "step": "verify",
+        "t": 12.0
+       }
+      ],
+      "t0": 1000381.0,
+      "t_end": 1000393.0
+     },
+     "serial": "56.job"
+    }
+   ],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 420.0,
+      "x": 500.0,
+      "y": -819.0,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 420.0,
+      "x": 100.0,
+      "y": -819.0,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "teleport",
+     {
+      "max_m": 200.0,
+      "x": -80.0,
+      "y": -819.0,
+      "z": 12.0
+     }
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ],
+    [
+     "0009F10000000002",
+     "where",
+     {}
+    ],
+    [
+     "0009000000C00001",
+     "where",
+     {}
+    ]
+   ],
+   "result": {
+    "cmd": "goto",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j10",
+     "name": "Hostchar",
+     "route": "same instance",
+     "target": "0009000000C00001"
+    },
+    "serial": 56,
+    "t": 1000393.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000393.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "detail": "the admin console is in no activity (nothing to pull into)",
+    "error": "admin_not_in_instance",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000393.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000394.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": true,
+     "result": {
+      "args": [
+       "Alicechar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "pull",
+      "id": "j11",
+      "result": {
+       "guard": true,
+       "instance": [
+        "activity",
+        46
+       ],
+       "member": 1
+      },
+      "serial": 60,
+      "state": "done",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00020002",
+        "host": "0009F10000000002",
+        "invitee": "0009000000C00002",
+        "members": 1,
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       }
+      ],
+      "t0": 1000393.0,
+      "t_end": 1000394.0
+     },
+     "serial": "60.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "notice",
+     "etag": "E00020002",
+     "instance": [
+      "activity",
+      46
+     ],
+     "job": "j11",
+     "members": 1,
+     "name": "Alicechar",
+     "reached": 1,
+     "target": "0009000000C00002"
+    },
+    "serial": 60,
+    "t": 1000394.0
+   },
+   "sent": [
+    [
+     "0009000000C00002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009f100000000020009000000c00002"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "clock": 1000394.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "detail": "Hostchar is in another activity ['activity', 40]: they would leave it (force to pull anyway)",
+    "error": "target_not_in_orbit",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000394.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000394.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "detail": "Alicechar is in the admin's instance already",
+    "error": "already_in",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000394.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": false,
+     "result": {
+      "args": [
+       "Alicechar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "pull",
+      "id": "j12",
+      "result": {
+       "detail": "Alicechar did not become a member of ['activity', 46] within 150 s; the invite record is dropped",
+       "error": "timeout",
+       "instance": [
+        "activity",
+        46
+       ],
+       "invite_dropped": true
+      },
+      "serial": 61,
+      "state": "failed",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00020002",
+        "host": "0009F10000000002",
+        "invitee": "0009000000C00002",
+        "members": 2,
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       }
+      ],
+      "t0": 1000394.0,
+      "t_end": 1000544.0
+     },
+     "serial": "61.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "notice",
+     "etag": "E00020002",
+     "instance": [
+      "activity",
+      46
+     ],
+     "job": "j12",
+     "members": 2,
+     "name": "Alicechar",
+     "reached": 1,
+     "target": "0009000000C00002"
+    },
+    "serial": 61,
+    "t": 1000544.0
+   },
+   "sent": [
+    [
+     "0009000000C00002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009f100000000020009000000c00002"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "lead",
+    "detail": "the admin console is in no fireteam (join first); its client has no 'fireteam' cap to ask",
+    "error": "no_fireteam",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "lead",
+    "detail": "the leader Hostchar's client has no 'fireteam' cap; no client in this fireteam answers the promote op (cap 'fireteam', SA2): pull each member into the admin's fireteam instead",
+    "error": "no_fireteam_cap",
+    "extra": {
+     "fallback": [
+      "(the leader 0009000000C00001 cannot be pulled while it hosts)"
+     ],
+     "leader": "0009000000C00001",
+     "source": "worldserver.FIRETEAM_LEADERS (the admin's client has no 'fireteam' cap; stale after an in-game Promote, NOTES_R1 R1-12)"
+    },
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "fireteam",
+     {
+      "op": "promote",
+      "xuid": "0009F10000000002"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "confirmed": true,
+     "members": [
+      "0009000000C00001",
+      "0009F10000000002"
+     ],
+     "ok": true,
+     "old_leader": "0009000000C00001",
+     "old_leader_name": "Hostchar",
+     "source": "worldserver.FIRETEAM_LEADERS (the admin's client has no 'fireteam' cap; stale after an in-game Promote, NOTES_R1 R1-12)",
+     "told_old_leader": 1,
+     "why": null
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": [
+    [
+     "0009000000C00001",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "AN ADMIN TOOK THE FIRETEAM LEAD",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009000000C00001",
+     "fireteam",
+     {
+      "op": "promote",
+      "xuid": "0009F10000000002"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "detail": "busy",
+    "error": "promote_refused",
+    "extra": {
+     "confirmed": null,
+     "members": [
+      "0009000000C00001",
+      "0009F10000000002"
+     ],
+     "ok": false,
+     "old_leader": "0009000000C00001",
+     "old_leader_name": "Hostchar",
+     "source": "worldserver.FIRETEAM_LEADERS (the admin's client has no 'fireteam' cap; stale after an in-game Promote, NOTES_R1 R1-12)",
+     "why": "busy"
+    },
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009F10000000002",
+     "fireteam",
+     {
+      "op": "state"
+     }
+    ],
+    [
+     "0009000000C00001",
+     "fireteam",
+     {
+      "op": "promote",
+      "xuid": "0009F10000000002"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "confirmed": false,
+     "members": [
+      "0009000000C00001",
+      "0009F10000000002",
+      "0009000000C00002"
+     ],
+     "ok": true,
+     "old_leader": "0009000000C00001",
+     "old_leader_name": "Hostchar",
+     "source": "the admin's console (op state)",
+     "told_old_leader": 1,
+     "why": null
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": [
+    [
+     "0009000000C00001",
+     {
+      "id": "admin",
+      "sub": "SERVER ADMIN",
+      "title": "AN ADMIN TOOK THE FIRETEAM LEAD",
+      "ttl_s": 8.0,
+      "type": "show"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009F10000000002",
+     "fireteam",
+     {
+      "op": "state"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "already_leader": true,
+     "identity": "unverified",
+     "leader": "0009F10000000002",
+     "members": [
+      "0009F10000000002"
+     ],
+     "source": "the admin's console (op state)"
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009F10000000002",
+     "fireteam",
+     {
+      "op": "state"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "detail": "the admin's console: no_fireteam",
+    "error": "no_fireteam",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [
+    [
+     "0009F10000000002",
+     "fireteam",
+     {
+      "op": "state"
+     }
+    ]
+   ],
+   "result": {
+    "cmd": "lead",
+    "detail": "no op \"state\" reply from the admin's console",
+    "error": "no_answer",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "lead",
+    "detail": "lead_via \"self\" cannot work: only the current leader's console can hand the lead over (SA2-4)",
+    "error": "self_route_unsupported",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  null,
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "job",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "jobs": [
+      {
+       "args": [
+        "hostc"
+       ],
+       "cmd": "join",
+       "id": "j1",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "join",
+       "id": "j2",
+       "state": "failed"
+      },
+      {
+       "args": [
+        "Hostchar",
+        "force"
+       ],
+       "cmd": "join",
+       "id": "j3",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j4",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar",
+        "force"
+       ],
+       "cmd": "goto",
+       "id": "j5",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j6",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j7",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j8",
+       "state": "failed"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j9",
+       "state": "failed"
+      },
+      {
+       "args": [
+        "Hostchar"
+       ],
+       "cmd": "goto",
+       "id": "j10",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Alicechar"
+       ],
+       "cmd": "pull",
+       "id": "j11",
+       "state": "done"
+      },
+      {
+       "args": [
+        "Alicechar"
+       ],
+       "cmd": "pull",
+       "id": "j12",
+       "state": "failed"
+      }
+     ]
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "job",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "args": [
+      "hostc"
+     ],
+     "as": "0009F10000000002",
+     "cmd": "join",
+     "id": "j1",
+     "result": {
+      "bubble": 7,
+      "fireteam": null,
+      "guard": true,
+      "instance": [
+       "activity",
+       40
+      ],
+      "member": 1
+     },
+     "serial": 41,
+     "state": "done",
+     "steps": [
+      {
+       "deliver": "notice",
+       "etag": "E00010002",
+       "host": "0009000000C00001",
+       "invitee": "0009F10000000002",
+       "members": 1,
+       "reached": 1,
+       "step": "invite",
+       "t": 0.0
+      },
+      {
+       "instance": [
+        "activity",
+        40
+       ],
+       "member": 1,
+       "step": "member",
+       "t": 1.0
+      }
+     ],
+     "t0": 1000000.0,
+     "t_end": 1000001.0
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "job",
+    "detail": "j999",
+    "error": "no_such_job",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "mute",
+    "detail": "the chat layer is not running (server/layers/chat.txt: bap-gateway.xdr_chat)",
+    "error": "chat_off",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "mutes",
+    "detail": "the chat layer is not running (server/layers/chat.txt: bap-gateway.xdr_chat)",
+    "error": "chat_off",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "chatsay",
+    "detail": "the chat layer is not running (server/layers/chat.txt: bap-gateway.xdr_chat)",
+    "error": "chat_off",
+    "identity": "unverified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "goto",
+    "detail": "1 notice connection(s) name the admin's XUID without the gateway's SRX1 binding",
+    "error": "admin_not_verified",
+    "identity": "verified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "join",
+    "detail": "1 notice connection(s) name the admin's XUID without the gateway's SRX1 binding",
+    "error": "admin_not_verified",
+    "identity": "verified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "who",
+    "identity": "verified",
+    "ok": true,
+    "result": {
+     "consoles": [
+      {
+       "activity": 40,
+       "activity_name": "Patrol: Cosmodrome (cosmo_patrols_1)",
+       "admin": false,
+       "bubble": 7,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20480,
+       "class": "hunter",
+       "instance": [
+        "activity",
+        40
+       ],
+       "level": 20,
+       "member": 0,
+       "name": "Hostchar",
+       "online": true,
+       "state": "activity",
+       "via": [
+        "instance",
+        "notice"
+       ],
+       "xuid": "0009000000C00001"
+      },
+      {
+       "admin": false,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20481,
+       "class": "warlock",
+       "level": 7,
+       "name": "Alicechar",
+       "online": true,
+       "state": "orbit",
+       "via": [
+        "notice"
+       ],
+       "xuid": "0009000000C00002"
+      },
+      {
+       "admin": true,
+       "caps": [
+        "ghost_light",
+        "invite",
+        "invite_send",
+        "markers",
+        "prompt",
+        "roster"
+       ],
+       "character_id": 20482,
+       "class": "titan",
+       "level": 25,
+       "name": "Testplayer",
+       "online": true,
+       "state": "orbit",
+       "via": [
+        "notice"
+       ],
+       "xuid": "0009F10000000002"
+      }
+     ],
+     "count": 3
+    },
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  null,
+  {
+   "clock": 1000544.0,
+   "job_lines": [],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "detail": "the admin console is in no activity (nothing to pull into)",
+    "error": "admin_not_in_instance",
+    "identity": "verified",
+    "ok": false,
+    "serial": 1,
+    "t": 1000544.0
+   },
+   "sent": []
+  },
+  null,
+  {
+   "clock": 1000694.0,
+   "job_lines": [
+    {
+     "cmd": "job",
+     "ok": false,
+     "result": {
+      "args": [
+       "Alicechar"
+      ],
+      "as": "0009F10000000002",
+      "cmd": "pull",
+      "id": "j13",
+      "result": {
+       "detail": "Alicechar did not become a member of ['activity', 40] within 150 s; the invite record is dropped",
+       "error": "timeout",
+       "instance": [
+        "activity",
+        40
+       ],
+       "invite_dropped": true
+      },
+      "serial": 70,
+      "state": "failed",
+      "steps": [
+       {
+        "deliver": "notice",
+        "etag": "E00020002",
+        "host": "0009F10000000002",
+        "invitee": "0009000000C00002",
+        "members": 1,
+        "reached": 1,
+        "step": "invite",
+        "t": 0.0
+       }
+      ],
+      "t0": 1000544.0,
+      "t_end": 1000694.0
+     },
+     "serial": "70.job"
+    }
+   ],
+   "queued": {},
+   "requests": [],
+   "result": {
+    "cmd": "pull",
+    "identity": "unverified",
+    "ok": true,
+    "result": {
+     "deliver": "notice",
+     "etag": "E00020002",
+     "instance": [
+      "activity",
+      40
+     ],
+     "job": "j13",
+     "members": 1,
+     "name": "Alicechar",
+     "reached": 1,
+     "target": "0009000000C00002"
+    },
+    "serial": 70,
+    "t": 1000694.0
+   },
+   "sent": [
+    [
+     "0009000000C00002",
+     {
+      "type": "invite",
+      "xinvite_hex": "0009f100000000020009000000c00002"
+     }
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "admin": {
+    "admins": {
+     "0009F10000000002": "testplayer2"
+    }
+   },
+   "bap": {
+    "ah_scenario_by_activity": {
+     "40": "cosmo_patrols_1"
+    },
+    "ah_shared_instance": true
+   },
+   "op": "settings"
+  },
+  {
+   "age": 120,
+   "host_id": 119,
+   "key": [
+    "activity",
+    40
+   ],
+   "members": [
+    [
+     "0009000000C00001",
+     7
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "connect",
+   "xuid": "0009000000C00001"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "connect",
+   "xuid": "0009000000C00002"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "connect",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [],
+    "as": "0009000000C00001",
+    "cmd": "who",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "admins",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "label": "second",
+   "op": "admins_add",
+   "xuid": "0009000000C0000A"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "admins",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [],
+    "as": "0009000000c0000a",
+    "cmd": "admins",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "admins_del",
+   "xuid": "0009000000C0000A"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "shutdown",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": "notalist",
+    "cmd": "who",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "leaders",
+   "pairs": [
+    [
+     "0009000000C00002",
+     "0009000000C00001"
+    ]
+   ]
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "who",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "leaders",
+   "pairs": []
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "instances",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "0009000000C00001"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "aLiCeChAr"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "test"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "0009F1"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "0009000000C0"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "zz-nobody"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "alicechar"
+    ],
+    "cmd": "find",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    -82.0,
+    -819.0,
+    12.0
+   ],
+   "xuid": "0009000000C00001"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    -60.0,
+    -800.0,
+    12.5
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "where",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "where",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "0009000000D00003"
+    ],
+    "cmd": "where",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar",
+     "an",
+     "admin",
+     "is",
+     "joining"
+    ],
+    "cmd": "say",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "all",
+     "server",
+     "restart",
+     "soon"
+    ],
+    "cmd": "say",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "0009000000D00003",
+     "hello"
+    ],
+    "cmd": "say",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "x"
+    ],
+    "cmd": "say",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "age": 30,
+   "host_id": 136,
+   "key": [
+    "activity",
+    0
+   ],
+   "members": [
+    [
+     "0009F10000000002",
+     3
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    0
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "on": false,
+   "op": "broker"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "on": true,
+   "op": "broker"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "name": "arrive",
+   "op": "hook",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "hostc"
+    ],
+    "cmd": "join",
+    "serial": 41
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt"
+   ],
+   "op": "caps",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": "s-2"
+   },
+   "op": "cmd"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "caps",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "body": {
+    "ok": false,
+    "reason": "friend_not_in_orbit_yet",
+    "retry_after": 15
+   },
+   "code": 425,
+   "invitee": "0009F10000000002",
+   "op": "broker_refuse"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "name": "arrive",
+   "op": "hook",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar",
+     "force"
+    ],
+    "cmd": "join",
+    "serial": 43
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "invitee": null,
+   "op": "broker_refuse"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    -82.0,
+    -819.0,
+    12.0
+   ],
+   "xuid": "0009000000C00001"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    -60.0,
+    -800.0,
+    12.5
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 50
+   },
+   "op": "cmd"
+  },
+  {
+   "bubble": 13,
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "bubble",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "name": "follow",
+   "op": "hook",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar",
+     "force"
+    ],
+    "cmd": "goto",
+    "serial": 51
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "name": "arrive_far",
+   "op": "hook",
+   "pos": [
+    -40.0,
+    -790.0,
+    12.0
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 52
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "key": "goto_orbit",
+   "op": "admin_cfg",
+   "value": "chain"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "name": "launch",
+   "op": "hook",
+   "pos": [
+    -70.0,
+    -805.0,
+    12.0
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 53
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "key": "ah_shared_instance",
+   "op": "bap",
+   "value": null
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": "ah_shared_instance",
+   "op": "bap",
+   "value": true
+  },
+  {
+   "key": "goto_orbit",
+   "op": "admin_cfg",
+   "value": "join"
+  },
+  {
+   "age": 10,
+   "host_id": 137,
+   "key": [
+    "activity",
+    0
+   ],
+   "members": [
+    [
+     "0009F10000000002",
+     3
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    0
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "goto",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 54
+   },
+   "op": "cmd"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "add",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    -60.0,
+    -800.0,
+    12.5
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "teleport_snap",
+   "pos": [
+    -82.0,
+    -819.0,
+    12.0
+   ]
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 55
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "teleport_snap",
+   "pos": null
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "bubble": 7,
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "add",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    900.0,
+    -819.0,
+    12.0
+   ],
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 56
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "age": 5,
+   "host_id": 144,
+   "key": [
+    "activity",
+    46
+   ],
+   "members": [
+    [
+     "0009F10000000002",
+     2
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "bubble": 2,
+   "key": [
+    "activity",
+    46
+   ],
+   "name": "arrive",
+   "op": "hook",
+   "xuid": "0009000000C00002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 60
+   },
+   "op": "cmd"
+  },
+  {
+   "name": null,
+   "op": "hook"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "pull",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    46
+   ],
+   "op": "remove",
+   "xuid": "0009000000C00002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 61
+   },
+   "op": "cmd"
+  },
+  {
+   "key": [
+    "activity",
+    46
+   ],
+   "op": "remove",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "leaders",
+   "pairs": [
+    [
+     "0009F10000000002",
+     "0009000000C00001"
+    ]
+   ]
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite",
+    "fireteam"
+   ],
+   "op": "caps",
+   "xuid": "0009000000C00001"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "promote",
+   "reply": {
+    "confirmed": true,
+    "ok": true,
+    "reply": "fireteam"
+   }
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "promote",
+   "reply": {
+    "ok": false,
+    "reply": "fireteam",
+    "why": "busy"
+   }
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite",
+    "fireteam"
+   ],
+   "op": "caps",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "state",
+   "reply": {
+    "leader": "0009000000C00001",
+    "members": [
+     "0009000000C00001",
+     "0009F10000000002",
+     "0009000000C00002"
+    ],
+    "ok": true,
+    "reply": "fireteam"
+   }
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "promote",
+   "reply": {
+    "confirmed": false,
+    "ok": true,
+    "reply": "fireteam"
+   }
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "state",
+   "reply": {
+    "leader": "0009F10000000002",
+    "members": [
+     "0009F10000000002"
+    ],
+    "ok": true,
+    "reply": "fireteam",
+    "self_leader": true
+   }
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "state",
+   "reply": {
+    "ok": false,
+    "reply": "fireteam",
+    "why": "no_fireteam"
+   }
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "op": "fireteam_reply",
+   "op_name": "state",
+   "reply": null
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": "lead_via",
+   "op": "admin_cfg",
+   "value": "self"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "lead",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "key": "lead_via",
+   "op": "admin_cfg",
+   "value": "leader"
+  },
+  {
+   "op": "leaders",
+   "pairs": []
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "caps",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "caps",
+   "xuid": "0009000000C00001"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "job",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "j1"
+    ],
+    "cmd": "job",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "j999"
+    ],
+    "cmd": "job",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "mute",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "mutes",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "hello"
+    ],
+    "cmd": "chatsay",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "on": true,
+   "op": "identity"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "goto",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [
+     "Hostchar"
+    ],
+    "cmd": "join",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "doc": {
+    "args": [],
+    "cmd": "who",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "bound": true,
+   "caps": [
+    "markers",
+    "prompt",
+    "ghost_light",
+    "roster",
+    "invite_send",
+    "invite"
+   ],
+   "op": "connect",
+   "replace": true,
+   "xuid": "0009F10000000002"
+  },
+  {
+   "bubble": 7,
+   "identity": "0000000000000000",
+   "key": [
+    "activity",
+    40
+   ],
+   "op": "add",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 1
+   },
+   "op": "cmd"
+  },
+  {
+   "on": false,
+   "op": "identity"
+  },
+  {
+   "doc": {
+    "args": [
+     "Alicechar"
+    ],
+    "cmd": "pull",
+    "serial": 70
+   },
+   "op": "cmd"
+  }
+ ],
+ "t0": 1000000.0
+}

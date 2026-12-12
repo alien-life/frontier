@@ -1,0 +1,84 @@
+{
+ "titan": {
+  "equipped": {
+   "1": 199,
+   "2": 193,
+   "3": 195,
+   "4": 201,
+   "5": 197,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 776
+  },
+  "abilities": [
+   28,
+   3,
+   6,
+   8,
+   12
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "hunter": {
+  "equipped": {
+   "1": 11,
+   "2": 5,
+   "3": 7,
+   "4": 13,
+   "5": 9,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 775
+  },
+  "abilities": [
+   29,
+   4,
+   7,
+   2,
+   12
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "warlock": {
+  "equipped": {
+   "1": 387,
+   "2": 381,
+   "3": 383,
+   "4": 389,
+   "5": 385,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 779
+  },
+  "abilities": [
+   22,
+   9,
+   14,
+   5,
+   12
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "_comment": "R94 first hypothesis (F527, V230 order minus the later entries); superseded by loadout_rifle_p22_abilities.json (R105)"
+}

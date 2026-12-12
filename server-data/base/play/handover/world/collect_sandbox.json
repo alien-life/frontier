@@ -1,0 +1,30 @@
+{
+ "_comment": [
+  "World agent (2026-10-04): sandbox file for the slot-A COLLECTION sessions only (passed with --setting",
+  "'bap-gateway.ah_sandbox_file=\"play/handover/world/collect_sandbox.json\"'), never for play: every squad of every",
+  "bubble that has a slot list is placed once with one unit per cell (carriers included) so that tools/sensor_dump.py",
+  "--squads and tools/player_pos.py --units can read each squad's unit kind and position. No respawn.",
+  "Bubble 11 was excluded once (run 20261004T025424Z: the client left 0.7 s after 35 squads were placed there with ~100 more held from earlier bubbles); re-enabled for a read with every earlier bubble cleared."
+ ],
+ "default_units": [
+  1
+ ],
+ "scenarios": {
+  "cosmo_patrols_1": {
+   "bubbles": {
+    "*": {
+     "squads": [
+      {
+       "select": "all",
+       "units": [
+        1
+       ]
+      }
+     ],
+     "respawn": "never",
+     "delay": 3.0
+    }
+   }
+  }
+ }
+}

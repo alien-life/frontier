@@ -1,0 +1,10 @@
+# ST-8 parts C / D (research/playtest/pt_20261024/NOTES_ST8.md ST8-11..15; prod 2026-10-24 22:20Z on: reason 33 "timed out creating client"
+# for a console that dropped out of an instance and comes back to its host - by matchmaking (C) or Join Fireteam (D)): the host's one kind
+# 12 for that console is spent, so the server makes the reservation itself when the console heads back there (a lobby find answered with
+# that host's older session, or a family-7 claim on a member of that instance); not claimed within 40 s -> that host's older sessions are
+# skipped by its searches (mode "avoid" does only that). handlers/drop_rejoin_x360.py, read by handlers/lobby_x360.py. Needs
+# find_sessions="others" and the gateway identity (the AWS worlds). Opt-in: research/release/staging_deploy.conf XDR_AWS_EXTRA_LAYERS.
+# CB1 (research/playtest/pt_20261026/NOTES_CB1.md; prod 2026-10-26 18:36-18:44Z, a player after a kind-14 leave): r33_avoid - any reason 33
+# within 30 s of a find makes that player's searches skip the sessions it was handed (one error, then its own instance or another host).
+bap-gateway.xdr_handlers+=["drop_rejoin_x360.py"]
+bap-gateway.xdr_drop_rejoin={"enabled": true, "mode": "reserve", "avoid_s": 43200, "window_s": 20, "reserve_check_s": 40, "drop_max_age_s": 43200, "r33_avoid": true, "r33_window_s": 30}

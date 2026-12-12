@@ -1,0 +1,60 @@
+# P2 TOWER layer (research/impl/PLAN_IMPL.md section 3, P2; research/impl/p2/NOTES_P2.md): Xander 99-40, Xur and Lord Saladin stand in the Tower,
+# bounties show progress bars, the quest engine and the custom bounties count C2 events, the vendors' clock is pinned to the weekly reset.
+# One RULE.KEY=JSON per line; `+=` merges so other layers can add to the same tables. Compose with:
+#   play_x360.sh ... --layer server/layers/tower.txt
+# It carries the bounty path itself (the user's session composes settings_bounties_x360.txt, agent runs do not): the same two lines are repeated here,
+# so the layer works on its own over the play layers and survives the user's bounty layer being present.
+bap-gateway.ws_bounties_file="server/bounties.json"
+bap-gateway.ws_vendor_file="server/vendors_disc.json"
+
+# FR6-I2 progress bars: the item tag's own talent-grid row goes on the bounty's instance (the bag draws a bar under the tile, FR6-6).
+bap-gateway.ws_bounty_grids_file="/rpcs3/XeniaDestiny/research/frontier/fr6/fr6_bounty_grids.json"
+
+# P2: the custom file (server/tower/custom_bounties.json, tools/tower_make_data.py): the quest steps' counters, six custom bounties (frontier, public events,
+# Crucible, zone, weekly) with our objectives in the C2 vocabulary and our rewards, the link the disc tag lacks.
+bap-gateway.ws_bounty_custom_file="/rpcs3/XeniaDestiny/server/tower/custom_bounties.json"
+
+# FR6-I1 the six Tower actor slots the host never spawned bring Xander 99-40 (row 8), Xur (row 6, two points) and Lord Saladin (row 28).
+# The section is destiny_re/play/sandbox_patrol.json's city_tower_default1 plus six actor rows (tools/tower_make_sandbox.py; a test checks it).
+bap-gateway.xdr_earth_overlay+=["sandbox"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/sandbox_tower_x360.json"]
+
+# The handler (handlers/tower_x360.py): the C2 bridge into the bounty counters, the quest engine, the custom bounties, the vendor clock.
+bap-gateway.xdr_handlers+=["tower_x360.py"]
+
+# The exotic quest engine (handlers/tower_quests.py): the Vanguard Mentor Missive starts a quest at level 20 (REL1-F below: a rare drop); hand-in vendors: Xander (8),
+# Ikora (12), the Gunsmith (26). Thorn and Pocket Infinity need the Speaker (30, Tower North) and are refused until it is added here.
+bap-gateway.xdr_tower_quest_vendors=[8, 12, 26]
+bap-gateway.xdr_tower_quest_min_level=20
+# REL1-F (research/playtest/pt_20261023/NOTES_REL1W1.md; the user 2026-10-23: "the exotic bounty choose reward should only come as instance drops with a 5%
+# chance"): the missive is no longer handed out by the tick (missive "off"); handlers/missive_drop_x360.py gives it as a drop instead - 5 % per participant,
+# one roll per character at each beacon instance's boss (The Last Array, Omnigul's Will, Rasputin's Bunker) and at Crota's death (the raid's end), only
+# when it is usable (none in the bag, level 20+, a quest left). Back to the tick: remove these three lines.
+bap-gateway.xdr_tower_quest_missive="off"
+bap-gateway.xdr_handlers+=["missive_drop_x360.py"]
+bap-gateway.xdr_missive_drop={"chance": 5, "tables": ["cosmo_boss_array", "cosmo_boss_crota", "cosmo_boss_rasputin", "raid_crota"], "once_s": 600}
+
+# Contracts: entering the contested zone (C2 event zone_enter of P7's controller) hands out its bounty (2533, extract from the zone) at the character's next tick.
+bap-gateway.xdr_tower_contracts={"zone_enter": [2533]}
+
+# The weekly vendor seed (FR6-I7, verified live in run p2-s6): the character object carries the week's seed, so every vendor's stock turns over together at the weekly reset
+# (Tuesday 17:00 UTC, the server's one weekly clock since 2026-10-14) and Xander's board features this week's custom bounties (server/tower/board_seeds.json). "off" = the vendors' own rotations.
+bap-gateway.xdr_tower_vendor_seed="weekly"
+
+# EC4 (2026-10-14, the economy pass; research/econ/NOTES_EC4.md): Special Orders sells TEN emblems, not 43. The 33 other emblem offers
+# are the account flags B 81-123 (node = position + 1248, one offer each); this line sets those positions to 0 (unset) after
+# ws_vendor_unlocks="all" has set them to 2 (worldserver _account_flags: vendor flags, then ws_account_unlocks_b, then the account's
+# stored unlocks_b). `+=` merges the dict (make_rules.py); a plain `=` would drop the rule's 165-167 and the Crucible's / Earth's entries.
+# Kept (position: item, name): 81: 1553 Pathfinder Sign; 82: 1556 Tip of the Spear; 83: 1557 The Convergence; 91: 1549 Shield of Mythics; 101: 1571 Illusion of Light; 105: 1575 The Reflective Proof; 110: 1580 Star Antigen; 111: 1566 City Force; 119: 1552 Vanguard Honor; 123: 1588 Union of Light.
+# Emblems an account already owns are in its inventory and stay there (INFERRED; research/econ/NOTES_EC4.md sections 4 and 7).
+bap-gateway.ws_account_unlocks_b+={"84":0,"85":0,"86":0,"87":0,"88":0,"89":0,"90":0,"92":0,"93":0,"94":0,"95":0,"96":0,"97":0,"98":0,"99":0,"100":0,"102":0,"103":0,"104":0,"106":0,"107":0,"108":0,"109":0,"112":0,"113":0,"114":0,"115":0,"116":0,"117":0,"118":0,"120":0,"121":0,"122":0}
+# REL1-B (the user 2026-10-23: "we should remove the bungie emblem from the eververse shop"; research/playtest/pt_20261023/NOTES_REL1W2.md):
+# The Convergence (1557, offer 13, node n1331 = position 83), the teal tile with the Bungie logo, leaves Special Orders too: nine emblems.
+bap-gateway.ws_account_unlocks_b+={"83":0}
+
+# TS (2026-10-21, research/playtest/pt_20261021/NOTES_TS.md; the user: "the player should spawn in the center of the tower though, overlooking the city"):
+# the Tower's start bubble (3) names its courtyard spawn zone 2EA8FB98 (13 points around (0, -41, -1.4) on the disc's own spawn table) in the
+# Lifetime rows (handlers/tower_x360.py _install_start_zone; destiny_re R231 start_zone), so a fresh Tower load, a return from orbit and a join land
+# in the courtyard by the railing instead of the client's default point, the west corridor (-68.6, -16.2) of zone D1640AFF.
+# "" / "off" = the old spawn (the corridor). A scenario.json "start_zone" of its own wins.
+bap-gateway.xdr_tower_start_zone="2EA8FB98"

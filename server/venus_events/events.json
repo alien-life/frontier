@@ -1,0 +1,595 @@
+{
+ "defaults": {
+  "cooldown_s": 600,
+  "first_after_s": 90,
+  "rolls": {
+   "bronze": 1,
+   "gold": 3,
+   "silver": 2
+  },
+  "tick_s": 2.0,
+  "tiers": {
+   "gold": 0.5,
+   "silver": 0.75
+  },
+  "timeout_s": 480,
+  "warn_s": 45,
+  "wave_delay_s": 6
+ },
+ "events": [
+  {
+   "actors_enabled": false,
+   "area": "ishtar_cliffs",
+   "bubble": 10,
+   "bundle": "900B8F02",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": null,
+   "id": "vex_block_cliffs",
+   "note": null,
+   "timeout_s": 540,
+   "title": "Prevent Vex Sacrifices",
+   "variants": [
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "900B8F02/32/0",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.vex_block_cliffs.0.w0",
+       "keys": [
+        "900B8F02/1/25",
+        "900B8F02/1/33"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_cliffs.0.w1",
+       "keys": [
+        "900B8F02/1/34",
+        "900B8F02/1/35"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.0.w2",
+       "keys": [
+        "900B8F02/1/36",
+        "900B8F02/1/37"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_cliffs.0.w3",
+       "keys": [
+        "900B8F02/1/38",
+        "900B8F02/1/41"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.0.w4",
+       "keys": [
+        "900B8F02/1/39"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.0.w5",
+       "keys": [
+        "900B8F02/1/40",
+        "900B8F02/1/42"
+       ],
+       "units": 7
+      }
+     ]
+    },
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "900B8F02/32/43",
+     "instance": 1,
+     "waves": [
+      {
+       "form": "ev.vex_block_cliffs.1.w0",
+       "keys": [
+        "900B8F02/1/68",
+        "900B8F02/1/76"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_cliffs.1.w1",
+       "keys": [
+        "900B8F02/1/77",
+        "900B8F02/1/78"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.1.w2",
+       "keys": [
+        "900B8F02/1/79",
+        "900B8F02/1/80"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_cliffs.1.w3",
+       "keys": [
+        "900B8F02/1/81",
+        "900B8F02/1/84"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.1.w4",
+       "keys": [
+        "900B8F02/1/82"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.1.w5",
+       "keys": [
+        "900B8F02/1/83",
+        "900B8F02/1/85"
+       ],
+       "units": 7
+      }
+     ]
+    },
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "900B8F02/32/86",
+     "instance": 2,
+     "waves": [
+      {
+       "form": "ev.vex_block_cliffs.2.w0",
+       "keys": [
+        "900B8F02/1/111",
+        "900B8F02/1/119"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_cliffs.2.w1",
+       "keys": [
+        "900B8F02/1/120",
+        "900B8F02/1/121"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.2.w2",
+       "keys": [
+        "900B8F02/1/122",
+        "900B8F02/1/123"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_cliffs.2.w3",
+       "keys": [
+        "900B8F02/1/124",
+        "900B8F02/1/127"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.2.w4",
+       "keys": [
+        "900B8F02/1/125"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_cliffs.2.w5",
+       "keys": [
+        "900B8F02/1/126",
+        "900B8F02/1/128"
+       ],
+       "units": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": false,
+   "area": "the_citadel",
+   "bubble": 4,
+   "bundle": "5E4D227E",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": null,
+   "id": "vex_block_citadel",
+   "note": null,
+   "timeout_s": 540,
+   "title": "Prevent Vex Sacrifices",
+   "variants": [
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "5E4D227E/32/0",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.vex_block_citadel.0.w0",
+       "keys": [
+        "5E4D227E/1/25",
+        "5E4D227E/1/33"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_citadel.0.w1",
+       "keys": [
+        "5E4D227E/1/34",
+        "5E4D227E/1/35"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.0.w2",
+       "keys": [
+        "5E4D227E/1/36",
+        "5E4D227E/1/37"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_citadel.0.w3",
+       "keys": [
+        "5E4D227E/1/38",
+        "5E4D227E/1/41"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.0.w4",
+       "keys": [
+        "5E4D227E/1/39"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.0.w5",
+       "keys": [
+        "5E4D227E/1/40",
+        "5E4D227E/1/42"
+       ],
+       "units": 7
+      }
+     ]
+    },
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "5E4D227E/32/43",
+     "instance": 1,
+     "waves": [
+      {
+       "form": "ev.vex_block_citadel.1.w0",
+       "keys": [
+        "5E4D227E/1/68",
+        "5E4D227E/1/76"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_citadel.1.w1",
+       "keys": [
+        "5E4D227E/1/77",
+        "5E4D227E/1/78"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.1.w2",
+       "keys": [
+        "5E4D227E/1/79",
+        "5E4D227E/1/80"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_citadel.1.w3",
+       "keys": [
+        "5E4D227E/1/81",
+        "5E4D227E/1/84"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.1.w4",
+       "keys": [
+        "5E4D227E/1/82"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.1.w5",
+       "keys": [
+        "5E4D227E/1/83",
+        "5E4D227E/1/85"
+       ],
+       "units": 7
+      }
+     ]
+    },
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "5E4D227E/32/86",
+     "instance": 2,
+     "waves": [
+      {
+       "form": "ev.vex_block_citadel.2.w0",
+       "keys": [
+        "5E4D227E/1/111",
+        "5E4D227E/1/119"
+       ],
+       "units": 4
+      },
+      {
+       "form": "ev.vex_block_citadel.2.w1",
+       "keys": [
+        "5E4D227E/1/120",
+        "5E4D227E/1/121"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.2.w2",
+       "keys": [
+        "5E4D227E/1/122",
+        "5E4D227E/1/123"
+       ],
+       "units": 5
+      },
+      {
+       "form": "ev.vex_block_citadel.2.w3",
+       "keys": [
+        "5E4D227E/1/124",
+        "5E4D227E/1/127"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.2.w4",
+       "keys": [
+        "5E4D227E/1/125"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.vex_block_citadel.2.w5",
+       "keys": [
+        "5E4D227E/1/126",
+        "5E4D227E/1/128"
+       ],
+       "units": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": false,
+   "area": "ishtar_commons",
+   "bubble": 15,
+   "bundle": "6B779E60",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": [
+    "6B779E60/32/0",
+    "6B779E60/32/1",
+    "6B779E60/32/2"
+   ],
+   "id": "skirmish_commons",
+   "note": null,
+   "timeout_s": 600,
+   "title": "Take Them All Out",
+   "variants": [
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "6B779E60/32/0",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.skirmish_commons.0.w0",
+       "keys": [
+        "6B779E60/1/18",
+        "6B779E60/1/25",
+        "6B779E60/1/22",
+        "6B779E60/1/29"
+       ],
+       "units": 8
+      },
+      {
+       "form": "ev.skirmish_commons.0.w1",
+       "keys": [
+        "6B779E60/1/19",
+        "6B779E60/1/20",
+        "6B779E60/1/26",
+        "6B779E60/1/27",
+        "6B779E60/1/23",
+        "6B779E60/1/30"
+       ],
+       "units": 10
+      },
+      {
+       "form": "ev.skirmish_commons.0.w2",
+       "keys": [
+        "6B779E60/1/21",
+        "6B779E60/1/28",
+        "6B779E60/1/24",
+        "6B779E60/1/31"
+       ],
+       "units": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": false,
+   "area": "ember_caves",
+   "bubble": 9,
+   "bundle": "5617FD19",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": null,
+   "id": "pike_gang_caves",
+   "note": "no po_event of its own: the multipoint event's line is used",
+   "timeout_s": 300,
+   "title": "Destroy Fallen Walker",
+   "variants": [
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "5617FD19/32/43",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.pike_gang_caves.0.w0",
+       "keys": [
+        "5617FD19/1/104"
+       ],
+       "units": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": false,
+   "area": "ember_caves",
+   "bubble": 9,
+   "bundle": "5617FD19",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": null,
+   "id": "tank_drop_caves",
+   "note": "the Walker (an actor, FR7-Q2 spawns one in plain patrol) is added with the setting actors=true; without it the fodder waves of the event",
+   "timeout_s": 480,
+   "title": "Destroy Fallen Walker",
+   "variants": [
+    {
+     "actor_form": "ev.tank_drop_caves.0.actors",
+     "actors": [
+      "5617FD19/2/20"
+     ],
+     "hud": "5617FD19/32/0",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.tank_drop_caves.0.w0",
+       "keys": [
+        "5617FD19/1/26"
+       ],
+       "units": 2
+      },
+      {
+       "form": "ev.tank_drop_caves.0.w1",
+       "keys": [
+        "5617FD19/1/25"
+       ],
+       "units": 2
+      },
+      {
+       "form": "ev.tank_drop_caves.0.w2",
+       "keys": [
+        "5617FD19/1/27"
+       ],
+       "units": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": false,
+   "area": "ember_caves",
+   "bubble": 9,
+   "bundle": "5617FD19",
+   "enabled": true,
+   "experimental": false,
+   "hud_waves": null,
+   "id": "dropship_caves",
+   "note": "the troops of the three drop points without the dropship (pilot actors are not placed)",
+   "timeout_s": 420,
+   "title": "Destroy Fallen Walker",
+   "variants": [
+    {
+     "actor_form": null,
+     "actors": [],
+     "hud": "5617FD19/32/43",
+     "instance": 0,
+     "waves": [
+      {
+       "form": "ev.dropship_caves.0.w0",
+       "keys": [
+        "5617FD19/1/60"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.dropship_caves.0.w1",
+       "keys": [
+        "5617FD19/1/71"
+       ],
+       "units": 6
+      },
+      {
+       "form": "ev.dropship_caves.0.w2",
+       "keys": [
+        "5617FD19/1/82"
+       ],
+       "units": 6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "actors_enabled": true,
+   "area": "the_citadel",
+   "bubble": 4,
+   "bundle": "5E4D227E",
+   "enabled": false,
+   "experimental": true,
+   "hud_waves": null,
+   "id": "boss_path_citadel",
+   "note": "the target is the squad's actor (sq_boss__cell_boss): not seen live yet, off unless listed in the setting",
+   "timeout_s": 420,
+   "title": "Eliminate the Target",
+   "variants": [
+    {
+     "actor_form": "ev.boss_path_citadel.0.actors",
+     "actors": [
+      "5E4D227E/2/149"
+     ],
+     "hud": "5E4D227E/32/131",
+     "instance": 0,
+     "waves": []
+    },
+    {
+     "actor_form": "ev.boss_path_citadel.1.actors",
+     "actors": [
+      "5E4D227E/2/171"
+     ],
+     "hud": "5E4D227E/32/153",
+     "instance": 1,
+     "waves": []
+    }
+   ]
+  }
+ ],
+ "scenario": "venus_patrols_1",
+ "version": 1
+}

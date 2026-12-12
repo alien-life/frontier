@@ -1,0 +1,36 @@
+{
+  "_comment": [
+    "XeniaDestiny overlay on destiny_re/server/rules.json (read by make_rules.py at every server start).",
+    "demonware-lobby: the 360 client finds the lobby through an LSP title server tagged 'dwl' and connects on TCP 1020 (1021 on a flag path), not 3074 (FINDINGS X61, plan C6). The original port arrives in the SRE1 preamble.",
+    "demonware-auth: 360 bdAuthXenon replies carry task 43 and a 128-byte client ticket (research/X360_PROTOCOL_DIFF.md); the magic is the same u32 as PS3 (0xEFBDADDE at 360 0x820D3C20 = PS3 0x127ABC8), so the handler's EBOOT read stays valid.",
+    "demonware-auth handler: handlers/auth_x360.py wraps destiny_re's auth.py and adds the reply member extra_data = '{\"dpi\": ...}' that the 360 bdAuthXenon handler (vtable+0x10, 0x83079700) requires; without it handleReply returns 0x2DF and the slot resets (FINDINGS X71, tests/run_x360_auth_code.py).",
+    "demonware-lobby handler: handlers/lobby_x360.py serves the 360's older plaintext LSG framing (8-byte '200' client header, u32 length | u8 encrypt flag 0 | u8 type frames, type 4 connection id, type 1 task replies), reusing destiny_re lobby.py's task parsing and reply settings read-only. The PS3 handler answered the 360 header with an ab 81 header_ack, which the client ignores as an invalid encrypt flag (FINDINGS X73).",
+    "bap-gateway handler: handlers/bap_x360.py = destiny_re bap.py with parse_acct_ids also taking the 360's 8-byte XUID ids in BAP 0x17 (widened to the 36-byte platform id of the 503 login); without it 0x17 went unanswered and state 0x1B timed out (FINDINGS X82).",
+    "signon handler: handlers/signon_x360.py wraps destiny_re's signon.py read-only; with the rule setting xdr_mm_slots it appends the Engine Configuration's matchmaking playlist slots (per-row quorum / time-out for the client's orbit matchmaking, research/pvp/NOTES_CQ2.md); without it the reply is destiny_re's, byte for byte."
+  ],
+  "rules": {
+    "demonware-lobby": {
+      "match": {
+        "port": [
+          1020,
+          1021,
+          3074
+        ]
+      },
+      "handler": "/rpcs3/XeniaDestiny/server/handlers/lobby_x360.py:handle"
+    },
+    "demonware-auth": {
+      "settings": {
+        "auth_task": 43,
+        "client_ticket_size": 128
+      },
+      "handler": "/rpcs3/XeniaDestiny/server/handlers/auth_x360.py:handle"
+    },
+    "bap-gateway": {
+      "handler": "/rpcs3/XeniaDestiny/server/handlers/bap_x360.py:handle"
+    },
+    "signon": {
+      "handler": "/rpcs3/XeniaDestiny/server/handlers/signon_x360.py:handle"
+    }
+  }
+}

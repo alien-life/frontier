@@ -1,0 +1,4743 @@
+{
+ "cfg": {
+  "chain_s": 3.0,
+  "launch_lead_s": 1.5,
+  "launch_stagger_s": 1.0,
+  "launch_ttl_s": 240.0,
+  "vanish_max": 2,
+  "vanish_s": 15.0
+ },
+ "players": {
+  "1": "0009F10000000011",
+  "2": "0009F10000000012",
+  "3": "0009F10000000013"
+ },
+ "steps": [
+  {
+   "answer": null,
+   "now": 1000.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [],
+    "timers": []
+   },
+   "step": {
+    "id": "m6",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 177
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 177
+     }
+    ],
+    "op": "instance",
+    "scenario": "act_moon_m6_reactor"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1000.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1010.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     5.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1010.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1010.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     5.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "claim",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1010.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "boss": "879F48FA/1/26",
+       "character_id": 144115188075856914,
+       "launch_in_s": 16.0,
+       "members": 2,
+       "next": "phogoth",
+       "notice_in_s": 4.0,
+       "phase": "sardok",
+       "what": "slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     4.0,
+     5.0,
+     16.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1010.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     4.0,
+     5.0,
+     16.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1014.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "countdown_s": 12.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 12.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": null,
+      "countdown": 12.0,
+      "nid": "slain",
+      "sub": "",
+      "title": "",
+      "ttl": 12.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": null,
+      "countdown": 12.0,
+      "nid": "slain",
+      "sub": "",
+      "title": "",
+      "ttl": 12.0
+     }
+    ],
+    "pending": [],
+    "timers": [
+     1.0,
+     12.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1014.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1015.5,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [],
+    "timers": [
+     10.5
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1015.5
+   }
+  },
+  {
+   "answer": null,
+   "now": 1026.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856913,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:1",
+       "start": null,
+       "via": "raid:sardok"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:2",
+       "start": null,
+       "via": "raid:sardok"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chains": 2,
+       "members": 2,
+       "next": "phogoth",
+       "phase": "sardok",
+       "row": 176,
+       "what": "launch"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1026.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1030.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856914,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1030.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1030.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "id": "p2",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 176
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 176
+     },
+     {
+      "account": 13,
+      "character": 144115188075856915,
+      "link": 3,
+      "player": "0009F10000000013",
+      "row": 176
+     }
+    ],
+    "op": "instance",
+    "scenario": "moon_portal_2"
+   }
+  },
+  {
+   "answer": {
+    "by": "darkness",
+    "dup": false,
+    "ok": true,
+    "phase": "phogoth",
+    "restart_in_s": 6.0
+   },
+   "now": 1030.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "by": "darkness",
+       "gate_forgotten": false,
+       "hint": "RAID-DZ: the encounter restarts at the phase's start (lens cleared, clones / gate / shield reset, relaunch)",
+       "members": 3,
+       "n": 1,
+       "notice": null,
+       "phase": "phogoth",
+       "restart_in_s": 6.0,
+       "shield_windows": null,
+       "what": "restart"
+      },
+      "note": "raid_restart"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": [
+     6.0
+    ]
+   },
+   "step": {
+    "delay_s": 6.0,
+    "link": 2,
+    "notice": "",
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1033.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": [
+     3.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1033.0
+   }
+  },
+  {
+   "answer": {
+    "by": "darkness",
+    "dup": true,
+    "ok": true,
+    "phase": "phogoth",
+    "restart_in_s": 3.0
+   },
+   "now": 1033.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "asks": 2,
+       "by": "darkness",
+       "first_by": "darkness",
+       "hint": "RAID-DZ: one restart per wipe",
+       "phase": "phogoth",
+       "restart_in_s": 3.0,
+       "what": "same_wipe"
+      },
+      "note": "raid_restart"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:1",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:2",
+      "start": null
+     }
+    ],
+    "timers": [
+     3.0
+    ]
+   },
+   "step": {
+    "delay_s": 6.0,
+    "link": 1,
+    "notice": "wiped",
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1036.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856913,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:3"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "asked_s": 3.0,
+       "chain_s": 3.5,
+       "hint": "HELL-3: every target's activity record before the first Lifetime 8 (with no stranger in the instance one Lifetime 8 reaches every member); solo launches keep their chain_s",
+       "phase": "phogoth",
+       "row": 176,
+       "stagger_s": 1.0,
+       "targets": 3,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch_lead"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:3",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:4",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856915,
+       "delay_s": 2.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:5",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "by": "darkness",
+       "chains": 3,
+       "members": 3,
+       "phase": "phogoth",
+       "row": 176,
+       "what": "relaunch"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:3",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:4",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:5",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     2.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1036.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1040.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856914,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:4"
+     },
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856915,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:5"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:3",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:4",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:5",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1040.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1060.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:3",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:4",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:5",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1060.0
+   }
+  },
+  {
+   "answer": {
+    "by": "darkness",
+    "dup": false,
+    "ok": true,
+    "phase": "phogoth",
+    "restart_in_s": 4.0
+   },
+   "now": 1060.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "countdown_s": null,
+       "sub": "",
+       "title": "THE DARKNESS"
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": null,
+       "sub": "",
+       "title": "THE DARKNESS"
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": null,
+       "sub": "",
+       "title": "THE DARKNESS"
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "by": "darkness",
+       "gate_forgotten": false,
+       "hint": "RAID-DZ: the encounter restarts at the phase's start (lens cleared, clones / gate / shield reset, relaunch)",
+       "members": 3,
+       "n": 2,
+       "notice": "the darkness",
+       "phase": "phogoth",
+       "restart_in_s": 4.0,
+       "shield_windows": null,
+       "what": "restart"
+      },
+      "note": "raid_restart"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": "world",
+      "countdown": null,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "THE DARKNESS",
+      "ttl": 4.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": "world",
+      "countdown": null,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "THE DARKNESS",
+      "ttl": 4.0
+     },
+     {
+      "account": 13,
+      "cancel": false,
+      "cls": "world",
+      "countdown": null,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "THE DARKNESS",
+      "ttl": 4.0
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:3",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:4",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:5",
+      "start": null
+     }
+    ],
+    "timers": [
+     4.0
+    ]
+   },
+   "step": {
+    "delay_s": 4.0,
+    "link": 3,
+    "notice": "the darkness",
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1065.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856913,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "asked_s": 3.0,
+       "chain_s": 3.5,
+       "hint": "HELL-3: every target's activity record before the first Lifetime 8 (with no stranger in the instance one Lifetime 8 reaches every member); solo launches keep their chain_s",
+       "phase": "phogoth",
+       "row": 176,
+       "stagger_s": 1.0,
+       "targets": 3,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch_lead"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:6",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:7",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.5,
+       "character_id": 144115188075856915,
+       "delay_s": 2.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:8",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "by": "darkness",
+       "chains": 3,
+       "members": 3,
+       "phase": "phogoth",
+       "row": 176,
+       "what": "relaunch"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     2.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1065.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1065.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     2.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "claim",
+    "slot": "7AE7A451/1/4"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1065.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "boss": "7AE7A451/1/4",
+       "character_id": 144115188075856915,
+       "launch_in_s": 16.0,
+       "members": 3,
+       "next": "crota",
+       "notice_in_s": 4.0,
+       "phase": "phogoth",
+       "what": "slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     2.0,
+     4.0,
+     16.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "wiped",
+    "slot": "7AE7A451/1/4"
+   }
+  },
+  {
+   "answer": {
+    "ok": false,
+    "why": "the phase is done (its boss is slain)"
+   },
+   "now": 1065.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     2.0,
+     4.0,
+     16.0
+    ]
+   },
+   "step": {
+    "delay_s": 6.0,
+    "link": 1,
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1069.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856914,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7"
+     },
+     {
+      "chain_s": 3.5,
+      "character": 144115188075856915,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "countdown_s": 12.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 12.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 12.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": null,
+      "countdown": 12.0,
+      "nid": "slain",
+      "sub": "",
+      "title": "",
+      "ttl": 12.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": null,
+      "countdown": 12.0,
+      "nid": "slain",
+      "sub": "",
+      "title": "",
+      "ttl": 12.0
+     },
+     {
+      "account": 13,
+      "cancel": false,
+      "cls": null,
+      "countdown": 12.0,
+      "nid": "slain",
+      "sub": "",
+      "title": "",
+      "ttl": 12.0
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     12.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1069.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1069.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:6",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:7",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     12.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "leave"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1082.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856913,
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "crota",
+       "place": null,
+       "row": 186,
+       "serial": "beacon:enter:raid:186:9",
+       "start": null,
+       "via": "raid:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "crota",
+       "place": null,
+       "row": 186,
+       "serial": "beacon:enter:raid:186:10",
+       "start": null,
+       "via": "raid:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chains": 2,
+       "members": 2,
+       "next": "crota",
+       "phase": "phogoth",
+       "row": 186,
+       "what": "launch"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1082.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1082.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "id": "m4",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 186
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 186
+     }
+    ],
+    "op": "instance",
+    "scenario": "act_moon_m4_uppercitadel"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1082.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "claim",
+    "slot": "502EF696/1/42"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1082.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "left": [
+        "502EF696/1/49"
+       ],
+       "phase": "crota",
+       "slot": "502EF696/1/42",
+       "what": "progress"
+      },
+      "note": "raid_gate"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "502EF696/1/42"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1100.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856914,
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1100.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1100.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: 0 alive without a claimed unit death (a despawn, not a kill)",
+       "phase": "crota",
+       "slot": "502EF696/1/49",
+       "what": "not_slain"
+      },
+      "note": "raid_gate"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "wiped",
+    "slot": "502EF696/1/49"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1105.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     10.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1105.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1105.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     10.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "claim",
+    "slot": "502EF696/1/49"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1120.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "RAID-WF: the kill was claimed after the squad's wipe",
+       "phase": "crota",
+       "role": "gate",
+       "slot": "502EF696/1/49",
+       "what": "vanish_slain"
+      },
+      "note": "raid_phase"
+     },
+     {
+      "fields": {
+       "objects": [
+        "502EF696/4/59"
+       ],
+       "objects_in_s": 2.0,
+       "phase": "crota",
+       "runner_character_id": 144115188075856914,
+       "spawn": [
+        "502EF696/1/35"
+       ],
+       "spawn_in_s": 8.0,
+       "what": "open"
+      },
+      "note": "raid_gate"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     2.0,
+     8.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1120.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1130.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "502EF696/4/59",
+       "on"
+      ],
+      "character": 144115188075856914,
+      "cmd": "objects",
+      "serial": "raid:gate:crota:objects:11"
+     },
+     {
+      "args": [
+       "8",
+       "502EF696/1/35",
+       "1"
+      ],
+      "character": 144115188075856914,
+      "cmd": "spawn",
+      "serial": "raid:gate:crota:spawn:12"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "args": [
+        "8",
+        "502EF696/4/59",
+        "on"
+       ],
+       "cmd": "objects",
+       "phase": "crota",
+       "serial": "raid:gate:crota:objects:11",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_gate"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "502EF696/1/35",
+        "1"
+       ],
+       "cmd": "spawn",
+       "phase": "crota",
+       "serial": "raid:gate:crota:spawn:12",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_gate"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1130.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1130.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: 0 alive without a claimed unit death (a despawn, not a kill)",
+       "phase": "crota",
+       "slot": "502EF696/1/49",
+       "what": "not_slain"
+      },
+      "note": "raid_gate"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "wiped",
+    "slot": "502EF696/1/49"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1130.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "claim",
+    "slot": "502EF696/2/36"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1130.0,
+   "out": {
+    "chains": [],
+    "events": [
+     {
+      "fields": {
+       "boss": "CROTA",
+       "character_ids": [
+        144115188075856913,
+        144115188075856914
+       ],
+       "phase": "crota",
+       "players": [
+        "0009F10000000011",
+        "0009F10000000012"
+       ],
+       "raid": "CHAMBER OF FLIES"
+      },
+      "topic": "raid_complete"
+     }
+    ],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "boss": "502EF696/1/35",
+       "character_id": 144115188075856913,
+       "launch_in_s": 34.0,
+       "members": 2,
+       "next": "return",
+       "notice_in_s": 4.0,
+       "phase": "crota",
+       "what": "slain"
+      },
+      "note": "raid_phase"
+     },
+     {
+      "fields": {
+       "character_ids": [
+        144115188075856913,
+        144115188075856914
+       ],
+       "consumers": 1,
+       "phase": "crota",
+       "players": [
+        "0009F10000000011",
+        "0009F10000000012"
+       ],
+       "what": "complete_event"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     4.0,
+     15.0,
+     34.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "502EF696/1/35"
+   }
+  },
+  {
+   "answer": {
+    "ok": false,
+    "why": "the phase is done (its boss is slain)"
+   },
+   "now": 1130.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     4.0,
+     15.0,
+     34.0
+    ]
+   },
+   "step": {
+    "delay_s": 6.0,
+    "link": 2,
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1134.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "countdown_s": 30.0,
+       "sub": "CROTA SLAIN - RETURNING TO THE HELLMOUTH",
+       "title": "RAID COMPLETE"
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 30.0,
+       "sub": "CROTA SLAIN - RETURNING TO THE HELLMOUTH",
+       "title": "RAID COMPLETE"
+      },
+      "note": "notice"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": null,
+      "countdown": 30.0,
+      "nid": "slain",
+      "sub": "CROTA SLAIN - RETURNING TO THE HELLMOUTH",
+      "title": "RAID COMPLETE",
+      "ttl": 30.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": null,
+      "countdown": 30.0,
+      "nid": "slain",
+      "sub": "CROTA SLAIN - RETURNING TO THE HELLMOUTH",
+      "title": "RAID COMPLETE",
+      "ttl": 30.0
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:9",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "crota",
+      "row": 186,
+      "serial": "beacon:enter:raid:186:10",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     11.0,
+     30.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1134.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1170.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856913,
+      "row": 41,
+      "serial": "beacon:enter:raid:41:13"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "return",
+       "place": [
+        0.4,
+        -49.42,
+        -2.78
+       ],
+       "row": 41,
+       "serial": "beacon:enter:raid:41:13",
+       "start": [
+        2,
+        "767553F6"
+       ],
+       "via": "raid:crota"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "return",
+       "place": [
+        0.4,
+        -49.42,
+        -2.78
+       ],
+       "row": 41,
+       "serial": "beacon:enter:raid:41:14",
+       "start": [
+        2,
+        "767553F6"
+       ],
+       "via": "raid:crota"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chains": 2,
+       "members": 2,
+       "next": "return",
+       "phase": "crota",
+       "row": 41,
+       "what": "launch"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:13",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1170.0
+   }
+  },
+  {
+   "answer": {
+    "start_bubble": 16,
+    "start_zone": "767553F6"
+   },
+   "now": 1170.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "after_s": 0.0,
+       "character_id": 144115188075856913,
+       "end": "launched",
+       "phase": "return",
+       "row": 41,
+       "start_bubble": 2,
+       "start_override": true
+      },
+      "note": "launch_arrival"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "account": 11,
+    "character": 144115188075856913,
+    "op": "arrival",
+    "row": 41,
+    "scenario": "moon_patrols_1"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1170.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "account": 11,
+    "character": 144115188075856913,
+    "op": "arrival",
+    "row": 41,
+    "scenario": "moon_patrols_1"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1170.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "id": "m6b",
+    "members": [
+     {
+      "account": 13,
+      "character": 144115188075856915,
+      "link": 3,
+      "player": "0009F10000000013",
+      "row": 177
+     }
+    ],
+    "op": "instance",
+    "scenario": "act_moon_m6_reactor"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1170.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0,
+     15.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1190.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856914,
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14"
+     }
+    ],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "879F48FA/1/26",
+       "-"
+      ],
+      "character": 144115188075856915,
+      "cmd": "spawn",
+      "serial": "raid:vanish:sardok:879F48FA/1/26:15"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "after_s": 20.0,
+       "bubble": 8,
+       "hint": "RAID-WF: no kill and still 0 alive: the squad is placed again by the bubble's holder",
+       "n": 1,
+       "phase": "sardok",
+       "role": "boss",
+       "slot": "879F48FA/1/26",
+       "what": "vanish_replace"
+      },
+      "note": "raid_phase"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "879F48FA/1/26",
+        "-"
+       ],
+       "cmd": "spawn",
+       "phase": "sardok",
+       "serial": "raid:vanish:sardok:879F48FA/1/26:15",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1190.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1190.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1210.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "879F48FA/1/26",
+       "-"
+      ],
+      "character": 144115188075856915,
+      "cmd": "spawn",
+      "serial": "raid:vanish:sardok:879F48FA/1/26:16"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "after_s": 20.0,
+       "bubble": 8,
+       "hint": "RAID-WF: no kill and still 0 alive: the squad is placed again by the bubble's holder",
+       "n": 2,
+       "phase": "sardok",
+       "role": "boss",
+       "slot": "879F48FA/1/26",
+       "what": "vanish_replace"
+      },
+      "note": "raid_phase"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "879F48FA/1/26",
+        "-"
+       ],
+       "cmd": "spawn",
+       "phase": "sardok",
+       "serial": "raid:vanish:sardok:879F48FA/1/26:16",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1210.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1210.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 3,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1230.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "RAID-WF: vanish_max reached; the wipe restarts it",
+       "phase": "sardok",
+       "placed_again": 2,
+       "slot": "879F48FA/1/26",
+       "what": "vanish_lost"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1230.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1230.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "id": "c1",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 176
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 176
+     }
+    ],
+    "op": "instance",
+    "scenario": "moon_portal_2"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1230.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "gen": 1,
+    "inst": "c1",
+    "op": "placed",
+    "slot": "7AE7A451/1/4"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1230.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 1,
+       "phase": "phogoth",
+       "slot": "7AE7A451/1/33",
+       "spawn_in_s": 60.0,
+       "trigger": "timer",
+       "what": "armed",
+       "wipe": "restart"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1230.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 2,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1290.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1290.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1290.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "7AE7A451/1/33",
+       "5"
+      ],
+      "character": 144115188075856913,
+      "cmd": "spawn",
+      "serial": "raid:clones:phogoth:1:17"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 1,
+       "bubble": 8,
+       "phase": "phogoth",
+       "runner_character_id": 144115188075856913,
+       "slot": "7AE7A451/1/33",
+       "units": 5,
+       "what": "spawn",
+       "window_s": 90.0
+      },
+      "note": "raid_clones"
+     },
+     {
+      "fields": {
+       "countdown_s": 90.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 90.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "7AE7A451/1/33",
+        "5"
+       ],
+       "cmd": "spawn",
+       "phase": "phogoth",
+       "serial": "raid:clones:phogoth:1:17",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": "world",
+      "countdown": 90.0,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "",
+      "ttl": 90.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": "world",
+      "countdown": 90.0,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "",
+      "ttl": 90.0
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1290.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 2,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1300.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 2,
+    "op": "claim",
+    "slot": "7AE7A451/1/33"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 1,
+       "left_s": 80.0,
+       "phase": "phogoth",
+       "what": "saved"
+      },
+      "note": "raid_clones"
+     },
+     {
+      "fields": {
+       "id": "raid_clones",
+       "what": "cancel"
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "id": "raid_clones",
+       "what": "cancel"
+      },
+      "note": "notice"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": true,
+      "nid": "raid_clones"
+     },
+     {
+      "account": 12,
+      "cancel": true,
+      "nid": "raid_clones"
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 2,
+    "op": "wiped",
+    "slot": "7AE7A451/1/33"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "id": "c2",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 176
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 176
+     }
+    ],
+    "op": "instance",
+    "scenario": "moon_portal_2"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "gen": 2,
+    "inst": "c2",
+    "op": "placed",
+    "slot": "7AE7A451/1/4"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1300.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 1,
+       "phase": "phogoth",
+       "slot": "7AE7A451/1/33",
+       "spawn_in_s": 60.0,
+       "trigger": "timer",
+       "what": "armed",
+       "wipe": "restart"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1360.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1360.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1360.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "7AE7A451/1/33",
+       "5"
+      ],
+      "character": 144115188075856913,
+      "cmd": "spawn",
+      "serial": "raid:clones:phogoth:1:18"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 1,
+       "bubble": 8,
+       "phase": "phogoth",
+       "runner_character_id": 144115188075856913,
+       "slot": "7AE7A451/1/33",
+       "units": 5,
+       "what": "spawn",
+       "window_s": 90.0
+      },
+      "note": "raid_clones"
+     },
+     {
+      "fields": {
+       "countdown_s": 90.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "countdown_s": 90.0,
+       "sub": "",
+       "title": ""
+      },
+      "note": "notice"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "7AE7A451/1/33",
+        "5"
+       ],
+       "cmd": "spawn",
+       "phase": "phogoth",
+       "serial": "raid:clones:phogoth:1:18",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [
+     {
+      "account": 11,
+      "cancel": false,
+      "cls": "world",
+      "countdown": 90.0,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "",
+      "ttl": 90.0
+     },
+     {
+      "account": 12,
+      "cancel": false,
+      "cls": "world",
+      "countdown": 90.0,
+      "nid": "raid_clones",
+      "sub": "",
+      "title": "",
+      "ttl": 90.0
+     }
+    ],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1450.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1450.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1450.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "action": "restart",
+       "attempt": 1,
+       "fallback": "restart",
+       "members": 2,
+       "phase": "phogoth",
+       "restart_in_s": 6.0,
+       "what": "wipe"
+      },
+      "note": "raid_clones"
+     },
+     {
+      "fields": {
+       "by": "clones",
+       "gate_forgotten": false,
+       "hint": "RAID-DZ: the encounter restarts at the phase's start (lens cleared, clones / gate / shield reset, relaunch)",
+       "members": 2,
+       "n": 1,
+       "notice": null,
+       "phase": "phogoth",
+       "restart_in_s": 6.0,
+       "shield_windows": null,
+       "what": "restart"
+      },
+      "note": "raid_restart"
+     },
+     {
+      "fields": {
+       "action": "restart",
+       "phase": "phogoth",
+       "what": "wipe_action"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     6.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1450.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856914,
+      "phase": "return",
+      "row": 41,
+      "serial": "beacon:enter:raid:41:14",
+      "start": [
+       2,
+       1987400694
+      ]
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     6.0
+    ]
+   },
+   "step": {
+    "link": 2,
+    "op": "wiped",
+    "slot": "7AE7A451/1/33"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1456.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856913,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856913,
+       "delay_s": 0.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:19",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "chain_s": 3.0,
+       "character_id": 144115188075856914,
+       "delay_s": 1.0,
+       "ok": true,
+       "phase": "phogoth",
+       "place": null,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:20",
+       "start": null,
+       "via": "raid:wipe:phogoth"
+      },
+      "note": "launch"
+     },
+     {
+      "fields": {
+       "by": "clones",
+       "chains": 2,
+       "members": 2,
+       "phase": "phogoth",
+       "row": 176,
+       "what": "relaunch"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "op": "advance",
+    "to": 1456.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1456.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1456.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "gen": 3,
+    "inst": "c2",
+    "op": "placed",
+    "slot": "7AE7A451/1/4"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1456.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "attempt": 2,
+       "phase": "phogoth",
+       "slot": "7AE7A451/1/33",
+       "spawn_in_s": 60.0,
+       "trigger": "timer",
+       "what": "armed",
+       "wipe": "restart"
+      },
+      "note": "raid_clones"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     1.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "tick"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1460.0,
+   "out": {
+    "chains": [
+     {
+      "chain_s": 3.0,
+      "character": 144115188075856914,
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20"
+     }
+    ],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1460.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1460.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "id": "patrol",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 41
+     }
+    ],
+    "op": "instance",
+    "scenario": "moon_patrols_1"
+   }
+  },
+  {
+   "answer": {
+    "ok": false,
+    "why": "not in a raid phase"
+   },
+   "now": 1460.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "delay_s": 6.0,
+    "link": 1,
+    "op": "darkness"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1460.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "id": "m6c",
+    "members": [
+     {
+      "account": 11,
+      "character": 144115188075856913,
+      "link": 1,
+      "player": "0009F10000000011",
+      "row": 177
+     },
+     {
+      "account": 12,
+      "character": 144115188075856914,
+      "link": 2,
+      "player": "0009F10000000012",
+      "row": 177
+     }
+    ],
+    "op": "instance",
+    "scenario": "act_moon_m6_reactor"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1460.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1460.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "alive": 1,
+    "link": 1,
+    "op": "alive",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1480.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "alive": 1,
+       "hint": "RAID-WF: the squad is alive again (a passing 0)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "vanish_back"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1480.0
+   }
+  },
+  {
+   "answer": null,
+   "now": 1480.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "alive": 0,
+    "link": 1,
+    "op": "alive",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1480.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "alive": 2,
+    "link": 2,
+    "op": "alive",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1480.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [],
+    "logs": [
+     {
+      "fields": {
+       "hint": "X649: the boss squad shows 0 alive but no unit death of it was claimed (a despawn, not a kill)",
+       "phase": "sardok",
+       "slot": "879F48FA/1/26",
+       "what": "not_slain"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": [
+     15.0
+    ]
+   },
+   "step": {
+    "link": 1,
+    "op": "wiped",
+    "slot": "879F48FA/1/26"
+   }
+  },
+  {
+   "answer": null,
+   "now": 1500.0,
+   "out": {
+    "chains": [],
+    "events": [],
+    "host": [
+     {
+      "args": [
+       "8",
+       "879F48FA/1/26",
+       "-"
+      ],
+      "character": 144115188075856913,
+      "cmd": "spawn",
+      "serial": "raid:vanish:sardok:879F48FA/1/26:21"
+     }
+    ],
+    "logs": [
+     {
+      "fields": {
+       "after_s": 20.0,
+       "bubble": 8,
+       "hint": "RAID-WF: no kill and still 0 alive: the squad is placed again by the bubble's holder",
+       "n": 1,
+       "phase": "sardok",
+       "role": "boss",
+       "slot": "879F48FA/1/26",
+       "what": "vanish_replace"
+      },
+      "note": "raid_phase"
+     },
+     {
+      "fields": {
+       "args": [
+        "8",
+        "879F48FA/1/26",
+        "-"
+       ],
+       "cmd": "spawn",
+       "phase": "sardok",
+       "serial": "raid:vanish:sardok:879F48FA/1/26:21",
+       "waited": null,
+       "what": "queued"
+      },
+      "note": "raid_phase"
+     }
+    ],
+    "notices": [],
+    "pending": [
+     {
+      "character": 144115188075856913,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:19",
+      "start": null
+     },
+     {
+      "character": 144115188075856914,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:20",
+      "start": null
+     },
+     {
+      "character": 144115188075856915,
+      "phase": "phogoth",
+      "row": 176,
+      "serial": "beacon:enter:raid:176:8",
+      "start": null
+     }
+    ],
+    "timers": []
+   },
+   "step": {
+    "op": "advance",
+    "to": 1500.0
+   }
+  }
+ ],
+ "world": {
+  "raid": {
+   "_notices": "RAID4 (RAID_DESIGN 8: no UI text that explains a mechanic; a timed mechanic shows only its countdown): between phases only the launch countdown (next_s) shows - phase_title / phase_sub (empty; {boss} / {next} placeholders) were '<BOSS> SLAIN' / 'ENTERING <PHASE>'; the end keeps complete_title / complete_sub (not a mechanic; the user may drop it too)",
+   "_rows": "CROTA-R5 R5-5 (run 20261022T174603Z-r5-flow-b): the disc's raid rows 326 / 327 launch at once (no matchmaking wait) but the client's world-transition level test refuses them for a level-20 character (client_error reason 23 activity_failed_to_load_missing_permissions, rows levels 29 / 32; the test of X662 / X665). The phases use The Dark Beyond's rows 176 (level 6) / 177 (level 9): no matchmaking, character flag 40 (in every play set), locked on the map by the map lock (a chain launches them). Back to 326 / 327 needs the level gate (0x831AC150) to pass them (a client patch like nightfall_level_gate.json). The Sword of Crota phase (CROTA-R6) uses its own mission's row 186 (level 7, character flag 54: moon_raid.txt).",
+   "_rows_s2": "RAID2-S: the rows stay with their scenarios (RAID2-L keys enemy levels on them): 177 = act_moon_m6_reactor = Sardok (now the FIRST phase, launched by CHAMBER OF FLIES), 176 = moon_portal_2 = Phogoth (second), 186 = act_moon_m4_uppercitadel = the princes then Crota (third); the return is row 41.",
+   "clear_on_end": {
+    "_what": "RAID2-S: when a phase's boss is dead every squad of the lens bubble is taken back (squad_objectives.clear_bubble: no respawn, nothing queued comes later), with the SLAIN notice",
+    "bubbles": [
+     8
+    ],
+    "delay_s": 4
+   },
+   "complete_s": 30,
+   "complete_sub": "{boss} SLAIN - RETURNING TO THE HELLMOUTH",
+   "complete_title": "RAID COMPLETE",
+   "name": "CHAMBER OF FLIES",
+   "next_s": 12,
+   "notice_delay_s": 4,
+   "phase_sub": "",
+   "phase_title": "",
+   "phases": [
+    {
+     "_what": "RAID2-S instance 1 (Sardok first, the user 2026-10-22 ~19:20Z): director row 177 = act_moon_m6_reactor, start bubble 7 = the abyss (map 0) at zone 411AE8CC = the user's abyss entry facing the light; crossing into the light (raid_light, a trigger) -> bubble 8 zone DC84314B (the lens entrance): Sardok, Eye of Oryx (3000 hp) + Acolyte + Thrall once + the adds at the marks A / B / C (sandbox_raid.json)",
+     "adds": {
+      "respawn_s": 15,
+      "slots": [
+       "879F48FA/1/20",
+       "879F48FA/1/9",
+       "879F48FA/1/16",
+       "879F48FA/1/21",
+       "879F48FA/1/23",
+       "879F48FA/1/17",
+       "879F48FA/1/22",
+       "879F48FA/1/10",
+       "879F48FA/1/11"
+      ]
+     },
+     "boss": "879F48FA/1/26",
+     "boss_name": "SARDOK",
+     "id": "sardok",
+     "label": "THE CHAMBER OF FLIES",
+     "row": 177,
+     "scenario": "act_moon_m6_reactor",
+     "start_quiet": [
+      "raid_abyss_exit"
+     ]
+    },
+    {
+     "_what": "RAID2-S instance 2: director row 176 = moon_portal_2, start bubble 8 zone DC84314B (the lens entrance): Phogoth, the Untamed (18000 hp) + Thrall / Acolyte / Knight + Cursed Thrall once + the adds at A / B / C",
+     "adds": {
+      "respawn_s": 15,
+      "slots": [
+       "7AE7A451/1/12",
+       "7AE7A451/1/21",
+       "7AE7A451/1/19",
+       "7AE7A451/1/31",
+       "7AE7A451/1/20"
+      ]
+     },
+     "boss": "7AE7A451/1/4",
+     "boss_name": "PHOGOTH",
+     "clones": {
+      "_seams": "RAID3-M seams for NETOPS (research/netops/PLAN_NETOPS.md): trigger.source 'health' (Phogoth's health crossing a fraction, the bubble holder's WATCH) and wipe.action 'kill_then_restart' (kill_player / wipe(instance), then the restart) once their handlers register (instance_beacon_x360.register_clone_trigger / register_wipe_action); the timer and the restart stay the fallback for consoles without those caps",
+      "_what": "RAID3-M (the user 2026-10-22, RAID_DESIGN 7: 'destroying 5 clones in 1:30 or else the fireteam wipes for the encounter'): 60 s after Phogoth is placed (the server cannot read his health), 5 'Omnigul, the Adjunct' clones = Xyor's squad 7AE7A451/1/33 (Hallowed Wizard major 80D5EDD8, 800 hp each, Moon content; Omnigul's own template lives in an Earth package the Moon cannot load) are placed by the host's own `spawn 8 7AE7A451/1/33 5` (cell renamed by raid8_overlay.py; since r9 its five point records spread the clones over the add marks A / B / C and two more lens floor points); a 90 s world countdown; all five dead with a claimed death = saved; else the wipe: the lens cleared, every member relaunched into row 176 6 s later (the encounter restarts: Phogoth, minions, adds and the timer afresh). A real 'everyone dies' is not available from the host (NOTES_RAID8). RAID4 (the user 2026-10-23, RAID_DESIGN 8: 'we dont need to display the text other than a countdown ... learn the mechanic, not have it spoon-fed'): NO text - the window shows only its countdown (the number), the saved moment cancels it, the wipe shows nothing (NOTES_RAID9).",
+      "after_s": 60,
+      "bubble": 8,
+      "countdown": true,
+      "saved_sub": "",
+      "saved_title": "",
+      "slot": "7AE7A451/1/33",
+      "sub": "",
+      "title": "",
+      "trigger": {
+       "_netops": "NETOPS-2 (research/netops/NOTES_NETOPS2.md; used only with xdr_instance_beacon.raid_netops, server/layers/raid_netops.txt): the clones come when Phogoth's health, reported by the bubble holder's console (netops unit_watch), falls to health_at; a console set without the caps keeps the timer above",
+       "fallback": "timer",
+       "health_at": 0.5,
+       "netops": "health",
+       "source": "timer"
+      },
+      "units": 5,
+      "window_s": 90,
+      "wipe": {
+       "_netops": "NETOPS-2 (raid_netops only): a missed window kills every live member through the game's own kill (netops wipe: death screens), then the restart above; members without the cap are only relaunched",
+       "action": "restart",
+       "countdown": false,
+       "delay_s": 6,
+       "fallback": "restart",
+       "netops": "kill_then_restart",
+       "sub": "",
+       "title": ""
+      }
+     },
+     "id": "phogoth",
+     "label": "THE SUMMONING PITS",
+     "row": 176,
+     "scenario": "moon_portal_2",
+     "start_quiet": [
+      "raid_lens_exit"
+     ]
+    },
+    {
+     "_what": "RAID2-S instance 3 (CROTA-R6's phase): director row 186 = act_moon_m4_uppercitadel, the lens entrance: the princes Dakoor and Garok (ultra 3400, cleaver) + Thrall / Cursed Thrall / Hallowed Acolyte + the adds at A / B / C; when BOTH princes are dead (claimed unit deaths, X649) the gate opens: THE SWORD HAS FALLEN, the sword relic object (502EF696/4/59, moved to 3 m W / 3 m N of lens_boss_spawn by the overlay) is turned on, and Crota (Merok, plate 'Crota', 502EF696/1/35) is placed on lens_boss_spawn; his squad's wipe ends the raid",
+     "adds": {
+      "respawn_s": 15,
+      "slots": [
+       "502EF696/1/24",
+       "502EF696/1/18",
+       "502EF696/1/22",
+       "502EF696/1/19",
+       "502EF696/1/23",
+       "502EF696/1/30",
+       "502EF696/1/27"
+      ]
+     },
+     "boss": "502EF696/1/35",
+     "boss_name": "CROTA",
+     "gate": {
+      "_what": "RAID4 (RAID_DESIGN 8): no notice when the gate opens (it was THE SWORD HAS FALLEN / CROTA RISES). The princes first (RAID_DESIGN 6: 'we should have the princes first, they drop a sword, and then crota spawns for the final kill'): the host's own `objects 8 502EF696/4/59 on` objects_s and `spawn 8 502EF696/1/35 1` spawn_s after the second prince's claimed death, run by the member holding bubble 8",
+      "bubble": 8,
+      "objects": [
+       "502EF696/4/59"
+      ],
+      "objects_s": 2,
+      "slots": [
+       "502EF696/1/42",
+       "502EF696/1/49"
+      ],
+      "spawn": [
+       "502EF696/1/35"
+      ],
+      "spawn_s": 8,
+      "sub": "",
+      "title": "",
+      "units": 1
+     },
+     "id": "crota",
+     "label": "THE SWORD OF CROTA",
+     "row": 186,
+     "scenario": "act_moon_m4_uppercitadel",
+     "shield": {
+      "_what": "NETOPS-2 Crota v2 (RAID_DESIGN 7: 'adding overshield to crota so that the sword must be used, then stun him once his shield is down so players can do damage'; RAID_DESIGN 8: no text, the gun window's countdown only). Used only with xdr_instance_beacon.raid_netops (server/layers/raid_netops.txt): when Crota is placed he takes damage only from damage type 4 (the sword relic, X704: netops unit_set immune except [4] on the console that holds his bubble, where every hit on him is computed - NETOPS-2 live nx2w; a hold that follows the holder); a sword hit (a netops hit report of type 4, or a health drop while immune) opens window_s of normal damage, then the immunity returns; his death releases it. stagger: the netops unit_set stagger at the window's start (research: NOTES_NETOPS2). Without the layer or the caps: today's Crota (5950 hp, every weapon hurts)",
+      "countdown": true,
+      "except": [
+       4
+      ],
+      "hits_from": "holder",
+      "slot": "502EF696/1/35",
+      "stagger": false,
+      "targets": "holder",
+      "trigger_health": true,
+      "window_s": 12
+     },
+     "start_quiet": [
+      "raid_m4_exit"
+     ]
+    }
+   ],
+   "return": {
+    "_what": "Patrol the Moon at the Hellmouth (bubble 2 zone 767553F6, the B1 return zone), then placed on the mark (the notice link, as B1's return)",
+    "place": [
+     0.4,
+     -49.42,
+     -2.78
+    ],
+    "quiet": [
+     "chamber"
+    ],
+    "row": 41,
+    "scenario": "moon_patrols_1",
+    "start_bubble": 2,
+    "start_zone": "767553F6"
+   }
+  }
+ }
+}

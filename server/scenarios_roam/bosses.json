@@ -1,0 +1,1104 @@
+{
+ "hangar": {
+  "area": "hangar",
+  "slot": "5E133F76/1/1",
+  "bubble": 10,
+  "kind": "area",
+  "table": "cosmo_boss_hangar",
+  "legendary": [
+   2119,
+   "The Messenger"
+  ],
+  "curated": [
+   [
+    2083,
+    "Unwilling Soul-09"
+   ],
+   [
+    2089,
+    "Hide and Seek-42"
+   ],
+   [
+    2086,
+    "Deviant Gravity-A"
+   ]
+  ],
+  "armour_set": "exodus",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1103,
+     "Exodus Helm"
+    ],
+    [
+     "gauntlets",
+     1096,
+     "Exodus Gauntlets"
+    ],
+    [
+     "chest",
+     1098,
+     "Exodus Plate"
+    ],
+    [
+     "legs",
+     1106,
+     "Exodus Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     941,
+     "Exodus Cover"
+    ],
+    [
+     "gauntlets",
+     934,
+     "Exodus Grips"
+    ],
+    [
+     "chest",
+     936,
+     "Exodus Vest"
+    ],
+    [
+     "legs",
+     944,
+     "Exodus Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1265,
+     "Hood of the Exodus"
+    ],
+    [
+     "gauntlets",
+     1258,
+     "Exodus Grips"
+    ],
+    [
+     "chest",
+     1260,
+     "Robe of the Exodus"
+    ],
+    [
+     "legs",
+     1268,
+     "Exodus Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   2,
+   5
+  ],
+  "stage": "cosmo_hangar",
+  "repeat_chance": 0.25,
+  "where": "the hangar and Dock 13 (Restoration)",
+  "tutorial_only": true
+ },
+ "dome_c": {
+  "area": "dome_c",
+  "slot": "85639451/1/16",
+  "bubble": 9,
+  "kind": "area",
+  "table": "cosmo_boss_dome_c",
+  "legendary": [
+   2121,
+   "The Scholar"
+  ],
+  "curated": [
+   [
+    2088,
+    "Crypt Dweller SR1"
+   ],
+   [
+    2091,
+    "The Calming"
+   ],
+   [
+    2093,
+    "The Culling"
+   ]
+  ],
+  "armour_set": "notomorrow",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1114,
+     "Helm of No Tomorrow"
+    ],
+    [
+     "gauntlets",
+     1107,
+     "Gauntlets of No Tomorrow"
+    ],
+    [
+     "chest",
+     1109,
+     "Plate of No Tomorrow"
+    ],
+    [
+     "legs",
+     1117,
+     "Greaves of No Tomorrow"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     952,
+     "Cover of No Tomorrows"
+    ],
+    [
+     "gauntlets",
+     945,
+     "Grips of No Tomorrow"
+    ],
+    [
+     "chest",
+     947,
+     "Vest of No Tomorrow"
+    ],
+    [
+     "legs",
+     955,
+     "Boots of No Tomorrow"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1276,
+     "Hood of No Tomorrow"
+    ],
+    [
+     "gauntlets",
+     1269,
+     "Gloves of No Tomorrow"
+    ],
+    [
+     "chest",
+     1271,
+     "Robe of No Tomorrow"
+    ],
+    [
+     "legs",
+     1279,
+     "Legs of No Tomorrow"
+    ]
+   ]
+  },
+  "ilvl": [
+   4,
+   7
+  ],
+  "stage": "cosmo_dome_c",
+  "repeat_chance": 0.25,
+  "where": "dome C, the Fallen fight (The Warmind)",
+  "tutorial_only": false
+ },
+ "array": {
+  "area": "array",
+  "slot": "85639457/1/30",
+  "bubble": 9,
+  "kind": "area",
+  "table": "cosmo_boss_array",
+  "legendary": [
+   2101,
+   "Timur's Lash"
+  ],
+  "curated": [
+   [
+    2094,
+    "The Conduit"
+   ],
+   [
+    2097,
+    "The Crash"
+   ],
+   [
+    2095,
+    "The Cure"
+   ]
+  ],
+  "armour_set": "ironregalia",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1125,
+     "Iron Regalia Great Helm"
+    ],
+    [
+     "gauntlets",
+     1119,
+     "Iron Regalia Gauntlets"
+    ],
+    [
+     "chest",
+     1121,
+     "Iron Regalia Plate"
+    ],
+    [
+     "legs",
+     1128,
+     "Iron Regalia Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     963,
+     "Iron Regalia Mask"
+    ],
+    [
+     "gauntlets",
+     957,
+     "Iron Regalia Sleeves"
+    ],
+    [
+     "chest",
+     959,
+     "Iron Regalia Vest"
+    ],
+    [
+     "legs",
+     966,
+     "Iron Regalia Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1287,
+     "Iron Regalia Hood"
+    ],
+    [
+     "gauntlets",
+     1281,
+     "Iron Regalia Gloves"
+    ],
+    [
+     "chest",
+     1283,
+     "Iron Regalia Vestments"
+    ],
+    [
+     "legs",
+     1290,
+     "Iron Regalia Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   5,
+   8
+  ],
+  "stage": "cosmo_array",
+  "repeat_chance": 0.25,
+  "where": "the Last Array's corridors and Hive assault (The Last Array)",
+  "tutorial_only": false
+ },
+ "crota": {
+  "area": "crota",
+  "slot": "74D68DD5/1/48",
+  "bubble": 10,
+  "kind": "area",
+  "table": "cosmo_boss_crota",
+  "legendary": [
+   2106,
+   "Felwinter's Lie"
+  ],
+  "curated": [
+   [
+    2092,
+    "The Chance"
+   ],
+   [
+    2098,
+    "The Chosen"
+   ],
+   [
+    2104,
+    "Radegast's Fury"
+   ]
+  ],
+  "armour_set": "justicar",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1137,
+     "Justicar's Casque"
+    ],
+    [
+     "gauntlets",
+     1130,
+     "Monarch's Gauntlet"
+    ],
+    [
+     "chest",
+     1132,
+     "Heart of the Justicar"
+    ],
+    [
+     "legs",
+     1140,
+     "Justicar's Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     975,
+     "Justicar's Mask"
+    ],
+    [
+     "gauntlets",
+     968,
+     "Justicar's Grip"
+    ],
+    [
+     "chest",
+     970,
+     "Heart of the Justicar"
+    ],
+    [
+     "legs",
+     978,
+     "Justicar's Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1299,
+     "Justicar's Hood"
+    ],
+    [
+     "gauntlets",
+     1292,
+     "Justicar's Gloves"
+    ],
+    [
+     "chest",
+     1294,
+     "Shroud of the Justicar"
+    ],
+    [
+     "legs",
+     1302,
+     "Justicar's Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   10,
+   10
+  ],
+  "stage": "cosmo_crota",
+  "repeat_chance": 0.25,
+  "where": "the Hive dome of the Jovian Complex and Omnigul's arena (the end of The Will of Crota)",
+  "tutorial_only": false
+ },
+ "refinery": {
+  "area": "refinery",
+  "slot": "9E5185DB/1/3",
+  "bubble": 19,
+  "kind": "area",
+  "table": "cosmo_boss_refinery",
+  "legendary": [
+   2100,
+   "Perun's Fire"
+  ],
+  "curated": [
+   [
+    2096,
+    "The Calling"
+   ],
+   [
+    2109,
+    "Purifier VII"
+   ],
+   [
+    2111,
+    "Prestige IV"
+   ]
+  ],
+  "armour_set": "order",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1138,
+     "Order's Casque"
+    ],
+    [
+     "gauntlets",
+     1131,
+     "Order's Gauntlet"
+    ],
+    [
+     "chest",
+     1133,
+     "Heart of Order"
+    ],
+    [
+     "legs",
+     1141,
+     "Order's Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     976,
+     "Order's Mask"
+    ],
+    [
+     "gauntlets",
+     969,
+     "Order's Grip"
+    ],
+    [
+     "chest",
+     971,
+     "Heart of the Order"
+    ],
+    [
+     "legs",
+     979,
+     "Order's Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1300,
+     "Order's Hood"
+    ],
+    [
+     "gauntlets",
+     1293,
+     "Order's Gloves"
+    ],
+    [
+     "chest",
+     1295,
+     "Shroud of the Order"
+    ],
+    [
+     "legs",
+     1303,
+     "Order's Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   18,
+   18
+  ],
+  "stage": "cosmo_refinery",
+  "repeat_chance": 0.25,
+  "where": "the Refinery (expansion rows, level 18)",
+  "tutorial_only": false
+ },
+ "rasputin": {
+  "area": "rasputin",
+  "slot": "60AA1F18/1/32",
+  "bubble": 17,
+  "kind": "area",
+  "table": "cosmo_boss_rasputin",
+  "legendary": [
+   2107,
+   "Efrideet's Spear"
+  ],
+  "curated": [
+   [
+    2099,
+    "Silimar's Wrath"
+   ],
+   [
+    2114,
+    "Judgment VI"
+   ],
+   [
+    2112,
+    "Admonisher III"
+   ]
+  ],
+  "armour_set": "exile",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1148,
+     "Helm of the Exile"
+    ],
+    [
+     "gauntlets",
+     1142,
+     "Gauntlets of the Exile"
+    ],
+    [
+     "chest",
+     1144,
+     "Plate of the Exile"
+    ],
+    [
+     "legs",
+     1151,
+     "Greaves of the Exile"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     986,
+     "Cover of the Exile"
+    ],
+    [
+     "gauntlets",
+     980,
+     "Grips of the Exile"
+    ],
+    [
+     "chest",
+     982,
+     "Vest of the Exile"
+    ],
+    [
+     "legs",
+     989,
+     "Boots of the Exile"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1310,
+     "Hood of the Exile"
+    ],
+    [
+     "gauntlets",
+     1304,
+     "Gloves of the Exile"
+    ],
+    [
+     "chest",
+     1306,
+     "Robe of the Exile"
+    ],
+    [
+     "legs",
+     1313,
+     "Legs of the Exile"
+    ]
+   ]
+  },
+  "ilvl": [
+   18,
+   18
+  ],
+  "stage": "cosmo_rasputin",
+  "repeat_chance": 0.25,
+  "where": "Rasputin's bunker (Siege of the Warmind, level 18)",
+  "tutorial_only": false
+ },
+ "command": {
+  "area": "command",
+  "slot": "7E8FD315/1/9",
+  "bubble": 15,
+  "kind": "area",
+  "table": "cosmo_boss_command",
+  "legendary": [
+   2102,
+   "Jolder's Hammer"
+  ],
+  "curated": [
+   [
+    2103,
+    "Skorri's Revenge"
+   ],
+   [
+    2115,
+    "Prudence II"
+   ],
+   [
+    2118,
+    "The Infinite Theorem"
+   ]
+  ],
+  "armour_set": "queens",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1156,
+     "Queen's Guard Helm"
+    ],
+    [
+     "gauntlets",
+     1153,
+     "Queen's Guard Gauntlets"
+    ],
+    [
+     "chest",
+     1154,
+     "Queen's Guard Plate"
+    ],
+    [
+     "legs",
+     1157,
+     "Queen's Guard Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     994,
+     "Queen's Guard Mask"
+    ],
+    [
+     "gauntlets",
+     991,
+     "Queen's Guard Grips"
+    ],
+    [
+     "chest",
+     992,
+     "Queen's Guard Vest"
+    ],
+    [
+     "legs",
+     995,
+     "Queen's Guard Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1318,
+     "Queen's Guard Hood"
+    ],
+    [
+     "gauntlets",
+     1315,
+     "Queen's Guard Gloves"
+    ],
+    [
+     "chest",
+     1316,
+     "Queen's Guard Robes"
+    ],
+    [
+     "legs",
+     1319,
+     "Queen's Guard Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   20,
+   20
+  ],
+  "stage": "cosmo_command",
+  "repeat_chance": 0.25,
+  "where": "the command centre (expansion rows, level 20)",
+  "tutorial_only": false
+ },
+ "lookout": {
+  "slot": "2045EDED/1/7",
+  "bubble": 4,
+  "kind": "patrol",
+  "table": "cosmo_boss_lookout",
+  "legendary": [
+   2113,
+   "Crusader I"
+  ],
+  "curated": [
+   [
+    2105,
+    "Gheleon's Demise"
+   ],
+   [
+    2086,
+    "Deviant Gravity-A"
+   ]
+  ],
+  "armour_set": "watchers",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1149,
+     "Watchers' Helm"
+    ],
+    [
+     "gauntlets",
+     1143,
+     "Watchers' Gauntlets"
+    ],
+    [
+     "chest",
+     1145,
+     "Watchers' Plate"
+    ],
+    [
+     "legs",
+     1152,
+     "Watchers' Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     987,
+     "Watchers' Cover"
+    ],
+    [
+     "gauntlets",
+     981,
+     "Watchers's Grips"
+    ],
+    [
+     "chest",
+     983,
+     "Watchers' Vest"
+    ],
+    [
+     "legs",
+     990,
+     "Watchers' Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1311,
+     "Watchers' Hood"
+    ],
+    [
+     "gauntlets",
+     1305,
+     "Watchers' Gloves"
+    ],
+    [
+     "chest",
+     1307,
+     "Watchers' Robe"
+    ],
+    [
+     "legs",
+     1314,
+     "Watchers' Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_lookout",
+  "repeat_chance": 0.25,
+  "where": null,
+  "tutorial_only": false
+ },
+ "skywatch_ogre": {
+  "slot": "34E80EED/1/23",
+  "bubble": 0,
+  "kind": "patrol",
+  "table": "cosmo_boss_skywatch_ogre",
+  "legendary": [
+   2110,
+   "Red Hand IX"
+  ],
+  "curated": [
+   [
+    2085,
+    "Venation III"
+   ],
+   [
+    2089,
+    "Hide and Seek-42"
+   ]
+  ],
+  "armour_set": "exodus",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1103,
+     "Exodus Helm"
+    ],
+    [
+     "gauntlets",
+     1096,
+     "Exodus Gauntlets"
+    ],
+    [
+     "chest",
+     1098,
+     "Exodus Plate"
+    ],
+    [
+     "legs",
+     1106,
+     "Exodus Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     941,
+     "Exodus Cover"
+    ],
+    [
+     "gauntlets",
+     934,
+     "Exodus Grips"
+    ],
+    [
+     "chest",
+     936,
+     "Exodus Vest"
+    ],
+    [
+     "legs",
+     944,
+     "Exodus Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1265,
+     "Hood of the Exodus"
+    ],
+    [
+     "gauntlets",
+     1258,
+     "Exodus Grips"
+    ],
+    [
+     "chest",
+     1260,
+     "Robe of the Exodus"
+    ],
+    [
+     "legs",
+     1268,
+     "Exodus Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_skywatch_ogre",
+  "repeat_chance": 0.25,
+  "where": null,
+  "tutorial_only": false
+ },
+ "walker_divide": {
+  "slot": "7C2845CF/1/19",
+  "bubble": 12,
+  "kind": "walker",
+  "table": "cosmo_walker_divide",
+  "legendary": [
+   2120,
+   "Tomorrow's Answer"
+  ],
+  "curated": [
+   [
+    2083,
+    "Unwilling Soul-09"
+   ],
+   [
+    2093,
+    "The Culling"
+   ]
+  ],
+  "armour_set": "astrolord",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1115,
+     "Astrolord Helm"
+    ],
+    [
+     "gauntlets",
+     1108,
+     "Astrolord Gauntlets"
+    ],
+    [
+     "chest",
+     1110,
+     "Astrolord Plate"
+    ],
+    [
+     "legs",
+     1118,
+     "Astrolord Greaves"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     953,
+     "Astrolord Cover"
+    ],
+    [
+     "gauntlets",
+     946,
+     "Astrolord Grips"
+    ],
+    [
+     "chest",
+     948,
+     "Astrolord Vest"
+    ],
+    [
+     "legs",
+     956,
+     "Astrolord Boots"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1277,
+     "Astrolord Hood"
+    ],
+    [
+     "gauntlets",
+     1270,
+     "Astrolord Gloves"
+    ],
+    [
+     "chest",
+     1272,
+     "Astrolord Robe"
+    ],
+    [
+     "legs",
+     1280,
+     "Astrolord Boots"
+    ]
+   ]
+  },
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_walker_divide",
+  "repeat_chance": 0.25,
+  "where": null,
+  "tutorial_only": false
+ },
+ "walker_blast": {
+  "slot": "51F665BA/1/1",
+  "bubble": 2,
+  "kind": "walker",
+  "table": "cosmo_walker_blast",
+  "legendary": [
+   2084,
+   "Final Rest II"
+  ],
+  "curated": [
+   [
+    2094,
+    "The Conduit"
+   ],
+   [
+    2090,
+    "Broken Truth-LR1"
+   ]
+  ],
+  "armour_set": "notomorrow",
+  "armour": {
+   "Titan": [
+    [
+     "helmet",
+     1114,
+     "Helm of No Tomorrow"
+    ],
+    [
+     "gauntlets",
+     1107,
+     "Gauntlets of No Tomorrow"
+    ],
+    [
+     "chest",
+     1109,
+     "Plate of No Tomorrow"
+    ],
+    [
+     "legs",
+     1117,
+     "Greaves of No Tomorrow"
+    ]
+   ],
+   "Hunter": [
+    [
+     "helmet",
+     952,
+     "Cover of No Tomorrows"
+    ],
+    [
+     "gauntlets",
+     945,
+     "Grips of No Tomorrow"
+    ],
+    [
+     "chest",
+     947,
+     "Vest of No Tomorrow"
+    ],
+    [
+     "legs",
+     955,
+     "Boots of No Tomorrow"
+    ]
+   ],
+   "Warlock": [
+    [
+     "helmet",
+     1276,
+     "Hood of No Tomorrow"
+    ],
+    [
+     "gauntlets",
+     1269,
+     "Gloves of No Tomorrow"
+    ],
+    [
+     "chest",
+     1271,
+     "Robe of No Tomorrow"
+    ],
+    [
+     "legs",
+     1279,
+     "Legs of No Tomorrow"
+    ]
+   ]
+  },
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_walker_blast",
+  "repeat_chance": 0.25,
+  "where": null,
+  "tutorial_only": false
+ }
+}

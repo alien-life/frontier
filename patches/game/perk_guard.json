@@ -1,0 +1,51 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "perk_guard",
+  "about": "CR26-A (prod 20261026T180345Z): a peer's perk-effect record left at its init value (interface #1 not found) faults in the attach 0x82749238 at 0x827492E4, and would fault in the detach 0x82749408 at 0x827494B4; the activate 0x827495D8 would post for an effect never added. Stubs in a cave skip the three calls for that state only. research/playtest/pt_20261027/NOTES_CR26A.md, NOTES_GUARDPKG.md. Only with XDR_PERK_GUARD=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "cr26a_perk_attach_guard",
+      "group": "perk_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332B100",
+          "orig": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "1d6500347d6b1a14818b001c2f0cffff4d9a0020818b00202f0cffff4d9a00204b41e118000000000000000000000000000000000000000000000000000000001d6500347d6b1a14818b001c2f0cffff4d9a0020818b00202f0cffff4d9a00204b41e2a800000000000000000000000000000000000000000000000000000000548b103a7d6b1a14818b00042f0cffff419a00241d6400347d6b1a14818b001c2f0cffff4d9a0020818b00202f0cffff4d9a00204b41e424",
+          "notes_site": "cave 0x8332B100-0x8332B1B7 (REVIEW v2: moved off RAID3-M's runtime diagnostic cave 0x8332B000-0x8332B0B3, research/crota/scripts/raid8_cave.py). 0x8332B100 attach stub (r3 obj, r5 slot) -> b 0x82749238; 0x8332B140 detach stub (r3 obj, r5 slot) -> b 0x82749408: each returns without calling when R+8 or R+12 (obj+28+52s / obj+32+52s) is -1. 0x8332B180 activate stub (r3 obj, r4 slot): when the slot is held (obj+4+4s != -1) and R+8 or R+12 is -1 (the state only a skipped attach leaves), return without calling 0x827495D8; otherwise b 0x827495D8."
+        },
+        {
+          "addr": "0x8274A4BC",
+          "orig": "4bffed7d",
+          "new": "48be0c45",
+          "notes_site": "0x8274A2D0: bl 0x82749238 -> bl 0x8332B100"
+        },
+        {
+          "addr": "0x8274A630",
+          "orig": "4bffedd9",
+          "new": "48be0b11",
+          "notes_site": "0x8274A4C8: bl 0x82749408 -> bl 0x8332B140"
+        },
+        {
+          "addr": "0x82777068",
+          "orig": "4bfd2571",
+          "new": "48bb4119",
+          "notes_site": "0x82776FD8 (slot-activate message handler): bl 0x827495D8 -> bl 0x8332B180; after it b 0x82777080 / li r3,1 (no volatile or cr6 read)"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "prod crash report 20261026T180345Z (xenia.log line 73268): PC 0x827492E4, read of guest 0x8, r25 = 0xFFFF, r29 = 0 (slot 0), r12 = 0x8274A4C0, r27 = obj 0x44443D20",
+        "research/playtest/pt_20261027/NOTES_CR26A.md",
+        "research/playtest/pt_20261027/cr26a/verify/run_investigator_test_v2.py",
+        "research/playtest/pt_20261027/cr26a/verify/test_cr26a_adversarial.py (CR26A_PATCH=v2: V1-V8)",
+        "research/playtest/pt_20261027/NOTES_GUARDPKG.md"
+      ],
+      "notes": "Four sites, the cave first (sites are written in order; boot trigger). Cave 0x8332B100-0x8332B1B7, clear of RAID3-M's runtime diagnostic cave 0x8332B000-0x8332B0B3. Attach (0x8274A4BC) and detach (0x8274A630) stubs return without calling when R+8 or R+12 is -1; the activate stub (0x82777068) returns without calling 0x827495D8 only when the slot is held and R+8 or R+12 is -1 (the state only a skipped attach leaves). Effect on a skipped slot: no interface-#1 perk effect on that console for the remote player's item; add / remove / activate stay paired. A stale filled record takes the original path, as before."
+    }
+  ]
+}

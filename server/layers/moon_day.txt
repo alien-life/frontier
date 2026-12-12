@@ -1,0 +1,12 @@
+# FR22-2 MOON DAY layer (2026-10-22; research/playtest/pt_20261022/NOTES_WORLD.md WORLD-2..): the day and night cycle in Patrol the Moon. OPT-IN.
+# The user (2026-10-22): "let's add the day/night cycle to the moon patrol."
+# Compose AFTER server/layers/cosmodrome.txt (its feature day_cycle and its curve are the clock this rides on) and with server/layers/moon.txt:
+#   play_x360.sh ... --layer server/layers/moon.txt --layer server/layers/moon_day.txt          staging: XDR_AWS_EXTRA_LAYERS=...,moon_day.txt
+#  * scope: the scenario moon_patrols_1 ONLY (Patrol the Moon, row 41), matched by its exact base name (handlers/cosmo_roam_x360.py day_extra): the raid's
+#    activities (scenarios_raid: moon_portal_2, act_moon_m6_reactor, act_moon_m4_uppercitadel), Chamber of Night (act_moon_m5_strength) and every other
+#    scenario keep the pin (ah_time_of_day 0.55).
+#  * the same wall clock, period (2400 s) and curve as the Cosmodrome, so the Cosmodrome and the Moon show the same time of day at the same moment.
+#  * pin_bubbles 7 / 8: TRAITOR'S KETCH / DUSK WARREN on a stock client, the abyss / lens maps on a console with the Crota overlay - those keep the 0.55 pin
+#    (never tested with a moving time of day; the raid's own rows are not this scenario anyway).
+#  * an admin's `sandbox time X` still wins for that session; without this line nothing changes (the Moon keeps 0.55).
+bap-gateway.xdr_day_cycle_scenarios+={"moon_patrols_1": {"pin_bubbles": [7, 8]}}

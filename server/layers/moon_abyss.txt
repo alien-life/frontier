@@ -1,0 +1,16 @@
+# CROTA-A2 MOON ABYSS-START layer (2026-10-21; research/crota/NOTES_ABYSS1.md A2-*): Patrol the Moon (row 41) opens in bubble 7 at zone 411AE8CC.
+# Used by research/crota/scripts/play_abyss.sh --start abyss, INSTEAD of server/layers/moon.txt (it carries the same flag and overlay feature).
+# Only meaningful with the client overlay content/build/crota_abyss/overlay (bubble 7's slice -> map 0 'abyss'; without it bubble 7 is moonbay,
+# which has no zone 411AE8CC: an endless spawn wait). A session without this layer is unchanged.
+#
+#  * its own scenario root server/scenarios_moon_abyss/ (moon_patrols_1 with start_bubble 56 / start_zone 411AE8CC; the slot files are symlinks to
+#    server/scenarios_moon/), not an ah_activity_variants entry: in the user's composition that key is the Crucible's rotation file
+#    (settings_crucible_x360.txt), which a --setting would replace and the Crucible playlists would lose their maps.
+#  * row 41 over the Venus layer's stand-in: a directory listing the row wins over a "fallback" stand-in (as for moon.txt).
+#  * do not compose together with moon.txt: both roots hold moon_patrols_1 and the earlier root in xdr_earth_scenarios_extra wins.
+#  * population (CROTA-P1, research/crota/NOTES_POP1.md): the Moon's resident squads as in moon.txt, from server/scenarios_moon/sandbox_moon_abyss.json, which
+#    leaves bubbles 7 / 8 (re-pointed to the abyss map by the overlay) without squads (moon_patrols_1 lists none there anyway).
+bap-gateway.xdr_earth_overlay+=["scenarios", "sandbox"]
+bap-gateway.xdr_earth_scenarios_extra+=["/rpcs3/XeniaDestiny/server/scenarios_moon_abyss"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/scenarios_moon/sandbox_moon_abyss.json"]
+bap-gateway.ws_character_unlocks+={"57": 2}

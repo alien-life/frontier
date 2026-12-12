@@ -1,0 +1,24 @@
+# XeniaDestiny work package P2 (2026-10-07): boot pokes that let a SOLO player start a Crucible (PvP) matchmaking launch.
+# Same form as play_x360.sh's POKES: ADDR:4:OLDWORD:NEWWORD (hex), each applied only if the original word matches (build 41375, 360 image).
+# Use: XDR_POKE_EXTRA="$(XeniaDestiny/research/pvp/mm/pvp_pokes.sh)" play_x360.sh ...     (add --fast for the second, optional group)
+# Why (research/pvp/NOTES_P2.md P2-1..P2-6): connect state 0x1C (setup:matchmaking) of a matchmade row waits in 0x827DD150 until the target session holds
+# at least "quorum" players (tag word +0xB0: Control/Clash 8, Skirmish/Salvage/Trials 6, Rumble 4; a strike has 1) AND the team-fit check 0x82BD6FA0
+# can seat them (two-team blocks need members >= 2 x the team minimum); a solo player meets neither, so the state never ends. Checked in Unicorn:
+# XeniaDestiny/research/pvp/mm/run_mm_x360.py (27/27 PASS).
+#
+# --- required group (both lines) ---
+827DD18C:4:813F0078:39200001  # 0x827DD150 "quorum met?": lwz r9,0x78(r31) (the record's player quorum) -> li r9,1; size >= 1 is then true for a solo player
+82BD7004:4:897E0098:39600002  # 0x82BD6FA0 team-fit (PS3 sub_816978): lbz r11,0x98(r30) (the tag's kind byte 3 = two teams) -> li r11,2 = the free-for-all branch, so one player fits; every member gets its own entry
+#
+# --- optional "fast" group (pvp_pokes.sh --fast): the end of the wait ---
+# After the quorum the client still waits until the session is full (cap2: 12 / 6) or the tag's timeout (+0x8C: 30 s for every Crucible block, 60 s for a strike) has run.
+#FAST 827DD244:4:817E003C:39600000  # 0x827DD1E0 "wait over?": lwz r11,0x3c(r30) (the record's timeout in seconds) -> li r11,0; a solo launch goes on one tick after the quorum
+#
+# --- "orbit" group (CQ2, 2026-10-17, research/pvp/NOTES_CQ2.md; pvp_pokes.sh --orbit or env XDR_PVP_ORBIT=quorum|timer) ---
+# The Crucible queue in orbit: the client's own matchmaking wait (state 0x1C, "Searching for Guardians", B Cancel) with the quorum and
+# time-out the SERVER sends per row (Engine Configuration slots, handlers/signon_x360.py `signon.xdr_mm_slots`). The compare-site pokes above
+# overwrite the config's values, so the orbit group pokes the two GETTERS' tag loads instead: a row without a slot reads quorum 1 / time-out 0
+# (what 827DD18C / 827DD244 give today), a row with a slot reads the slot's values (Unicorn part E of research/pvp/mm/run_mm_x360.py).
+# quorum: 82725988 replaces 827DD18C (827DD244 stays with --fast: no wait after the quorum). timer: also 8272527C replaces 827DD244.
+#ORBIT 82725988:4:83EA00B0:3BE00001  # 0x82725960 quorum getter: lwz r31,0xb0(r10) (the tag's quorum) -> li r31,1; the config's team-record quorum still wins when > 0
+#ORBITFAST 8272527C:4:83EB008C:3BE00000  # 0x82725268 time-out getter: lwz r31,0x8c(r11) (the tag's time-out) -> li r31,0; the config's slot time-out still wins when > 0

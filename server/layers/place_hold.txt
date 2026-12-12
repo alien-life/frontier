@@ -1,0 +1,8 @@
+# CX1 B3 (research/playtest/pt_20261030/DESIGN_RESILIENCE.md B3, NOTES_CX1_S2.md S2-2): place_player in PT6-A1's "hold" mode instead of
+# TP-1's "once" (the default, and what prod composed on Python and on Rust: no layer set place_mode). A write the game puts back ("the
+# position did not hold after write") is a try: the next ready read writes again after place_pause_s x the try (a far target in
+# return_step_m steps), and a held write is checked at place_verify_s (+2 / +6 / +12 s); a failed check, or the client's own kind-21
+# transfer since the write, is a try too; place_tries (4) tries at most. The Rust server-rs ports it in frontier-host beacon/arrival.rs.
+# TP-1's reason for "once" stays true: hold re-places a player who walked off within the checks (the user 2026-10-24, NOTES_TP1).
+# Compose after instance.txt (it sets xdr_instance). STAGING ONLY: research/release/staging_deploy.conf XDR_AWS_EXTRA_LAYERS += place_hold.txt.
+bap-gateway.xdr_instance+={"place_mode": "hold"}

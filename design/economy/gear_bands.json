@@ -1,0 +1,8 @@
+{
+ "_what": "PF6 gear_bands (XeniaDestiny/server/handlers/fr2_economy_x360.py; design/PROGRESSION.md section 4): the item level a weapon or armour piece is SENT, in tenths of a level, so Attack (stat 10) and Defense / Light (stats 1 / 0) read off the client's own curves. Below level_send.full_from (20) every item shows the player's gear level plus its rarity's offset; world gear (no stamp or a stamp below 20) keeps that rule up to world_cap and stays at world_cap + offset above it; banded gear (stamp 20+) shows its stamp from 20. Hand-written (not generated); the user's numbers to change.",
+ "offset_tenths": {"common": -20, "basic": -20, "uncommon": -10, "rare": 0, "legendary": 10, "exotic": 15},
+ "world_cap": 20,
+ "min_tenths": 10,
+ "world_stages": ["cosmo", "level"],
+ "_world_stages": "stages whose items are world gear whatever their stamp (a stage equal to one of these or starting with it plus '_': cosmo, cosmo_walker_divide, cosmo_command ...; 'level' = weapon_level's character-level stamp, which is 20 for a character at 20)"
+}

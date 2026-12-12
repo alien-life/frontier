@@ -1,0 +1,3346 @@
+{
+ "_about": "Weapon perk-set rolls (XeniaDestiny weapons W2, 2026-10-16). types.<weapon type>.<tier> = the grid rows a weapon of that tier may carry (its perk set), one entry per DISTINCT perk set; rows_alias = other rows with the identical perk set (also identical stat packages when alias_identical). A row is the weapon's grid row (item_info build.grid_row, instance +0x20); 'perks' = names of the row's default build perks (items.sandbox_build, ws_weapon_progress=earn), by 2015 column order where the node matched, else node index; a name 'perk#N' is a 1.00 perk index no data names. safe=true: the row passed the grid-screen node sweep (XeniaDestiny/research/weapons/w2/run_w2_rows_code.py, 108 of 108 rows, 1850 sweeps). used_by = weapon indices that use the row at that tier on the disc (for a borrowed entry: at borrowed_from). borrowed=true: the tier has fewer than 2 distinct sets of its own (the stricter count ignores bare and raid sets), adjacent tiers' rows were added. types holds only my recommended entries (the ones to draw from; nothing else is needed); types_optional holds the safe rows I recommend NOT drawing (bare = element only, no progression; raid_perk = carries perk 360 Oracle Disruptor of the raid weapons while two other sets exist) in the same layout. element = the row's damage-type perk: it comes with the row (see W2 notes W2-9). Exotic rows (314-334, 504-506, ...) are never listed. common: no roll (its only row is element-only). Weights: PLAN_WEAPONS R1 says equal; 'weight' is my proposal (own tier 3, borrowed 1) and the draw may ignore it. notes.<type>.<tier> is opinion (INFERRED).",
+ "types": {
+  "Auto Rifle": {
+   "common": [
+    {
+     "row": 305,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2008,
+      2017,
+      2026,
+      2027,
+      2028,
+      3159,
+      3168
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 359,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2259,
+      2260,
+      2261
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 160,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 335,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "Glass Half Full",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2202
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Atheon's Epilogue",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 187,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 359,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2259,
+      2260,
+      2261
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 160,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 335,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "Glass Half Full",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2202,
+      2652
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      507
+     ],
+     "named_weapon": "Atheon's Epilogue",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 187,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 359,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2259,
+      2260,
+      2261
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 160,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Fusion Rifle": {
+   "common": [
+    {
+     "row": 306,
+     "perks": [
+      "Void Damage"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2009,
+      2018,
+      2029,
+      2030,
+      2031,
+      2032,
+      3160
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 360,
+     "perks": [
+      "Void Damage",
+      "Rangefinder"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2262,
+      2263,
+      2264,
+      2265
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 161,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 384,
+     "perks": [
+      "Solar Damage",
+      "Third Eye",
+      "Glass Half Full",
+      "Skip Rounds"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2116
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "The Exile's Curse",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 188,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 360,
+     "perks": [
+      "Void Damage",
+      "Rangefinder"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2262,
+      2263,
+      2264,
+      2265
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 161,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 336,
+     "perks": [
+      "Solar Damage",
+      "Glass Half Full",
+      "Reactive Reload",
+      "Oracle Disruptor"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2203,
+      2653
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      508
+     ],
+     "named_weapon": "Praetorian Foil",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 188,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 384,
+     "perks": [
+      "Solar Damage",
+      "Third Eye",
+      "Glass Half Full",
+      "Skip Rounds"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2116,
+      2692,
+      2963
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      545,
+      595
+     ],
+     "named_weapon": "The Exile's Curse",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 188,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Hand Cannon": {
+   "common": [
+    {
+     "row": 307,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2010,
+      2019,
+      2033,
+      2034,
+      2035,
+      2036,
+      3161,
+      3169
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 361,
+     "perks": [
+      "Kinetic Damage",
+      "Luck in the Chamber"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2266,
+      2267,
+      2268,
+      2269
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 162,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 348,
+     "perks": [
+      "Kinetic Damage",
+      "Reactive Reload",
+      "Explosive Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2128,
+      2151,
+      2152,
+      2153,
+      2154,
+      2187,
+      2188,
+      2220,
+      2221,
+      2222,
+      2223,
+      2224,
+      2298
+     ],
+     "borrowed": true,
+     "borrowed_from": "rare",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 180,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 348,
+     "perks": [
+      "Kinetic Damage",
+      "Reactive Reload",
+      "Explosive Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2128,
+      2151,
+      2152,
+      2153,
+      2154,
+      2187,
+      2188,
+      2220,
+      2221,
+      2222,
+      2223,
+      2224,
+      2298,
+      2626,
+      2637,
+      2638,
+      2667,
+      2668,
+      2669,
+      2903,
+      2904
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      520,
+      570
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 180,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 372,
+     "perks": [
+      "Kinetic Damage",
+      "Reactive Reload",
+      "perk#350",
+      "Explosive Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2085,
+      2092,
+      2101,
+      2110,
+      2129,
+      2308,
+      2320
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 189,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 385,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Final Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2117
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Jewel of Osiris",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 189,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 361,
+     "perks": [
+      "Kinetic Damage",
+      "Luck in the Chamber"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2266,
+      2267,
+      2268,
+      2269
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 162,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 372,
+     "perks": [
+      "Kinetic Damage",
+      "Reactive Reload",
+      "perk#350",
+      "Explosive Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2085,
+      2092,
+      2101,
+      2110,
+      2129,
+      2308,
+      2320,
+      2593,
+      2600,
+      2609,
+      2618,
+      2712,
+      2724,
+      2849,
+      2885,
+      2983
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      534,
+      584
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 189,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 385,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Final Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2117,
+      2693,
+      2964
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      546,
+      596
+     ],
+     "named_weapon": "Jewel of Osiris",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 189,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Machine Gun": {
+   "common": [
+    {
+     "row": 308,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2011,
+      2020,
+      2037,
+      2038,
+      2039,
+      2040,
+      3162
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 362,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2270,
+      2271,
+      2272,
+      2273
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 163,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 349,
+     "perks": [
+      "Void Damage",
+      "Persistence"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2130,
+      2155,
+      2156,
+      2157,
+      2158,
+      2189,
+      2225,
+      2226,
+      2227,
+      2228,
+      2229,
+      2230,
+      2231,
+      2299
+     ],
+     "borrowed": true,
+     "borrowed_from": "rare",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 181,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 349,
+     "perks": [
+      "Void Damage",
+      "Persistence"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2130,
+      2155,
+      2156,
+      2157,
+      2158,
+      2189,
+      2225,
+      2226,
+      2227,
+      2228,
+      2229,
+      2230,
+      2231,
+      2299,
+      2627,
+      2639,
+      2670,
+      2905,
+      2906
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      521,
+      571
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 181,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 373,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "perk#344"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2086,
+      2093,
+      2102,
+      2111,
+      2131,
+      2309,
+      2321
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 386,
+     "perks": [
+      "Kinetic Damage",
+      "perk#338",
+      "Persistence",
+      "Armor Piercing Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2118
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "The Infinite Theorem",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 547,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence",
+      "Armor Piercing Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2694
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "The Infinite Theorem",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 362,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2270,
+      2271,
+      2272,
+      2273
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 163,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 373,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "perk#344"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2086,
+      2093,
+      2102,
+      2111,
+      2131,
+      2309,
+      2321,
+      2594,
+      2601,
+      2610,
+      2619,
+      2713,
+      2725,
+      2886,
+      2996
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      535,
+      585
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 386,
+     "perks": [
+      "Kinetic Damage",
+      "perk#338",
+      "Persistence",
+      "Armor Piercing Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2118,
+      2965
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      597
+     ],
+     "named_weapon": "The Infinite Theorem",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 547,
+     "perks": [
+      "Kinetic Damage",
+      "Persistence",
+      "Armor Piercing Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2694
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": "The Infinite Theorem",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Pulse Rifle": {
+   "common": [
+    {
+     "row": 309,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2012,
+      2021,
+      2041,
+      2042,
+      2043,
+      2044,
+      3163,
+      3170
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 363,
+     "perks": [
+      "Kinetic Damage",
+      "Secret Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2274,
+      2275,
+      2276,
+      2277
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 164,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 387,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Headseeker",
+      "Skip Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2119
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "The Messenger",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 191,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 363,
+     "perks": [
+      "Kinetic Damage",
+      "Secret Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2274,
+      2275,
+      2276,
+      2277
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 164,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 339,
+     "perks": [
+      "Arc Damage",
+      "Headseeker",
+      "Secret Round",
+      "Oracle Disruptor"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2206,
+      2656
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      511
+     ],
+     "named_weapon": "Praedyth's Timepiece",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 191,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 387,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Headseeker",
+      "Skip Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2119,
+      2695,
+      2966
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      548,
+      598
+     ],
+     "named_weapon": "The Messenger",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 191,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Rocket Launcher": {
+   "common": [
+    {
+     "row": 310,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2013,
+      2022,
+      2045,
+      2046,
+      2047,
+      2048,
+      3164
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 364,
+     "perks": [
+      "Kinetic Damage",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2278,
+      2279,
+      2280,
+      2281
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 165,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 353,
+     "perks": [
+      "Void Damage",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2134,
+      2164,
+      2165,
+      2166,
+      2167,
+      2194,
+      2195,
+      2236,
+      2237,
+      2238,
+      2239,
+      2240,
+      2241,
+      2242,
+      2301
+     ],
+     "borrowed": true,
+     "borrowed_from": "rare",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 183,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 353,
+     "perks": [
+      "Void Damage",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2134,
+      2164,
+      2165,
+      2166,
+      2167,
+      2194,
+      2195,
+      2236,
+      2237,
+      2238,
+      2239,
+      2240,
+      2241,
+      2242,
+      2301,
+      2629,
+      2643,
+      2674,
+      2675,
+      2911,
+      2912
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      524,
+      574
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 183,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 377,
+     "perks": [
+      "Void Damage",
+      "Grenades and Horseshoes",
+      "Surplus"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2087,
+      2095,
+      2104,
+      2112,
+      2135,
+      2312,
+      2324
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 192,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 388,
+     "perks": [
+      "Void Damage",
+      "Tracking",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2120
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Tomorrow's Answer",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 192,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 364,
+     "perks": [
+      "Kinetic Damage",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2278,
+      2279,
+      2280,
+      2281
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 165,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 377,
+     "perks": [
+      "Void Damage",
+      "Grenades and Horseshoes",
+      "Surplus"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2087,
+      2095,
+      2104,
+      2112,
+      2135,
+      2312,
+      2324,
+      2595,
+      2603,
+      2612,
+      2620,
+      2716,
+      2728,
+      2891,
+      2987
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      538,
+      588
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 192,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 388,
+     "perks": [
+      "Void Damage",
+      "Tracking",
+      "Grenades and Horseshoes"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2120,
+      2696,
+      2967
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      549,
+      599
+     ],
+     "named_weapon": "Tomorrow's Answer",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 192,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Scout Rifle": {
+   "common": [
+    {
+     "row": 311,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2014,
+      2023,
+      2049,
+      2050,
+      2051,
+      2052,
+      2053,
+      3165,
+      3171
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 365,
+     "perks": [
+      "Kinetic Damage",
+      "Luck in the Chamber"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2282,
+      2283,
+      2284,
+      2285,
+      2286
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 166,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 389,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Luck in the Chamber",
+      "High Caliber Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2121
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "The Scholar",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 193,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 365,
+     "perks": [
+      "Kinetic Damage",
+      "Luck in the Chamber"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2282,
+      2283,
+      2284,
+      2285,
+      2286
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      2,
+      3
+     ],
+     "progression": 166,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 341,
+     "perks": [
+      "Solar Damage",
+      "Full Auto",
+      "Zen Moment",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2208,
+      2658
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      513
+     ],
+     "named_weapon": "Vision of Confluence",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 193,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 389,
+     "perks": [
+      "Kinetic Damage",
+      "Third Eye",
+      "Luck in the Chamber",
+      "High Caliber Rounds"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2121,
+      2697,
+      2968
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      550,
+      600
+     ],
+     "named_weapon": "The Scholar",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 193,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Shotgun": {
+   "common": [
+    {
+     "row": 312,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2015,
+      2024,
+      2054,
+      2055,
+      2056,
+      2057,
+      3166
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 366,
+     "perks": [
+      "Void Damage",
+      "Kneepads"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2287,
+      2288,
+      2289,
+      2290
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 167,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 356,
+     "perks": [
+      "Void Damage",
+      "Full Auto"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2138,
+      2173,
+      2174,
+      2175,
+      2176,
+      2198,
+      2247,
+      2248,
+      2249,
+      2250,
+      2251,
+      2303
+     ],
+     "borrowed": true,
+     "borrowed_from": "rare",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 185,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 356,
+     "perks": [
+      "Void Damage",
+      "Full Auto"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2138,
+      2173,
+      2174,
+      2175,
+      2176,
+      2198,
+      2247,
+      2248,
+      2249,
+      2250,
+      2251,
+      2303,
+      2631,
+      2649,
+      2679,
+      2680,
+      2916,
+      2917
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      527,
+      577
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "progression": 185,
+     "max_grid_level": 6,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 380,
+     "perks": [
+      "Void Damage",
+      "Full Auto",
+      "Performance Bonus"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2089,
+      2097,
+      2106,
+      2114,
+      2139,
+      2315,
+      2327
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 194,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 390,
+     "perks": [
+      "Arc Damage",
+      "Third Eye",
+      "Full Auto",
+      "High Caliber Rounds"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2122
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Astral Horizon",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 194,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 366,
+     "perks": [
+      "Void Damage",
+      "Kneepads"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2287,
+      2288,
+      2289,
+      2290
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 167,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 380,
+     "perks": [
+      "Void Damage",
+      "Full Auto",
+      "Performance Bonus"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2089,
+      2097,
+      2106,
+      2114,
+      2139,
+      2315,
+      2327,
+      2597,
+      2605,
+      2614,
+      2622,
+      2719,
+      2731,
+      2861,
+      2895,
+      2990
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      541,
+      591
+     ],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "progression": 194,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 390,
+     "perks": [
+      "Arc Damage",
+      "Third Eye",
+      "Full Auto",
+      "High Caliber Rounds"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2122,
+      2698,
+      2969
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      551,
+      601
+     ],
+     "named_weapon": "Astral Horizon",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 194,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  },
+  "Sniper Rifle": {
+   "common": [
+    {
+     "row": 313,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2016,
+      2025,
+      2058,
+      2059,
+      2060,
+      2061,
+      3167
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "uncommon": [
+    {
+     "row": 367,
+     "perks": [
+      "Kinetic Damage",
+      "Final Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2291,
+      2292,
+      2293,
+      2294
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 168,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ],
+   "rare": [
+    {
+     "row": 391,
+     "perks": [
+      "Void Damage",
+      "Third Eye",
+      "perk#350",
+      "High Caliber Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2123
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Eye of Sol",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 195,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    },
+    {
+     "row": 367,
+     "perks": [
+      "Kinetic Damage",
+      "Final Round"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      2291,
+      2292,
+      2293,
+      2294
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [
+      1,
+      2
+     ],
+     "progression": 168,
+     "max_grid_level": 4,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": null
+    }
+   ],
+   "legendary": [
+    {
+     "row": 343,
+     "perks": [
+      "Void Damage",
+      "Firefly",
+      "Feeding Frenzy",
+      "Oracle Disruptor"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2210,
+      2660
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      515
+     ],
+     "named_weapon": "Praedyth's Revenge",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 195,
+     "max_grid_level": 8,
+     "default": true,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": null
+    },
+    {
+     "row": 391,
+     "perks": [
+      "Void Damage",
+      "Third Eye",
+      "perk#350",
+      "High Caliber Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2123,
+      2699,
+      2970
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      552,
+      602
+     ],
+     "named_weapon": "Eye of Sol",
+     "raid_perk": false,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 195,
+     "max_grid_level": 7,
+     "default": true,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": null
+    }
+   ]
+  }
+ },
+ "types_optional": {
+  "Auto Rifle": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 305,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3172
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 305,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3172
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": []
+  },
+  "Fusion Rifle": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 306,
+     "perks": [
+      "Void Damage"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      3173
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 336,
+     "perks": [
+      "Solar Damage",
+      "Glass Half Full",
+      "Reactive Reload",
+      "Oracle Disruptor"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2203
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Praetorian Foil",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 188,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 306,
+     "perks": [
+      "Void Damage"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      3173
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": []
+  },
+  "Hand Cannon": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 307,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3174
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 337,
+     "perks": [
+      "Arc Damage",
+      "Firefly",
+      "Outlaw",
+      "Oracle Disruptor"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2204
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Fatebringer",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 189,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 307,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3174
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": [
+    {
+     "row": 337,
+     "perks": [
+      "Arc Damage",
+      "Firefly",
+      "Outlaw",
+      "Oracle Disruptor"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2204,
+      2654
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      509
+     ],
+     "named_weapon": "Fatebringer",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 189,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    }
+   ]
+  },
+  "Machine Gun": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 308,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3175
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 338,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "Surplus",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2205
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Corrective Measure",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 308,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3175
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": [
+    {
+     "row": 338,
+     "perks": [
+      "Void Damage",
+      "Persistence",
+      "Surplus",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2205,
+      2655
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      510
+     ],
+     "named_weapon": "Corrective Measure",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 190,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    }
+   ]
+  },
+  "Pulse Rifle": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 309,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3176
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 339,
+     "perks": [
+      "Arc Damage",
+      "Headseeker",
+      "Secret Round",
+      "Oracle Disruptor"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2206
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Praedyth's Timepiece",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 191,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 309,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3176
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": []
+  },
+  "Rocket Launcher": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 310,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3177
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 340,
+     "perks": [
+      "Solar Damage",
+      "Tripod",
+      "MIRV Mini",
+      "Oracle Disruptor"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2207
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Hezen Vengeance",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 192,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 310,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3177
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": [
+    {
+     "row": 340,
+     "perks": [
+      "Solar Damage",
+      "Tripod",
+      "MIRV Mini",
+      "Oracle Disruptor"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2207,
+      2657
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      512
+     ],
+     "named_weapon": "Hezen Vengeance",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 192,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    }
+   ]
+  },
+  "Scout Rifle": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 311,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3178
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 341,
+     "perks": [
+      "Solar Damage",
+      "Full Auto",
+      "Zen Moment",
+      "Oracle Disruptor",
+      "Skip Rounds"
+     ],
+     "element": "Solar",
+     "safe": true,
+     "used_by": [
+      2208
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Vision of Confluence",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 193,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 311,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3178
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": []
+  },
+  "Shotgun": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 312,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3179
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 342,
+     "perks": [
+      "Arc Damage",
+      "Full Auto",
+      "Final Round",
+      "Oracle Disruptor",
+      "High Caliber Rounds"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2209
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Found Verdict",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 194,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 312,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3179
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": [
+    {
+     "row": 342,
+     "perks": [
+      "Arc Damage",
+      "Full Auto",
+      "Final Round",
+      "Oracle Disruptor",
+      "High Caliber Rounds"
+     ],
+     "element": "Arc",
+     "safe": true,
+     "used_by": [
+      2209,
+      2659
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [
+      514
+     ],
+     "named_weapon": "Found Verdict",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 194,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 3,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    }
+   ]
+  },
+  "Sniper Rifle": {
+   "common": [],
+   "uncommon": [
+    {
+     "row": 313,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3180
+     ],
+     "borrowed": false,
+     "borrowed_from": null,
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 3,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "rare": [
+    {
+     "row": 343,
+     "perks": [
+      "Void Damage",
+      "Firefly",
+      "Feeding Frenzy",
+      "Oracle Disruptor"
+     ],
+     "element": "Void",
+     "safe": true,
+     "used_by": [
+      2210
+     ],
+     "borrowed": true,
+     "borrowed_from": "legendary",
+     "rows_alias": [],
+     "named_weapon": "Praedyth's Revenge",
+     "raid_perk": true,
+     "bare": false,
+     "seeded_nodes": [],
+     "progression": 195,
+     "max_grid_level": 8,
+     "default": false,
+     "needs_weapon_progress": false,
+     "weight": 1,
+     "reason_optional": "raid signature perk (Oracle Disruptor); two other sets exist"
+    },
+    {
+     "row": 313,
+     "perks": [
+      "Kinetic Damage"
+     ],
+     "element": "Kinetic",
+     "safe": true,
+     "used_by": [
+      3180
+     ],
+     "borrowed": true,
+     "borrowed_from": "uncommon",
+     "rows_alias": [],
+     "named_weapon": null,
+     "raid_perk": false,
+     "bare": true,
+     "seeded_nodes": [],
+     "progression": -1,
+     "max_grid_level": 0,
+     "default": false,
+     "needs_weapon_progress": true,
+     "weight": 1,
+     "reason_optional": "bare: element perk only, no upgrade progression"
+    }
+   ],
+   "legendary": []
+  }
+ },
+ "notes": {
+  "Auto Rifle": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 359 (Kinetic Damage, Persistence)",
+   "rare": "INFERRED god-roll candidate by perk count: row 335 (Void Damage, Persistence, Glass Half Full, Oracle Disruptor, Skip Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 335 (Void Damage, Persistence, Glass Half Full, Oracle Disruptor, Skip Rounds)"
+  },
+  "Fusion Rifle": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 360 (Void Damage, Rangefinder)",
+   "rare": "INFERRED god-roll candidate by perk count: row 384 (Solar Damage, Third Eye, Glass Half Full, Skip Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 384 (Solar Damage, Third Eye, Glass Half Full, Skip Rounds)"
+  },
+  "Hand Cannon": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 348 (Kinetic Damage, Reactive Reload, Explosive Rounds); borrowed from rare",
+   "rare": "INFERRED god-roll candidate by perk count: row 372 (Kinetic Damage, Reactive Reload, perk#350, Explosive Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 372 (Kinetic Damage, Reactive Reload, perk#350, Explosive Rounds)"
+  },
+  "Machine Gun": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 362 (Kinetic Damage, Persistence)",
+   "rare": "INFERRED god-roll candidate by perk count: row 386 (Kinetic Damage, perk#338, Persistence, Armor Piercing Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 386 (Kinetic Damage, perk#338, Persistence, Armor Piercing Rounds)"
+  },
+  "Pulse Rifle": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 363 (Kinetic Damage, Secret Round)",
+   "rare": "INFERRED god-roll candidate by perk count: row 387 (Kinetic Damage, Third Eye, Headseeker, Skip Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 387 (Kinetic Damage, Third Eye, Headseeker, Skip Rounds)"
+  },
+  "Rocket Launcher": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 364 (Kinetic Damage, Grenades and Horseshoes)",
+   "rare": "INFERRED god-roll candidate by perk count: row 377 (Void Damage, Grenades and Horseshoes, Surplus); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 377 (Void Damage, Grenades and Horseshoes, Surplus)"
+  },
+  "Scout Rifle": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 365 (Kinetic Damage, Luck in the Chamber)",
+   "rare": "INFERRED god-roll candidate by perk count: row 389 (Kinetic Damage, Third Eye, Luck in the Chamber, High Caliber Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 341 (Solar Damage, Full Auto, Zen Moment, Oracle Disruptor, Skip Rounds)"
+  },
+  "Shotgun": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 366 (Void Damage, Kneepads)",
+   "rare": "INFERRED god-roll candidate by perk count: row 390 (Arc Damage, Third Eye, Full Auto, High Caliber Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 390 (Arc Damage, Third Eye, Full Auto, High Caliber Rounds)"
+  },
+  "Sniper Rifle": {
+   "common": "no roll: the common row carries the element perk only and no upgrade progression; commons keep it",
+   "uncommon": "INFERRED god-roll candidate by perk count: row 367 (Kinetic Damage, Final Round)",
+   "rare": "INFERRED god-roll candidate by perk count: row 391 (Void Damage, Third Eye, perk#350, High Caliber Rounds); borrowed from legendary",
+   "legendary": "INFERRED god-roll candidate by perk count: row 391 (Void Damage, Third Eye, perk#350, High Caliber Rounds)"
+  }
+ },
+ "excluded_exotic_rows": [
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  504,
+  505,
+  506
+ ],
+ "no_build_rows": [
+  139
+ ]
+}

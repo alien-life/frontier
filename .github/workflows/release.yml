@@ -1,0 +1,259 @@
+name: Build & Release Frontier Launcher
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v0.1.0)"
+        required: true
+        default: "v0.1.0"
+      latest:
+        description: "Mark this release as the latest (what play.sh / play.bat download). Off for a trial run."
+        type: boolean
+        default: true
+
+# Builds only read; the publish job alone may write the release.
+permissions:
+  contents: read
+
+env:
+  XENIA_REPO: alien-life/xenia-frontier
+  # The emulator commit this release embeds. THIRD_PARTY_NOTICES.txt names it as the source of the embedded build, so move it
+  # deliberately (one line) rather than following a branch.
+  XENIA_REF: 20a585011a8f30ab4727422ac71f76d63d7edc2c
+  TAG: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref_name }}
+  # The server stack's image of this release. The launcher built here starts exactly this one (launcher/.../stack.rs).
+  STACK_IMAGE: ghcr.io/${{ github.repository_owner }}/frontier-server
+
+jobs:
+  build-windows:
+    name: Windows x64 (All-in-One Launcher + Embedded Xenia)
+    runs-on: windows-2022
+    steps:
+      - name: Checkout Frontier
+        uses: actions/checkout@v4
+        with:
+          path: frontier
+          persist-credentials: false
+
+      - name: Checkout patched Xenia (embedded automatically)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.XENIA_REPO }}
+          ref: ${{ env.XENIA_REF }}
+          submodules: recursive
+          ssh-key: ${{ secrets.XENIA_DEPLOY_KEY }}
+          token: ${{ secrets.XENIA_REPO_TOKEN || github.token }}
+          path: xenia
+          persist-credentials: false
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Rust (MSVC)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Build patched Xenia (Windows Release)
+        shell: pwsh
+        working-directory: xenia
+        run: |
+          python xenia-build setup
+          python xenia-build build --config=release
+
+      - name: Build all-in-one frontier-launcher.exe (with Xenia embedded)
+        shell: pwsh
+        working-directory: frontier/launcher
+        run: |
+          $xeniaExe = Resolve-Path "..\..\xenia\build\bin\Windows\Release\xenia.exe"
+          Write-Host "Embedding $xeniaExe"
+          $env:FRONTIER_XENIA_BIN = $xeniaExe
+          $env:FRONTIER_SITE = "http://127.0.0.1:8360"
+          $env:FRONTIER_GATEWAY = "127.0.0.1:18443"
+          $env:FRONTIER_GATEWAY_KEY = ""
+          $env:FRONTIER_STACK_IMAGE = "$($env:STACK_IMAGE):$($env:TAG)"
+          cargo build --release --locked -p frontier-launcher
+          New-Item -ItemType Directory -Force -Path ..\dist | Out-Null
+          Copy-Item target\release\frontier-launcher.exe ..\dist\frontier-launcher-windows-x64.exe
+
+      - name: Upload Windows launcher artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontier-launcher-windows-x64
+          path: frontier/dist/frontier-launcher-windows-x64.exe
+
+  build-linux:
+    name: Linux x64 (All-in-One Launcher + Embedded Xenia)
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Checkout Frontier
+        uses: actions/checkout@v4
+        with:
+          path: frontier
+          persist-credentials: false
+
+      - name: Checkout patched Xenia (embedded automatically)
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.XENIA_REPO }}
+          ref: ${{ env.XENIA_REF }}
+          submodules: recursive
+          ssh-key: ${{ secrets.XENIA_DEPLOY_KEY }}
+          token: ${{ secrets.XENIA_REPO_TOKEN || github.token }}
+          path: xenia
+          persist-credentials: false
+
+      - name: Install Xenia & Launcher build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            clang lld llvm cmake ninja-build pkg-config python3 \
+            libgtk-3-dev libsdl2-dev liblz4-dev libvulkan-dev \
+            libx11-dev libx11-xcb-dev libxcb1-dev libxkbcommon-dev libwayland-dev libgl1-mesa-dev
+
+      - name: Setup Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Build patched Xenia (Linux Release)
+        working-directory: xenia
+        run: |
+          ./xenia-build premake --cc=clang
+          # warnings are not errors here (newer compilers than upstream's CI); -Werror=<name> options stay as they are
+          sed -i -E 's/-Werror([^=a-zA-Z-]|$)/\1/g' build/*.make
+          ./xenia-build build --config=release --target=xenia-app
+
+      - name: Build all-in-one frontier-launcher (with Xenia embedded)
+        working-directory: frontier/launcher
+        run: |
+          XENIA_BIN="$(realpath ../../xenia/build/bin/Linux/Release/xenia)"
+          if [ ! -x "$XENIA_BIN" ]; then
+            XENIA_BIN="$(find ../../xenia/build/bin/Linux/Release -maxdepth 2 -type f -executable -name 'xenia*' | head -n 1)"
+          fi
+          echo "Embedding $XENIA_BIN"
+          FRONTIER_XENIA_BIN="$XENIA_BIN" \
+          FRONTIER_SITE="http://127.0.0.1:8360" \
+          FRONTIER_GATEWAY="127.0.0.1:18443" \
+          FRONTIER_GATEWAY_KEY="" \
+          FRONTIER_STACK_IMAGE="${STACK_IMAGE}:${TAG}" \
+          cargo build --release --locked -p frontier-launcher
+          mkdir -p ../dist
+          cp target/release/frontier-launcher ../dist/frontier-launcher-linux-x64
+          chmod +x ../dist/frontier-launcher-linux-x64
+
+      - name: Third-party notices (licence texts of everything in the downloads, and where the emulator's source is)
+        working-directory: frontier
+        run: |
+          python3 launcher/tools/third_party_notices.py \
+            --xenia-src ../xenia --build-dir ../xenia/build/bin/Linux/Release \
+            --source-url "https://github.com/${XENIA_REPO}" --source-commit "$(git -C ../xenia rev-parse HEAD)" \
+            --project-url "https://github.com/${GITHUB_REPOSITORY}" \
+            --out dist/THIRD_PARTY_NOTICES.txt
+
+      - name: Upload Linux launcher artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontier-launcher-linux-x64
+          path: frontier/dist/frontier-launcher-linux-x64
+
+      - name: Upload notices artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: third-party-notices
+          path: frontier/dist/THIRD_PARTY_NOTICES.txt
+
+  build-image:
+    name: Server image (the stack the launcher starts)
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Checkout Frontier
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Build the image
+        run: docker build -t "${STACK_IMAGE}:${TAG}" .
+
+      - name: The image starts and stops cleanly
+        run: |
+          docker run --rm --network none --entrypoint sh "${STACK_IMAGE}:${TAG}" -c '
+            /opt/frontier/docker/init.sh >/dev/null || exit 1
+            timeout -s TERM 12 /entrypoint.sh > /tmp/server.out 2>&1
+            grep -q "frontier-server: ready" /tmp/server.out || { cat /tmp/server.out; exit 1; }
+            grep -q "\"clean\":true" /data/run/server/server.jsonl || { tail -5 /data/run/server/server.jsonl; exit 1; }
+            echo "image ok: the server came up and stopped cleanly"'
+
+      - name: Push to ghcr.io
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LATEST: ${{ github.event_name == 'workflow_dispatch' && inputs.latest == false && 'false' || 'true' }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          docker push "${STACK_IMAGE}:${TAG}"
+          if [ "$LATEST" = true ]; then
+            docker tag "${STACK_IMAGE}:${TAG}" "${STACK_IMAGE}:latest"
+            docker push "${STACK_IMAGE}:latest"
+          fi
+
+  release:
+    name: Publish GitHub Release
+    needs: [build-windows, build-linux, build-image]
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - name: Download Windows artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: frontier-launcher-windows-x64
+          path: dist
+
+      - name: Download Linux artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: frontier-launcher-linux-x64
+          path: dist
+
+      - name: Download notices artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: third-party-notices
+          path: dist
+
+      - name: Generate SHA256SUMS
+        working-directory: dist
+        run: |
+          chmod +x frontier-launcher-linux-x64
+          sha256sum frontier-launcher-windows-x64.exe frontier-launcher-linux-x64 THIRD_PARTY_NOTICES.txt > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # this job has no checkout: gh needs to be told which repository
+          GH_REPO: ${{ github.repository }}
+          # a tag push is always the latest; a manual run says
+          LATEST: ${{ github.event_name == 'workflow_dispatch' && inputs.latest == false && 'false' || 'true' }}
+        run: |
+          NOTES="All-in-one Frontier Launcher builds for Windows and Linux (patched Xenia emulator already embedded — no separate downloads or compilers required).
+
+          Run the launcher with Docker installed and running: it downloads and starts the game server (${STACK_IMAGE}:${TAG}) by itself.
+
+          Emulator source: https://github.com/${XENIA_REPO} at ${XENIA_REF}. Licences of everything in the downloads: THIRD_PARTY_NOTICES.txt. Checksums: SHA256SUMS.txt."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/* --clobber
+            gh release edit "$TAG" --notes "$NOTES" --latest="$LATEST"
+          else
+            gh release create "$TAG" dist/* --title "Frontier $TAG" --notes "$NOTES" --latest="$LATEST" --target "$GITHUB_SHA"
+          fi

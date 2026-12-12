@@ -1,0 +1,565 @@
+{
+ "about": "CROTA-B1 (2026-10-21; research/crota/NOTES_BEACONS1.md): world beacons of Patrol the Moon (row 41, moon_patrols_1), read by handlers/instance_beacon_x360.py when server/layers/moon_beacons.txt sets xdr_instance_beacon.world_beacons_file. A beacon in `bubble` at `pos` takes the fireteam (the leader's hold) to `to.bubble` / `to.zone` by a host transfer order; `to.place` is then reached by the notice link's teleport (instance_x360.place_player); `to.quiet` is the beacon the arrival lands on (quiet until walked off, or `quiet_s` after the arrival). The entrance pair stands 4 m either side of the user's mark hellmouth_instance_entrance (0.40, -49.42, -2.78; research/crota/MOON_SPOTS.md) along x: 8 m apart, so the two 3 m prompt ranges do not overlap and the mark itself (the return's landing) is in neither. Bubble 7 = the abyss and 8 = the lens only with the client overlay content/build/crota_abyss/overlay (NOTES_ABYSS1 / NOTES_CRASHFIX); without it they are TRAITOR'S KETCH / DUSK WARREN, which have no zone 411AE8CC / DC84314B: a stock client gets no body there (run 20261021T174609Z-b1-probe), so after warp_body_s with no body the server sends that console to `to.fallback` (back onto the mark) with fallback_notice. CROTA-B2: bubbles 7 / 8 give no respawn (a death or a fall there never ends: the user on staging 19:39Z), so a console in a bubble with an exit beacon that has no living body for stranded_s (10 s; a position below the exit's stranded_below_z counts as none: the abyss navigation box ends at z -898, the lens at -1186, a fall is removed near -1290) is sent the exit's way (bubble 2, onto the mark). CROTA-SP1 lens entrance (the user 2026-10-21 20:02Z: \"turn the lens entrance into the spawn location for the lens\"; research/crota/NOTES_SPAWN1.md): the client overlay (abyss_overlay.py, rev c1+sp1) moves zone DC84314B's 6 spawn points onto the user's mark lens_entrance_view (-695.31, 784.58, -1124.57; MOON_SPOTS.md), so THE LENS's transfer and the stranded in-place respawn (lens_exit.respawn) land there themselves: no teleport placement (the B1 notice-link teleport onto the mark did not hold while the player moved: the user on staging 2026-10-21 22:01Z / 22:10Z). LEAVE THE LENS stands there (lens_exit). A second LEAVE THE LENS stays at the disc's DC84314B arrival point (lens_exit_spawn) for a console with an older overlay (c1, no lens spawn), which still lands there. Both are quiet on arrival (walk-off or quiet_s 8).",
+ "about_r5": "CROTA-R5 (2026-10-22; research/crota/NOTES_RAID5.md; the user: \"replace the hellmouth instance entrance with one leading to the raid\"): THE ABYSS / THE LENS are gone from the Hellmouth; ONE beacon CHAMBER OF FLIES stands on the user's mark hellmouth_instance_entrance and LAUNCHES the raid (to.launch = the raid phase 'phogoth': director row 176 served with moon_portal_2, start bubble 7 = the abyss at zone 411AE8CC; server/scenarios_raid, server/layers/moon_raid.txt). It \"requires\": \"raid\" (shown only with the layer's raid setting) and is gated to world_consoles (the client overlay content/build/crota_raid, build crota-raid-1, installed into <storage>/crota_abyss). Inside instance 1: THE LIGHT (a placeholder hold-X beacon 7.6 m down the abyss hallway from the arrival, until the user marks the light) moves the fireteam to bubble 8 zone DC84314B = the lens entrance, where the sandbox places Phogoth 8 s after the entry; LEAVE THE RAID at the abyss arrival and at the lens entrance (launch 'return': row 41 Patrol the Moon, start bubble 2 zone 767553F6, then placed on the mark; the stranded nets of B2 with an in-place respawn at the bubble's own zone first). The 'raid' section is the chain: a phase's boss squad wiped (X649: a claimed unit death) -> <BOSS> SLAIN with next_s, then every member of the instance is launched into the next phase (Sardok: row 177 = act_moon_m6_reactor, start = the lens entrance), then the Sword of Crota (row 186 = act_moon_m4_uppercitadel, CROTA-R6's princes with Merok shown as Crota); after the last one RAID COMPLETE (complete_s) and the return. The patrol's abyss_exit / lens_exit / lens_exit_spawn stay as safety nets of patrol bubbles 7 / 8 (no beacon leads there any more).",
+ "raid": {
+  "name": "CHAMBER OF FLIES",
+  "phases": [
+   {
+    "id": "sardok",
+    "label": "THE CHAMBER OF FLIES",
+    "scenario": "act_moon_m6_reactor",
+    "row": 177,
+    "boss": "879F48FA/1/26",
+    "boss_name": "SARDOK",
+    "start_quiet": [
+     "raid_abyss_exit"
+    ],
+    "_what": "RAID2-S instance 1 (Sardok first, the user 2026-10-22 ~19:20Z): director row 177 = act_moon_m6_reactor, start bubble 7 = the abyss (map 0) at zone 411AE8CC = the user's abyss entry facing the light; crossing into the light (raid_light, a trigger) -> bubble 8 zone DC84314B (the lens entrance): Sardok, Eye of Oryx (3000 hp) + Acolyte + Thrall once + the adds at the marks A / B / C (sandbox_raid.json)",
+    "adds": {
+     "slots": [
+      "879F48FA/1/20",
+      "879F48FA/1/9",
+      "879F48FA/1/16",
+      "879F48FA/1/21",
+      "879F48FA/1/23",
+      "879F48FA/1/17",
+      "879F48FA/1/22",
+      "879F48FA/1/10",
+      "879F48FA/1/11"
+     ],
+     "respawn_s": 15
+    }
+   },
+   {
+    "id": "phogoth",
+    "label": "THE SUMMONING PITS",
+    "scenario": "moon_portal_2",
+    "row": 176,
+    "boss": "7AE7A451/1/4",
+    "boss_name": "PHOGOTH",
+    "start_quiet": [
+     "raid_lens_exit"
+    ],
+    "_what": "RAID2-S instance 2: director row 176 = moon_portal_2, start bubble 8 zone DC84314B (the lens entrance): Phogoth, the Untamed (18000 hp) + Thrall / Acolyte / Knight + Cursed Thrall once + the adds at A / B / C",
+    "adds": {
+     "slots": [
+      "7AE7A451/1/12",
+      "7AE7A451/1/21",
+      "7AE7A451/1/19",
+      "7AE7A451/1/31",
+      "7AE7A451/1/20"
+     ],
+     "respawn_s": 15
+    },
+    "clones": {
+     "slot": "7AE7A451/1/33",
+     "bubble": 8,
+     "units": 5,
+     "after_s": 60,
+     "window_s": 90,
+     "trigger": {
+      "source": "timer",
+      "fallback": "timer",
+      "netops": "health",
+      "health_at": 0.5,
+      "_netops": "NETOPS-2 (research/netops/NOTES_NETOPS2.md; used only with xdr_instance_beacon.raid_netops, server/layers/raid_netops.txt): the clones come when Phogoth's health, reported by the bubble holder's console (netops unit_watch), falls to health_at; a console set without the caps keeps the timer above"
+     },
+     "title": "",
+     "sub": "",
+     "countdown": true,
+     "saved_title": "",
+     "saved_sub": "",
+     "wipe": {
+      "title": "",
+      "sub": "",
+      "countdown": false,
+      "delay_s": 6,
+      "action": "restart",
+      "fallback": "restart",
+      "netops": "kill_then_restart",
+      "_netops": "NETOPS-2 (raid_netops only): a missed window kills every live member through the game's own kill (netops wipe: death screens), then the restart above; members without the cap are only relaunched"
+     },
+     "_what": "RAID3-M (the user 2026-10-22, RAID_DESIGN 7: 'destroying 5 clones in 1:30 or else the fireteam wipes for the encounter'): 60 s after Phogoth is placed (the server cannot read his health), 5 'Omnigul, the Adjunct' clones = Xyor's squad 7AE7A451/1/33 (Hallowed Wizard major 80D5EDD8, 800 hp each, Moon content; Omnigul's own template lives in an Earth package the Moon cannot load) are placed by the host's own `spawn 8 7AE7A451/1/33 5` (cell renamed by raid8_overlay.py; since r9 its five point records spread the clones over the add marks A / B / C and two more lens floor points); a 90 s world countdown; all five dead with a claimed death = saved; else the wipe: the lens cleared, every member relaunched into row 176 6 s later (the encounter restarts: Phogoth, minions, adds and the timer afresh). A real 'everyone dies' is not available from the host (NOTES_RAID8). RAID4 (the user 2026-10-23, RAID_DESIGN 8: 'we dont need to display the text other than a countdown ... learn the mechanic, not have it spoon-fed'): NO text - the window shows only its countdown (the number), the saved moment cancels it, the wipe shows nothing (NOTES_RAID9).",
+     "_seams": "RAID3-M seams for NETOPS (research/netops/PLAN_NETOPS.md): trigger.source 'health' (Phogoth's health crossing a fraction, the bubble holder's WATCH) and wipe.action 'kill_then_restart' (kill_player / wipe(instance), then the restart) once their handlers register (instance_beacon_x360.register_clone_trigger / register_wipe_action); the timer and the restart stay the fallback for consoles without those caps"
+    }
+   },
+   {
+    "id": "crota",
+    "label": "THE SWORD OF CROTA",
+    "scenario": "act_moon_m4_uppercitadel",
+    "row": 186,
+    "boss": "502EF696/1/35",
+    "boss_name": "CROTA",
+    "start_quiet": [
+     "raid_m4_exit"
+    ],
+    "shield": {
+     "slot": "502EF696/1/35",
+     "except": [
+      4
+     ],
+     "window_s": 12,
+     "countdown": true,
+     "stagger": false,
+     "hits_from": "holder",
+     "targets": "holder",
+     "trigger_health": true,
+     "_what": "NETOPS-2 Crota v2 (RAID_DESIGN 7: 'adding overshield to crota so that the sword must be used, then stun him once his shield is down so players can do damage'; RAID_DESIGN 8: no text, the gun window's countdown only). Used only with xdr_instance_beacon.raid_netops (server/layers/raid_netops.txt): when Crota is placed he takes damage only from damage type 4 (the sword relic, X704: netops unit_set immune except [4] on the console that holds his bubble, where every hit on him is computed - NETOPS-2 live nx2w; a hold that follows the holder); a sword hit (a netops hit report of type 4, or a health drop while immune) opens window_s of normal damage, then the immunity returns; his death releases it. stagger: the netops unit_set stagger at the window's start (research: NOTES_NETOPS2). Without the layer or the caps: today's Crota (5950 hp, every weapon hurts)"
+    },
+    "_what": "RAID2-S instance 3 (CROTA-R6's phase): director row 186 = act_moon_m4_uppercitadel, the lens entrance: the princes Dakoor and Garok (ultra 3400, cleaver) + Thrall / Cursed Thrall / Hallowed Acolyte + the adds at A / B / C; when BOTH princes are dead (claimed unit deaths, X649) the gate opens: THE SWORD HAS FALLEN, the sword relic object (502EF696/4/59, moved to 3 m W / 3 m N of lens_boss_spawn by the overlay) is turned on, and Crota (Merok, plate 'Crota', 502EF696/1/35) is placed on lens_boss_spawn; his squad's wipe ends the raid",
+    "adds": {
+     "slots": [
+      "502EF696/1/24",
+      "502EF696/1/18",
+      "502EF696/1/22",
+      "502EF696/1/19",
+      "502EF696/1/23",
+      "502EF696/1/30",
+      "502EF696/1/27"
+     ],
+     "respawn_s": 15
+    },
+    "gate": {
+     "slots": [
+      "502EF696/1/42",
+      "502EF696/1/49"
+     ],
+     "bubble": 8,
+     "objects": [
+      "502EF696/4/59"
+     ],
+     "spawn": [
+      "502EF696/1/35"
+     ],
+     "units": 1,
+     "objects_s": 2,
+     "spawn_s": 8,
+     "title": "",
+     "sub": "",
+     "_what": "RAID4 (RAID_DESIGN 8): no notice when the gate opens (it was THE SWORD HAS FALLEN / CROTA RISES). The princes first (RAID_DESIGN 6: 'we should have the princes first, they drop a sword, and then crota spawns for the final kill'): the host's own `objects 8 502EF696/4/59 on` objects_s and `spawn 8 502EF696/1/35 1` spawn_s after the second prince's claimed death, run by the member holding bubble 8"
+    }
+   }
+  ],
+  "next_s": 12,
+  "complete_s": 30,
+  "phase_title": "",
+  "phase_sub": "",
+  "complete_title": "RAID COMPLETE",
+  "complete_sub": "{boss} SLAIN - RETURNING TO THE HELLMOUTH",
+  "_notices": "RAID4 (RAID_DESIGN 8: no UI text that explains a mechanic; a timed mechanic shows only its countdown): between phases only the launch countdown (next_s) shows - phase_title / phase_sub (empty; {boss} / {next} placeholders) were '<BOSS> SLAIN' / 'ENTERING <PHASE>'; the end keeps complete_title / complete_sub (not a mechanic; the user may drop it too)",
+  "notice_delay_s": 4,
+  "return": {
+   "row": 41,
+   "scenario": "moon_patrols_1",
+   "start_bubble": 2,
+   "start_zone": "767553F6",
+   "place": [
+    0.4,
+    -49.42,
+    -2.78
+   ],
+   "quiet": [
+    "chamber"
+   ],
+   "_what": "Patrol the Moon at the Hellmouth (bubble 2 zone 767553F6, the B1 return zone), then placed on the mark (the notice link, as B1's return)"
+  },
+  "_rows": "CROTA-R5 R5-5 (run 20261022T174603Z-r5-flow-b): the disc's raid rows 326 / 327 launch at once (no matchmaking wait) but the client's world-transition level test refuses them for a level-20 character (client_error reason 23 activity_failed_to_load_missing_permissions, rows levels 29 / 32; the test of X662 / X665). The phases use The Dark Beyond's rows 176 (level 6) / 177 (level 9): no matchmaking, character flag 40 (in every play set), locked on the map by the map lock (a chain launches them). Back to 326 / 327 needs the level gate (0x831AC150) to pass them (a client patch like nightfall_level_gate.json). The Sword of Crota phase (CROTA-R6) uses its own mission's row 186 (level 7, character flag 54: moon_raid.txt).",
+  "clear_on_end": {
+   "bubbles": [
+    8
+   ],
+   "delay_s": 4,
+   "_what": "RAID2-S: when a phase's boss is dead every squad of the lens bubble is taken back (squad_objectives.clear_bubble: no respawn, nothing queued comes later), with the SLAIN notice"
+  },
+  "_rows_s2": "RAID2-S: the rows stay with their scenarios (RAID2-L keys enemy levels on them): 177 = act_moon_m6_reactor = Sardok (now the FIRST phase, launched by CHAMBER OF FLIES), 176 = moon_portal_2 = Phogoth (second), 186 = act_moon_m4_uppercitadel = the princes then Crota (third); the return is row 41."
+ },
+ "beacons": [
+  {
+   "id": "chamber",
+   "kind": "entry",
+   "scenario": "moon_patrols_1",
+   "bubble": 2,
+   "pos": [
+    0.4,
+    -49.42,
+    -2.78
+   ],
+   "gate": true,
+   "requires": "raid",
+   "label": "CHAMBER OF FLIES",
+   "prompt": "ENTER THE CHAMBER OF FLIES",
+   "notice": "ENTERING THE CHAMBER OF FLIES",
+   "fallback_notice": "THE RAID NEEDS THE CROTA CLIENT",
+   "to": {
+    "launch": "sardok"
+   },
+   "unless_setting": "hellmouth_jump"
+  },
+  {
+   "id": "hellmouth_jump",
+   "kind": "entry",
+   "scenario": "moon_patrols_1",
+   "bubble": 2,
+   "pos": [
+    -0.27,
+    -36.25,
+    -7.76
+   ],
+   "gate": true,
+   "requires": "raid",
+   "requires_setting": "hellmouth_jump",
+   "label": "THE HELLMOUTH",
+   "prompt": "THE HELLMOUTH",
+   "notice": "",
+   "marker": false,
+   "trigger": {
+    "shape": "cylinder",
+    "center": [
+     -0.27,
+     -36.25
+    ],
+    "radius": 15.0,
+    "z": [
+     -10.26,
+     -5.26
+    ],
+    "leader_only": false,
+    "fire_on": [
+     "death"
+    ],
+    "death": {
+     "center": [
+      0.0,
+      -20.0
+     ],
+     "radius": 70.0,
+     "z": [
+      -20.0,
+      -5.26
+     ],
+     "window_s": 3.0,
+     "fall_min_m": 2.0,
+     "ints_any": [
+      510,
+      1187
+     ],
+     "ints_none": [
+      649,
+      239,
+      1273,
+      1336
+     ]
+    },
+    "near_m": 10.0,
+    "near_up_m": 10.0,
+    "near_down_m": 40.0,
+    "near_poll_s": 0.1,
+    "crossing": true,
+    "crossing_max_s": 1.0,
+    "chain_s": 0.0,
+    "trace": 12
+   },
+   "to": {
+    "launch": "sardok"
+   },
+   "_what": "HELL-1 (2026-10-23; research/crota/NOTES_HELL1.md; RAID_DESIGN sec 9, the user: 'load the instance when a fireteam leader literally jumps into the hellmouth'; 'a cylinder at this position with a height of 5, radius of 15'): a vertical CYLINDER, radius 15 m, 5 m tall, in the Hellmouth pit NORTH of the user's rim point P (-0.271, -46.247, -2.759) (the pit lies north of P: run 20261023T171426Z-hell1-d1, screenshots manual_h1P090 / 000 / 180 / 270). Measured there (two natural falls off the rim at P, per-frame PINE reads): the rim edge at y -45.3 (x -6) / between y -46.2 and -44.4 (x 0); the body falls ~10 m/s2 and the killbox removes it at z -12.3 / -12.9 (the last read with a body), 9.5-10 m below the rim, ~1.25 s after the rim. So the band is [-10.26, -5.26] (2.5-7.5 m below P; the user's [-15.26, -10.26] = 10 m below P sits at / inside the killbox: 0.14-0.17 s alive in it) and the centre is P + 10 m north (the user's +15 m put a walk-off 6 m beside P only 0.75 m inside the edge): the band holds a falling body ~0.45 s, and the server polls `where` every near_poll_s 0.1 s near it (3+ reads in the band). HELL-1 (replaced by HELL-2 below): only the fireteam LEADER's fall launched (row 177 via raid phase 'sardok', the same launch as CHAMBER OF FLIES, chain_s 0: the leave order goes out at the death, live runs hell1-j1 / hell1-j2c0); a member's fall is the stock fall. No marker, no notice. Armed only by the setting hellmouth_jump (server/layers/moon_hellmouth_jump.txt), which also turns CHAMBER OF FLIES off (its unless_setting). HELL-2 (2026-10-25; research/crota/NOTES_HELL2.md; the user: 'if someone jumps into the hellmouth from the surface and dies it should transition them in to the raid', then: ANYONE's death in the pit launches THEIR WHOLE FIRETEAM in this Moon instance, a solo player alone): the trigger is the player's DEATH (fire_on death; the band read alone fires nothing, leader_only false). A death counts when (1) its incident ints are a death by the map: 510 or 1187 and none of 649 kill / 239 suicide / 1273 pvp_suicide / 1336 ambient_kill (every Hellmouth fall in HELL-1 and on staging was [270, 510, 750, 1187, 976]; every death by a unit carries 649), (2) the console is in this bubble (2), and (3) one of its `where` reads in the 3 s before the death lies in the PIT volume 'death' (xy within 70 m of (0, -20): every measured Hellmouth fall, P's and the west / east / west-slope ones of hell1-d1, with >= 5.8 m to spare; z -20 .. -5.26: below the rim floor near P (-2.78 .. -3.04) by 2.2 m, above the deepest kill -16.0 by 4 m and above THE GATEHOUSE (bubble 12, z -23 and lower)), at least 2 m below the highest read of the window up to it (a fall). The targets are the dying player's fireteam members live in this instance (warp_targets), a stranger is not taken. The band [-10.26, -5.26] and the 0.1 s poll near it stay (they give the death check 4+ reads in the pit at P; the 0.4 s poll gives 1 at the worst phase)."
+  },
+  {
+   "id": "raid_light",
+   "kind": "entry",
+   "scenario": "act_moon_m6_reactor",
+   "bubble": 7,
+   "pos": [
+    -4.09,
+    353.47,
+    -871.31
+   ],
+   "trigger": {
+    "x": [
+     -24.0,
+     16.0
+    ],
+    "y": [
+     352.5,
+     2000.0
+    ],
+    "z": [
+     -1000.0,
+     -750.0
+    ]
+   },
+   "label": "THE LIGHT",
+   "prompt": "THE LIGHT",
+   "notice": "",
+   "marker": false,
+   "_what": "RAID4 (the user 2026-10-23, RAID_DESIGN 8: 'we can get rid of the light text - the light is already there, the players will walk into it'): no marker (was THE LIGHT <n> M) and no notice (was THE LIGHT TAKES YOU); the crossing works as before. RAID2-S (NOTES_RAID7): a positional TRIGGER, no prompt / no hold: the user's mark 'this is the entrance to the light. past this point the character model gets flung into the light' (-4.09, 353.47, -871.31). The server's 0.4 s `where` poll of every member in bubble 7: the first read inside the box (y >= 352.5 = 1 m before the entrance, x within 20 m of it, z -1000..-750) moves that member's fireteam (warp_targets) to bubble 8 zone DC84314B (the lens entrance). A half-space, not a radius: every read after the crossing is inside it however fast the fling carries the body, so a 0.4 s poll cannot step over it; once per instance (re-armed after trigger_rearm_s).",
+   "to": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "raid_m6_exit"
+    ],
+    "fallback": {
+     "launch": "return"
+    }
+   }
+  },
+  {
+   "id": "raid_abyss_exit",
+   "kind": "exit",
+   "scenario": "act_moon_m6_reactor",
+   "bubble": 7,
+   "pos": [
+    -2.84,
+    268.61,
+    -874.68
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -920,
+   "respawn": {
+    "bubble": 7,
+    "zone": "411AE8CC",
+    "quiet": [
+     "raid_abyss_exit"
+    ]
+   },
+   "label": "LEAVE THE RAID",
+   "prompt": "LEAVE THE CHAMBER OF FLIES",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "launch": "return"
+   }
+  },
+  {
+   "id": "raid_lens_exit",
+   "kind": "exit",
+   "scenario": "moon_portal_2",
+   "bubble": 8,
+   "pos": [
+    -695.31,
+    784.58,
+    -1124.57
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -1200,
+   "respawn": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "raid_lens_exit"
+    ]
+   },
+   "label": "LEAVE THE RAID",
+   "prompt": "LEAVE THE CHAMBER OF FLIES",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "launch": "return"
+   }
+  },
+  {
+   "id": "raid_m6_exit",
+   "kind": "exit",
+   "scenario": "act_moon_m6_reactor",
+   "bubble": 8,
+   "pos": [
+    -695.31,
+    784.58,
+    -1124.57
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -1200,
+   "respawn": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "raid_m6_exit"
+    ]
+   },
+   "label": "LEAVE THE RAID",
+   "prompt": "LEAVE THE CHAMBER OF FLIES",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "launch": "return"
+   }
+  },
+  {
+   "id": "raid_m4_exit",
+   "kind": "exit",
+   "scenario": "act_moon_m4_uppercitadel",
+   "bubble": 8,
+   "pos": [
+    -695.31,
+    784.58,
+    -1124.57
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -1200,
+   "respawn": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "raid_m4_exit"
+    ]
+   },
+   "label": "LEAVE THE RAID",
+   "prompt": "LEAVE THE CHAMBER OF FLIES",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "launch": "return"
+   }
+  },
+  {
+   "id": "abyss_exit",
+   "kind": "exit",
+   "scenario": "moon_patrols_1",
+   "bubble": 7,
+   "pos": [
+    -4.51,
+    285.12,
+    -874.15
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -920,
+   "respawn": {
+    "bubble": 7,
+    "zone": "411AE8CC"
+   },
+   "label": "LEAVE THE ABYSS",
+   "prompt": "LEAVE THE ABYSS",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "bubble": 2,
+    "zone": "767553F6",
+    "place": [
+     0.4,
+     -49.42,
+     -2.78
+    ]
+   }
+  },
+  {
+   "id": "lens_exit",
+   "kind": "exit",
+   "scenario": "moon_patrols_1",
+   "bubble": 8,
+   "pos": [
+    -695.31,
+    784.58,
+    -1124.57
+   ],
+   "quiet_s": 8,
+   "stranded_below_z": -1200,
+   "respawn": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "lens_exit",
+     "lens_exit_spawn"
+    ]
+   },
+   "label": "LEAVE THE LENS",
+   "prompt": "LEAVE THE LENS",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "bubble": 2,
+    "zone": "767553F6",
+    "place": [
+     0.4,
+     -49.42,
+     -2.78
+    ]
+   }
+  },
+  {
+   "id": "lens_exit_spawn",
+   "kind": "exit",
+   "scenario": "moon_patrols_1",
+   "bubble": 8,
+   "pos": [
+    -649.06,
+    459.31,
+    -1142.35
+   ],
+   "quiet_s": 8,
+   "label": "LEAVE THE LENS",
+   "prompt": "LEAVE THE LENS",
+   "notice": "RETURNING TO THE HELLMOUTH",
+   "to": {
+    "bubble": 2,
+    "zone": "767553F6",
+    "place": [
+     0.4,
+     -49.42,
+     -2.78
+    ]
+   }
+  }
+ ],
+ "_removed_r5": {
+  "abyss": {
+   "id": "abyss",
+   "kind": "entry",
+   "scenario": "moon_patrols_1",
+   "bubble": 2,
+   "pos": [
+    -3.6,
+    -49.42,
+    -2.78
+   ],
+   "gate": true,
+   "label": "THE ABYSS",
+   "prompt": "ENTER THE ABYSS",
+   "notice": "ENTERING THE ABYSS",
+   "fallback_notice": "THE ABYSS NEEDS THE CROTA CLIENT",
+   "to": {
+    "bubble": 7,
+    "zone": "411AE8CC",
+    "quiet": "abyss_exit",
+    "fallback": {
+     "bubble": 2,
+     "zone": "767553F6",
+     "place": [
+      0.4,
+      -49.42,
+      -2.78
+     ]
+    }
+   }
+  },
+  "lens": {
+   "id": "lens",
+   "kind": "entry",
+   "scenario": "moon_patrols_1",
+   "bubble": 2,
+   "pos": [
+    4.4,
+    -49.42,
+    -2.78
+   ],
+   "gate": true,
+   "label": "THE LENS",
+   "prompt": "ENTER THE LENS",
+   "notice": "ENTERING THE LENS",
+   "fallback_notice": "THE LENS NEEDS THE CROTA CLIENT",
+   "to": {
+    "bubble": 8,
+    "zone": "DC84314B",
+    "quiet": [
+     "lens_exit",
+     "lens_exit_spawn"
+    ],
+    "fallback": {
+     "bubble": 2,
+     "zone": "767553F6",
+     "place": [
+      0.4,
+      -49.42,
+      -2.78
+     ]
+    }
+   }
+  },
+  "why": "CROTA-R5: the Hellmouth is the raid's entrance only (the user, RAID_DESIGN.md section 5)"
+ },
+ "about_s2": "RAID2-S (2026-10-22; research/crota/NOTES_RAID7.md; RAID_DESIGN.md section 6, the user's second pass after playing staging): the order is Sardok -> Phogoth -> Crota. CHAMBER OF FLIES launches 'sardok' (row 177, act_moon_m6_reactor), which starts IN THE ABYSS (bubble 7 = map 0 under the raid overlay crota-raid-2) at zone 411AE8CC, moved by the overlay onto the user's abyss entry (-2.84, 268.61, -874.68) facing the light. THE LIGHT is no longer a hold-X beacon: raid_light is a positional trigger at the user's light entrance (-4.09, 353.47): a member crossing y 352.5 in the hallway moves the fireteam to the lens entrance (bubble 8 zone DC84314B). LEAVE THE RAID stands at the abyss entry (raid_abyss_exit, m6 bubble 7) and at the lens entrance of every phase. Every phase keeps adds coming at the user's three lens marks A / B / C (raid.phases[].adds: respawned 15 s after each wipe while the boss lives; taken back with everything else of the lens when the boss dies, raid.clear_on_end). The Sword of Crota phase: the princes first, then the sword relic and Crota (raid.phases[crota].gate)."
+}

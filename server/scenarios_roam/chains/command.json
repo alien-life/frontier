@@ -1,0 +1,467 @@
+{
+ "_comment": [
+  "command chain (act_cosmo_m7_command, row 427), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/command.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "7E8FD315/1/10",
+  "7E8FD315/1/11",
+  "7E8FD315/1/12",
+  "7E8FD315/1/13",
+  "7E8FD315/1/14",
+  "7E8FD315/1/15",
+  "7E8FD315/1/16",
+  "7E8FD315/1/17",
+  "7E8FD315/1/18",
+  "7E8FD315/1/19",
+  "7E8FD315/1/2",
+  "7E8FD315/1/20",
+  "7E8FD315/1/21",
+  "7E8FD315/1/22",
+  "7E8FD315/1/23",
+  "7E8FD315/1/24",
+  "7E8FD315/1/25",
+  "7E8FD315/1/3",
+  "7E8FD315/1/6",
+  "7E8FD315/1/7",
+  "7E8FD315/1/8",
+  "7E8FD315/1/9",
+  "9CCC4EFC/1/10",
+  "9CCC4EFC/1/11",
+  "9CCC4EFC/1/12",
+  "9CCC4EFC/1/21",
+  "9CCC4EFC/1/22",
+  "9CCC4EFC/1/23",
+  "9CCC4EFC/1/24",
+  "9CCC4EFC/1/25",
+  "9CCC4EFC/1/26",
+  "9CCC4EFC/1/27",
+  "9CCC4EFC/1/28",
+  "9CCC4EFC/1/29",
+  "9CCC4EFC/1/30",
+  "9CCC4EFC/1/31",
+  "9CCC4EFC/1/32",
+  "9CCC4EFC/1/33",
+  "9CCC4EFC/1/34",
+  "9CCC4EFC/1/35",
+  "9CCC4EFC/1/8",
+  "9CCC4EFC/1/9",
+  "9E5185D9/1/10",
+  "9E5185D9/1/11",
+  "9E5185D9/1/12",
+  "9E5185D9/1/13",
+  "9E5185D9/1/14",
+  "9E5185D9/1/6",
+  "9E5185D9/1/7",
+  "9E5185D9/1/8",
+  "9E5185D9/1/9"
+ ],
+ "boss_squad": "7E8FD315/1/9",
+ "start_bubble": 19,
+ "beats": [
+  {
+   "name": "command_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 19
+   },
+   "delay": 2.0,
+   "note": "s1: Secure the Refinery (6F9FB620/32/6), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 6
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "command_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 6
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 19,
+       "pos": [
+        11.86,
+        -140.65,
+        -10.03
+       ],
+       "target": "6F9FB620/58/32"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185D9",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+391278"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185D9",
+      "type": 1,
+      "index": 7
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+456491"
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_s1_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "6F9FB620/28/20",
+     "member": "count",
+     "at_least": 1
+    },
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185D9/1/6"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185D9/1/7"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "command_s1_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s1 ends: sense; wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 6
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "command_s1_shown"
+  },
+  {
+   "name": "command_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "command_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: None (6F9FB620/32/3), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "command_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 15,
+       "pos": [
+        -11.37,
+        -86.95,
+        -17.84
+       ],
+       "target": "7E8FD315/58/79"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7E8FD315",
+      "type": 1,
+      "index": 10
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+652130"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7E8FD315",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+717343"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7E8FD315",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+782556"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7E8FD315",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+847769"
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_s2_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "7E8FD315/1/10"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "7E8FD315/1/11"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "7E8FD315/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "7E8FD315/1/13"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "command_s2_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s2 ends: wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "command_s2_shown"
+  },
+  {
+   "name": "command_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "command_s2_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Kill the Barons (6F9FB620/32/12), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "command_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 15,
+       "pos": [
+        3.5,
+        -117.2,
+        -13.7
+       ],
+       "target": "7E8FD315/1/9"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7E8FD315",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+586917"
+     }
+    }
+   ]
+  },
+  {
+   "name": "command_boss_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "7E8FD315/1/9",
+     "member": "0x18.4",
+     "at_least": 1,
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "command_boss_shown",
+     "delay": 720
+    }
+   ],
+   "note": "boss ends: wiped; fall-back 720 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "6F9FB620",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "command_boss_shown"
+  }
+ ]
+}

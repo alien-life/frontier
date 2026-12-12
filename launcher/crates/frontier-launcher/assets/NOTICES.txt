@@ -1,0 +1,62 @@
+THE FRONTIER launcher - notices
+
+This program contains no game data. It runs your own Xbox 360 disc image, read in place on your computer.
+It is not affiliated with or endorsed by Bungie, Activision, Microsoft or Sony.
+
+It embeds a build of the Xenia emulator (BSD-3-Clause, https://github.com/xenia-project/xenia) with this project's
+changes. The complete corresponding source of that build, including the LGPL-2.1 components below (FFmpeg's XMA
+decoder, libmspack), is https://github.com/alien-life/xenia-frontier (the exact commit, and how to get the source if
+that address does not work for you: THIRD_PARTY_NOTICES.txt, part 2); you may relink or replace them.
+
+Components of the emulator:
+  - Xenia (upstream emulator): BSD-3-Clause (the program)
+  - aes_128 (LuoPeng): MIT (static)
+  - Capstone: BSD-3-Clause (+ LLVM-derived files, see LICENSE_LLVM.TXT) (static)
+  - discord-rpc: MIT (static (the Discord integration is switched off at run time: --discord=false))
+  - DXBCChecksum (AMD; contains the RSA MD5 routine): AMD notice + RSA Data Security MD5 notice (static)
+  - {fmt}: MIT (static)
+  - glslang (SPIR-V generator): BSD-3-Clause / MIT / Apache-2.0 mix (see file) (static)
+  - Dear ImGui: MIT (static)
+  - DejaVu Sans (in-game chat font, a subset): Bitstream Vera licence; DejaVu changes public domain (embedded data)
+  - FFmpeg libavcodec + libavutil (Xenia's fork, release 4.4): LGPL-2.1-or-later (static; configured --disable-everything --enable-decoder=xmaframes; CONFIG_GPL 0, CONFIG_NONFREE 0, CONFIG_VERSION3 0)
+  - Independent JPEG Group code inside FFmpeg (libavcodec/jfdctfst.c, jrevdct.c): IJG licence (credit required) (static (inside libavcodec))
+  - libmspack (LZX decompressor subset): LGPL-2.1 (static)
+  - Snappy: BSD-3-Clause (static)
+  - xxHash: BSD-2-Clause (static)
+  - cpptoml: MIT (header only)
+  - cxxopts: MIT (header only)
+  - Howard Hinnant's date: MIT (header only)
+  - disruptorplus: MIT (header only)
+  - half (Christian Rau): MIT (header only)
+  - RapidJSON: MIT (header only)
+  - UTF8-CPP: BSL-1.0 (header only)
+  - Xbyak: BSD-3-Clause (header only (x64 JIT emitter))
+  - stb_image / stb_image_write: public domain (or MIT) (header only)
+  - microprofile: public domain (Unlicense) (header only)
+  - renderdoc_app.h: MIT (header only)
+  - TinySHA1: ISC-style permissive (header only)
+  - rc4 (Whistle Communications): BSD-style (notice must be reproduced) (compiled in)
+  - rijndael-alg-fst (Rijmen, Bosselaers, Barreto): public domain (compiled in)
+  - sha256 (Stephan Brumme): zlib (compiled in)
+  - cppDES (Faraz Fallahi): MIT (compiled in)
+  - Vulkan-Headers: Apache-2.0 OR MIT (header only)
+  - VulkanMemoryAllocator: MIT (header only)
+  - SPIRV-Tools (header; the library is loaded from $VULKAN_SDK only if present): Apache-2.0 (header only)
+  - AMD FidelityFX CAS (shader code compiled into the UI shaders): MIT (embedded shader code)
+  - AMD FidelityFX FSR (shader code compiled into the UI shaders): MIT (embedded shader code)
+  - NVIDIA FXAA 3.11 (shader code compiled into the UI shaders): BSD-style (embedded shader code)
+  - pe_image.h (Microsoft NT image format structures): Microsoft header, no licence text in the file (header only (struct layouts))
+  - SDL2: Zlib (static in the Windows build; the system's library on Linux)
+  - DirectX-Headers (Microsoft): MIT (header only, Windows build)
+
+Components of the launcher (Rust):
+  - egui / eframe / epaint (MIT OR Apache-2.0), winit (Apache-2.0), glow (MIT OR Apache-2.0)
+  - quinn (MIT OR Apache-2.0), rustls (Apache-2.0 OR ISC OR MIT), ring (Apache-2.0 AND ISC), tokio (MIT)
+  - ureq (MIT OR Apache-2.0), serde / serde_json (MIT OR Apache-2.0), zstd (MIT; libzstd BSD-3-Clause)
+  - ed25519-dalek (BSD-3-Clause), sha1 / sha2 (MIT OR Apache-2.0), qrcode (MIT OR Apache-2.0), rfd (MIT), keyring (MIT OR Apache-2.0)
+  - directories (MIT OR Apache-2.0), anyhow / thiserror (MIT OR Apache-2.0), base64 / hex (MIT OR Apache-2.0)
+  - the Inter and Inter Tight typefaces (The Inter Project Authors) and JetBrains Mono (The JetBrains Mono Project Authors), SIL Open Font License 1.1
+  - egui's default fonts: Ubuntu Light (Ubuntu Font Licence 1.0), Hack (MIT), Noto Emoji (SIL OFL 1.1), emoji-icon-font (MIT)
+  - winresource (MIT), the exe icon on Windows
+
+Full licence texts: THIRD_PARTY_NOTICES.txt, attached to every release at https://github.com/alien-life/frontier/releases.

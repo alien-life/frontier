@@ -1,0 +1,40 @@
+# id	name	spdx	how it is in the Linux xenia binary	licence files (relative to the emulator checkout's third_party; '@' = the checkout root)	files whose header comment is quoted as the notice (relative to third_party)	source / commit note
+xenia	Xenia (upstream emulator)	BSD-3-Clause	the program	@LICENSE		https://github.com/xenia-project/xenia with this project's changes: the source repository named in part 2
+aes_128	aes_128 (LuoPeng)	MIT	static	aes_128/LICENSE
+capstone	Capstone	BSD-3-Clause (+ LLVM-derived files, see LICENSE_LLVM.TXT)	static	capstone/LICENSE.TXT,capstone/LICENSE_LLVM.TXT
+discord-rpc	discord-rpc	MIT	static (the Discord integration is switched off at run time: --discord=false)	discord-rpc/LICENSE
+dxbc	DXBCChecksum (AMD; contains the RSA MD5 routine)	AMD notice + RSA Data Security MD5 notice	static		dxbc/DXBCChecksum.cpp
+fmt	{fmt}	MIT	static	fmt/LICENSE.rst
+glslang	glslang (SPIR-V generator)	BSD-3-Clause / MIT / Apache-2.0 mix (see file)	static	glslang/LICENSE.txt
+imgui	Dear ImGui	MIT	static	imgui/LICENSE.txt
+ffmpeg	FFmpeg libavcodec + libavutil (Xenia's fork, release 4.4)	LGPL-2.1-or-later	static; configured --disable-everything --enable-decoder=xmaframes; CONFIG_GPL 0, CONFIG_NONFREE 0, CONFIG_VERSION3 0	FFmpeg/COPYING.LGPLv2.1,FFmpeg/LICENSE.md		https://github.com/xenia-project/FFmpeg commit 15ece0882e8d5875051ff5b73c5a8326f7cee9f5
+ijg	Independent JPEG Group code inside FFmpeg (libavcodec/jfdctfst.c, jrevdct.c)	IJG licence (credit required)	static (inside libavcodec)		FFmpeg/libavcodec/jfdctfst.c,FFmpeg/libavcodec/jrevdct.c	"This software is based in part on the work of the Independent JPEG Group"
+mspack	libmspack (LZX decompressor subset)	LGPL-2.1	static	mspack/COPYING.LIB		vendored in the Xenia tree (third_party/mspack)
+snappy	Snappy	BSD-3-Clause	static	snappy/COPYING
+xxhash	xxHash	BSD-2-Clause	static	xxhash/LICENSE
+cpptoml	cpptoml	MIT	header only	cpptoml/LICENSE
+cxxopts	cxxopts	MIT	header only	cxxopts/LICENSE
+date	Howard Hinnant's date	MIT	header only	date/LICENSE.txt
+disruptorplus	disruptorplus	MIT	header only	disruptorplus/LICENSE.txt
+half	half (Christian Rau)	MIT	header only	half/LICENSE.txt
+rapidjson	RapidJSON	MIT	header only	rapidjson/license.txt
+utfcpp	UTF8-CPP	BSL-1.0	header only	utfcpp/LICENSE
+xbyak	Xbyak	BSD-3-Clause	header only (x64 JIT emitter)	xbyak/COPYRIGHT
+stb	stb_image / stb_image_write	public domain (or MIT)	header only		stb/stb_image.h
+microprofile	microprofile	public domain (Unlicense)	header only		microprofile/microprofile.h
+renderdoc	renderdoc_app.h	MIT	header only		renderdoc/renderdoc_app.h
+crypto-tinysha1	TinySHA1	ISC-style permissive	header only		crypto/TinySHA1.hpp
+crypto-rc4	rc4 (Whistle Communications)	BSD-style (notice must be reproduced)	compiled in		crypto/rc4.c
+crypto-rijndael	rijndael-alg-fst (Rijmen, Bosselaers, Barreto)	public domain	compiled in		crypto/rijndael-alg-fst.c
+crypto-sha256	sha256 (Stephan Brumme)	zlib	compiled in		crypto/sha256.cpp
+crypto-des	cppDES (Faraz Fallahi)	MIT	compiled in	crypto/des/LICENSE
+vulkan-headers	Vulkan-Headers	Apache-2.0 OR MIT	header only	Vulkan-Headers/LICENSE.md
+vma	VulkanMemoryAllocator	MIT	header only	VulkanMemoryAllocator/LICENSE.txt
+spirv-tools	SPIRV-Tools (header; the library is loaded from $VULKAN_SDK only if present)	Apache-2.0	header only	SPIRV-Tools/LICENSE
+ffx-cas	AMD FidelityFX CAS (shader code compiled into the UI shaders)	MIT	embedded shader code	FidelityFX-CAS/LICENSE.txt
+ffx-fsr	AMD FidelityFX FSR (shader code compiled into the UI shaders)	MIT	embedded shader code	FidelityFX-FSR/license.txt
+fxaa	NVIDIA FXAA 3.11 (shader code compiled into the UI shaders)	BSD-style	embedded shader code	fxaa/LICENSE
+pe-image	pe_image.h (Microsoft NT image format structures)	Microsoft header, no licence text in the file	header only (struct layouts); flagged		pe/pe_image.h
+dejavu	DejaVu Sans 2.37 (in-game chat font subset)	Bitstream-Vera	static (embedded data, src/xenia/ui/xdr_chat_font.inc)	@src/xenia/ui/xdr_chat_font_LICENSE.txt		the Bitstream Vera licence, DejaVu changes public domain
+sdl2	SDL2	Zlib	static in the Windows build; the system's library on Linux	SDL2/LICENSE.txt
+directx-headers	DirectX-Headers (Microsoft)	MIT	header only (Windows build)	DirectX-Headers/LICENSE

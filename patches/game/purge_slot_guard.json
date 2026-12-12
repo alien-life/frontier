@@ -1,0 +1,37 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "purge_slot_guard",
+  "about": "G2 PURGE slot guard (PLAN_STAB1 G2; prod 20261030T013649Z, 20261101T014837Z; NOTES_STAB1_G). 0x82B99A0C in 0x82B999C8 maps an entity handle to its replication record through the slot map ctx+92+6*idx without a -1 check; slot -1 (no record) makes record[-1] = ctx+0x12008, and 0x82B95600 then clears that fake record's +0x14 bit array: memset(0x10100000, 0, -476), the remaining member's crash at another member's leaver purge (fault:write:82477E30). A negative slot now takes the function's own nothing-to-do exit (the out byte 0, return 1). Skips are counted in the I5 guard block 0x83703C00 (+0x4C, the last handle at +0x50). Only with XDR_PURGE_GUARD=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "purge_slot_guard",
+      "group": "purge_slot_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332C880",
+          "orig": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "7D070735418000084B86D1882B190000419A000C38000000981900003D608370396B3C003C60584760634231800B00007C8018004186001038000001900B0004906B0000806B004C38630001906B004C908B0050386000014B86D324",
+          "notes_site": "cave 0x8332C880..0x8332C8DB: extsh. r7,r8 (the displaced extsh, record form); slot >= 0 -> b 0x82B99A10; slot < 0 -> [r25] = 0 when r25 != 0, I5 header on first use, +0x4C += 1, +0x50 = the handle (r4), li r3,1, b 0x82B99BFC (the function's epilogue)"
+        },
+        {
+          "addr": "0x82B99A0C",
+          "orig": "7D070734",
+          "new": "48792E74",
+          "notes_site": "0x82B99A0C extsh r7,r8 (the record slot from the slot map ctx+92+6*idx) -> b 0x8332C880"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261102/NOTES_STAB1_G.md",
+        "research/playtest/pt_20261102/PLAN_STAB1.md section 3",
+        "research/playtest/pt_20261102/stab1g/test_purge_slot_guard.py (Unicorn: the game's function, the prod memset reproduced unpatched, none patched)"
+      ],
+      "notes": "Two sites, the cave first. A valid slot runs exactly as before (cr0 is the only new state, unread by the function). About 80 other slot-map lookups are unchecked, so a crash can move elsewhere, as CRASH-3/4 did. The orphan comes from the record allocator 0x82B94A28 overwriting a slot-map entry; the guard does not change that."
+    }
+  ]
+}

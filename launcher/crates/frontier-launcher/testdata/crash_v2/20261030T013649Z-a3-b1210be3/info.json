@@ -1,0 +1,46 @@
+{
+  "duration_s": 5369,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "info": {
+    "ended": "20261030T013644Z",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU (5920 MB video memory)",
+    "kind": "guest_crash",
+    "launcher": "0.1.0-alpha.8 prod",
+    "note": "",
+    "os": "Microsoft Windows [Version 10.0.26200.9711]",
+    "reason": "the game crashed inside the emulator (Xenia's crash dump): !> F80000F0 XDR: fault host 0x0000000110100000 op write host pc 0x00000000A00279F1",
+    "session": "20261030T000715Z",
+    "xenia": "8c2bbd9407c9"
+  },
+  "schema": "frontier-crash/1",
+  "settings": {
+    "audio": true,
+    "draw_scale": 3,
+    "extra_args": "",
+    "fov": 110,
+    "fullscreen": true,
+    "gpu_index": -1,
+    "resolution": "4K",
+    "scale_cap": {
+      "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "need_mb": 10090,
+      "requested": 3,
+      "used": 2,
+      "vram_mb": 5920
+    },
+    "smooth_shaders": true,
+    "upscale": "Fsr",
+    "vsync": true
+  },
+  "system": {
+    "arch": "x86_64",
+    "cpu": "AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU (5920 MB video memory)",
+    "os": "Microsoft Windows [Version 10.0.26200.9711]",
+    "ram_mb": null,
+    "threads": 16
+  }
+}

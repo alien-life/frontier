@@ -1,0 +1,18 @@
+# CROTA-M1 MOON layer (2026-10-21; research/crota/NOTES_MOON1.md): Patrol the Moon (director row 41, scenario `moon_patrols_1`) as a walkable PvE place.
+# Compose with: play_x360.sh ... --layer server/layers/moon.txt   (a session without this layer is unchanged)
+#
+#  * the scenario `moon_patrols_1` (and `act_moon_m5_strength`, Chamber of Night, rows 191-195) is served from the directories generated offline from the disc by
+#    research/crota/scripts/world_moon_scenario.py (copied to server/scenarios_moon/; start bubble 6 'moonbase', zone 2EA8FB98 = the map's 6-point default zone).
+#    Its own root (not server/scenarios_dest), so the Venus layer alone keeps serving row 41 with its Patrol Venus stand-in.
+#  * with the Venus layer also composed, row 41 is the Moon: a directory that lists the row wins over a "fallback" stand-in (destiny_re scenarios.choose), so
+#    handlers/venus_launch_x360.py's stand-in for 41 is simply not used; rows 150 / 151 / 201 / 202 keep theirs.
+#  * character flag 57 (n150) makes row 41 visible and launchable (it also draws VENUS on the system map and exposes rows 150 / 151 / 201 / 202, which nothing
+#    serves without the Venus layer: a launch of those ends in the lime checksum screen).
+#  * population (CROTA-P1, research/crota/NOTES_POP1.md): server/scenarios_moon/sandbox_moon.json, written by research/crota/scripts/pop_moon_census.py from
+#    the disc's own squads: per bubble the resident squads of the patrol's list-2 bundles (Fallen posts at Archer's Line / Anchor of Light, Fallen + Hive at
+#    the Hellmouth, Hive in the Temple of Crota, Circle of Bones, World's Grave, Gatehouse, Hall of Wisdom), one unit per cell, at most 28 units at arrival (unit_budget 30), a
+#    wiped squad back after 120 s; patrol events, dropship squads, bounty VIPs are not placed. Laid over the base sandbox by the Earth overlay's sandbox feature.
+bap-gateway.xdr_earth_overlay+=["scenarios", "sandbox"]
+bap-gateway.xdr_earth_scenarios_extra+=["/rpcs3/XeniaDestiny/server/scenarios_moon"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/scenarios_moon/sandbox_moon.json"]
+bap-gateway.ws_character_unlocks+={"57": 2}

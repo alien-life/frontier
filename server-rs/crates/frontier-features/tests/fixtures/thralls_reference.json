@@ -1,0 +1,5700 @@
+{
+ "setting": {
+  "enabled": true,
+  "per_member": 1,
+  "max_cell": 8,
+  "table": null,
+  "patrol": {
+   "scenario": "cosmo_patrols_1",
+   "bubble": 0,
+   "settle_s": 12,
+   "respawn": {
+    "after": "wipe",
+    "seconds": 20
+   },
+   "squads": [
+    {
+     "squad": "D2C22DCF/1/191",
+     "cells": [
+      6,
+      2,
+      0
+     ],
+     "objective": "34E80EED/3/18",
+     "task": 0,
+     "i54": 1
+    },
+    {
+     "squad": "D2C22DCF/1/192",
+     "cells": [
+      0,
+      6,
+      0,
+      0
+     ],
+     "objective": "34E80EED/3/18",
+     "task": 0,
+     "i54": 1
+    }
+   ]
+  },
+  "instance": {
+   "scenario": "cosmo_portal_2",
+   "rows": [
+    346
+   ],
+   "bubble": 10,
+   "settle_s": 6,
+   "until_beat": "crota_s1_done",
+   "respawn": {
+    "after": "wipe",
+    "seconds": 8
+   },
+   "squads": [
+    {
+     "squad": "74D68DD5/1/36",
+     "cells": [
+      4
+     ],
+     "objective": "74D68DD5/3/1",
+     "task": 0,
+     "i54": 1
+    },
+    {
+     "squad": "74D68DD5/1/37",
+     "cells": [
+      4
+     ],
+     "objective": "74D68DD5/3/1",
+     "task": 0,
+     "i54": 1
+    },
+    {
+     "squad": "74D68DD5/1/38",
+     "cells": [
+      4
+     ],
+     "objective": "74D68DD5/3/1",
+     "task": 0,
+     "i54": 1
+    },
+    {
+     "squad": "74D68DD5/1/39",
+     "cells": [
+      4
+     ],
+     "objective": "74D68DD5/3/1",
+     "task": 0,
+     "i54": 1
+    }
+   ]
+  }
+ },
+ "slots": {
+  "patrol": [
+   {
+    "slot": 0,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 0,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 1,
+    "bundle": "2C634236",
+    "type": 5,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 2,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 2,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 3,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 4,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 4,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 5,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 6,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 7,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 8,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 9,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 10,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 10,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 11,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 12,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 12,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 13,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 13,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 14,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 14,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 15,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 15,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 16,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 16,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 17,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 17,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 18,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 18,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 19,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 19,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 20,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 20,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 21,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 21,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 22,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 22,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 23,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 23,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 24,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 24,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 25,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 25,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 26,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 26,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 27,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 27,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 28,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 28,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 29,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 29,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 30,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 30,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 31,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 31,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 32,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 32,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 33,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 33,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 34,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 34,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 35,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 35,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 36,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 36,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 37,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 37,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 38,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 38,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 39,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 39,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 40,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 40,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 41,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 41,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 42,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 42,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 43,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 43,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 44,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 44,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 45,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 45,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 46,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 46,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 47,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 47,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 48,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 48,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 49,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 49,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 50,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 50,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 51,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 51,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 52,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 52,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 53,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 53,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 54,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 54,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 55,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 55,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 56,
+    "bundle": "2C634236",
+    "type": 35,
+    "index": 56,
+    "bubble": -1,
+    "auth": "80802317",
+    "sense": null
+   },
+   {
+    "slot": 57,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 57,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 58,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 58,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 59,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 59,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 60,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 60,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 61,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 61,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 62,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 62,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 63,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 63,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 64,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 64,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 65,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 65,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 66,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 66,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 67,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 67,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 68,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 68,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 69,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 69,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 70,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 70,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 71,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 71,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 72,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 72,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 73,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 73,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 74,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 74,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 75,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 75,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 76,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 76,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 77,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 77,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 78,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 78,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 79,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 79,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 80,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 80,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 81,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 81,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 82,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 82,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 83,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 83,
+    "bubble": -1,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 84,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 84,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 86,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 86,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 88,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 88,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 90,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 90,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 91,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 91,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 92,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 92,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 94,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 94,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 96,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 96,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 98,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 98,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 100,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 100,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 102,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 102,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 103,
+    "bundle": "2C634236",
+    "type": 4,
+    "index": 103,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 104,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 104,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 106,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 106,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 108,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 108,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 110,
+    "bundle": "2C634236",
+    "type": 32,
+    "index": 110,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 112,
+    "bundle": "2C634236",
+    "type": 17,
+    "index": 112,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 113,
+    "bundle": "2C634236",
+    "type": 16,
+    "index": 113,
+    "bubble": -1,
+    "auth": "808008A3",
+    "sense": null
+   },
+   {
+    "slot": 114,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 114,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 115,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 115,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 116,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 116,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 117,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 117,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 118,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 118,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 119,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 119,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 120,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 120,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 121,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 121,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 122,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 122,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 123,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 123,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 124,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 124,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 125,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 125,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 126,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 126,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 127,
+    "bundle": "2C634236",
+    "type": 33,
+    "index": 127,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 133,
+    "bundle": "2C634236",
+    "type": 28,
+    "index": 133,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 285,
+    "bundle": "18E1F002",
+    "type": 4,
+    "index": 0,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 286,
+    "bundle": "18E1F002",
+    "type": 4,
+    "index": 1,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 315,
+    "bundle": "4786C0E0",
+    "type": 15,
+    "index": 0,
+    "bubble": -1,
+    "auth": "808008D0",
+    "sense": null
+   },
+   {
+    "slot": 316,
+    "bundle": "4786C0E0",
+    "type": 34,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808004A4",
+    "sense": null
+   },
+   {
+    "slot": 317,
+    "bundle": "4786C0E0",
+    "type": 17,
+    "index": 2,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 318,
+    "bundle": "4786C0E0",
+    "type": 16,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808008A3",
+    "sense": null
+   },
+   {
+    "slot": 319,
+    "bundle": "4786C0E0",
+    "type": 39,
+    "index": 4,
+    "bubble": -1,
+    "auth": "80802AEF",
+    "sense": "80802B18"
+   },
+   {
+    "slot": 320,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 321,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 322,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 323,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 324,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 325,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 10,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 326,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 327,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 12,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 328,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 13,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 329,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 14,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 330,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 15,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 331,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 16,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 332,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 17,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 333,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 18,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 334,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 19,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 335,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 20,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 336,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 0,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 337,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 338,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 2,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 339,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 340,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 4,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 341,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 342,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 343,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 344,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 345,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 346,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 10,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 347,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 348,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 12,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 349,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 13,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 350,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 14,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 351,
+    "bundle": "EAAF16E2",
+    "type": 12,
+    "index": 15,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 352,
+    "bundle": "34E80EED",
+    "type": 4,
+    "index": 0,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 353,
+    "bundle": "34E80EED",
+    "type": 4,
+    "index": 1,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 354,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 2,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 355,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 3,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 356,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 4,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 357,
+    "bundle": "34E80EED",
+    "type": 2,
+    "index": 5,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 358,
+    "bundle": "34E80EED",
+    "type": 5,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 359,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 7,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 360,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 8,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 361,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 9,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 362,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 10,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 363,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 11,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 364,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 12,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 365,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 13,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 366,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 14,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 367,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 15,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 368,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 16,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 369,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 17,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 370,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 18,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 371,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 19,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 372,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 20,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 373,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 21,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 374,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 22,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 375,
+    "bundle": "34E80EED",
+    "type": 1,
+    "index": 23,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 376,
+    "bundle": "34E80EED",
+    "type": 3,
+    "index": 24,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 377,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 25,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 378,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 26,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 379,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 27,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 380,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 28,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 381,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 29,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 382,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 30,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 383,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 31,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 384,
+    "bundle": "34E80EED",
+    "type": 17,
+    "index": 32,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 385,
+    "bundle": "34E80EED",
+    "type": 28,
+    "index": 33,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 386,
+    "bundle": "34E80EED",
+    "type": 17,
+    "index": 34,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 447,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 0,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 448,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 1,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 449,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 2,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 450,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 451,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 4,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 452,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 453,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 454,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 455,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 456,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 457,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 10,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 458,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 459,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 12,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 460,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 13,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 461,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 14,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 462,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 15,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 463,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 16,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 464,
+    "bundle": "D2C22DCF",
+    "type": 24,
+    "index": 17,
+    "bubble": 0,
+    "auth": "8080065C",
+    "sense": "8080048A"
+   },
+   {
+    "slot": 465,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 18,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 466,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 19,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 467,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 20,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 468,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 21,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 469,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 22,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 470,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 23,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 471,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 24,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 472,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 25,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 473,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 26,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 474,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 27,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 475,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 28,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 476,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 29,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 477,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 30,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 478,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 31,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 479,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 32,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 480,
+    "bundle": "D2C22DCF",
+    "type": 36,
+    "index": 33,
+    "bubble": 0,
+    "auth": "80800681",
+    "sense": null
+   },
+   {
+    "slot": 481,
+    "bundle": "D2C22DCF",
+    "type": 36,
+    "index": 34,
+    "bubble": 0,
+    "auth": "80800681",
+    "sense": null
+   },
+   {
+    "slot": 482,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 35,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 483,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 36,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 484,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 37,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 485,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 38,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 486,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 39,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 487,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 40,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 488,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 41,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 489,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 42,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 490,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 43,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 491,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 44,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 492,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 45,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 493,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 46,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 494,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 47,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 495,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 48,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 496,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 49,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 497,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 50,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 498,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 51,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 499,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 52,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 500,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 53,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 501,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 54,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 502,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 55,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 503,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 56,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 504,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 57,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 505,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 58,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 506,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 59,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 507,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 60,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 508,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 61,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 509,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 62,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 510,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 63,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 511,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 64,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 512,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 65,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 513,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 66,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 514,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 67,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 515,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 68,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 516,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 69,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 517,
+    "bundle": "D2C22DCF",
+    "type": 24,
+    "index": 70,
+    "bubble": 0,
+    "auth": "8080065C",
+    "sense": "8080048A"
+   },
+   {
+    "slot": 518,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 71,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 519,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 72,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 520,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 73,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 521,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 74,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 522,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 75,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 523,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 76,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 524,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 77,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 525,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 78,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 526,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 79,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 527,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 80,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 528,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 81,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 529,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 82,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 530,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 83,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 531,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 84,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 532,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 85,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 533,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 86,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 534,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 87,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 535,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 88,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 536,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 89,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 537,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 90,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 538,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 91,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 539,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 92,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 540,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 93,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 541,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 94,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 542,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 95,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 543,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 96,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 544,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 97,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 545,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 98,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 546,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 99,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 547,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 100,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 548,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 101,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 549,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 102,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 550,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 103,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 551,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 104,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 552,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 105,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 553,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 106,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 554,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 107,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 555,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 108,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 556,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 109,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 557,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 110,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 558,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 111,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 559,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 112,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 560,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 113,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 561,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 114,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 562,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 115,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 563,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 116,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 564,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 117,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 565,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 118,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 566,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 119,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 567,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 120,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 568,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 121,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 569,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 122,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 570,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 123,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 571,
+    "bundle": "D2C22DCF",
+    "type": 24,
+    "index": 124,
+    "bubble": 0,
+    "auth": "8080065C",
+    "sense": "8080048A"
+   },
+   {
+    "slot": 572,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 125,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 573,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 126,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 574,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 127,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 575,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 128,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 576,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 129,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 577,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 130,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 578,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 131,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 579,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 132,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 580,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 133,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 581,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 134,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 582,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 135,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 583,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 136,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 584,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 137,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 585,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 138,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 586,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 139,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 587,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 140,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 588,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 141,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 589,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 142,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 590,
+    "bundle": "D2C22DCF",
+    "type": 32,
+    "index": 143,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 591,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 144,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 592,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 145,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 593,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 146,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 594,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 147,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 595,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 148,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 596,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 149,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 597,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 150,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 598,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 151,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 599,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 152,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 600,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 153,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 601,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 154,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 602,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 155,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 603,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 156,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 604,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 157,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 605,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 158,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 606,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 159,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 607,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 160,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 608,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 161,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 609,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 162,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 610,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 163,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 611,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 164,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 612,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 165,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 613,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 166,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 614,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 167,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 615,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 168,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 616,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 169,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 617,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 170,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 618,
+    "bundle": "D2C22DCF",
+    "type": 5,
+    "index": 171,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 619,
+    "bundle": "D2C22DCF",
+    "type": 24,
+    "index": 172,
+    "bubble": 0,
+    "auth": "8080065C",
+    "sense": "8080048A"
+   },
+   {
+    "slot": 620,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 173,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 621,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 174,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 622,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 175,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 623,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 176,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 624,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 177,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 625,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 178,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 626,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 179,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 627,
+    "bundle": "D2C22DCF",
+    "type": 4,
+    "index": 180,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 628,
+    "bundle": "D2C22DCF",
+    "type": 3,
+    "index": 181,
+    "bubble": 0,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 629,
+    "bundle": "D2C22DCF",
+    "type": 36,
+    "index": 182,
+    "bubble": 0,
+    "auth": "80800681",
+    "sense": null
+   },
+   {
+    "slot": 630,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 183,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 631,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 184,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 632,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 185,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 633,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 186,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 634,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 187,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 635,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 188,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 636,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 189,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 637,
+    "bundle": "D2C22DCF",
+    "type": 2,
+    "index": 190,
+    "bubble": 0,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 638,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 191,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 639,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 192,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 640,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 193,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 641,
+    "bundle": "D2C22DCF",
+    "type": 1,
+    "index": 194,
+    "bubble": 0,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 642,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 195,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 643,
+    "bundle": "D2C22DCF",
+    "type": 29,
+    "index": 196,
+    "bubble": 0,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 644,
+    "bundle": "D2C22DCF",
+    "type": 17,
+    "index": 197,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 645,
+    "bundle": "D2C22DCF",
+    "type": 28,
+    "index": 198,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 646,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 199,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 647,
+    "bundle": "D2C22DCF",
+    "type": 29,
+    "index": 200,
+    "bubble": 0,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 648,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 201,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 649,
+    "bundle": "D2C22DCF",
+    "type": 28,
+    "index": 202,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 650,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 203,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 651,
+    "bundle": "D2C22DCF",
+    "type": 29,
+    "index": 204,
+    "bubble": 0,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 652,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 205,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 653,
+    "bundle": "D2C22DCF",
+    "type": 28,
+    "index": 206,
+    "bubble": 0,
+    "auth": "808006EB",
+    "sense": "808005C3"
+   },
+   {
+    "slot": 654,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 207,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 655,
+    "bundle": "D2C22DCF",
+    "type": 29,
+    "index": 208,
+    "bubble": 0,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 656,
+    "bundle": "D2C22DCF",
+    "type": 33,
+    "index": 209,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   },
+   {
+    "slot": 778,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 0,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 779,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 1,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 780,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 2,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 781,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 3,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 782,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 4,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 783,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 5,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 784,
+    "bundle": "AF642429",
+    "type": 4,
+    "index": 6,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 785,
+    "bundle": "AFC05F47",
+    "type": 4,
+    "index": 0,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 786,
+    "bundle": "AFC05F47",
+    "type": 4,
+    "index": 1,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 787,
+    "bundle": "AFC05F47",
+    "type": 4,
+    "index": 2,
+    "bubble": 0,
+    "auth": "808007D9",
+    "sense": "80800387"
+   }
+  ],
+  "instance": [
+   {
+    "slot": 0,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 0,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 1,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 2,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 2,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 3,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 3,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 4,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 4,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 5,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 7,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 7,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 8,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 9,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 10,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 10,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 11,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 12,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 12,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 13,
+    "bundle": "7EDBC161",
+    "type": 4,
+    "index": 13,
+    "bubble": 10,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 14,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 14,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 15,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 15,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 16,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 16,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 17,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 17,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 18,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 18,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 19,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 19,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 20,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 20,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 21,
+    "bundle": "7EDBC161",
+    "type": 4,
+    "index": 21,
+    "bubble": 10,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 22,
+    "bundle": "7EDBC161",
+    "type": 4,
+    "index": 22,
+    "bubble": 10,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 23,
+    "bundle": "7EDBC161",
+    "type": 4,
+    "index": 23,
+    "bubble": 10,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 24,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 24,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 25,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 25,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 26,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 26,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 27,
+    "bundle": "7EDBC161",
+    "type": 32,
+    "index": 27,
+    "bubble": -1,
+    "auth": "80802A1B",
+    "sense": null
+   },
+   {
+    "slot": 28,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 28,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 29,
+    "bundle": "7EDBC161",
+    "type": 5,
+    "index": 29,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 34,
+    "bundle": "7EDBC161",
+    "type": 29,
+    "index": 34,
+    "bubble": -1,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 35,
+    "bundle": "7EDBC161",
+    "type": 29,
+    "index": 35,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 36,
+    "bundle": "7EDBC161",
+    "type": 29,
+    "index": 36,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 37,
+    "bundle": "7EDBC161",
+    "type": 29,
+    "index": 37,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 83,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 0,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 84,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 85,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 2,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 86,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 87,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 4,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 88,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 89,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 90,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 91,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 92,
+    "bundle": "63A7C9C8",
+    "type": 5,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 96,
+    "bundle": "4786C0E0",
+    "type": 15,
+    "index": 0,
+    "bubble": -1,
+    "auth": "808008D0",
+    "sense": null
+   },
+   {
+    "slot": 97,
+    "bundle": "4786C0E0",
+    "type": 34,
+    "index": 1,
+    "bubble": -1,
+    "auth": "808004A4",
+    "sense": null
+   },
+   {
+    "slot": 98,
+    "bundle": "4786C0E0",
+    "type": 17,
+    "index": 2,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 99,
+    "bundle": "4786C0E0",
+    "type": 16,
+    "index": 3,
+    "bubble": -1,
+    "auth": "808008A3",
+    "sense": null
+   },
+   {
+    "slot": 100,
+    "bundle": "4786C0E0",
+    "type": 39,
+    "index": 4,
+    "bubble": -1,
+    "auth": "80802AEF",
+    "sense": "80802B18"
+   },
+   {
+    "slot": 101,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 5,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 102,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 6,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 103,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 7,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 104,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 8,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 105,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 9,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 106,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 10,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 107,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 11,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 108,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 12,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 109,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 13,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 110,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 14,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 111,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 15,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 112,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 16,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 113,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 17,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 114,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 18,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 115,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 19,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 116,
+    "bundle": "4786C0E0",
+    "type": 12,
+    "index": 20,
+    "bubble": -1,
+    "auth": "808022A5",
+    "sense": "80802C30"
+   },
+   {
+    "slot": 117,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 0,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 118,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 1,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 119,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 2,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 120,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 3,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 121,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 4,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 122,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 5,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 123,
+    "bundle": "74D68DD5",
+    "type": 3,
+    "index": 6,
+    "bubble": 10,
+    "auth": "808004FA",
+    "sense": "80800830"
+   },
+   {
+    "slot": 124,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 7,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 125,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 8,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 126,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 9,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 127,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 10,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 128,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 11,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 129,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 12,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 130,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 13,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 131,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 14,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 132,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 15,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 133,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 16,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 134,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 17,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 135,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 18,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 136,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 19,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 137,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 20,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 138,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 21,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 139,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 22,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 140,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 23,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 141,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 24,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 142,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 25,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 143,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 26,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 144,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 27,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 145,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 28,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 146,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 29,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 147,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 30,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 148,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 31,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 149,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 32,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 150,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 33,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 151,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 34,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 152,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 35,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 153,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 36,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 154,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 37,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 155,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 38,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 156,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 39,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 157,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 40,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 158,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 41,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 159,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 42,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 160,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 43,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 161,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 44,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 162,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 45,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 163,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 46,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 164,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 47,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 165,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 48,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 166,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 49,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 167,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 50,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 168,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 51,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 169,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 52,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 170,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 53,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 171,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 54,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 172,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 55,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 173,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 56,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 174,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 57,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 175,
+    "bundle": "74D68DD5",
+    "type": 1,
+    "index": 58,
+    "bubble": 10,
+    "auth": "8080071E",
+    "sense": "80800357"
+   },
+   {
+    "slot": 176,
+    "bundle": "74D68DD5",
+    "type": 2,
+    "index": 59,
+    "bubble": 10,
+    "auth": "80800868",
+    "sense": "808005D9"
+   },
+   {
+    "slot": 177,
+    "bundle": "74D68DD5",
+    "type": 5,
+    "index": 60,
+    "bubble": -1,
+    "auth": "808029A1",
+    "sense": null
+   },
+   {
+    "slot": 178,
+    "bundle": "74D68DD5",
+    "type": 4,
+    "index": 61,
+    "bubble": 10,
+    "auth": "808007D9",
+    "sense": "80800387"
+   },
+   {
+    "slot": 179,
+    "bundle": "74D68DD5",
+    "type": 17,
+    "index": 62,
+    "bubble": -1,
+    "auth": "80800725",
+    "sense": null
+   },
+   {
+    "slot": 180,
+    "bundle": "74D68DD5",
+    "type": 29,
+    "index": 63,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 181,
+    "bundle": "74D68DD5",
+    "type": 29,
+    "index": 64,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 182,
+    "bundle": "74D68DD5",
+    "type": 29,
+    "index": 65,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 183,
+    "bundle": "74D68DD5",
+    "type": 29,
+    "index": 66,
+    "bubble": 10,
+    "auth": "80800463",
+    "sense": null
+   },
+   {
+    "slot": 184,
+    "bundle": "74D68DD5",
+    "type": 33,
+    "index": 67,
+    "bubble": -1,
+    "auth": "80800750",
+    "sense": null
+   }
+  ]
+ },
+ "parts": {
+  "patrol": [
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "still loading"
+   },
+   {
+    "step": "tick",
+    "placed": [
+     {
+      "squad": "D2C22DCF/1/191",
+      "cells": [
+       7,
+       3,
+       0
+      ],
+      "generation": 1,
+      "objective": "34E80EED/3/18",
+      "task": 0
+     },
+     {
+      "squad": "D2C22DCF/1/192",
+      "cells": [
+       0,
+       7,
+       0,
+       0
+      ],
+      "generation": 1,
+      "objective": "34E80EED/3/18",
+      "task": 0
+     }
+    ],
+    "rows": [
+     {
+      "kind": "objective",
+      "slot": "34E80EED/3/18",
+      "tasks": [
+       1,
+       1
+      ],
+      "n": 1
+     },
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/191",
+      "generation": 1,
+      "cells": [
+       7,
+       3,
+       0
+      ],
+      "objective": "34E80EED/3/18",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/192",
+      "generation": 1,
+      "cells": [
+       0,
+       7,
+       0,
+       0
+      ],
+      "objective": "34E80EED/3/18",
+      "task": 0
+     }
+    ],
+    "note": "settled in bubble 0",
+    "respawn": {
+     "D2C22DCF/1/191": {
+      "after": "wipe",
+      "seconds": 20.0
+     },
+     "D2C22DCF/1/192": {
+      "after": "wipe",
+      "seconds": 20.0
+     }
+    }
+   },
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "again"
+   },
+   {
+    "step": "clear",
+    "source": "test clear",
+    "placed": [],
+    "rows": [
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/191",
+      "generation": 2,
+      "cells": [
+       0,
+       0,
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/192",
+      "generation": 2,
+      "cells": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "objective": null,
+      "task": null
+     }
+    ]
+   },
+   {
+    "step": "tick",
+    "placed": [
+     {
+      "squad": "D2C22DCF/1/191",
+      "cells": [
+       7,
+       3,
+       0
+      ],
+      "generation": 3,
+      "objective": "34E80EED/3/18",
+      "task": 0
+     },
+     {
+      "squad": "D2C22DCF/1/192",
+      "cells": [
+       0,
+       7,
+       0,
+       0
+      ],
+      "generation": 3,
+      "objective": "34E80EED/3/18",
+      "task": 0
+     }
+    ],
+    "rows": [
+     {
+      "kind": "objective",
+      "slot": "34E80EED/3/18",
+      "tasks": [
+       1,
+       1
+      ],
+      "n": 1
+     },
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/191",
+      "generation": 3,
+      "cells": [
+       7,
+       3,
+       0
+      ],
+      "objective": "34E80EED/3/18",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "D2C22DCF/1/192",
+      "generation": 3,
+      "cells": [
+       0,
+       7,
+       0,
+       0
+      ],
+      "objective": "34E80EED/3/18",
+      "task": 0
+     }
+    ],
+    "note": "after the clear",
+    "respawn": {
+     "D2C22DCF/1/191": {
+      "after": "wipe",
+      "seconds": 20.0
+     },
+     "D2C22DCF/1/192": {
+      "after": "wipe",
+      "seconds": 20.0
+     }
+    }
+   }
+  ],
+  "instance": [
+   {
+    "step": "tick",
+    "placed": [
+     {
+      "squad": "74D68DD5/1/36",
+      "cells": [
+       5
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/37",
+      "cells": [
+       5
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/38",
+      "cells": [
+       5
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/39",
+      "cells": [
+       5
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "rows": [
+     {
+      "kind": "objective",
+      "slot": "74D68DD5/3/1",
+      "tasks": [
+       1,
+       1,
+       1
+      ],
+      "n": 1
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 1,
+      "cells": [
+       5
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 1,
+      "cells": [
+       5
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 1,
+      "cells": [
+       5
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 1,
+      "cells": [
+       5
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "note": "settled in bubble 10, 2 members",
+    "respawn": {
+     "74D68DD5/1/36": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/37": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/38": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/39": {
+      "after": "wipe",
+      "seconds": 8.0
+     }
+    }
+   },
+   {
+    "step": "join",
+    "placed": [],
+    "rows": [],
+    "note": "a third member joins"
+   },
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "3 members, the order stands"
+   },
+   {
+    "step": "clear",
+    "source": "test clear",
+    "placed": [],
+    "rows": [
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     }
+    ]
+   },
+   {
+    "step": "tick",
+    "placed": [
+     {
+      "squad": "74D68DD5/1/36",
+      "cells": [
+       6
+      ],
+      "generation": 3,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/37",
+      "cells": [
+       6
+      ],
+      "generation": 3,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/38",
+      "cells": [
+       6
+      ],
+      "generation": 3,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/39",
+      "cells": [
+       6
+      ],
+      "generation": 3,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "rows": [
+     {
+      "kind": "objective",
+      "slot": "74D68DD5/3/1",
+      "tasks": [
+       1,
+       1,
+       1
+      ],
+      "n": 1
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 3,
+      "cells": [
+       6
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 3,
+      "cells": [
+       6
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 3,
+      "cells": [
+       6
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 3,
+      "cells": [
+       6
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "note": "after the clear: 3 members",
+    "respawn": {
+     "74D68DD5/1/36": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/37": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/38": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/39": {
+      "after": "wipe",
+      "seconds": 8.0
+     }
+    }
+   },
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "crota_s1_done",
+    "ended": true
+   },
+   {
+    "step": "clear",
+    "source": "test clear",
+    "placed": [],
+    "rows": [
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 4,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 4,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 4,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 4,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     }
+    ]
+   },
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "after the end and a clear"
+   }
+  ],
+  "endclear": [
+   {
+    "step": "tick",
+    "placed": [
+     {
+      "squad": "74D68DD5/1/36",
+      "cells": [
+       4
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/37",
+      "cells": [
+       4
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/38",
+      "cells": [
+       4
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "squad": "74D68DD5/1/39",
+      "cells": [
+       4
+      ],
+      "generation": 1,
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "rows": [
+     {
+      "kind": "objective",
+      "slot": "74D68DD5/3/1",
+      "tasks": [
+       1,
+       1,
+       1
+      ],
+      "n": 1
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 1,
+      "cells": [
+       4
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 1,
+      "cells": [
+       4
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 1,
+      "cells": [
+       4
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 1,
+      "cells": [
+       4
+      ],
+      "objective": "74D68DD5/3/1",
+      "task": 0
+     }
+    ],
+    "note": "settled, 1 member",
+    "respawn": {
+     "74D68DD5/1/36": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/37": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/38": {
+      "after": "wipe",
+      "seconds": 8.0
+     },
+     "74D68DD5/1/39": {
+      "after": "wipe",
+      "seconds": 8.0
+     }
+    }
+   },
+   {
+    "step": "clear",
+    "source": "end clear crota",
+    "placed": [],
+    "rows": [
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/36",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/37",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/38",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     },
+     {
+      "kind": "squad",
+      "slot": "74D68DD5/1/39",
+      "generation": 2,
+      "cells": [
+       0
+      ],
+      "objective": null,
+      "task": null
+     }
+    ]
+   },
+   {
+    "step": "tick",
+    "placed": [],
+    "rows": [],
+    "note": "after the end clear",
+    "ended": true
+   }
+  ]
+ },
+ "instance_respawn_after_end": {
+  "74D68DD5/1/36": null
+ }
+}

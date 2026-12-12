@@ -1,0 +1,30 @@
+# CROTA-R5 MOON RAID layer (2026-10-22; research/crota/NOTES_RAID5.md, research/crota/RAID_DESIGN.md): the user's raid "CHAMBER OF FLIES", entered
+# from the Hellmouth of Patrol the Moon. OPT-IN. Compose AFTER moon.txt and moon_beacons.txt (it adds to their xdr_instance_beacon with `+=`):
+#   play_x360.sh ... --frontier on --layer server/layers/moon.txt --layer server/layers/moon_beacons.txt --layer server/layers/moon_raid.txt
+#   staging: XDR_AWS_EXTRA_LAYERS=moon.txt,moon_beacons.txt,moon_raid.txt
+# What it turns on (handlers/instance_beacon_x360.py `raid`, the "raid" section of server/instances/moon_beacons.json), since RAID2-S
+# (research/crota/NOTES_RAID7.md, RAID_DESIGN.md section 6: the user's second pass, Sardok -> Phogoth -> Crota):
+#  * the Hellmouth beacon CHAMBER OF FLIES (on the user's mark hellmouth_instance_entrance; gated to world_consoles): the leader's hold launches the
+#    fireteam into director row 177 (The Dark Beyond's row: level 9, no matchmaking, flag 40), served here with act_moon_m6_reactor from
+#    server/scenarios_raid (start bubble 7 = the abyss, zone 411AE8CC = the user's abyss entry under the overlay crota-raid-2);
+#  * instance 1 (Sardok): THE LIGHT is a positional trigger at the user's light entrance (a member crossing y 352.5 in the hallway moves the fireteam
+#    to bubble 8 zone DC84314B, the lens entrance; no button); Sardok + minions + the adds at the user's marks A / B / C placed 8 s after the lens
+#    entry (server/scenarios_raid/sandbox_raid.json); the adds respawn 15 s after each wipe while the boss lives; LEAVE THE RAID at the abyss entry
+#    and at the lens entrance;
+#  * the chain: Sardok's squad wiped (a claimed unit death) -> SARDOK SLAIN, the lens taken back, 12 s, row 176 = moon_portal_2 (Phogoth + adds,
+#    the lens entrance); Phogoth -> row 186 = act_moon_m4_uppercitadel (CROTA-R6): the princes Dakoor and Garok + adds; both dead -> THE SWORD HAS
+#    FALLEN, the sword relic object on, Crota (Merok, plate "Crota") placed on lens_boss_spawn; his wipe -> RAID COMPLETE, 30 s, the return: row 41
+#    at the Hellmouth (bubble 2 zone 767553F6), on the mark.
+#  * loot by name (RAID2-L's server/layers/moon_raid_loot.txt defines the tables; without it a kill rolls the general squad_kill table):
+#    raid_sardok, raid_phogoth, raid_princes (each prince), raid_crota, raid_adds (every other raid squad).
+# Needs the client overlay crota-raid-2+r6 or later (crota-raid-3+r6 adds the enemies' levels, RAID2-L) (research/crota/scripts/raid_overlay.py; staging: install_abyss_overlay.sh into <storage>/crota_abyss, the
+# knob XDR_ABYSS_OVERLAY=on unchanged; an installed crota-raid-1+r6 is OUT OF DATE). Without this layer: no raid beacon at the Hellmouth
+# (moon_beacons.json's chamber "requires": "raid"), rows 176 / 177 are served by nothing (the lime screen; the map lock keeps them off the
+# director), the handler wraps nothing new.
+bap-gateway.xdr_instance_beacon+={"raid": true}
+bap-gateway.xdr_earth_overlay+=["scenarios", "sandbox"]
+bap-gateway.xdr_earth_scenarios_extra+=["/rpcs3/XeniaDestiny/server/scenarios_raid"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/scenarios_raid/sandbox_raid.json"]
+# row 186 (The Sword of Crota, the m4 phase): character flag 54 (n144); it also makes 181 / 186 visible on the director, where the map lock keeps
+# them locked (a chain launches them)
+bap-gateway.ws_character_unlocks+={"54": 2}

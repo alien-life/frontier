@@ -1,0 +1,5 @@
+xenia ~/.local/share/the-frontier/bin/feace2121dec71a3/xenia
+args ["--gpu=vulkan", "--discord=false", "--mount_cache=true", "--mount_scratch=true", "--xdr_kbm=true", "--apu=sdl", "--hid=any", "--storage_root=~/.local/share/the-frontier/storage", "--content_root=~/.local/share/the-frontier/storage/content", "--cache_root=~/.local/share/the-frontier/storage/cache", "--log_file=/dev/null", "--log_to_stdout=true", "--draw_resolution_scale_x=2", "--draw_resolution_scale_y=2", "--vulkan_pipeline_wait_ms=4", "--vulkan_async_shaders=true", "--vulkan_async_shader_budget_ms=2", "--vulkan_pipeline_hints=/tmp/the-frontier-20261030T013453Z/pipeline_hints.xpso", "--xdr_shader_hook=830C9A30:ptr=r4,skip=[r3+0x368+[r3+0x380]],dw=[r3+0x368+[r3+0x380]+4],dwunit=bytes,maxskip=0x100000,type=vs,flag=[r3+0x368]&0x20;830C9118:ptr=r4,skip=[r3+0x28+[r3+0x40]],dw=[r3+0x28+[r3+0x40]+4],dwunit=bytes,maxskip=0x100000,type=ps", "~/Games/disc.iso"]
+ports Ports { funnel_tcp: 41491, funnel_udp: 41149, notice: 43387, udp_base: 24000 }
+patch files 20
+gamertag Guardian1 xuid 0009F10000000001 vip 10.99.0.3

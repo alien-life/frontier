@@ -1,0 +1,10 @@
+.git
+bin/
+dist/
+data/
+manifest/
+docs/
+scripts/
+server-rs/target*/
+launcher/target*/
+**/__pycache__/

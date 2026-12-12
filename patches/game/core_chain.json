@@ -1,0 +1,43 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the chain pokes of play_x360.sh (group chain; the words are the same ones XDR_POKE applies)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "chain_launch_done",
+      "group": "chain",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82816418",
+          "orig": "409A0074",
+          "new": "60000000"
+        },
+        {
+          "addr": "0x8281641C",
+          "orig": "81610058",
+          "new": "60000000"
+        },
+        {
+          "addr": "0x82816420",
+          "orig": "A3CB0050",
+          "new": "60000000"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/scripts/run_chain_patch_x360.py 6/6"
+      ],
+      "notes": "sandbox chain: the requested activity is launched without the director (three words of helper 0x82816390).",
+      "from": {
+        "platform": "ps3",
+        "patch": "Chain: launch the activity the server marks done (#23)",
+        "addr": "0x41D038, 0x41D03C, 0x41D040"
+      }
+    }
+  ]
+}

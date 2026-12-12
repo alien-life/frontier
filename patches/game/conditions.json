@@ -1,0 +1,101 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "conditions",
+  "about": "shared world conditions for trigger `world` patches (what the client's own memory says it is doing). Include this file in XDR_PATCH_FILES whenever a world patch names one of these (xpatch.py stage does it for you).",
+  "default_on": false,
+  "patches": [],
+  "conditions": {
+    "in_world": {
+      "read": {
+        "addr": "0x8353A6E4",
+        "via": [
+          "0x114"
+        ],
+        "size": 4
+      },
+      "op": "==",
+      "value": "0x23",
+      "about": "the connect state manager is in state 0x23 (activity:in_world); all of patrol, Tower, missions, Crucible",
+      "evidence": "x360_state.py: state = *(*(0x8353A6E4)+0x114); 0x23 in every in-world row of runs/20261006T101937Z-T3-patrol",
+      "stable_ms": 1500,
+      "release_ms": 1500
+    },
+    "in_orbit": {
+      "read": {
+        "addr": "0x8353A6E4",
+        "via": [
+          "0x114"
+        ],
+        "size": 4
+      },
+      "op": "==",
+      "value": "0x1A",
+      "about": "connect state 0x1A (setup:orbit): the orbit screen",
+      "evidence": "CONNECT_STATES.md; connect_state.tsv of T3-patrol (0x1a at 60 s)",
+      "stable_ms": 1000,
+      "release_ms": 1000
+    },
+    "in_patrol": {
+      "all": [
+        {
+          "read": {
+            "addr": "0x8353A6E4",
+            "via": [
+              "0x114"
+            ],
+            "size": 4
+          },
+          "op": "==",
+          "value": "0x23"
+        },
+        {
+          "read": {
+            "addr": "0x833475BC",
+            "via": [
+              "0x110C"
+            ],
+            "size": 4
+          },
+          "op": "==",
+          "value": "0x38"
+        }
+      ],
+      "about": "in the world and the simulation's current bubble handle is 0x38 (bubble 7: the patrol's landing bubble)",
+      "evidence": "x360_state.py: sim_bubble = *(*(0x833475BC) + 0x110C); runs 20261006T101937Z-T3-patrol (0x38 in patrol) and 20261006T103636Z-T3-tower (0x18 in the Tower)",
+      "stable_ms": 1500,
+      "release_ms": 1500
+    },
+    "in_tower": {
+      "all": [
+        {
+          "read": {
+            "addr": "0x8353A6E4",
+            "via": [
+              "0x114"
+            ],
+            "size": 4
+          },
+          "op": "==",
+          "value": "0x23"
+        },
+        {
+          "read": {
+            "addr": "0x833475BC",
+            "via": [
+              "0x110C"
+            ],
+            "size": 4
+          },
+          "op": "==",
+          "value": "0x18"
+        }
+      ],
+      "about": "in the world and the simulation's current bubble handle is 0x18 (the Tower's bubble)",
+      "evidence": "x360_state.py: sim_bubble = *(*(0x833475BC) + 0x110C); runs 20261006T101937Z-T3-patrol (0x38 in patrol) and 20261006T103636Z-T3-tower (0x18 in the Tower)",
+      "stable_ms": 1500,
+      "release_ms": 1500
+    }
+  }
+}

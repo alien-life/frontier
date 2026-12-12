@@ -1,0 +1,470 @@
+{
+ "titan": {
+  "equipped": {
+   "0": 776,
+   "1": 1103,
+   "2": 1096,
+   "3": 1098,
+   "4": 1106,
+   "5": 1100,
+   "6": {
+    "index": 2078,
+    "pattern": 29
+   },
+   "7": {
+    "index": 2210,
+    "pattern": 18
+   },
+   "8": {
+    "index": 2102,
+    "pattern": 19
+   },
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "11": 892,
+   "12": 856
+  },
+  "bag": [
+   {
+    "index": 2080,
+    "pattern": 31
+   },
+   {
+    "index": 2101,
+    "pattern": 17
+   },
+   {
+    "index": 2108,
+    "pattern": 5
+   },
+   {
+    "index": 2119,
+    "pattern": 9
+   },
+   {
+    "index": 2121,
+    "pattern": 14
+   },
+   {
+    "index": 2202,
+    "pattern": 5
+   },
+   {
+    "index": 2204,
+    "pattern": 17
+   },
+   {
+    "index": 2206,
+    "pattern": 9
+   },
+   {
+    "index": 2208,
+    "pattern": 14
+   },
+   {
+    "index": 3166,
+    "pattern": 15
+   },
+   {
+    "index": 3167,
+    "pattern": 18
+   },
+   {
+    "index": 2072,
+    "pattern": 41
+   },
+   {
+    "index": 2075,
+    "pattern": 42
+   },
+   {
+    "index": 2076,
+    "pattern": 43
+   },
+   {
+    "index": 2071,
+    "pattern": 40
+   },
+   {
+    "index": 2104,
+    "pattern": 20
+   },
+   {
+    "index": 2205,
+    "pattern": 19
+   },
+   {
+    "index": 2207,
+    "pattern": 20
+   },
+   1093,
+   1089,
+   1091,
+   1115,
+   1108,
+   1110,
+   1118,
+   1112,
+   {
+    "index": 3054,
+    "pattern": 21
+   },
+   {
+    "index": 3051,
+    "pattern": 21
+   },
+   {
+    "index": 3048,
+    "pattern": 21
+   },
+   {
+    "index": 1804,
+    "bucket": 27
+   },
+   {
+    "index": 3007,
+    "bucket": 27
+   },
+   {
+    "index": 1805,
+    "bucket": 27
+   },
+   {
+    "index": 1806,
+    "bucket": 27
+   }
+  ],
+  "abilities": [
+   30,
+   2,
+   5,
+   7,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ],
+  "replace_loadout_bag": true,
+  "unlocks": {
+   "454": 2
+  }
+ },
+ "hunter": {
+  "equipped": {
+   "0": 775,
+   "1": 941,
+   "2": 934,
+   "3": 936,
+   "4": 944,
+   "5": 938,
+   "6": {
+    "index": 2078,
+    "pattern": 29
+   },
+   "7": {
+    "index": 2210,
+    "pattern": 18
+   },
+   "8": {
+    "index": 2102,
+    "pattern": 19
+   },
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "11": 892,
+   "12": 853
+  },
+  "bag": [
+   {
+    "index": 2080,
+    "pattern": 31
+   },
+   {
+    "index": 2101,
+    "pattern": 17
+   },
+   {
+    "index": 2108,
+    "pattern": 5
+   },
+   {
+    "index": 2119,
+    "pattern": 9
+   },
+   {
+    "index": 2121,
+    "pattern": 14
+   },
+   {
+    "index": 2202,
+    "pattern": 5
+   },
+   {
+    "index": 2204,
+    "pattern": 17
+   },
+   {
+    "index": 2206,
+    "pattern": 9
+   },
+   {
+    "index": 2208,
+    "pattern": 14
+   },
+   {
+    "index": 3166,
+    "pattern": 15
+   },
+   {
+    "index": 3167,
+    "pattern": 18
+   },
+   {
+    "index": 2072,
+    "pattern": 41
+   },
+   {
+    "index": 2075,
+    "pattern": 42
+   },
+   {
+    "index": 2076,
+    "pattern": 43
+   },
+   {
+    "index": 2071,
+    "pattern": 40
+   },
+   {
+    "index": 2104,
+    "pattern": 20
+   },
+   {
+    "index": 2205,
+    "pattern": 19
+   },
+   {
+    "index": 2207,
+    "pattern": 20
+   },
+   930,
+   931,
+   927,
+   953,
+   946,
+   948,
+   956,
+   950,
+   {
+    "index": 3054,
+    "pattern": 21
+   },
+   {
+    "index": 3051,
+    "pattern": 21
+   },
+   {
+    "index": 3048,
+    "pattern": 21
+   },
+   {
+    "index": 1804,
+    "bucket": 27
+   },
+   {
+    "index": 3007,
+    "bucket": 27
+   },
+   {
+    "index": 1805,
+    "bucket": 27
+   },
+   {
+    "index": 1806,
+    "bucket": 27
+   }
+  ],
+  "abilities": [
+   31,
+   3,
+   6,
+   1,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ],
+  "replace_loadout_bag": true,
+  "unlocks": {
+   "454": 2
+  }
+ },
+ "warlock": {
+  "equipped": {
+   "0": 779,
+   "1": 1265,
+   "2": 1258,
+   "3": 1260,
+   "4": 1268,
+   "5": 1262,
+   "6": {
+    "index": 2078,
+    "pattern": 29
+   },
+   "7": {
+    "index": 2210,
+    "pattern": 18
+   },
+   "8": {
+    "index": 2102,
+    "pattern": 19
+   },
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "11": 892,
+   "12": 859
+  },
+  "bag": [
+   {
+    "index": 2080,
+    "pattern": 31
+   },
+   {
+    "index": 2101,
+    "pattern": 17
+   },
+   {
+    "index": 2108,
+    "pattern": 5
+   },
+   {
+    "index": 2119,
+    "pattern": 9
+   },
+   {
+    "index": 2121,
+    "pattern": 14
+   },
+   {
+    "index": 2202,
+    "pattern": 5
+   },
+   {
+    "index": 2204,
+    "pattern": 17
+   },
+   {
+    "index": 2206,
+    "pattern": 9
+   },
+   {
+    "index": 2208,
+    "pattern": 14
+   },
+   {
+    "index": 3166,
+    "pattern": 15
+   },
+   {
+    "index": 3167,
+    "pattern": 18
+   },
+   {
+    "index": 2072,
+    "pattern": 41
+   },
+   {
+    "index": 2075,
+    "pattern": 42
+   },
+   {
+    "index": 2076,
+    "pattern": 43
+   },
+   {
+    "index": 2071,
+    "pattern": 40
+   },
+   {
+    "index": 2104,
+    "pattern": 20
+   },
+   {
+    "index": 2205,
+    "pattern": 19
+   },
+   {
+    "index": 2207,
+    "pattern": 20
+   },
+   1255,
+   1251,
+   1253,
+   1277,
+   1270,
+   1272,
+   1280,
+   1274,
+   {
+    "index": 3054,
+    "pattern": 21
+   },
+   {
+    "index": 3051,
+    "pattern": 21
+   },
+   {
+    "index": 3048,
+    "pattern": 21
+   },
+   {
+    "index": 1804,
+    "bucket": 27
+   },
+   {
+    "index": 3007,
+    "bucket": 27
+   },
+   {
+    "index": 1805,
+    "bucket": 27
+   },
+   {
+    "index": 1806,
+    "bucket": 27
+   }
+  ],
+  "abilities": [
+   23,
+   8,
+   13,
+   4,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ],
+  "replace_loadout_bag": true,
+  "unlocks": {
+   "454": 2
+  }
+ },
+ "_comment": [
+  "Generated by server/research/make_play_loadouts.py - do not edit, run the script. game/arsenal.json loadouts.B (game-modding, tools/make_arsenal.py; patterns as that file says: live or INFERRED) with the play loadout's subclass (slot 0), emblem (slot 12), ability entries and base perks; four shaders in the bag (bucket 27: Bittersteel, Default Shader, Revenant, The Hanged Man) and unlock flag 454 for the shader slot (R184). Weapons and ships carry their pattern, also in the bag (the server keeps it with the item: equipping it from the menu writes it into the gear entry). replace_loadout_bag: switching presets takes the bag items of the earlier loadout out (not loot, not what the player wears by choice). One exotic weapon and one exotic armour piece worn at most (the game's rule: with more the character screen refuses every swap); swapped with the bag [slot, exotic, worn instead]: {\"titan\": [[8, 2071, 2102]], \"hunter\": [[8, 2071, 2102]], \"warlock\": [[8, 2071, 2102]]}."
+ ]
+}

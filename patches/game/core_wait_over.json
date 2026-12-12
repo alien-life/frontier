@@ -1,0 +1,28 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the wait_over pokes of play_x360.sh (group wait_over; the words are the same ones XDR_POKE applies)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "crucible_wait_over",
+      "group": "wait_over",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x827DD244",
+          "orig": "817E003C",
+          "new": "39600000"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/pvp/NOTES_P2.md (the fast group); NOTES_M4 for the Devils' Lair node"
+      ],
+      "notes": "The matchmaking wait ends one tick after the quorum (the record's timeout read as 0). Also skips the Devils' Lair node's 60 s strike search."
+    }
+  ]
+}

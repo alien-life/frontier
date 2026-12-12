@@ -1,0 +1,8 @@
+# alpha.6 (OVL-SHIP, research/release/NOTES_OVL_SHIP.md; the user 2026-10-25: "let's immediately start the alpha client build ... people are
+# actively wanting to raid and searching for it"): every alpha.6 launcher builds the crota_abyss overlay from the player's own disc, so the
+# console gates open to every console. world_consoles "*" (instance_beacon_x360: THE ABYSS / THE LENS / CHAMBER OF FLIES and the Hellmouth
+# jump) and the Wall's overlay_consoles "*" (wall_x360: the Ultra Captain finale). Composed LAST (after moon_beacons.txt, wall.txt and
+# wall_staging.txt / prod_consoles.txt: a shallow merge replaces world_consoles; xdr_wall is restated whole). Only with the version gate at
+# min_launcher 0.1.0-alpha.6 on that world (older launchers hold no overlay). Tests: server/tests/test_moon_beacons.py K9 / K10.
+bap-gateway.xdr_instance_beacon+={"world_consoles": ["*"]}
+bap-gateway.xdr_wall={"area":"wall","row":126,"auto_leave_s":30.0,"overlay_consoles":["*"]}

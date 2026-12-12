@@ -1,0 +1,28 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the boot-required pokes of play_x360.sh (group boot-required; the words are the same ones XDR_POKE applies)",
+  "default_on": true,
+  "patches": [
+    {
+      "name": "manifest_signature_gate",
+      "group": "boot-required",
+      "trigger": "boot",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x833DB860",
+          "orig": "01",
+          "new": "00"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "FINDINGS X74"
+      ],
+      "notes": "The content manifest's signature check byte (.data); 1 -> 0 lets the client accept the unsigned manifest our server serves. Needed by every session (run_xenia.sh's default XDR_POKE)."
+    }
+  ]
+}

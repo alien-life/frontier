@@ -1,0 +1,45 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "wwise_stream_guard",
+  "about": "G1 WWG-2 Wwise stream guard (PLAN_STAB1 G1; NOTES_KBC KBC-7..9; NOTES_STAB1_G). The top prod crash family (KBC KeBugCheck(0), and with A2 on fault:write:82F79838) is one race: a deferred auto-stream task (160 bytes) is destroyed and freed while the AK::EventManager thread is inside the task method 0x8301DBD0. Its two virtual calls then go through a base vtable (pure slots: KeBugCheck), through 820BA8C4's slot 13 = another class's destructor 0x830200B0 (writes the vptr 0x820B8150 into the freed block, which the next tlsf_malloc(160) follows into .rdata = 82F79838), or through a TLSF link (X594). The guard makes both calls only when the task's vtable word is one of the two live concrete auto-stream vtables (0x820BAC20 device A, 0x820BAD48 device B: the only vtables besides the abstract 820BA9D8 / 820BAB28 that reach the method's callers); anything else returns through the method's own epilogue (void). Skips are counted in the I5 guard block 0x83703C00 (+0x40 slot-13 site, +0x44 slot-1 site, +0x48 the last refused word). Works with or without wwise_guard.json / wwise_purecall.json. Only with XDR_WWISE_STREAM_GUARD=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "wwise_stream_guard",
+      "group": "wwise_stream_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332C900",
+          "orig": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "816300003D80820C398CAC207C8B604041860018398C01287C8B60404186000C39800040480000344BCF12D0817F00003D80820C398CAC207C8B604041860018398C01287C8B60404186000C39800044480000084BCF136C3D408370394A3C003C60584760634231800A00007C8018004186001038000001900A0004906A00007D2A602E392900017D2A612E916A00484BCF139C",
+          "notes_site": "cave 0x8332C900..0x8332C993: two entry stubs (slot-13 load 0x8332C900, slot-1 load 0x8332C92C): the displaced lwz r11,0(rX), then r11 == 0x820BAC20 or 0x820BAD48 -> back to the next word; else the skip path: I5 header on first use, +0x40 / +0x44 += 1, +0x48 = the refused word, b 0x8301DD2C (the method's epilogue)"
+        },
+        {
+          "addr": "0x8301DBF4",
+          "orig": "81630000",
+          "new": "4830ED0C",
+          "notes_site": "0x8301DBF4 lwz r11,0(r3) (the vptr for the slot-13 call at 0x8301DC08) -> b 0x8332C900"
+        },
+        {
+          "addr": "0x8301DCBC",
+          "orig": "817F0000",
+          "new": "4830EC70",
+          "notes_site": "0x8301DCBC lwz r11,0(r31) (the vptr for the slot-1 call at 0x8301DCCC) -> b 0x8332C92C"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261102/NOTES_STAB1_G.md",
+        "research/playtest/pt_20261102/PLAN_STAB1.md section 3",
+        "research/playtest/pt_20261102/stab1g/test_wwise_stream_guard.py (Unicorn: the game's method, every task state)",
+        "research/playtest/pt_20261102/stab1g/test_tlsf_vptr.py (Unicorn: the 82F79838 signature without the guard, none with it)",
+        "research/playtest/pt_20261027/NOTES_KBC.md KBC-7..KBC-9"
+      ],
+      "notes": "Three sites, the cave first (sites are written in order; boot trigger). A live task (820BAC20 / 820BAD48) runs the method unchanged: the only extra work is the two compares, r12 and cr1 as scratch (the method sets r12 only in its epilogue and never reads cr1). Behaviour change on a non-live task: the original crashes for every state except 820BAB28 at the slot-1 site (the intermediate destructor 0x83021CA0 under way on the IOThread), where it called 0x83021A88 on the half-destroyed task; the guard returns instead and so skips the device notify 0x83023D60 / 0x83023DD0 for that task. A stream that loses its task this way may lose one sound (watch 'no sound cue' reports). The TLSF backstop (safe-unlink in 0x82F79838, double-free ignore in 0x82F7A448) is not in this file: NOTES_STAB1_G.md STAB1G-4."
+    }
+  ]
+}

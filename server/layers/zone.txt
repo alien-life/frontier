@@ -1,0 +1,15 @@
+# P7 ZONE layer (research/impl/p7/NOTES_P7.md): the contested zone's controller (handlers/zone_x360.py, rules in handlers/zone_model.py). One RULE.KEY=JSON per line; OFF unless composed:
+#   play_x360.sh ... --layer server/layers/econ.txt --layer server/layers/venus.txt --layer server/layers/zone.txt      (econ.txt first: the extraction table fr2:zone_extract is P1's)
+# Design ("row" faction mode, NOTES_P7 P7-7 .. P7-12): the faction a unit fights with is fixed when its body is made, so the controller cannot flip it later (a re-sent sensor row reaches the
+# client and changes nothing the damage code reads). Instead every member that JOINS an activity row named by a zone gets its own hostile faction (16 + member index) in its player sensor
+# row; every other row gives 0. Players hurt each other in exactly the zone's row (P7-11, run p7c: damage in a PvE row works without a lever) and nowhere else (row 40 control: no damage).
+# The zone itself is bubble 9 (Ember Caves) of that row: items granted there are CARRIED; a player kill moves the victim's carried items to the killer (the victim's own gateway link takes
+# them, the killer's gives them: P7-12), an AI kill or a disconnect destroys them; leaving the bubble alive (exit chain to row 40), going to orbit or walking into an extraction trigger
+# clears the ledger and rolls the zone extraction table.
+# Events emitted: zone_enter, zone_exit, zone_extract, zone_destroy, pvp_kill, player_death. Control and status: tools/zone_ctl.py --run <server run>.
+# NOT DONE (open): the row is Patrol Venus itself (42), so all of Venus is a PvP row while this layer is on; a separate "hot Venus" stand-in row (201 / 202, P5's stand-ins) and a start inside
+# Ember Caves (a venus `variants` entry with start_bubble 9 and the bubble's spawn-zone hash; the gate records it as spawn_zones_b9) have not been run.
+bap-gateway.xdr_handlers_early+=["zone_x360.py"]
+bap-gateway.xdr_zone={"faction": "row", "fair": "log", "portal_cooldown_s": 90, "state_file": "/rpcs3/XeniaDestiny/server/state/zone_state.json", "zones": {"ember_caves": {"label": "EMBER CAVES", "rows": [42], "scenario": "venus_patrols_1", "bubbles": [9], "exit_row": 40, "emit_kills": true, "hud": {"enter": 88}, "extract": {"triggers": [], "on_leave": "extract", "on_orbit": "extract", "on_disconnect": "destroy", "min_items": 1, "reward_table": "fr2:zone_extract"}}}}
+# the economy overlay (P1) rolls its zone kill tables in these bubbles
+bap-gateway.xdr_fr2_zone_bubbles+={"venus_patrols_1": [9]}

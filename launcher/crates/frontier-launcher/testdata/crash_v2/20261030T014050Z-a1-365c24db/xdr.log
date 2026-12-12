@@ -1,0 +1,52 @@
+i> 000122B2 XDR: release mode: every guest socket through the funnel at 127.0.0.1:41491/41149, udp port base 24000
+i> 000122AE XDR: fireteam event {"event":"fireteam","leader":"","members":[]}
+i> 000122AE XDR: fireteam event {"event":"fireteam","leader":"0009F10000000001","members":["0009F10000000001"]}
+i> 000122AE XDR: fireteam event {"event":"fireteam","leader":"0009F10000000001","members":["0009F10000000001","0009F10000000006"]}
+i> F8000004 XDR: frames swaps 2-9000: 8999 intervals, p50 33.5 ms, p95 36.5 ms, p99 41.5 ms, max 205.8 ms; >= 40 ms 108, >= 50 ms 39, >= 100 ms 12
+i> F8000004 XDR: vram swap 9000: heap 0 local 6536 / 10776 MB (size 12032), heap 1 88 / 15875 MB (size 16009), heap 2 local 60 / 160 MB (size 256); render targets 107 (4988 MB, 107 created, map 107, pending free 0, trimmed 0 / 0 MB), textures 989 (455 MB, vma 455 / 992 MB), scaled resolve 128 MB (sparse, released 0, pending free 0), shared memory 288 MB
+i> F8000004 XDR: hitch-why: swap 9124: pipelines-wait 0 ms, translate 0 ms, draw-time creations 0, textures uploaded 159249664/784 in 0 ms, resolves 83, readbacks 23 in 0 ms, submissions 1
+i> F8000004 XDR: hitch 78 ms before swap 9152
+i> F8000004 XDR: hitch 103 ms before swap 9302
+i> F8000004 XDR: hitch-why: swap 9302: pipelines-wait 0 ms, translate 0 ms, draw-time creations 0, textures uploaded 56969104/102 in 0 ms, resolves 109, readbacks 92 in 0 ms, submissions 1
+i> F8000004 XDR: hitch 87 ms before swap 9549
+i> F8000004 XDR: hitch 70 ms before swap 9559
+i> F8000004 XDR: MEM_WRITE 1F818FD4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8163D0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8163D4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8173D0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8173D4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816BD0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816BD4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816E10 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816E14 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816ED0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F816ED4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815110 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815114 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815410 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815414 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8164D0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8164D4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817C90 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817C94 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815F10 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F815F14 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817F10 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817F14 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8188D0 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F8188D4 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817B50 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817B54 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817F50 <- EDFEFFFF
+i> F8000004 XDR: MEM_WRITE 1F817F54 <- EDFEFFFF
+i> F80000E8 XDR: kbm: menu cursor gone
+i> F80000E8 XDR: kbm: in control (mouse look)
+i> F8000004 XDR: hitch 78 ms before swap 9152
+i> F8000004 XDR: vizstat frame 9300 viz 0 begins 315 surveys 315 killed 0 predicated 0 visible 0 skipped 0 hostq 6643 zpd 13286 zpd_end 6643 resolves 28433 rbk 11121 rbk_bytes 168855040 memexport 0
+i> F8000004 XDR: hitch 103 ms before swap 9302
+i> F8000004 XDR: hitch-why: swap 9302: pipelines-wait 0 ms, translate 0 ms, draw-time creations 0, textures uploaded 56969104/102 in 0 ms, resolves 109, readbacks 92 in 0 ms, submissions 1
+i> F8000004 XDR: hitch 87 ms before swap 9549
+i> F8000004 XDR: hitch 70 ms before swap 9559
+i> F8000004 XDR: vizstat frame 9600 viz 0 begins 345 surveys 345 killed 0 predicated 0 visible 0 skipped 0 hostq 8786 zpd 17572 zpd_end 8786 resolves 34965 rbk 14050 rbk_bytes 188745216 memexport 0
+i> 000122AE XDR: notice show id=regroup title="THE TOWER IS REGROUPING" sub="The Tower's host left. Back in the Tower in a moment." countdown_s=15.0 ttl_s=18.0 style=default
+!> F80000F0 XDR: guest RtlRaiseException code A04D5357 flags 00000000 address 82CD7E98 params [] thread '' lr 82CD7F08

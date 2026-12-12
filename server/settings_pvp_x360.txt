@@ -1,0 +1,47 @@
+# XeniaDestiny server settings layer for Crucible (PvP) maps (work package P3, 2026-10-07). Same form as settings_x360.txt:
+# RULE.KEY=JSON per line; make_rules.py applies the lines in order and a later line for a key REPLACES its whole value (dict values are
+# not merged), so the two flag dictionaries below restate the patrol layer's entries and add the PvP ones.
+# Compose it AFTER destiny_re/play/{server,sandbox,patrol}_settings.txt (play_x360.sh --activity patrol) and before --setting lines.
+# Until play_x360.sh has a switch for it, pass the non-comment lines as --setting lines (XeniaDestiny/research/pvp/NOTES_P3.md P3-4).
+# Regenerate the scenarios with: python3 XeniaDestiny/research/pvp/make_pvp_scenarios.py
+
+# The scenario root: handlers/pvp_x360.py (installed by handlers/bap_x360.py when this names it) lists
+# XeniaDestiny/server/scenarios_pvp/ after the rule's own ah_scenarios_dir (the PvE directories stay as they are). The 11 map
+# directories claim the map rows 58-112 (+113 Trials, developer rows 452 / 454 / 463 / 464) by their own definition names.
+bap-gateway.xdr_pvp_overlay=["scenarios", "match"]
+
+# P5 (research/pvp/NOTES_P5.md P5-1): the player SPAWNS on a real Crucible launch only if its player sensor row carries faction = 16 + team
+# (the client's start-point method matches a landing point's team byte + 0x10 against the faction; the stock row sends 0, so nothing
+# matches and the player never spawns). handlers/pvp_match_x360.py adds 16 to the faction of every player sensor row of a PvP row (the
+# playlist rows of the variants file and the map rows); PvE rows (Patrol 40 ...) keep faction 0. {"team_faction_base": 16, "rows": "pvp"|"all"|[..]}.
+bap-gateway.xdr_pvp_match=true
+
+# P7 (research/pvp/NOTES_P7.md): the gametype engine v0 (handlers/pvp_match_x360.py): a count-down clock on the HUD (the type-17 lifetime_timer row),
+# a scoreboard row filled from the clients' kill reports (kind-18 incidents), the end on the score or time limit (Lifetime 7 = post game, 30 s later
+# Lifetime 8, the client then relaunches the playlist). Rules per mode (launch era): Rumble 2500 / Clash 10000 / Skirmish 5000 / Control 20000 points,
+# 10 minutes (Control 12). `true` = those defaults; a dict overrides (time_limit, score_limit, kill, assist, post_game, columns, inject ...; see the
+# module header). Remove the line (or set false) for the P5 behaviour: spawn only, a clock that does not run, no score, no end.
+bap-gateway.xdr_pvp_engine=true
+
+# Rows that name no scenario of their own (playlists 7-9, 44-57, 292-300 ...) pick a map: pvp_factory when the playlist offers it, else
+# the first on-disc map it lists (research/pvp/make_pvp_scenarios.py, scenarios_pvp/variants.json). NOTE: ah_activity_variants is ONE
+# table; a content pack (--content) writes its own file to the same key, and the later line wins.
+bap-gateway.ah_activity_variants="/rpcs3/XeniaDestiny/server/scenarios_pvp/variants.json"
+
+# Unlocks a Crucible launch needs (NOTES_P1.md section 6 step 1): account flag A 50 and B 12 (B 2 / B 9 stay unset), the default B 165-167
+# kept; character flag 468 (the developer rows 452-466 need only it) on top of the patrol layer's character flags. ws_universe_flags=1
+# makes ws_all_activities count (every row visible and unlocked, the world transition skips its DLC / level tests, R221 / F759).
+bap-gateway.ws_all_activities=true
+bap-gateway.ws_universe_flags=1
+bap-gateway.ws_account_unlocks={"50": 2}
+bap-gateway.ws_account_unlocks_b={"12": 2, "165": 2, "166": 2, "167": 2}
+bap-gateway.ws_character_unlocks={"38": 2, "40": 2, "455": 2, "458": 2, "459": 2, "460": 2, "461": 2, "468": 2}
+# The launch screen's level test (map rows ask level 1-15, Trials 20).
+bap-gateway.ws_peer_level_min=20
+
+# The reward tracker (360 0x8278D6E8, twin of PS3 sub_41E2E0, destiny_re F628) reads the character's entry for EVERY progression in the launched row's
+# reward list and crashed the guest at 0x8278D7CC (null read) on a Crucible launch whose character lacked it: row 46 (Eternal War, Clash) lists exactly
+# one, progression 120 (0x78; read from the stuck guest, run 20261007T182929Z-p3-d). ws_record_progressions puts every listed progression into every
+# character (value 0) at 504. This line replaces the patrol layer's {"40": [119]}, so it restates it. The lists of the other Crucible rows were not read:
+# 120 is a guess for them (INFERRED); a crash at 0x8278D7CC with another r4 names the missing one.
+bap-gateway.ws_record_progressions={"40": [119], "46": [120]}

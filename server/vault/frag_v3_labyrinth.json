@@ -1,0 +1,452 @@
+{
+ "fragment": "v3_labyrinth",
+ "bubbles": {
+  "17": {
+   "squads": [
+    {
+     "select": "DAFF45EA/1/27",
+     "objective": "DAFF45EA/3/29",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/34",
+     "objective": "DAFF45EA/3/36",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/41",
+     "objective": "DAFF45EA/3/43",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/49",
+     "objective": "DAFF45EA/3/48",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/55",
+     "objective": "DAFF45EA/3/57",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/63",
+     "objective": "DAFF45EA/3/62",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/69",
+     "objective": "DAFF45EA/3/71",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/76",
+     "objective": "DAFF45EA/3/78",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/83",
+     "objective": "DAFF45EA/3/85",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/90",
+     "objective": "DAFF45EA/3/92",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/97",
+     "objective": "DAFF45EA/3/99",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    },
+    {
+     "select": "DAFF45EA/1/104",
+     "objective": "DAFF45EA/3/106",
+     "units": [
+      2
+     ],
+     "generation": 1,
+     "i54": 1,
+     "task": 0
+    }
+   ],
+   "objectives": [
+    {
+     "slot": "DAFF45EA/3/29",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/36",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/43",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/48",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/57",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/62",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/71",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/78",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/85",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/92",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/99",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "DAFF45EA/3/106",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    }
+   ],
+   "actors": [
+    {
+     "select": "all",
+     "generation": 1,
+     "spawn": true
+    }
+   ],
+   "rows": [
+    {
+     "slot": "DAFF45EA/4/1",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "DAFF45EA/4/2",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    }
+   ],
+   "respawn": "never",
+   "delay": 3.0,
+   "encounter": {
+    "type": "labyrinth",
+    "replace": true,
+    "deadline": 10,
+    "squads": [
+     {
+      "select": "DAFF45EA/1/27",
+      "objective": "DAFF45EA/3/29",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/34",
+      "objective": "DAFF45EA/3/36",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/41",
+      "objective": "DAFF45EA/3/43",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/49",
+      "objective": "DAFF45EA/3/48",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/55",
+      "objective": "DAFF45EA/3/57",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/63",
+      "objective": "DAFF45EA/3/62",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/69",
+      "objective": "DAFF45EA/3/71",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/76",
+      "objective": "DAFF45EA/3/78",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/83",
+      "objective": "DAFF45EA/3/85",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/90",
+      "objective": "DAFF45EA/3/92",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/97",
+      "objective": "DAFF45EA/3/99",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     },
+     {
+      "select": "DAFF45EA/1/104",
+      "objective": "DAFF45EA/3/106",
+      "units": [
+       2
+      ],
+      "generation": 1,
+      "i54": 1,
+      "task": 0
+     }
+    ],
+    "wipe": {
+     "transfer": {
+      "bubble": 17,
+      "zone": "A3BE311F",
+      "members": "all"
+     },
+     "regenerate": true
+    },
+    "exit": {
+     "monitor": "43E66B43/28/85",
+     "member": "all",
+     "at_least": 1,
+     "success": {
+      "transfer": {
+       "bubble": 18,
+       "zone": "E2207C3B",
+       "members": "all",
+       "delay": 4
+      },
+      "skip_transfer": {
+       "bubble": 18,
+       "zone": "D40694CE",
+       "members": "all",
+       "delay": 4
+      }
+     },
+     "checkpoint": "labyrinth"
+    },
+    "_about": "V3: the Gorgon's Gaze with the team rules (a sighting starts 10 s for that squad; ANY member's kill of the squad saves the team; else the team goes back to the ledge and the Gorgons are placed again) and the exit: every player inside the volume 43E66B43/28/83 ends it and orders the team to the jumping puzzle."
+   }
+  }
+ },
+ "beats": [
+  {
+   "name": "v3_chest_gorgons_left",
+   "on": {
+    "event": "incident",
+    "match": "interaction",
+    "bubble": 17,
+    "nth": 1
+   },
+   "loot": "vault:chest_gorgons_left",
+   "loot_to": "self",
+   "once": true,
+   "delay": 0.3,
+   "bubble": 17,
+   "note": "V3: the left Gorgons' chest (object DAFF45EA/4/1): the 1st interaction in bubble 17 pays vault:chest_gorgons_left once per link (no weekly lock; the hash is read from the first opening)"
+  },
+  {
+   "name": "v3_chest_gorgons_right",
+   "on": {
+    "event": "incident",
+    "match": "interaction",
+    "bubble": 17,
+    "nth": 2
+   },
+   "loot": "vault:chest_gorgons_right",
+   "loot_to": "self",
+   "once": true,
+   "delay": 0.3,
+   "bubble": 17,
+   "note": "V3: the right Gorgons' chest (object DAFF45EA/4/2): the 2nd interaction in bubble 17 pays vault:chest_gorgons_right once per link (no weekly lock; the hash is read from the first opening)"
+  }
+ ],
+ "solo": {
+  "bubbles": {
+   "17": {
+    "encounter": {
+     "solo": true,
+     "solo_deadline": 20
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1434 @@
+{
+ "_comment": [
+  "World agent 2026-10-04 - STAGING, not read by play sessions: written by play/handover/world/make_patrol_sandbox.py (edit",
+  "the script, not this file). Patrol Cosmodrome, every bubble with a 1.00 slot list: its ground squads, the live hosts'",
+  "start form where the capture's bundle maps cleanly to 1.00, else one unit per cell; carriers, Walkers and airborne",
+  "squads left out, and squads in staging cells (F636); ground squads drawn at random with \"pick\" (R135 (3)). Hive kinds (80CD02E8 / 030C /",
+  "045D, FINDINGS F618) are in bubbles 0, 8, 19 and 20; 80CD030C is the Thrall (run 20261004T045359Z). \"on_leave\": \"clear\"",
+  "(R133, F635) takes a bubble's units back when the player leaves it; without it held placements add up and the client",
+  "abandons the activity (F619). R133 is in the working-tree server only until promoted: play this file from there."
+ ],
+ "default_units": [
+  1
+ ],
+ "strict_slots": true,
+ "forms": {
+  "walker": {
+   "cosmo_patrols_1": {
+    "12": {
+     "squads": [
+      {
+       "select": [
+        "7C2845CF/1/19",
+        "7C2845CF/1/25"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "_what": "the Divide's Walker (unit kind 80CCB8F5) with its 80CCB82B companion, placed directly on the ground, without the two carriers that bring it in the scenario"
+    },
+    "2": {
+     "squads": [
+      {
+       "select": [
+        "51F665BA/1/1"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "_what": "bubble 2's Walker (80CCB8F5), placed directly"
+    }
+   }
+  },
+  "hive": {
+   "cosmo_patrols_1": {
+    "0": {
+     "squads": [
+      {
+       "select": [
+        "34E80EED/1/21",
+        "D2C22DCF/1/18",
+        "D2C22DCF/1/20",
+        "D2C22DCF/1/21",
+        "D2C22DCF/1/22"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "34E80EED/1/17",
+        "34E80EED/1/19",
+        "D2C22DCF/1/135"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      },
+      {
+       "select": [
+        "34E80EED/1/15",
+        "D2C22DCF/1/136",
+        "D2C22DCF/1/140"
+       ],
+       "units": [
+        2,
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "8": {
+     "squads": [
+      {
+       "select": [
+        "706F79F3/1/10",
+        "706F79F3/1/11",
+        "706F79F3/1/12",
+        "706F79F3/1/7",
+        "706F79F3/1/9"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "706F79F3/1/8"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "19": {
+     "squads": [
+      {
+       "select": [
+        "BDF3E29C/1/0",
+        "BDF3E29C/1/1",
+        "BDF3E29C/1/3",
+        "BDF3E29C/1/6",
+        "FF6E402B/1/1",
+        "FF6E402B/1/2",
+        "FF6E402B/1/5"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "BDF3E29C/1/4",
+        "BDF3E29C/1/7"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "20": {
+     "squads": [
+      {
+       "select": [
+        "3D2FA81A/1/62",
+        "3D2FA81A/1/63",
+        "3D2FA81A/1/64",
+        "F447F610/1/13",
+        "F447F610/1/14",
+        "F447F610/1/19",
+        "F447F610/1/20",
+        "F447F610/1/22",
+        "F447F610/1/23",
+        "F447F610/1/25"
+       ],
+       "units": [
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    }
+   }
+  }
+ },
+ "scenarios": {
+  "cosmo_patrols_1": {
+   "on_leave": "clear",
+   "bubbles": {
+    "0": {
+     "squads": [
+      {
+       "select": [
+        "34E80EED/1/3",
+        "34E80EED/1/7",
+        "34E80EED/1/8",
+        "34E80EED/1/11",
+        "34E80EED/1/21",
+        "34E80EED/1/23",
+        "D2C22DCF/1/18",
+        "D2C22DCF/1/19",
+        "D2C22DCF/1/20",
+        "D2C22DCF/1/21",
+        "D2C22DCF/1/22",
+        "D2C22DCF/1/23",
+        "D2C22DCF/1/24",
+        "D2C22DCF/1/25",
+        "D2C22DCF/1/26",
+        "D2C22DCF/1/27",
+        "D2C22DCF/1/28",
+        "D2C22DCF/1/29",
+        "D2C22DCF/1/30",
+        "D2C22DCF/1/31"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 12
+      },
+      {
+       "select": [
+        "34E80EED/1/10",
+        "34E80EED/1/19",
+        "D2C22DCF/1/81",
+        "D2C22DCF/1/135"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "34E80EED/1/15",
+        "D2C22DCF/1/82",
+        "D2C22DCF/1/83",
+        "D2C22DCF/1/84",
+        "D2C22DCF/1/85",
+        "D2C22DCF/1/86",
+        "D2C22DCF/1/87",
+        "D2C22DCF/1/88",
+        "D2C22DCF/1/136",
+        "D2C22DCF/1/137",
+        "D2C22DCF/1/138",
+        "D2C22DCF/1/140",
+        "D2C22DCF/1/141",
+        "D2C22DCF/1/185"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 9
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 38 one unit per cell (23 placed per visit, drawn at random); left out: {'no unit read': 18, 'staged, stays underground (F636)': 2}; kinds: {'80CCA930': 1, '80CD0147': 4, '80CD02C6': 5, '80CD02E8': 8, '80CD0461': 1, '80CD030C': 1, '80CD0878': 1, '80CD045D': 1, '80CD0474': 3, '80CD00AB': 1, '80CD0485': 1, '80CD0595': 2, '80CD05AF': 2, '80CD05C1': 3, '80CD05C6': 1, '80CD00BA': 1, '80CD02E5': 1, '80CCB15E': 1}"
+    },
+    "2": {
+     "squads": [
+      {
+       "select": [
+        "51F665BA/1/9",
+        "51F665BA/1/16",
+        "51F665BA/1/18"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "51F665BA/1/7",
+        "51F665BA/1/13",
+        "51F665BA/1/15"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "51F665BA/1/5",
+        "51F665BA/1/11"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 8 one unit per cell (5 placed per visit, drawn at random); left out: {'80CCB8F5': 1, '80CCB857': 1}; kinds: {'80CD02C6': 3, '80CD0147': 2, '80CD05C1': 2, '80CD0595': 1}"
+    },
+    "3": {
+     "squads": [
+      {
+       "select": "4E11EC55/1/2",
+       "objective": "4E11EC55/3/1",
+       "units": [
+        5
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": [
+        "5DFE907A/1/2",
+        "5DFE907A/1/5",
+        "5DFE907A/1/8"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "5DFE907A/1/6",
+        "5DFE907A/1/9"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "4E11EC55/3/1",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "1 squads in the live start form, 5 one unit per cell (3 placed per visit, drawn at random); left out: none; kinds: {'80CD0599': 1, '80CB9E8A': 1, '80CD02C6': 1, '80CD0147': 1, '80CD059F': 1, '80CD0595': 1}"
+    },
+    "4": {
+     "squads": [
+      {
+       "select": [
+        "2045EDED/1/1",
+        "2045EDED/1/7",
+        "2045EDED/1/8",
+        "2045EDED/1/9",
+        "2045EDED/1/10",
+        "2045EDED/1/11"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 4
+      },
+      {
+       "select": [
+        "2045EDED/1/2",
+        "2045EDED/1/3",
+        "2045EDED/1/5",
+        "2045EDED/1/6"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "2045EDED/1/4"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ]
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 11 one unit per cell (7 placed per visit, drawn at random); left out: none; kinds: {'80CD0147': 5, '80CD0485': 1, '80CD02C6': 3, '80CCAB4B': 1, '80CD047F': 1}"
+    },
+    "6": {
+     "squads": [
+      {
+       "name": "start",
+       "pick": 0.55,
+       "of": [
+        {
+         "select": "A2F66E1A/1/5",
+         "objective": "A2F66E1A/3/6",
+         "units": [
+          1,
+          2,
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/7",
+         "objective": "A2F66E1A/3/9",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/8",
+         "objective": "A2F66E1A/3/9",
+         "units": [
+          3
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/12",
+         "objective": "A2F66E1A/3/14",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/13",
+         "objective": "A2F66E1A/3/14",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/15",
+         "objective": "A2F66E1A/3/16",
+         "units": [
+          2,
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "A2F66E1A/1/17",
+         "objective": "A2F66E1A/3/18",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        },
+        {
+         "select": "A2F66E1A/1/19",
+         "objective": "A2F66E1A/3/20",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        }
+       ]
+      },
+      {
+       "select": [
+        "358EBAE1/1/19",
+        "A2F66E1A/1/21"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "358EBAE1/1/190",
+        "358EBAE1/1/244",
+        "A2F66E1A/1/10"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "358EBAE1/1/191",
+        "358EBAE1/1/192",
+        "358EBAE1/1/193",
+        "358EBAE1/1/194",
+        "358EBAE1/1/195",
+        "358EBAE1/1/196",
+        "358EBAE1/1/197",
+        "358EBAE1/1/245",
+        "358EBAE1/1/246",
+        "358EBAE1/1/247",
+        "358EBAE1/1/248",
+        "358EBAE1/1/249",
+        "358EBAE1/1/250",
+        "358EBAE1/1/251"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 9
+      },
+      {
+       "select": [
+        "358EBAE1/1/39",
+        "358EBAE1/1/50",
+        "358EBAE1/1/61",
+        "358EBAE1/1/100",
+        "358EBAE1/1/111",
+        "358EBAE1/1/122"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 4
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "A2F66E1A/3/14",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/16",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/18",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/20",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/6",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/9",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "8 squads in the live start form (group: a share 0.550 drawn per visit), 25 one unit per cell (16 placed per visit, drawn at random); left out: {'80CCB857': 3, 'no unit read': 5, 'airborne': 2}; kinds: {'80CD02C6': 6, '80CD0147': 11, '80CD00BA': 1, '80CD047F': 2, '80CD0599': 2, '80CCB8EC': 1, '80CD05BA': 3, '80CD05AF': 1, '80CD05CA': 1, '80CD05C6': 2, '80CD0595': 1, '80CCBA92': 1, '80CD0485': 1}"
+    },
+    "7": {
+     "squads": [
+      {
+       "name": "start",
+       "pick": 0.583,
+       "of": [
+        {
+         "select": "D7F68DA0/1/17",
+         "objective": "D7F68DA0/3/20",
+         "units": [
+          1,
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "D7F68DA0/1/35",
+         "objective": "D7F68DA0/3/36",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "D7F68DA0/1/43",
+         "objective": "D7F68DA0/3/44",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        }
+       ]
+      },
+      {
+       "select": [
+        "D7F68DA0/1/29",
+        "D7F68DA0/1/31",
+        "D7F68DA0/1/37",
+        "D7F68DA0/1/45"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "D7F68DA0/1/25",
+        "D7F68DA0/1/33"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "D7F68DA0/1/21",
+        "D7F68DA0/1/39"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "ED3C5B0A/1/17",
+        "ED3C5B0A/1/28",
+        "ED3C5B0A/1/39",
+        "ED3C5B0A/1/78",
+        "ED3C5B0A/1/89",
+        "ED3C5B0A/1/100",
+        "ED3C5B0A/1/142",
+        "ED3C5B0A/1/153"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 5
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "D7F68DA0/3/20",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "D7F68DA0/3/36",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "D7F68DA0/3/44",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "3 squads in the live start form (group: a share 0.583 drawn per visit), 16 one unit per cell (9 placed per visit, drawn at random); left out: {'80CCB857': 6, 'staged, stays underground (F636)': 3}; kinds: {'80CD0485': 5, '80CD0147': 6, '80CD02E5': 1, '80CD0599': 2, '80CD047F': 3, '80CD02C6': 2}"
+    },
+    "8": {
+     "squads": [
+      {
+       "select": [
+        "706F79F3/1/4",
+        "706F79F3/1/7",
+        "706F79F3/1/9",
+        "706F79F3/1/10",
+        "706F79F3/1/11",
+        "B4E46AE8/1/1",
+        "B4E46AE8/1/4",
+        "B4E46AE8/1/5"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 5
+      },
+      {
+       "select": [
+        "706F79F3/1/5",
+        "706F79F3/1/6",
+        "706F79F3/1/8",
+        "B4E46AE8/1/2"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 12 one unit per cell (7 placed per visit, drawn at random); left out: {'staged, stays underground (F636)': 2}; kinds: {'80CD02C6': 1, '80CD047F': 1, '80CD05C1': 1, '80CD02E8': 3, '80CD030C': 1, '80CD045D': 1, '80CD0485': 3, '80CD0147': 1}"
+    },
+    "9": {
+     "squads": [
+      {
+       "select": [
+        "07DE2805/1/6",
+        "07DE2805/1/7",
+        "07DE2805/1/8",
+        "07DE2805/1/9",
+        "07DE2805/1/10"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 3
+      },
+      {
+       "select": [
+        "07DE2805/1/3",
+        "07DE2805/1/4",
+        "07DE2805/1/5"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 8 one unit per cell (5 placed per visit, drawn at random); left out: {'80CCB857': 1, 'staged, stays underground (F636)': 4}; kinds: {'80CD05C1': 1, '80CD0147': 4, '80CD02C6': 1, '80CD059C': 2}"
+    },
+    "11": {
+     "squads": [
+      {
+       "name": "start",
+       "pick": 0.623,
+       "of": [
+        {
+         "select": "96268DC5/1/15",
+         "objective": "96268DC5/3/17",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/16",
+         "objective": "96268DC5/3/17",
+         "units": [
+          3
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/26",
+         "objective": "96268DC5/3/27",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        },
+        {
+         "select": "96268DC5/1/30",
+         "objective": "96268DC5/3/28",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/32",
+         "objective": "96268DC5/3/34",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/33",
+         "objective": "96268DC5/3/34",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "96268DC5/1/35",
+         "objective": "96268DC5/3/36",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/37",
+         "objective": "96268DC5/3/38",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/39",
+         "objective": "96268DC5/3/40",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 1
+        },
+        {
+         "select": "96268DC5/1/46",
+         "objective": "96268DC5/3/47",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        }
+       ]
+      },
+      {
+       "select": [
+        "0EAC8B67/1/195",
+        "0EAC8B67/1/217",
+        "0EAC8B67/1/220",
+        "96268DC5/1/18",
+        "96268DC5/1/41"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 3
+      },
+      {
+       "select": [
+        "0EAC8B67/1/168"
+       ],
+       "units": [
+        1,
+        1
+       ]
+      },
+      {
+       "select": [
+        "0EAC8B67/1/169",
+        "0EAC8B67/1/170",
+        "0EAC8B67/1/171",
+        "0EAC8B67/1/172",
+        "0EAC8B67/1/173",
+        "0EAC8B67/1/174",
+        "0EAC8B67/1/175"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 4
+      },
+      {
+       "select": [
+        "0EAC8B67/1/17",
+        "0EAC8B67/1/28",
+        "0EAC8B67/1/39",
+        "0EAC8B67/1/81",
+        "0EAC8B67/1/92",
+        "0EAC8B67/1/103"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 4
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "96268DC5/3/17",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/27",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/28",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/34",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/36",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/38",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/40",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/47",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "10 squads in the live start form (group: a share 0.623 drawn per visit), 19 one unit per cell (12 placed per visit, drawn at random); left out: {'80CCB857': 5, 'staged, stays underground (F636)': 1}; kinds: {'80CD02C6': 4, '80CD0147': 9, '80CD05C1': 1, '80CD02E5': 1, '80CD0485': 1, '80CD047F': 3, '80CD0599': 2, '80CCBA92': 1, '80CD05CA': 2, '80CD0595': 1, '80CD00BA': 2, '80CCB5EF': 1, '80CD059C': 1}"
+    },
+    "12": {
+     "squads": [
+      {
+       "name": "start",
+       "pick": 0.623,
+       "of": [
+        {
+         "select": "EB6A66ED/1/13",
+         "objective": "EB6A66ED/3/14",
+         "units": [
+          1,
+          2
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/17",
+         "objective": "EB6A66ED/3/18",
+         "units": [
+          3
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/19",
+         "objective": "EB6A66ED/3/22",
+         "units": [
+          1,
+          3
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/23",
+         "objective": "EB6A66ED/3/24",
+         "units": [
+          1,
+          1
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/25",
+         "objective": "EB6A66ED/3/26",
+         "units": [
+          3,
+          1
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/27",
+         "objective": "EB6A66ED/3/30",
+         "units": [
+          4,
+          1
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        },
+        {
+         "select": "EB6A66ED/1/31",
+         "objective": "EB6A66ED/3/32",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 2,
+         "task": 0
+        }
+       ]
+      },
+      {
+       "select": [
+        "7C2845CF/1/26",
+        "7C2845CF/1/69",
+        "7C2845CF/1/112",
+        "EB6A66ED/1/15"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "7C2845CF/1/27",
+        "7C2845CF/1/70",
+        "7C2845CF/1/113"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "EB6A66ED/3/14",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/18",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/22",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/24",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/26",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/30",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/32",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "7 squads in the live start form (group: a share 0.623 drawn per visit), 7 one unit per cell (4 placed per visit, drawn at random); left out: {'80CCB8F5': 3, '80CCB857': 8, '80CCB82B': 3}; kinds: {'80CD02C6': 4, '80CD047F': 1, '80CD02E5': 1, '80CD059C': 1, '80CD0485': 2, '80CD0147': 5}"
+    },
+    "13": {
+     "squads": [
+      {
+       "select": "7556A7BB/1/5",
+       "objective": "7556A7BB/3/0",
+       "units": [
+        3,
+        2
+       ],
+       "generation": 1,
+       "i54": 5,
+       "task": 3
+      },
+      {
+       "select": "7556A7BB/1/6",
+       "objective": "7556A7BB/3/0",
+       "units": [
+        2,
+        2
+       ],
+       "generation": 1,
+       "i54": 7,
+       "task": 5
+      },
+      {
+       "select": [
+        "7556A7BB/1/1",
+        "7556A7BB/1/2",
+        "7556A7BB/1/3"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "7556A7BB/1/4",
+        "7556A7BB/1/7"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "7556A7BB/3/0",
+       "tasks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "2 squads in the live start form, 5 one unit per cell (3 placed per visit, drawn at random); left out: none; kinds: {'80CD0147': 3, '80CD02C6': 1, '80CD0485': 1, '80CD0595': 2}"
+    },
+    "19": {
+     "squads": [
+      {
+       "select": [
+        "BDF3E29C/1/0",
+        "BDF3E29C/1/1",
+        "BDF3E29C/1/3",
+        "BDF3E29C/1/6",
+        "BDF3E29C/1/9",
+        "BDF3E29C/1/10",
+        "BDF3E29C/1/11",
+        "BDF3E29C/1/13",
+        "BDF3E29C/1/14",
+        "BDF3E29C/1/16",
+        "BDF3E29C/1/19",
+        "FF6E402B/1/1",
+        "FF6E402B/1/2",
+        "FF6E402B/1/4",
+        "FF6E402B/1/5"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 9
+      },
+      {
+       "select": [
+        "BDF3E29C/1/4",
+        "BDF3E29C/1/7",
+        "BDF3E29C/1/17"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 18 one unit per cell (11 placed per visit, drawn at random); left out: none; kinds: {'80CD02E8': 5, '80CD030C': 2, '80CD045D': 2, '80CD0147': 4, '80CD02C6': 1, '80CD0485': 3, '80CD0477': 1}"
+    },
+    "20": {
+     "squads": [
+      {
+       "select": [
+        "3D2FA81A/1/19",
+        "3D2FA81A/1/41",
+        "3D2FA81A/1/62",
+        "3D2FA81A/1/63",
+        "3D2FA81A/1/64",
+        "3D2FA81A/1/65",
+        "3D2FA81A/1/66",
+        "3D2FA81A/1/67",
+        "3D2FA81A/1/68",
+        "3D2FA81A/1/69",
+        "3D2FA81A/1/70",
+        "3D2FA81A/1/71",
+        "3D2FA81A/1/72",
+        "3D2FA81A/1/73",
+        "3D2FA81A/1/74",
+        "3D2FA81A/1/75",
+        "F447F610/1/4",
+        "F447F610/1/5",
+        "F447F610/1/7",
+        "F447F610/1/8",
+        "F447F610/1/10",
+        "F447F610/1/11",
+        "F447F610/1/13",
+        "F447F610/1/14",
+        "F447F610/1/16",
+        "F447F610/1/17",
+        "F447F610/1/19",
+        "F447F610/1/20",
+        "F447F610/1/22",
+        "F447F610/1/23",
+        "F447F610/1/25"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 19
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 31 one unit per cell (19 placed per visit, drawn at random); left out: none; kinds: {'80CD008E': 1, '80CD00BA': 2, '80CD030C': 1, '80CD02E8': 6, '80CD0474': 1, '80CD0477': 1, '80CD046A': 1, '80CD00AB': 1, '80CD047F': 1, '80CD02C6': 3, '80CD059C': 1, '80CD05BA': 2, '80CD05C1': 1, '80CD059F': 2, '80CD0147': 3, '80CD02E5': 1, '80CD045D': 3}"
+    }
+   },
+   "beats": [
+    {
+     "name": "walker_b2",
+     "on": {
+      "event": "bubble",
+      "bubble": 2
+     },
+     "delay": 20.0,
+     "form": "walker",
+     "bubble": 2,
+     "once": false,
+     "note": "composition the live game never ran: 20 s after the player enters bubble 2, its Walker is placed (strike-like encounter in patrol)"
+    },
+    {
+     "name": "walker_b12",
+     "on": {
+      "event": "bubble",
+      "bubble": 12
+     },
+     "delay": 45.0,
+     "form": "walker",
+     "bubble": 12,
+     "once": false,
+     "note": "45 s after the player enters the Divide (bubble 12), one of its three Walker variants (7C2845CF/1/19) is placed"
+    },
+    {
+     "name": "hive_b19",
+     "on": {
+      "event": "bubble",
+      "bubble": 19
+     },
+     "delay": 30.0,
+     "form": "hive",
+     "bubble": 19,
+     "once": false,
+     "repeat": 180.0,
+     "note": "30 s after the player enters bubble 19, its Hive squads (80CD030C = Thrall, F636) are placed again with two units per cell (an ambush), then again every 180 s while the player stays (R135 (3) repeat; a composition, no live timing known)"
+    }
+   ]
+  }
+ }
+}

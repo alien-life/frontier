@@ -1,0 +1,11 @@
+# P5 VENUS-WORLD, the Vault gate (opt-in; compose AFTER server/layers/venus.txt): when `players` guardians stand in Waking Ruins' raid-start volume
+# (726E51DE/28/57, where every arrival lands) each one's host link chains the Vault row (handlers/venus_vault_x360.py; research/impl/p5/NOTES_P5.md P5-9).
+#  * players 6 = the Vault's fireteam; tests use 1.
+#  * activity 201 = "A Stranger's Call", a Venus story row the layer's flag 57 makes launchable (level 10, no matchmaking, no entitlement set); it is served with the
+#    raid scenario `venus_raid_1` (start bubble 224 = the Spire, start zone DF77D7F9, the raid's own sandbox section is in sandbox_venus.json). Row 121 (the Vault's
+#    own node) needs the raid session's universe flag and peer level (destiny_re/play/raid_settings.txt); set "activity": 121 with those if the whole director is
+#    meant to be open.
+#  * the chain needs the chain pokes (play_x360.sh --chain-pokes, patch 23): without them the client does not launch the row the record names.
+bap-gateway.xdr_handlers_early+=["venus_vault_x360.py"]
+bap-gateway.xdr_venus_vault={"players": 6, "monitor": "726E51DE/28/57", "activity": 201, "seconds": 6, "delay": 5, "hud": true}
+bap-gateway.xdr_venus={"standins": [41, 150, 151, 202], "scenario": "venus_patrols_1", "variants": {"201": {"scenario": "venus_raid_1", "start_bubble": 224, "start_zone": "DF77D7F9", "why": "P5 Vault gate: row 201 launches the Vault's scenario"}}}

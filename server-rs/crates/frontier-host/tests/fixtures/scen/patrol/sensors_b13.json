@@ -1,0 +1,54 @@
+{
+"slots": [
+{
+"slot": 0,
+"bundle": "11110000",
+"type": 16,
+"index": 0,
+"bubble": -1,
+"record": true,
+"auth": "808008A3",
+"sense": null
+},
+{
+"slot": 1,
+"bundle": "11110000",
+"type": 12,
+"index": 1,
+"bubble": -1,
+"record": true,
+"auth": "808022A5",
+"sense": "80802C30"
+},
+{
+"slot": 2,
+"bundle": "11110000",
+"type": 12,
+"index": 2,
+"bubble": -1,
+"record": true,
+"auth": "808022A5",
+"sense": "80802C30"
+},
+{
+"slot": 3,
+"bundle": "11110000",
+"type": 58,
+"index": 3,
+"bubble": null,
+"record": true,
+"auth": null,
+"sense": null
+},
+{
+"slot": 4,
+"bundle": "2222000D",
+"type": 1,
+"index": 6,
+"bubble": 13,
+"record": true,
+"auth": "8080071E",
+"sense": "80800357"
+}
+]
+}

@@ -1,0 +1,508 @@
+{
+ "fragment": "v3_throne",
+ "bubbles": {
+  "18": {
+   "rows": [
+    {
+     "slot": "40735C1F/4/0",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/1",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/2",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/3",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/4",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/5",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/6",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/7",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/8",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/9",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/10",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/11",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/12",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/13",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/14",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "40735C1F/4/15",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "E815DC7F/4/7",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "E815DC7F/4/8",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "E815DC7F/4/12",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": "E815DC7F/4/13",
+     "builder": "object",
+     "args": {
+      "exists": true,
+      "generation": 1
+     }
+    }
+   ],
+   "objectives": [
+    {
+     "slot": "E9B6F45D/3/3",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "E9B6F45D/3/4",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "E9B6F45D/3/5",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    },
+    {
+     "slot": "E9B6F45D/3/6",
+     "tasks": [
+      0,
+      0
+     ],
+     "n": 1
+    }
+   ],
+   "respawn": "never",
+   "delay": 3.0,
+   "encounter": {
+    "type": "atheon",
+    "replace": true,
+    "kill_confirm": 6,
+    "restart_after": 20,
+    "death_rule": "window",
+    "inside_fail": "return",
+    "start": {
+     "monitor": "E9B6F45D/28/111",
+     "member": "any",
+     "at_least": 1,
+     "delay": 8
+    },
+    "throne": {
+     "bubble": 18,
+     "zone": "3D67A168"
+    },
+    "boss": {
+     "squad": "E9B6F45D/1/8",
+     "actor": "E9B6F45D/2/9",
+     "objective": "E9B6F45D/3/3",
+     "i54": 1,
+     "task": 0
+    },
+    "waves": {
+     "first": 40,
+     "every": 45,
+     "cap": 8,
+     "per_wave": 2,
+     "squads": [
+      {
+       "select": "E9B6F45D/1/14",
+       "objective": "E9B6F45D/3/4",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "E9B6F45D/1/15",
+       "objective": "E9B6F45D/3/4",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "E9B6F45D/1/18",
+       "objective": "E9B6F45D/3/4",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "E9B6F45D/1/19",
+       "objective": "E9B6F45D/3/4",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      }
+     ]
+    },
+    "teleport": {
+     "first": 75,
+     "every": 150,
+     "count": 3,
+     "rule": "random"
+    },
+    "portals": [
+     {
+      "name": "past",
+      "bubble": 18,
+      "zone": "811C9DC5",
+      "return": {
+       "bubble": 18,
+       "zone": "3D67A168"
+      },
+      "window": 20,
+      "solo_window": 45,
+      "limit": 170,
+      "solo_limit": 500,
+      "oracles": [
+       {
+        "select": "E9B6F45D/1/10",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/11",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/12",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/13",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/20",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/21",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/22",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       }
+      ]
+     },
+     {
+      "name": "future",
+      "bubble": 18,
+      "zone": "811C9DC5",
+      "return": {
+       "bubble": 18,
+       "zone": "3D67A168"
+      },
+      "window": 20,
+      "solo_window": 45,
+      "limit": 170,
+      "solo_limit": 500,
+      "oracles": [
+       {
+        "select": "E9B6F45D/1/10",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/11",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/12",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/13",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/20",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/21",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "E9B6F45D/1/22",
+        "objective": "E9B6F45D/3/6",
+        "units": [
+         1
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       }
+      ],
+      "_about": "the east pocket (objective /3/5) shares the zone hash 811C9DC5 with the west one; until the point the client picks is understood both portals use the west pocket"
+     }
+    ],
+    "vengeance": {
+     "seconds": 30,
+     "solo_seconds": 45
+    },
+    "enrage": {
+     "warn": 420,
+     "at": 480
+    },
+    "wipe": {
+     "transfer": {
+      "bubble": 18,
+      "zone": "D40694CE",
+      "members": "all"
+     }
+    },
+    "success": {
+     "loot": "vault:atheon",
+     "loot_to": "instance",
+     "mission_end": true,
+     "activity": 121,
+     "chain": {
+      "activity": 0,
+      "seconds": 12
+     }
+    },
+    "_about": "V3: Atheon, Time's Conflux (handlers/vault_atheon_x360.py class Atheon): Atheon = leader squad E9B6F45D/1/8 + actor /2/9 under the Throne objective /3/3; waves of stand-in squads; the timestream sends 3 random members (all in solo) into the pocket zone, the seven Oracle squads come one at a time there (kill window 20 s); all dead: back to the Throne and Time's Vengeance (30 s) - Atheon's death counts only then (an earlier one is rewound); enrage at 8 min wipes the team."
+   }
+  }
+ },
+ "beats": [],
+ "solo": {
+  "bubbles": {
+   "18": {
+    "encounter": {
+     "solo": true,
+     "start": {
+      "delay": 3
+     },
+     "waves": {
+      "first": 20,
+      "every": 40
+     },
+     "teleport": {
+      "first": 60,
+      "every": 90
+     },
+     "enrage": {
+      "warn": 900,
+      "at": 1000
+     }
+    }
+   }
+  }
+ }
+}

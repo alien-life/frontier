@@ -1,0 +1,725 @@
+{
+ "_about": "P2 TOWER: bounties.py custom file (ws_bounty_custom_file), written by tools/tower_make_data.py (do not edit): the quest steps' counters, the custom bounties' objectives and rewards, the completion link the disc tag lacks",
+ "kinds": [
+  "boss_kill",
+  "cave_window",
+  "crucible_match_end",
+  "crucible_medal",
+  "dismantle",
+  "public_event",
+  "vendor_buy",
+  "zone_extract"
+ ],
+ "links": {
+  "1422": 1423
+ },
+ "objectives": {
+  "1451": {
+   "name": "item_1451",
+   "events": [
+    {
+     "kind": "pvp_match",
+     "won": true
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1453": {
+   "name": "item_1453",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1455": {
+   "name": "item_1455",
+   "events": [
+    {
+     "kind": "pvp_match",
+     "won": true
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1457": {
+   "name": "item_1457",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 10,
+   "approximate": true
+  },
+  "1441": {
+   "name": "item_1441",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    },
+    {
+     "kind": "activity_complete"
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1443": {
+   "name": "item_1443",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    },
+    {
+     "kind": "activity_complete"
+    }
+   ],
+   "per_event": 5,
+   "approximate": true
+  },
+  "1446": {
+   "name": "item_1446",
+   "events": [
+    {
+     "kind": "vendor_buy",
+     "vendor": 6,
+     "item": 1447
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1449": {
+   "name": "item_1449",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 250,
+   "approximate": false
+  },
+  "1460": {
+   "name": "item_1460",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    },
+    {
+     "kind": "activity_complete"
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1462": {
+   "name": "item_1462",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1464": {
+   "name": "item_1464",
+   "events": [
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1466": {
+   "name": "item_1466",
+   "events": [
+    {
+     "kind": "vendor_buy",
+     "vendor": 26,
+     "item": 1467
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1434": {
+   "name": "item_1434",
+   "events": [
+    {
+     "kind": "cave_window",
+     "state": "open"
+    },
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1437": {
+   "name": "item_1437",
+   "events": [
+    {
+     "kind": "vendor_buy",
+     "vendor": 6,
+     "item": 1438
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1439": {
+   "name": "item_1439",
+   "events": [
+    {
+     "kind": "pve_kill"
+    }
+   ],
+   "per_event": 10,
+   "approximate": true
+  },
+  "1422": {
+   "name": "item_1422",
+   "events": [
+    {
+     "kind": "boss_kill"
+    },
+    {
+     "kind": "activity_complete"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1423": {
+   "name": "item_1423",
+   "events": [
+    {
+     "kind": "pve_kill",
+     "race": "hive"
+    }
+   ],
+   "per_event": 10,
+   "approximate": false
+  },
+  "1424": {
+   "name": "item_1424",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 10,
+   "approximate": true
+  },
+  "1426": {
+   "name": "item_1426",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1429": {
+   "name": "item_1429",
+   "events": [
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1413": {
+   "name": "item_1413",
+   "events": [
+    {
+     "kind": "cave_window",
+     "state": "open"
+    },
+    {
+     "kind": "public_event",
+     "result": "complete"
+    },
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1414": {
+   "name": "item_1414",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1417": {
+   "name": "item_1417",
+   "events": [
+    {
+     "kind": "dismantle",
+     "item_kind": "weapon",
+     "tier": [
+      "rare",
+      "legendary",
+      "exotic"
+     ]
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1420": {
+   "name": "item_1420",
+   "events": [
+    {
+     "kind": "pve_kill"
+    }
+   ],
+   "per_event": 5,
+   "approximate": false
+  },
+  "649": {
+   "name": "item_649",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "688": {
+   "name": "item_688",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete",
+     "scenario": {
+      "contains": "venus"
+     }
+    },
+    {
+     "kind": "activity_complete",
+     "activity_type": "patrol_mission",
+     "activity": 42
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "659": {
+   "name": "item_659",
+   "events": [
+    {
+     "kind": "public_event",
+     "result": "complete"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "2533": {
+   "name": "item_2533",
+   "events": [
+    {
+     "kind": "zone_extract"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "584": {
+   "name": "item_584",
+   "events": [
+    {
+     "kind": "crucible_match_end",
+     "result": "win",
+     "deaths": 0
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "672": {
+   "name": "item_672",
+   "events": [
+    {
+     "kind": "boss_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "648": {
+   "name": "item_648",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "cosmo"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "652": {
+   "name": "item_652",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "675": {
+   "name": "item_675",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "681": {
+   "name": "item_681",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "682": {
+   "name": "item_682",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "567": {
+   "name": "item_567",
+   "events": [
+    {
+     "kind": "crucible_medal",
+     "medal": "first_blood"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "590": {
+   "name": "item_590",
+   "events": [
+    {
+     "kind": "crucible_medal",
+     "medal": [
+      "double_kill",
+      "triple_kill",
+      "overkill"
+     ]
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "591": {
+   "name": "item_591",
+   "events": [
+    {
+     "kind": "crucible_medal",
+     "medal": "revenge"
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1469": {
+   "name": "item_1469",
+   "events": [
+    {
+     "kind": "crucible_match_end",
+     "mode": "ironbanner",
+     "result": "win"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "1470": {
+   "name": "item_1470",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1505": {
+   "name": "item_1505",
+   "events": [
+    {
+     "kind": "pvp_match",
+     "won": true
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1506": {
+   "name": "item_1506",
+   "events": [
+    {
+     "kind": "pvp_kill"
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1511": {
+   "name": "item_1511",
+   "events": [
+    {
+     "kind": "pve_kill",
+     "race": "fallen"
+    }
+   ],
+   "per_event": 5,
+   "approximate": true
+  },
+  "1512": {
+   "name": "item_1512",
+   "events": [
+    {
+     "kind": "pve_kill",
+     "race": "fallen",
+     "major": true
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1513": {
+   "name": "item_1513",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "cosmo"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1514": {
+   "name": "item_1514",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "venus"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1515": {
+   "name": "item_1515",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "cosmo"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "1516": {
+   "name": "item_1516",
+   "events": [
+    {
+     "kind": "pve_kill",
+     "unit": "fallen_walker"
+    }
+   ],
+   "per_event": 1,
+   "approximate": false
+  },
+  "2534": {
+   "name": "item_2534",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "cosmo"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  },
+  "2535": {
+   "name": "item_2535",
+   "events": [
+    {
+     "kind": "boss_kill",
+     "scenario": {
+      "contains": "cosmo"
+     }
+    }
+   ],
+   "per_event": 1,
+   "approximate": true
+  }
+ },
+ "rewards": {
+  "649": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 3000
+    },
+    {
+     "stack": 900,
+     "quantity": 10
+    }
+   ]
+  },
+  "688": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 2500
+    },
+    {
+     "stack": 900,
+     "quantity": 15
+    }
+   ]
+  },
+  "659": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 5000
+    },
+    {
+     "stack": 900,
+     "quantity": 10
+    }
+   ]
+  },
+  "2533": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 7500
+    },
+    {
+     "stack": 901,
+     "quantity": 10
+    },
+    {
+     "reputation": 122,
+     "value": 100
+    }
+   ]
+  },
+  "584": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 6000
+    },
+    {
+     "stack": 901,
+     "quantity": 25
+    },
+    {
+     "reputation": 74,
+     "value": 200
+    }
+   ]
+  },
+  "672": {
+   "replace": true,
+   "list": [
+    {
+     "xp": 5000
+    },
+    {
+     "stack": 900,
+     "quantity": 15
+    },
+    {
+     "stack": 899,
+     "quantity": 1000
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,662 @@
+{
+ "_p2": "XeniaDestiny P2 TOWER: the session's Tower section (destiny_re/play/sandbox_patrol.json city_tower_default1) plus the six actor slots [15, 22, 43, 45, 46, 48] of bubble 3 that bring Xander 99-40, Xur and Lord Saladin (FR6-7). Written by tools/tower_make_sandbox.py; do not edit.",
+ "scenarios": {
+  "city_tower_default1": {
+   "strict_slots": true,
+   "bubbles": {
+    "3": {
+     "squads": [
+      {
+       "select": "8CC31436/1/25",
+       "objective": "8CC31436/3/0",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "8CC31436/1/26",
+       "objective": "8CC31436/3/1",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "8CC31436/3/0",
+       "tasks": [
+        2,
+        2,
+        2
+       ],
+       "n": 2
+      },
+      {
+       "slot": "8CC31436/3/1",
+       "tasks": [
+        2,
+        2,
+        2
+       ],
+       "n": 2
+      }
+     ],
+     "rows": [
+      {
+       "slot": "8CC31436/2/3",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/5",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/7",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/9",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/10",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/12",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/13",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/14",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/17",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/19",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/20",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/23",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/24",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/28",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/29",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/31",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/33",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/35",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/37",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/39",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/41",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/49",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/40/52",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/53",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3551851998,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/54",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/55",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 808742800,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/56",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3843912701,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/57",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/58",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 340319110,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/59",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1657946483,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/60",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3457055882,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/61",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 808742800,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/62",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1138933509,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/63",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1083947847,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/64",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/65",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3597189385,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/66",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1083947847,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/67",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/68",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/69",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 965235978,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/70",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3267424239,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/71",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3267424239,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/72",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/73",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/4/50",
+       "value": {
+        "0x0": 1,
+        "0x4": 1,
+        "0x8": {
+         "0x0": 2166136261,
+         "0x4": -1,
+         "0x6": -1
+        },
+        "0x10": {
+         "0x0": 0,
+         "0x10": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/4/51",
+       "value": {
+        "0x0": 1,
+        "0x4": 1,
+        "0x8": {
+         "0x0": 2166136261,
+         "0x4": -1,
+         "0x6": -1
+        },
+        "0x10": {
+         "0x0": 0,
+         "0x10": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/2/15",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/22",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/43",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/45",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/46",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/48",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      }
+     ],
+     "delay": 1.0,
+     "_what": "22 actors spawned, 22 type-40 rows, 2 squads, objects 2; capture slots without a 1.00 partner: none"
+    },
+    "0": {
+     "actors": [
+      {
+       "select": "all"
+      }
+     ],
+     "delay": 1.0,
+     "_what": "H78 (mitm-watcher F747 / F751, R212): every actor slot of Tower bubble 0 (bundle 8D3F1166, 27 slots; the area under the hangar stairs toward Tower North, F749) - no capture entered this slice, so all are spawned"
+    },
+    "2": {
+     "actors": [
+      {
+       "select": "all"
+      }
+     ],
+     "delay": 1.0,
+     "_what": "H78: every actor slot of Tower bubble 2 (bundle 19D43443 = V230's slice 2, 27 slots); V230 spawned 21 of 26 there (F679), the World agent can narrow this with \"except\""
+    }
+   }
+  }
+ }
+}

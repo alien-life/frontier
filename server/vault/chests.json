@@ -1,0 +1,34 @@
+{
+ "_about": "XeniaDestiny V1 (tools/vog360/make_vault_sandbox.py reads this file): the Vault's chests that the chest rule (an `interaction` incident pays the table once per link) covers. Fields: bubble, objects (slots whose object rows `exists 1` make the chest), table, order, hash (hex bytes the incident's event data holds = the object's slot name hash, read from a live opening), on_enter, solo_on_enter, hash_required, loot_to, node (the object's position, V1 survey). Keep ONE rule per chest.",
+ "venus": {
+  "bubble": 16,
+  "objects": [
+   "EF7F392E/4/1"
+  ],
+  "table": "vault:chest_venus",
+  "on_enter": false,
+  "solo_on_enter": true,
+  "hash_required": true,
+  "node": [
+   72.032,
+   97.544,
+   -141.606
+  ],
+  "_what": "the Venus chest left of the Templar: bubble 16 holds one more interactable, 43E66B43/4/40 (86.03, 73.39, -154.71) radius 2.5, at the middle Conflux (V1 survey, run 20261012T052737Z-v1-s1), so the beat waits for the chest's hash"
+ },
+ "chest_1": {
+  "bubble": 2,
+  "objects": [
+   "2E7A352E/4/0"
+  ],
+  "table": "vault:chest_1",
+  "on_enter": true,
+  "node": [
+   85.03,
+   -193.15,
+   -9.666
+  ],
+  "order": 1,
+  "_what": "chest 1 in the entrance cave (bubble 2): the bubble's ONLY interactable among its 21 world objects (V1 survey, run 20261012T053923Z-v1-s2, radius 0.5, 38 m east of the zone D008C72E), so a bare interaction beat is safe: no hash needed"
+ }
+}

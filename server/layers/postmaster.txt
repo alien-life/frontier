@@ -1,0 +1,9 @@
+# PT8-C2 POSTMASTER layer (research/playtest/PLAN_PT8.md; research/postmaster/NOTES_PM1.md): the Tower's Postmaster keeps what the inventory cannot take.
+# lost_items: a drop that finds its bucket full (and no vault overflow took it) goes to LOST ITEMS (character bucket 20) and the notice says
+# SENT TO THE POSTMASTER, instead of staying in the world until the player leaves (the auto-leave, PT8-B). claim: the Postmaster's transfer list
+# ({16, 20, 21} -> the item's own bucket, read live in PT8-C1) for 405 inventory_transfer_item with vendor 21 (needs ws_item_transfer, on in play).
+# first (the user, 2026-10-16: "yes switch to the postmaster first"): the vault overflows (fr2 engram_room, cosmo overflow) put a full bucket's item
+# in LOST ITEMS first and in the vault only when LOST ITEMS is full too.
+# Compose after the Cosmodrome and instance layers (play_x360.sh does).
+bap-gateway.xdr_postmaster={"features": ["lost_items", "claim", "first"], "vendor": 21, "lost_bucket": 20, "transfer": {"16": -1, "20": -1, "21": -1}, "notice": true, "notice_ttl_s": 6.0}
+bap-gateway.xdr_handlers+=["postmaster_x360.py"]

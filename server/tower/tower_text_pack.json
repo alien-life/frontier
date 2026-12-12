@@ -1,0 +1,120 @@
+{
+ "schema": "xdr-text/1",
+ "id": "tower",
+ "version": "1.0.0",
+ "title": "TOWER: honest text for the custom bounties and the exotic quest steps",
+ "description": "Written by XeniaDestiny/tools/tower_make_data.py (P2). Not composed by default: the orchestrator may copy it to content/text/tower.json. Names and descriptions of the Tower's custom bounties and descriptions of the quest steps whose counters differ from the disc text.",
+ "bounties": [
+  {
+   "row": 584,
+   "name": "The Undying",
+   "description": "Win a Crucible match without dying."
+  },
+  {
+   "row": 649,
+   "name": "Boss of the Frontier",
+   "description": "Defeat an area boss on Venus."
+  },
+  {
+   "row": 659,
+   "name": "Hold the Line",
+   "description": "Complete 3 public events on Venus."
+  },
+  {
+   "row": 672,
+   "name": "The Weekly Hunt",
+   "description": "Defeat an area boss."
+  },
+  {
+   "row": 688,
+   "name": "Patrol Venus",
+   "description": "Complete 10 public events on Venus."
+  },
+  {
+   "row": 2533,
+   "name": "A Perfect Run",
+   "description": "Extract from the contested zone.",
+   "shared": true
+  },
+  {
+   "row": 1413,
+   "description": "Take part in a loot cave window, finish a public event or defeat an area boss."
+  },
+  {
+   "row": 1414,
+   "description": "Defeat an area boss on Venus."
+  },
+  {
+   "row": 1417,
+   "description": "Dismantle 10 Rare or better weapons."
+  },
+  {
+   "row": 1420,
+   "description": "Defeat 40 enemies. Each kill counts 5."
+  },
+  {
+   "row": 1422,
+   "description": "Defeat an area boss or finish an activity."
+  },
+  {
+   "row": 1423,
+   "description": "Defeat 50 Hive. Each kill counts 10."
+  },
+  {
+   "row": 1424,
+   "description": "Defeat 50 Guardians in the Crucible. Each kill counts 10."
+  },
+  {
+   "row": 1426,
+   "description": "Finish a public event or defeat an area boss."
+  },
+  {
+   "row": 1429,
+   "description": "Defeat an area boss."
+  },
+  {
+   "row": 1434,
+   "description": "Take part in a loot cave window, finish a public event or defeat an area boss."
+  },
+  {
+   "row": 1439,
+   "description": "Defeat 50 enemies. Each kill counts 10."
+  },
+  {
+   "row": 1441,
+   "description": "Defeat an area boss, finish a public event or finish an activity."
+  },
+  {
+   "row": 1443,
+   "description": "Defeat area bosses, finish public events or activities. Each one counts 5."
+  },
+  {
+   "row": 1449,
+   "description": "Defeat 40 Guardians in the Crucible. Each kill counts 250."
+  },
+  {
+   "row": 1453,
+   "description": "Defeat 20 Guardians in the Crucible."
+  },
+  {
+   "row": 1455,
+   "description": "Win 25 Crucible matches."
+  },
+  {
+   "row": 1457,
+   "description": "Defeat 50 Guardians in the Crucible. Each kill counts 10."
+  },
+  {
+   "row": 1460,
+   "description": "Defeat area bosses, finish public events or activities. Five count."
+  },
+  {
+   "row": 1462,
+   "description": "Defeat 25 Guardians in the Crucible."
+  },
+  {
+   "row": 1464,
+   "description": "Defeat an area boss."
+  }
+ ]
+}

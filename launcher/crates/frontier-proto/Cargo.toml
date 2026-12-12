@@ -1,0 +1,24 @@
+[package]
+name = "frontier-proto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+base64 = "0.23.1"
+ed25519-dalek = "3.0.0"
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "logging", "tls12"], optional = true }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha2 = "0.11.1"
+thiserror = "2.0.21"
+tokio = { version = "1.53.3", features = ["io-util"] }
+
+[dev-dependencies]
+tokio = { version = "1.53.3", features = ["rt", "macros", "io-util"] }
+
+[features]
+default = []
+# the pinned-certificate verifier (launcher and gateway tests)
+pin = ["dep:rustls"]

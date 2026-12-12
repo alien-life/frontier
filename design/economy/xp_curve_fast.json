@@ -1,0 +1,26 @@
+{
+ "_about": "FR2 proposal (design/economy/ECONOMY.md section 3): the experience from level k to k + 1, total 50350 (1.00: 305,900); use with ws_xp_curve_file; the client maps progression 109 / 110 onto its own curve, so level-up notices come at these thresholds (server/xp_curve.json's own note)",
+ "steps": [
+  0,
+  400,
+  650,
+  900,
+  1150,
+  1400,
+  1650,
+  1900,
+  2150,
+  2400,
+  2650,
+  2900,
+  3150,
+  3400,
+  3650,
+  3900,
+  4150,
+  4400,
+  4650,
+  4900
+ ],
+ "repeat": false
+}

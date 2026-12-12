@@ -1,0 +1,19 @@
+{
+ "_about": "orchestrator, 2026-10-04: the Tower (activity rows 0-2 are its variants, game-modding F655). The directory was empty, so the host fell back to the built-in mission scenario and the client preloaded act_cosmo_m0_highway ('lime', tester-2 F650). The first launch with this file still has to yield a transition dump (transition.json) and the start bubble's slot list before a second launch can pass; start_bubble left out until then. Update (orchestrator, 2026-10-04): 5 bubbles all in state 0 and start slice 3 = handle 24, from the World agent's read of eight captured Tower links (F671, R160.4); the checksum stays the 1.00 transition dump's (046C1622, transition.json).",
+ "name": "city_tower_default1",
+ "activities": [
+  0,
+  1,
+  2
+ ],
+ "time_of_day": 0.55,
+ "bubble_states": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "_bubbles": "mitm-watcher, 2026-10-04 (game-modding R160 (3)): 5 bubbles, all state 0. The checksum comes from transition.json (wanted_activity_checksum 046C1622, launch 1); start bubble left at ah_unknown_start_bubble (handle 0) until a spawn-point read",
+ "start_bubble": 24
+}

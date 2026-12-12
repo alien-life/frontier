@@ -1,0 +1,10 @@
+# PT5-D FIRETEAM INSTANCE layer (research/playtest/PLAN_PT5.md, WP PT5-D; research/playtest/NOTES_PT5D.md): the fireteam's entry and exit.
+# The leader's use of an entry beacon takes every fireteam member present in the patrol into the same instance (a chain per member, the
+# activity's row); a non-leader's use is refused with a notice; the leader's exit brings every inside member back to its entry point; a
+# non-leader may leave alone. Needs the instance layer (instance.txt, which loads instance_x360.py) and the Cosmodrome layer in the same
+# process. Compose: play_x360.sh ... --layer server/layers/cosmodrome.txt --layer server/layers/instance.txt --layer server/layers/instance_fireteam.txt
+# (and the fireteam layer for a fireteam of friends). Chains need the chain pokes (play_x360.sh --chain-pokes) on every console.
+# Without a trigger_dir (the test hook; research/playtest/pt5_d/run_pt5d.py sets one per run) nothing is polled: the beacon handler (PT5-C)
+# calls the module's enter() / leave() directly.
+bap-gateway.xdr_handlers_early+=["instance_fireteam_x360.py"]
+bap-gateway.xdr_fireteam_instance={"stagger_s": 1.0, "where_timeout_s": 3.0, "chain_s": 3.0, "max_m": null, "refusal_s": 4.0, "poll_s": 0.5}

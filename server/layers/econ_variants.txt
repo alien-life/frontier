@@ -1,0 +1,4 @@
+# P1 ECON, optional second layer (compose AFTER econ.txt): the overlay with weapon_variants too (FR2-I7): a weapon a source of a stage gives carries one of the safe grid rows of its
+# type, i.e. one of 2-5 perk sets. Not in econ.txt: live (research/weapons/w4/NOTES_W4.md, 2026-10-16) a weapon on another weapon's row shows a PLAIN tooltip (no perks, no
+# stat bars, Y dead), so the perks act unseen; the draw also hands out exotic rows. Kept for research only. `+=` (W4: the old `=` dropped every feature econ.txt adds later).
+bap-gateway.xdr_fr2_overlay+=["weapon_variants"]

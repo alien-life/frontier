@@ -1,0 +1,78 @@
+{
+ "_about": "CROTA-A2: the abyss start of moon_patrols_1 (server/layers/moon_abyss.txt). Same scenario as ../../scenarios_moon/moon_patrols_1 (sensors_b*.json are symlinks to it); only the start differs: bubble 7 (handle 56) at zone 411AE8CC (abyss_to_lens), which loads map 0 'abyss' ONLY when the client's 02A6 carries the re-pointed slice (content/build/crota_abyss/overlay, research/crota/NOTES_ABYSS_PREP.md); without the overlay bubble 7 is moonbay, which has no zone 411AE8CC. Live: NOTES_ABYSS1.md A1-8 (run abyss1-g).",
+ "name": "moon_patrols_1",
+ "activities": [
+  41
+ ],
+ "activity_checksum": "08610244",
+ "family_checksum": 0,
+ "bubble_states": [
+  -1,
+  0,
+  0,
+  0,
+  -1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "disc": {
+  "package": "0x2A6",
+  "tag": "80D4C095",
+  "connection_1_word": "23F7B323",
+  "map_index_of_bubble": [
+   null,
+   1,
+   2,
+   3,
+   null,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ "start_bubble": 56,
+ "start_basis": "CROTA-A1 live (abyss1-g): with the overlay the world opens at the abyss spawn (-4.51, 285.12, -874.15)",
+ "start_candidates": [
+  6,
+  2,
+  1
+ ],
+ "start_zone": "411AE8CC",
+ "bubble_names": {
+  "0": "abyss",
+  "1": "accelerator",
+  "2": "hellmouth",
+  "3": "launchtubes",
+  "4": "lens",
+  "5": "lowercitadel",
+  "6": "moonbase",
+  "7": "moonbay",
+  "8": "moonthrone",
+  "9": "reactor",
+  "10": "selection",
+  "11": "strength",
+  "12": "uppercitadel",
+  "13": "wisdom",
+  "14": "wormway"
+ },
+ "public_bubbles": [
+  1,
+  2,
+  6
+ ]
+}

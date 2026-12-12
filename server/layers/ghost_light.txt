@@ -1,0 +1,8 @@
+# PT5-B2 Ghost light push (research/playtest/PLAN_PT5.md, PT5-B2; research/playtest/pt5_b/NOTES_PT5B.md): the server sends each console whose
+# client has the "ghost_light" cap the box set of its current Cosmodrome activity and time of day (server/ghost_light_sets.json; the handler
+# server/handlers/ghost_light_x360.py). Everything else gets an empty set. Needs the notice hub (instance.txt's bap-gateway.xdr_notice).
+# Compose after instance.txt:
+#   --layer server/layers/cosmodrome.txt --layer server/layers/instance.txt --layer server/layers/ghost_light.txt
+# The Xenia side (the `ghost_light` request: the box table at 0x83702B00) is a separate build (PT5-E1b). Without the cap nothing is sent.
+bap-gateway.xdr_handlers+=["ghost_light_x360.py"]
+bap-gateway.xdr_ghost_light={"on": true}

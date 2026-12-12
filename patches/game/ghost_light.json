@@ -1,0 +1,32 @@
+{
+ "format": "xdr-patch/1",
+ "build": 41375,
+ "platform": "x360",
+ "pkg": "ghost_light",
+ "about": "PT5-B2: the Ghost flashlight in the dark places of the Cosmodrome. The boot cave (this file) reads the box table at 0x83702B00 that the server pushes per activity and time of day (server/layers/ghost_light.txt must be composed: play_x360.sh --layer). Without the layer the table stays empty and no box lights. v1 (the Breach box only, a static table): research/playtest/pt5_b/ghost_light_v1.json (fallback).",
+ "default_on": false,
+ "patches": [
+  {
+   "name": "ghost_light_cave",
+   "group": "ghost_light",
+   "trigger": "boot",
+   "kind": "code",
+   "status": "VERIFIED",
+   "notes": "the Ghost flashlight's cave: a query miss tests the player against the box table the server pushes (the notice's ghost_light request, server/handlers/ghost_light_x360.py); VERIFIED live: research/playtest/pt5_b/out, runs 20261015T053431Z-pt5b-r2c4 (automatic push, count 17 verified=true) and 20261015T051426Z-pt5b-r2b (admin boxes)",
+   "sites": [
+    {
+     "addr": "0x82491B1C",
+     "orig": "419a0010",
+     "new": "48e949e4",
+     "notes_site": "ghost-light query missed: beq cr6, 0x82491B2C -> b cave"
+    },
+    {
+     "addr": "0x83326500",
+     "orig": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "new": "409a0098815f0008817f000c7d7b59d67d6b5214396b00b0556b0036c16b0000c18b0004c1ab00083d20837061292b0081090000392900042f080000419a0060c0090000ff0b000041980044c009000cff0b000041990038c0090004ff0c00004198002cc0090010ff0c000041990020c0090008ff0d000041980014c0090014ff0d00004199000848000010392900183908ffff4bffffa44b16b5884b16b590",
+     "notes_site": "cave: hit -> on; miss -> the table at 0x83702B00 -> on / off"
+    }
+   ]
+  }
+ ]
+}

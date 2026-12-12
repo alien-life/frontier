@@ -1,0 +1,13168 @@
+{
+"data": {
+"_what": [
+"CROTA-E2 (research/crota/NOTES_INFIL1.md): INFILTRATE THE COMPOUND in Patrol the Moon's HELLMOUTH (bubble 2), written by research/crota/infil/infil_data.py from the disc decode (objectives_b2.json, spawns_b2.json, pop_moon_census.json). A waypoint is an AI objective + a task (its firing areas; c = the task's +0xC, the +0x54 the live host sends with that task, NOTES_INFIL1 INFIL1-3); a squad walks its route's waypoints in a cycle, one server task change per dwell."
+],
+"bubble": 2,
+"compound": {
+"_what": "the village's firing areas (deck_a, anchor_a, dropship_village, sniper_rear) and the target, padded 4 m",
+"max": [
+-96.0,
+-131.8
+],
+"min": [
+-181.6,
+-236.9
+]
+},
+"numbers": {
+"_what": "one unit per cell; the bubble's population (27 units) is taken back while the event runs, so the event's units plus corpses share the client's ~40 (F714 / CF1-6: a corpse is reclaimed when a spawn needs its room)",
+"client_budget": 40,
+"squads": 9,
+"units": 25
+},
+"objectives": {
+"BB01BFEA/3/19": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_bridge._objective",
+"tasks": 2
+},
+"BB01BFEA/3/35": {
+"c": [
+1
+],
+"name": "pf_simple_village_sniper_rear._objective",
+"tasks": 1
+},
+"BB01BFEA/3/37": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_village_deck_a._objective",
+"tasks": 2
+},
+"BB01BFEA/3/39": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_village_anchor_a._objective",
+"tasks": 2
+},
+"BB01BFEA/3/43": {
+"c": [
+1
+],
+"name": "pf_dropship_village._objective",
+"tasks": 1
+},
+"E95E66C4/3/65": {
+"c": [
+1,
+2,
+3,
+4
+],
+"name": "pf_event_patrol[2].obj_boss_path",
+"tasks": 4
+}
+},
+"scenario": "moon_patrols_1",
+"squads": [
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0,
+50.0,
+200.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_shank",
+"fallen_vandal"
+],
+"name": "pf_simple_village_deck_a._squad[0]",
+"route": [
+"deck_in",
+"deck",
+"deck_in",
+"village"
+],
+"spawn": [
+-164.98,
+-142.42,
+11.95
+],
+"spawn_to_target_m": 7.4,
+"squad": "BB01BFEA/1/36"
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0,
+100.0,
+100.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_dreg",
+"fallen_dreg"
+],
+"name": "pf_simple_village_anchor_a._squad[0]",
+"route": [
+"village",
+"deck_in",
+"front",
+"deck"
+],
+"spawn": [
+-154.96,
+-201.73,
+4.77
+],
+"spawn_to_target_m": 67.3,
+"squad": "BB01BFEA/1/38"
+},
+{
+"cells": [
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0
+],
+"kinds": [
+"fallen_vandal"
+],
+"name": "pf_simple_village_sniper_rear._squad[0]",
+"route": [
+"rear",
+"roof"
+],
+"spawn": [
+-141.28,
+-222.26,
+15.88
+],
+"spawn_to_target_m": 90.6,
+"squad": "BB01BFEA/1/34"
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "dropship",
+"hp": [
+800.0,
+100.0,
+100.0
+],
+"kinds": [
+"fallen_captain_major",
+"fallen_dreg",
+"fallen_dreg"
+],
+"name": "pf_dropship_village._squad[0]",
+"route": [
+"roof",
+"village",
+"deck_in",
+"front"
+],
+"spawn": [
+-124.47,
+-190.92,
+11.85
+],
+"spawn_to_target_m": 70.4,
+"squad": "BB01BFEA/1/40"
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "event",
+"hp": [
+100.0,
+100.0,
+100.0,
+200.0,
+200.0,
+250.0
+],
+"kinds": [
+"fallen_dreg",
+"fallen_dreg",
+"fallen_dreg",
+"fallen_vandal",
+"fallen_vandal",
+"fallen_captain"
+],
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[0].sq_event_dropship_troops",
+"route": [
+"front",
+"village",
+"deck",
+"rear"
+],
+"spawn": [
+-157.48,
+-206.38,
+18.13
+],
+"spawn_to_target_m": 71.4,
+"squad": "E95E66C4/1/138"
+},
+{
+"cells": [
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+100.0,
+50.0
+],
+"kinds": [
+"fallen_dreg",
+"fallen_shank"
+],
+"name": "pf_simple_bridge._squad[0]",
+"route": [
+"bridge",
+"deck_in",
+"village",
+"deck"
+],
+"spawn": [
+-145.76,
+-81.54,
+-1.98
+],
+"spawn_to_target_m": 58.7,
+"squad": "BB01BFEA/1/17"
+},
+{
+"cells": [
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0
+],
+"kinds": [
+"fallen_vandal"
+],
+"name": "pf_simple_bridge._squad[1]",
+"route": [
+"bridge",
+"deck",
+"deck_in"
+],
+"spawn": [
+-145.76,
+-81.54,
+-1.98
+],
+"spawn_to_target_m": 58.7,
+"squad": "BB01BFEA/1/18"
+},
+{
+"cells": [
+1,
+1
+],
+"faction": "fallen",
+"group": "dropship",
+"hp": [
+500.0,
+50.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_shank"
+],
+"name": "pf_dropship_ledge._squad[0]",
+"route": [
+"hill",
+"front",
+"roof",
+"village"
+],
+"spawn": [
+-50.18,
+-116.0,
+13.93
+],
+"spawn_to_target_m": 119.7,
+"squad": "BB01BFEA/1/26"
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "event",
+"hp": [
+200.0,
+200.0,
+500.0,
+500.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_vandal",
+"fallen_vandal_major",
+"fallen_vandal_major"
+],
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[2].sq_event_dropship_troops",
+"route": [
+"hill",
+"village",
+"deck_in",
+"front"
+],
+"spawn": [
+-25.53,
+-156.56,
+24.03
+],
+"spawn_to_target_m": 144.2,
+"squad": "E95E66C4/1/160"
+}
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"waypoints": {
+"bridge": {
+"areas": [
+{
+"centre": [
+-115.5,
+-90.1,
+3.8
+],
+"max": [
+-101.6,
+-71.4,
+6.8
+],
+"min": [
+-129.5,
+-108.7,
+0.8
+],
+"name": "fa_under_bridge",
+"slot": "BB01BFEA/41/161",
+"to_target_m": 69.8
+},
+{
+"centre": [
+-96.4,
+-112.8,
+8.1
+],
+"max": [
+-84.9,
+-100.6,
+12.1
+],
+"min": [
+-107.9,
+-125.1,
+4.1
+],
+"name": "fa_bridge_right",
+"slot": "BB01BFEA/41/159",
+"to_target_m": 75.5
+},
+{
+"centre": [
+-114.8,
+-50.3,
+5.2
+],
+"max": [
+-101.7,
+-37.1,
+9.2
+],
+"min": [
+-127.9,
+-63.4,
+1.2
+],
+"name": "fa_bridge_left",
+"slot": "BB01BFEA/41/160",
+"to_target_m": 100.8
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/19",
+"objective_name": "pf_simple_bridge._objective",
+"task": 0
+},
+"deck": {
+"areas": [
+{
+"centre": [
+-154.1,
+-168.9,
+13.0
+],
+"max": [
+-134.7,
+-151.0,
+15.0
+],
+"min": [
+-173.5,
+-186.8,
+11.0
+],
+"name": "fa_deck",
+"slot": "BB01BFEA/41/79",
+"to_target_m": 36.0
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/37",
+"objective_name": "pf_simple_village_deck_a._objective",
+"task": 1
+},
+"deck_in": {
+"areas": [
+{
+"centre": [
+-164.6,
+-159.1,
+13.5
+],
+"max": [
+-151.5,
+-145.7,
+15.0
+],
+"min": [
+-177.6,
+-172.6,
+12.0
+],
+"name": "fa_deck_inside",
+"slot": "BB01BFEA/41/78",
+"to_target_m": 23.6
+},
+{
+"centre": [
+-154.1,
+-168.9,
+13.0
+],
+"max": [
+-134.7,
+-151.0,
+15.0
+],
+"min": [
+-173.5,
+-186.8,
+11.0
+],
+"name": "fa_deck",
+"slot": "BB01BFEA/41/79",
+"to_target_m": 36.0
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/37",
+"objective_name": "pf_simple_village_deck_a._objective",
+"task": 0
+},
+"front": {
+"areas": [
+{
+"centre": [
+-124.9,
+-168.6,
+8.3
+],
+"max": [
+-110.6,
+-153.2,
+11.3
+],
+"min": [
+-139.2,
+-183.9,
+5.3
+],
+"name": "fa_village_front",
+"slot": "BB01BFEA/41/89",
+"to_target_m": 54.4
+},
+{
+"centre": [
+-111.3,
+-193.9,
+8.8
+],
+"max": [
+-100.0,
+-183.0,
+11.8
+],
+"min": [
+-122.6,
+-204.8,
+5.8
+],
+"name": "fa_flat_out",
+"slot": "BB01BFEA/41/90",
+"to_target_m": 81.4
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/39",
+"objective_name": "pf_simple_village_anchor_a._objective",
+"task": 1
+},
+"hill": {
+"areas": [
+{
+"centre": [
+-122.7,
+-189.4,
+14.9
+],
+"max": [
+-115.6,
+-182.1,
+17.9
+],
+"min": [
+-129.9,
+-196.7,
+11.9
+],
+"name": "fa_event_patrol_hill",
+"slot": "E95E66C4/41/219",
+"to_target_m": 70.4
+},
+{
+"centre": [
+-62.5,
+-172.9,
+13.0
+],
+"max": [
+-58.5,
+-167.7,
+18.0
+],
+"min": [
+-66.6,
+-178.0,
+8.0
+],
+"name": "fa_event_patrol_hill",
+"slot": "E95E66C4/41/221",
+"to_target_m": 112.1
+}
+],
+"c": 1,
+"objective": "E95E66C4/3/65",
+"objective_name": "pf_event_patrol[2].obj_boss_path",
+"task": 0
+},
+"rear": {
+"areas": [
+{
+"centre": [
+-142.8,
+-223.8,
+17.7
+],
+"max": [
+-133.7,
+-214.7,
+19.2
+],
+"min": [
+-151.9,
+-232.9,
+16.2
+],
+"name": "fa_sniper_rear",
+"slot": "BB01BFEA/41/180",
+"to_target_m": 91.6
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/35",
+"objective_name": "pf_simple_village_sniper_rear._objective",
+"task": 0
+},
+"roof": {
+"areas": [
+{
+"centre": [
+-120.7,
+-187.5,
+13.2
+],
+"max": [
+-104.5,
+-175.1,
+14.7
+],
+"min": [
+-136.9,
+-200.0,
+11.7
+],
+"name": "fa_flat_roof",
+"slot": "BB01BFEA/41/101",
+"to_target_m": 70.3
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/43",
+"objective_name": "pf_dropship_village._objective",
+"task": 0
+},
+"village": {
+"areas": [
+{
+"centre": [
+-143.4,
+-185.2,
+7.5
+],
+"max": [
+-127.3,
+-171.4,
+10.0
+],
+"min": [
+-159.4,
+-199.0,
+5.0
+],
+"name": "fa_village_mid",
+"slot": "BB01BFEA/41/88",
+"to_target_m": 55.3
+},
+{
+"centre": [
+-124.9,
+-168.6,
+8.3
+],
+"max": [
+-110.6,
+-153.2,
+11.3
+],
+"min": [
+-139.2,
+-183.9,
+5.3
+],
+"name": "fa_village_front",
+"slot": "BB01BFEA/41/89",
+"to_target_m": 54.4
+},
+{
+"centre": [
+-120.6,
+-187.5,
+9.1
+],
+"max": [
+-108.0,
+-175.1,
+10.6
+],
+"min": [
+-133.2,
+-200.0,
+7.6
+],
+"name": "fa_flat_under",
+"slot": "BB01BFEA/41/91",
+"to_target_m": 70.3
+},
+{
+"centre": [
+-111.3,
+-193.9,
+8.8
+],
+"max": [
+-100.0,
+-183.0,
+11.8
+],
+"min": [
+-122.6,
+-204.8,
+5.8
+],
+"name": "fa_flat_out",
+"slot": "BB01BFEA/41/90",
+"to_target_m": 81.4
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/39",
+"objective_name": "pf_simple_village_anchor_a._objective",
+"task": 0
+}
+}
+},
+"scenarios": {
+"approach_hold_complete": {
+"changes": [
+{
+"t": 0
+},
+{
+"read": [
+"P1",
+[
+-60.0,
+-60.0,
+10.0
+]
+],
+"t": 14
+},
+{
+"read": [
+"P1",
+[
+-120.0,
+-120.0,
+12.0
+]
+],
+"t": 16
+},
+{
+"alive": {
+"BB01BFEA/1/17": 2,
+"BB01BFEA/1/18": 2,
+"BB01BFEA/1/26": 2,
+"BB01BFEA/1/34": 2,
+"BB01BFEA/1/36": 2,
+"BB01BFEA/1/38": 2,
+"BB01BFEA/1/40": 2,
+"E95E66C4/1/138": 2,
+"E95E66C4/1/160": 2
+},
+"t": 20
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 70
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 73
+},
+{
+"read": [
+"P1",
+[
+-160.0,
+-136.0,
+13.0
+]
+],
+"t": 74
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 80
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 84
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 86
+},
+{
+"read": [
+"P1",
+null
+],
+"t": 88
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 89
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 95
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 100
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 101
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 102
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 103
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 104
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 105
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 106
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 107
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 108
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 109
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 110
+},
+{
+"read": [
+"P2",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 111
+}
+],
+"config": {
+"abandon_s": 30.0,
+"approach_m": 150.0,
+"cooldown_s": 480.0,
+"data": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/moon_infiltrate/compound.json",
+"dwell_s": [
+20.0,
+32.0
+],
+"dz_m": 4.0,
+"enabled": true,
+"end_clear_s": 6.0,
+"first_after_s": 90.0,
+"first_dwell_s": [
+24.0,
+36.0
+],
+"hold_s": 10.0,
+"holder_rolls": 1,
+"id": "infiltrate_the_compound",
+"key": "compound",
+"name": "INFILTRATE THE COMPOUND",
+"radius_m": 5.0,
+"respawn_s": 45.0,
+"restore_after_s": 60.0,
+"rolls": 1,
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 300.0
+},
+"seconds": 130,
+"trace": [
+[
+0,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+1,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+2,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+3,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+4,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+5,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+6,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+7,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+8,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+9,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+10,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+11,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+12,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+13,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+14,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+14,
+"run",
+"pause"
+],
+[
+14,
+"run",
+"objectives"
+],
+[
+14,
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+14,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+14,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+14,
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [
+"BB01BFEA/1/99"
+],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "approach P1 132 m"
+}
+],
+[
+14,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+15,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+15,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+16,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+16,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+17,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+17,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+18,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+18,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+19,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+19,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+20,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+20,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+21,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+21,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+22,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+22,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+23,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+23,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+24,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+24,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+25,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+25,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+26,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+26,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+27,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+27,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+28,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+28,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+29,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+29,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+30,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+31,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+32,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+33,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+33,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+34,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+35,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+35,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+36,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+37,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+37,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+38,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+39,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+39,
+"run",
+"retask",
+"BB01BFEA/1/34",
+"BB01BFEA/3/43",
+0,
+1
+],
+[
+39,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 1,
+"objective": "BB01BFEA/3/43",
+"phase": "patrol",
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"waypoint": "roof"
+}
+],
+[
+39,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+40,
+"run",
+"retask",
+"BB01BFEA/1/38",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+40,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+40,
+"run",
+"retask",
+"BB01BFEA/1/17",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+40,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+40,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+41,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+41,
+"run",
+"retask",
+"E95E66C4/1/138",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+41,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+41,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+42,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+43,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+43,
+"run",
+"retask",
+"BB01BFEA/1/26",
+"BB01BFEA/3/39",
+1,
+1
+],
+[
+43,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/26",
+"task": 1,
+"waypoint": "front"
+}
+],
+[
+43,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+44,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+45,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+45,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+46,
+"run",
+"retask",
+"BB01BFEA/1/18",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+46,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 1,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/18",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+46,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+47,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+47,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+48,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+49,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+49,
+"run",
+"retask",
+"E95E66C4/1/160",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+49,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "E95E66C4/1/160",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+49,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+50,
+"run",
+"retask",
+"BB01BFEA/1/36",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+50,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 1,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/36",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+50,
+"run",
+"retask",
+"BB01BFEA/1/40",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+50,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+50,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+51,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+51,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+52,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+53,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+53,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+54,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+55,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+55,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+56,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+57,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+57,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+58,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+59,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+59,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+60,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+61,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+61,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+62,
+"run",
+"retask",
+"BB01BFEA/1/34",
+"BB01BFEA/3/35",
+0,
+1
+],
+[
+62,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 2,
+"objective": "BB01BFEA/3/35",
+"phase": "patrol",
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"waypoint": "rear"
+}
+],
+[
+62,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+63,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+63,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+64,
+"run",
+"retask",
+"BB01BFEA/1/17",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+64,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+64,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+65,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+65,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+66,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+67,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+67,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+68,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+69,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+69,
+"run",
+"retask",
+"E95E66C4/1/138",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+69,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "E95E66C4/1/138",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+69,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P1"
+]
+],
+[
+70,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P1",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+70,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+70,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+71,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+71,
+"run",
+"retask",
+"BB01BFEA/1/40",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+71,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+71,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+72,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+72,
+"run",
+"retask",
+"BB01BFEA/1/38",
+"BB01BFEA/3/39",
+1,
+1
+],
+[
+72,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 2,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/38",
+"task": 1,
+"waypoint": "front"
+}
+],
+[
+72,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+73,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+73,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+74,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P1"
+]
+],
+[
+74,
+"run",
+"log",
+{
+"held_s": 4.0,
+"phase": "hold_broken",
+"player": "P1",
+"why": "left the marker (8.3 m)"
+}
+],
+[
+74,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+74,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+75,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+75,
+"run",
+"retask",
+"BB01BFEA/1/18",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+75,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+75,
+"run",
+"retask",
+"BB01BFEA/1/26",
+"BB01BFEA/3/43",
+0,
+1
+],
+[
+75,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 2,
+"objective": "BB01BFEA/3/43",
+"phase": "patrol",
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"waypoint": "roof"
+}
+],
+[
+75,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+76,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+76,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+77,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+77,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+78,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+78,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+79,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+79,
+"run",
+"retask",
+"BB01BFEA/1/36",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+79,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+79,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P1"
+]
+],
+[
+80,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P1",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+80,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+80,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+81,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+81,
+"run",
+"retask",
+"E95E66C4/1/160",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+81,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "E95E66C4/1/160",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+81,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+82,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+82,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+83,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+83,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P1"
+]
+],
+[
+83,
+"run",
+"log",
+{
+"held_s": 3.0,
+"phase": "hold_broken",
+"player": "P1",
+"why": "stale"
+}
+],
+[
+83,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+84,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P2"
+]
+],
+[
+84,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P2",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+84,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+84,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+85,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+85,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+86,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P1"
+]
+],
+[
+86,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P1",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+86,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+86,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+87,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+87,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P2"
+]
+],
+[
+87,
+"run",
+"log",
+{
+"held_s": 3.0,
+"phase": "hold_broken",
+"player": "P2",
+"why": "stale"
+}
+],
+[
+87,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+88,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P1"
+]
+],
+[
+88,
+"run",
+"log",
+{
+"held_s": 2.0,
+"phase": "hold_broken",
+"player": "P1",
+"why": "no body"
+}
+],
+[
+88,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+88,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+89,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P2"
+]
+],
+[
+89,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P2",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+89,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+89,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+90,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+90,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+91,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+91,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+92,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+92,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P2"
+]
+],
+[
+92,
+"run",
+"log",
+{
+"held_s": 3.0,
+"phase": "hold_broken",
+"player": "P2",
+"why": "stale"
+}
+],
+[
+92,
+"run",
+"retask",
+"BB01BFEA/1/17",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+92,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 3,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/17",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+92,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+93,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+93,
+"run",
+"retask",
+"BB01BFEA/1/34",
+"BB01BFEA/3/43",
+0,
+1
+],
+[
+93,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 3,
+"objective": "BB01BFEA/3/43",
+"phase": "patrol",
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"waypoint": "roof"
+}
+],
+[
+93,
+"run",
+"retask",
+"E95E66C4/1/138",
+"BB01BFEA/3/35",
+0,
+1
+],
+[
+93,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 3,
+"objective": "BB01BFEA/3/35",
+"phase": "patrol",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"waypoint": "rear"
+}
+],
+[
+93,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+94,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+94,
+"run",
+"retask",
+"BB01BFEA/1/40",
+"BB01BFEA/3/39",
+1,
+1
+],
+[
+94,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 3,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/40",
+"task": 1,
+"waypoint": "front"
+}
+],
+[
+94,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+95,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P2"
+]
+],
+[
+95,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P2",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+95,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+95,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+96,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+96,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+97,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+97,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+98,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+98,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P2"
+]
+],
+[
+98,
+"run",
+"log",
+{
+"held_s": 3.0,
+"phase": "hold_broken",
+"player": "P2",
+"why": "stale"
+}
+],
+[
+98,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+99,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+99,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+100,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P2"
+]
+],
+[
+100,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P2",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+100,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+100,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+101,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+101,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+102,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+102,
+"run",
+"retask",
+"BB01BFEA/1/18",
+"BB01BFEA/3/19",
+0,
+2
+],
+[
+102,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 3,
+"objective": "BB01BFEA/3/19",
+"phase": "patrol",
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"waypoint": "bridge"
+}
+],
+[
+102,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+103,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+103,
+"run",
+"retask",
+"BB01BFEA/1/38",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+103,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 1,
+"moves": 3,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/38",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+103,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+104,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+104,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+105,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+105,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+106,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+106,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+107,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+107,
+"run",
+"retask",
+"BB01BFEA/1/26",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+107,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 3,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+107,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+108,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+108,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+109,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+109,
+"run",
+"retask",
+"BB01BFEA/1/36",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+109,
+"run",
+"log",
+{
+"alive": 2,
+"i54": 2,
+"moves": 3,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+109,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+110,
+"idle",
+"log",
+{
+"dist_m": 1.45,
+"held_s": 10.0,
+"phase": "hold_done",
+"player": "P2"
+}
+],
+[
+110,
+"idle",
+"waypoint",
+null
+],
+[
+110,
+"idle",
+"notice",
+"COMPOUND INFILTRATED",
+"The position is held.",
+6.0,
+null,
+null
+],
+[
+110,
+"idle",
+"reward",
+101,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+1,
+"infiltrate_the_compound:complete"
+],
+[
+110,
+"idle",
+"reward",
+202,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+1,
+"infiltrate_the_compound:complete"
+],
+[
+110,
+"idle",
+"reward",
+202,
+[
+[
+"moon_chest"
+]
+],
+1,
+"infiltrate_the_compound:holder"
+],
+[
+110,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 96.0,
+"holder": "P2",
+"id": "infiltrate_the_compound",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+110,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 96.0,
+"holder": "P2",
+"id": "infiltrate_the_compound",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+110,
+"idle",
+"log",
+{
+"duration_s": 96.0,
+"event_id": "infiltrate_the_compound",
+"holder": "P2",
+"paid": {
+"101": [
+"moon_chest"
+],
+"202": [
+"moon_chest"
+]
+},
+"participants": [
+101,
+202
+],
+"patrol_moves": {
+"BB01BFEA/1/17": 3,
+"BB01BFEA/1/18": 3,
+"BB01BFEA/1/26": 3,
+"BB01BFEA/1/34": 3,
+"BB01BFEA/1/36": 3,
+"BB01BFEA/1/38": 3,
+"BB01BFEA/1/40": 3,
+"E95E66C4/1/138": 3,
+"E95E66C4/1/160": 2
+},
+"phase": "end",
+"reason": null,
+"result": "complete"
+}
+],
+[
+110,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+111,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+112,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+113,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+114,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+115,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+116,
+"idle",
+"clear",
+[
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+],
+[
+116,
+"idle",
+"log",
+{
+"phase": "taken_back",
+"squads": [
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+}
+],
+[
+116,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+117,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+118,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+119,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+120,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+121,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+122,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+123,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+124,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+125,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+126,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+127,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+128,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+129,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+130,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+]
+]
+},
+"busy_then_start": {
+"changes": [
+{
+"busy": "xdr_defend (THE CHAIN)",
+"t": 0
+},
+{
+"busy": null,
+"t": 20
+}
+],
+"config": {
+"abandon_s": 30.0,
+"approach_m": 150.0,
+"cooldown_s": 480.0,
+"data": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/moon_infiltrate/compound.json",
+"dwell_s": [
+20.0,
+32.0
+],
+"dz_m": 4.0,
+"enabled": true,
+"end_clear_s": 6.0,
+"first_after_s": 5,
+"first_dwell_s": [
+24.0,
+36.0
+],
+"hold_s": 10.0,
+"holder_rolls": 1,
+"id": "infiltrate_the_compound",
+"key": "compound",
+"name": "INFILTRATE THE COMPOUND",
+"pause_population": false,
+"radius_m": 5.0,
+"respawn_s": 45.0,
+"restore_after_s": 60.0,
+"rolls": 1,
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 300.0
+},
+"seconds": 40,
+"trace": [
+[
+0,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+1,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+2,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+3,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+4,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+5,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+5,
+"idle",
+"log",
+{
+"hint": "another event runs in this bubble: this one waits (one event at a time)",
+"phase": "held",
+"why": "xdr_defend (THE CHAIN)"
+}
+],
+[
+6,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+7,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+8,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+9,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+10,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+11,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+12,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+13,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+14,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+15,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+16,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+17,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+18,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+19,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+20,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+20,
+"run",
+"objectives"
+],
+[
+20,
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+20,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+20,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+20,
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+20,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+21,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+21,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+22,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+22,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+23,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+23,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+24,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+24,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+25,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+25,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+26,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+26,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+27,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+27,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+28,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+28,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+29,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+29,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+30,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+31,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+32,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+33,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+33,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+34,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+35,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+35,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+36,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+37,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+37,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+38,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+39,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+39,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+40,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+]
+]
+},
+"stale_abandoned": {
+"changes": [
+{
+"t": 0
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 25
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 26
+},
+{
+"here": false,
+"t": 40
+}
+],
+"config": {
+"abandon_s": 30.0,
+"approach_m": 150.0,
+"cooldown_s": 480.0,
+"data": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/moon_infiltrate/compound.json",
+"dwell_s": [
+20.0,
+32.0
+],
+"dz_m": 4.0,
+"enabled": true,
+"end_clear_s": 6.0,
+"first_after_s": 10,
+"first_dwell_s": [
+24.0,
+36.0
+],
+"hold_s": 10.0,
+"holder_rolls": 1,
+"id": "infiltrate_the_compound",
+"key": "compound",
+"name": "INFILTRATE THE COMPOUND",
+"radius_m": 5.0,
+"respawn_s": 45.0,
+"restore_after_s": 60.0,
+"rolls": 1,
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 300.0
+},
+"seconds": 120,
+"trace": [
+[
+0,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+1,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+2,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+3,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+4,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+5,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+6,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+7,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+8,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+9,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+10,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+10,
+"run",
+"pause"
+],
+[
+10,
+"run",
+"objectives"
+],
+[
+10,
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+10,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+10,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+10,
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [
+"BB01BFEA/1/99"
+],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+10,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+11,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+11,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+12,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+12,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+13,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+13,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+14,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+14,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+15,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+15,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+16,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+16,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+17,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+17,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+18,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+18,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+19,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+19,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+20,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+20,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+21,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+21,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+22,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+22,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+23,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+23,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+24,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+24,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+25,
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P1"
+]
+],
+[
+25,
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P1",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+25,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+25,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+26,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+26,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+27,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+27,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+28,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+28,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+29,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+29,
+"run",
+"notice",
+"POSITION LOST",
+"Get back to the marker",
+3.0,
+null,
+[
+"P1"
+]
+],
+[
+29,
+"run",
+"log",
+{
+"held_s": 4.0,
+"phase": "hold_broken",
+"player": "P1",
+"why": "stale"
+}
+],
+[
+29,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+30,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+31,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+32,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+33,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+33,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+34,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+35,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+35,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+36,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+37,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+37,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+38,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+39,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+39,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"run",
+"poll",
+[],
+0.5
+],
+[
+40,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+41,
+"run",
+"poll",
+[],
+0.5
+],
+[
+41,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"run",
+"poll",
+[],
+0.5
+],
+[
+42,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+43,
+"run",
+"poll",
+[],
+0.5
+],
+[
+43,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"run",
+"poll",
+[],
+0.5
+],
+[
+44,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+45,
+"run",
+"poll",
+[],
+0.5
+],
+[
+45,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"run",
+"poll",
+[],
+0.5
+],
+[
+46,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+47,
+"run",
+"poll",
+[],
+0.5
+],
+[
+47,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"run",
+"poll",
+[],
+0.5
+],
+[
+48,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+49,
+"run",
+"poll",
+[],
+0.5
+],
+[
+49,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"run",
+"poll",
+[],
+0.5
+],
+[
+50,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+51,
+"run",
+"poll",
+[],
+0.5
+],
+[
+51,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"run",
+"poll",
+[],
+0.5
+],
+[
+52,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+53,
+"run",
+"poll",
+[],
+0.5
+],
+[
+53,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"run",
+"poll",
+[],
+0.5
+],
+[
+54,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+55,
+"run",
+"poll",
+[],
+0.5
+],
+[
+55,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"run",
+"poll",
+[],
+0.5
+],
+[
+56,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+57,
+"run",
+"poll",
+[],
+0.5
+],
+[
+57,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"run",
+"poll",
+[],
+0.5
+],
+[
+58,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+59,
+"run",
+"poll",
+[],
+0.5
+],
+[
+59,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"run",
+"poll",
+[],
+0.5
+],
+[
+60,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+61,
+"run",
+"poll",
+[],
+0.5
+],
+[
+61,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"run",
+"poll",
+[],
+0.5
+],
+[
+62,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+63,
+"run",
+"poll",
+[],
+0.5
+],
+[
+63,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"run",
+"poll",
+[],
+0.5
+],
+[
+64,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+65,
+"run",
+"poll",
+[],
+0.5
+],
+[
+65,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"run",
+"poll",
+[],
+0.5
+],
+[
+66,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+67,
+"run",
+"poll",
+[],
+0.5
+],
+[
+67,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"run",
+"poll",
+[],
+0.5
+],
+[
+68,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+69,
+"run",
+"poll",
+[],
+0.5
+],
+[
+69,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"idle",
+"waypoint",
+null
+],
+[
+70,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 60.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "abandoned",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+70,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 60.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "abandoned",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+70,
+"idle",
+"log",
+{
+"duration_s": 60.0,
+"event_id": "infiltrate_the_compound",
+"holder": null,
+"paid": null,
+"participants": [
+101,
+202
+],
+"patrol_moves": {
+"BB01BFEA/1/17": 0,
+"BB01BFEA/1/18": 0,
+"BB01BFEA/1/26": 0,
+"BB01BFEA/1/34": 0,
+"BB01BFEA/1/36": 0,
+"BB01BFEA/1/38": 0,
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/138": 0,
+"E95E66C4/1/160": 0
+},
+"phase": "end",
+"reason": null,
+"result": "abandoned"
+}
+],
+[
+70,
+"idle",
+"clear",
+[
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+],
+[
+70,
+"idle",
+"log",
+{
+"phase": "taken_back",
+"squads": [
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+}
+]
+]
+},
+"timer_fail_time": {
+"changes": [
+{
+"t": 0
+},
+{
+"alive": {
+"BB01BFEA/1/36": 3
+},
+"t": 40
+},
+{
+"alive": {
+"BB01BFEA/1/36": 0
+},
+"t": 100
+}
+],
+"config": {
+"abandon_s": 30.0,
+"approach_m": 150.0,
+"cooldown_s": 480.0,
+"data": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/moon_infiltrate/compound.json",
+"dwell_s": [
+20.0,
+32.0
+],
+"dz_m": 4.0,
+"enabled": true,
+"end_clear_s": 6.0,
+"first_after_s": 30,
+"first_dwell_s": [
+24.0,
+36.0
+],
+"hold_s": 10.0,
+"holder_rolls": 1,
+"id": "infiltrate_the_compound",
+"key": "compound",
+"name": "INFILTRATE THE COMPOUND",
+"radius_m": 5.0,
+"remind_s": [
+60,
+20
+],
+"respawn_s": 45.0,
+"restore_after_s": 20,
+"rolls": 1,
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 90
+},
+"seconds": 220,
+"trace": [
+[
+0,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+1,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+2,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+3,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+4,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+5,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+6,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+7,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+8,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+9,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+10,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+11,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+12,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+13,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+14,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+15,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+16,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+17,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+18,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+19,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+20,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+21,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+22,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+23,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+24,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+25,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+26,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+27,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+28,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+29,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+30,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+30,
+"run",
+"pause"
+],
+[
+30,
+"run",
+"objectives"
+],
+[
+30,
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+30,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+30,
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [
+"BB01BFEA/1/99"
+],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+30,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+32,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+33,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+33,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+34,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+35,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+35,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+36,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+37,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+37,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+38,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+39,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+39,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+40,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+41,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+41,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+42,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+43,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+43,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+44,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+45,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+45,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+46,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+47,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+47,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+48,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+49,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+49,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+50,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+51,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+51,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+52,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+53,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+53,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+54,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+55,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+55,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+56,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+57,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+57,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+58,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+59,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+59,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"60 s left",
+4.0,
+null,
+null
+],
+[
+60,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+60,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+61,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+61,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+62,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+63,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+63,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+64,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+65,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+65,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+66,
+"run",
+"retask",
+"BB01BFEA/1/36",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+66,
+"run",
+"log",
+{
+"alive": 3,
+"i54": 1,
+"moves": 1,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/36",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+66,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+67,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+67,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+68,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+69,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+69,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+70,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+71,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+71,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+72,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+72,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+73,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+73,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+74,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+74,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+75,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+75,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+76,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+76,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+77,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+77,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+78,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+78,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+79,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+79,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+80,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+81,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+81,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+82,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+82,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+83,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+83,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+84,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+84,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+85,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+85,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+86,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+86,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+87,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+87,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+88,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+88,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+89,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+89,
+"run",
+"retask",
+"BB01BFEA/1/36",
+"BB01BFEA/3/37",
+0,
+2
+],
+[
+89,
+"run",
+"log",
+{
+"alive": 3,
+"i54": 2,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"waypoint": "deck_in"
+}
+],
+[
+89,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+90,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+90,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+91,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+91,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+92,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+92,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+93,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+93,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+94,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+94,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+95,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+95,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+96,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+96,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+97,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+97,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+98,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+98,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+99,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+99,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+100,
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"20 s left",
+4.0,
+null,
+null
+],
+[
+100,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+100,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+101,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+101,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+102,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+102,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+103,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+103,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+104,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+104,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+105,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+105,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+106,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+106,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+107,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+107,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+108,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+108,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+109,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+109,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+110,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+110,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+111,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+111,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+112,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+112,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+113,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+113,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+114,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+114,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+115,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+115,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+116,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+116,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+117,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+117,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+118,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+118,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+119,
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+119,
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+120,
+"idle",
+"waypoint",
+null
+],
+[
+120,
+"idle",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Failed. Out of time.",
+6.0,
+null,
+null
+],
+[
+120,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 90.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+120,
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 90.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+120,
+"idle",
+"log",
+{
+"duration_s": 90.0,
+"event_id": "infiltrate_the_compound",
+"holder": null,
+"paid": null,
+"participants": [
+101,
+202
+],
+"patrol_moves": {
+"BB01BFEA/1/17": 0,
+"BB01BFEA/1/18": 0,
+"BB01BFEA/1/26": 0,
+"BB01BFEA/1/34": 0,
+"BB01BFEA/1/36": 2,
+"BB01BFEA/1/38": 0,
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/138": 0,
+"E95E66C4/1/160": 0
+},
+"phase": "end",
+"reason": "time",
+"result": "fail"
+}
+],
+[
+120,
+"idle",
+"clear",
+[
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+],
+[
+120,
+"idle",
+"log",
+{
+"phase": "taken_back",
+"squads": [
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+}
+],
+[
+121,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+122,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+123,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+124,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+125,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+126,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+127,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+128,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+129,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+130,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+131,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+132,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+133,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+134,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+135,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+136,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+137,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+138,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+139,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+140,
+"idle",
+"restore",
+[
+"BB01BFEA/1/99"
+]
+],
+[
+140,
+"idle",
+"log",
+{
+"how": "placed",
+"phase": "restored",
+"squads": [
+"BB01BFEA/1/99"
+]
+}
+],
+[
+140,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+141,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+142,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+143,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+144,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+145,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+146,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+147,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+148,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+149,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+150,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+151,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+152,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+153,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+154,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+155,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+156,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+157,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+158,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+159,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+160,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+161,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+162,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+163,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+164,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+165,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+166,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+167,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+168,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+169,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+170,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+171,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+172,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+173,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+174,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+175,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+176,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+177,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+178,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+179,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+180,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+181,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+182,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+183,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+184,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+185,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+186,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+187,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+188,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+189,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+190,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+191,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+192,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+193,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+194,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+195,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+196,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+197,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+198,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+199,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+200,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+201,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+202,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+203,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+204,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+205,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+206,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+207,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+208,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+209,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+210,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+211,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+212,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+213,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+214,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+215,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+216,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+217,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+218,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+219,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+],
+[
+220,
+"idle",
+"poll",
+[
+"P1",
+"P2"
+],
+2.0
+]
+]
+}
+}
+}

@@ -1,0 +1,11 @@
+# R2 roster (research/mp360/PLAN_ROSTER.md S1-S3; server/handlers/roster_x360.py): the roster's FRIENDS column lists every console on the
+# world, and the roster's "Invite to Fireteam" reaches the invited player as a hold-X prompt; holding X sends the invite (the 0x54-byte
+# XINVITE_INFO) on the notice link to a Xenia with the "invite" cap, else through GET /v1/invite (gateway -> launcher -> XDR_INVITE_FILE).
+# Needs the notice hub (instance.txt's bap-gateway.xdr_notice). Compose after instance.txt (and after fireteam.txt when the broker runs:
+# roster invites then go through that broker and its family-7 guard; without it this layer keeps its own broker for local lane sets):
+#   --layer server/layers/instance.txt [--layer server/layers/fireteam.txt] --layer server/layers/roster.txt
+# The Xenia half (PLAN_ROSTER X1-X3: the 0x58020 answer, XInviteSend 0x50002 -> invite_send, the "invite" message) is a separate build;
+# a console without the "roster" cap gets no list (nothing changes for it).
+# Automatic invites stay on until the user turns them off in the world: add "auto_invite": false to xdr_fireteam.broker (S3).
+bap-gateway.xdr_handlers+=["roster_x360.py"]
+bap-gateway.xdr_roster={"names_file": "/rpcs3/XeniaDestiny/server/state/mp360_players.json"}

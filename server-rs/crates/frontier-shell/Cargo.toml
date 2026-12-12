@@ -1,0 +1,33 @@
+[package]
+name = "frontier-shell"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+frontier-actor = { path = "../frontier-actor" }
+frontier-connect = { path = "../frontier-connect" }
+bytes = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true, features = ["rt"] }
+# raise the soft open-file limit at start (sre_server/server.py _raise_nofile) without unsafe code of our own
+rlimit = "0.10"
+# rules.json `path_regex` / `regex` (sre_server/rules.py, Python `re`): the rule table's matching
+regex = "1.11"
+base64 = "0.23.1"   # rules.py payload_bytes `base64` / `body_base64`
+
+[dev-dependencies]
+# tests/connect_http.rs streams the gzip corpus (server-rs/corpus/connect, git-ignored)
+flate2 = "1.1.10"
+tokio = { workspace = true, features = ["test-util"] }

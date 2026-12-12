@@ -1,0 +1,12 @@
+# SP6 OMNIGUL'S WILL THRALLS (2026-10-20; research/playtest/pt_20261020/NOTES_SP6.md): Cursed Thralls on the way to Omnigul. OPT-IN: not in the default
+# composition until the orchestrator adds it. Compose AFTER the Cosmodrome, instance and beacon layers (it needs the beacon world's crota area):
+#   ... --layer server/layers/instance_beacons.txt --layer server/layers/omnigul_thralls.txt
+# patrol   Skywatch (bubble 0), the west passage to the beacon: Skywatch's event squads whose cells hold the Cursed Thrall (80CCB5D8) next to the plain
+#          thrall (D2C22DCF/1/191 cell 0, /192 cell 1: about half of these units are cursed), from the event point (-724, -469) into the passage
+#          (-733.7, -382.1) on AI objective 34E80EED/3/18 task 0; back 20 s after each wipe while anyone stands in Skywatch.
+# instance Omnigul's Will (row 346, bubble 10), from the arrival until the arena (beat crota_s1_done): sq_bossbattle_hive01-04 (plain thralls, the
+#          package's only thrall cell) on obj_witch_battle 74D68DD5/3/1 task 0, the arena mouth over the shutter; back 8 s after a wipe until the arena.
+# per_member: one more unit per cell for each fireteam member beyond the first (max 8 per cell). table null = the ordinary kill roll (fr2 fodder).
+# Ship value: this line as written ("enabled": true). Off: bap-gateway.xdr_omnigul_thralls+={"enabled": false}
+bap-gateway.xdr_handlers+=["omnigul_thralls_x360.py"]
+bap-gateway.xdr_omnigul_thralls={"enabled":true,"per_member":1,"max_cell":8,"table":null,"patrol":{"scenario":"cosmo_patrols_1","bubble":0,"settle_s":12,"respawn":{"after":"wipe","seconds":20},"squads":[{"squad":"D2C22DCF/1/191","cells":[6,2,0],"objective":"34E80EED/3/18","task":0,"i54":1},{"squad":"D2C22DCF/1/192","cells":[0,6,0,0],"objective":"34E80EED/3/18","task":0,"i54":1}]},"instance":{"scenario":"cosmo_portal_2","rows":[346],"bubble":10,"settle_s":6,"until_beat":"crota_s1_done","respawn":{"after":"wipe","seconds":8},"squads":[{"squad":"74D68DD5/1/36","cells":[4],"objective":"74D68DD5/3/1","task":0,"i54":1},{"squad":"74D68DD5/1/37","cells":[4],"objective":"74D68DD5/3/1","task":0,"i54":1},{"squad":"74D68DD5/1/38","cells":[4],"objective":"74D68DD5/3/1","task":0,"i54":1},{"squad":"74D68DD5/1/39","cells":[4],"objective":"74D68DD5/3/1","task":0,"i54":1}]}}

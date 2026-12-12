@@ -1,0 +1,38 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "wwise_purecall",
+  "about": "A2 Wwise pure call (DESIGN_RESILIENCE A2, PLAN_CX1 WP G; NOTES_KBC KBC-2/3/6-9): _purecall 0x83127AD0 always ends in abort -> _exit(3) -> doexit -> KeBugCheck(0). A pure virtual call made from Wwise code (the caller's return address in 0x82F70000-0x8302FFFF), e.g. a stream task's slot on a destroyed stream, returns AK_Fail (2) to its caller instead; the I5 guard block 0x83703C00 counts it (+0x24) and keeps the last LR (+0x28). Every other pure call stops as before. research/playtest/pt_20261030/NOTES_CX1_G.md. Only with XDR_WWISE_PURECALL=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "wwise_purecall_akfail",
+      "group": "wwise_purecall",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332C800",
+          "orig": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "7D8802A63D6082F77C8C5840418400503D6083037C8C5840408400443D608370396B3C003C60584760634231800B00007C8018004186001038000001900B0004906B0000806B002438630001906B0024918B0028386000024E8000204BDFB278",
+          "notes_site": "cave 0x8332C800..0x8332C85F: mflr r12 (displaced); LR in [0x82F70000, 0x83030000) (Wwise core, KBC-6): I5 header on first use, +0x24 += 1, +0x28 = LR, li r3,2 (AK_Fail), blr; else b 0x83127AD4"
+        },
+        {
+          "addr": "0x83127AD0",
+          "orig": "7D8802A6",
+          "new": "48204D30",
+          "notes_site": "_purecall 0x83127AD0: mflr r12 -> b 0x8332C800"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261030/NOTES_CX1_G.md",
+        "research/playtest/pt_20261030/cx1g/test_wwise_purecall.py (Unicorn, the KBC harness)",
+        "research/playtest/pt_20261030/cx1g/stream_calls.py + loops.py (the slot callers)",
+        "research/playtest/pt_20261027/NOTES_KBC.md KBC-2..KBC-9"
+      ],
+      "notes": "Two sites, the cave first (sites are written in order; boot trigger): the cave 0x8332C800 and the entry word of _purecall. The cave uses r0, r3, r11, r12 and cr1 only; on the original path r12 holds LR exactly as the displaced mflr left it. The callers of the 16 stream-interface slots (vtable 820B9810 / live 820BABD8) in the sound engine treat any status but 45 / 46 / 17 as AK_Fail and none waits in a loop on a slot's status (NOTES_CX1_G.md G-7); void slots (GetInfo, GetHeuristics) leave the caller's out structure as it was."
+    }
+  ]
+}

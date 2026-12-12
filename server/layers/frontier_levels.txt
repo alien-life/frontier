@@ -1,0 +1,9 @@
+# L1 FRONTIER-LEVELS (loop workflow, 2026-10-11; research/loop/l1/NOTES_L1.md): the SERVER side of the Venus enemy-level lever (20-30 by area).
+# Compose with: play_x360.sh ... --layer server/layers/venus.txt --layer server/layers/frontier_levels.txt   (a session without this layer is unchanged)
+#
+# The levels themselves are CLIENT content: the changed level table (package 0x3FA, tag 0x80FF5507) as a content overlay, built from the owner's disc by
+# `python3 tools/venus_level_prepare.py prepare` (no disc bytes in the repo), delivered with XDR_CONTENT_OVERLAY + the overlay signature bypass pokes
+# (patches/game/overlay_signature.json). This layer only tells the server what the levels are: handlers/venus_level_x360.py logs `venus_level bubble N enemy_levels [lo, hi]`
+# when the player enters an area. It does not start the Venus public events (server/layers/venus_level.txt is the opt-in for those).
+bap-gateway.xdr_handlers_early+=["venus_level_x360.py"]
+bap-gateway.xdr_venus_level={"map": "/rpcs3/XeniaDestiny/server/venus_level/level_map.json", "lever": "overlay", "scenario": "venus_patrols_1"}

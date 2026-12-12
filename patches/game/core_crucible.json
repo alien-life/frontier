@@ -1,0 +1,33 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the crucible pokes of play_x360.sh (group crucible; the words are the same ones XDR_POKE applies)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "crucible_quorum",
+      "group": "crucible",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x827DD18C",
+          "orig": "813F0078",
+          "new": "39200001"
+        },
+        {
+          "addr": "0x82BD7004",
+          "orig": "897E0098",
+          "new": "39600002"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/pvp/NOTES_P2.md P2-1..P2-6; research/pvp/mm/run_mm_x360.py 27/27"
+      ],
+      "notes": "A solo player meets the Crucible launch's player quorum and team-fit check."
+    }
+  ]
+}

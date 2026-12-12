@@ -1,0 +1,717 @@
+[
+ {
+  "name": "tower_host_leaves",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    0,
+    40,
+    41
+   ],
+   "xdr_regroup_notice": {
+    "enabled": true
+   }
+  },
+  "row": 0,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2,
+   3
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "chain",
+    9001,
+    [
+     "0",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    2,
+    [
+     "0",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    3,
+    [
+     "0",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "notice",
+    1,
+    "regroup",
+    "THE TOWER IS REGROUPING",
+    "The Tower's host left. Back in the Tower in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ],
+   [
+    "notice",
+    2,
+    "regroup",
+    "THE TOWER IS REGROUPING",
+    "The Tower's host left. Back in the Tower in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ],
+   [
+    "notice",
+    3,
+    "regroup",
+    "THE TOWER IS REGROUPING",
+    "The Tower's host left. Back in the Tower in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ]
+  ]
+ },
+ {
+  "name": "patrol_host_leaves_notice_words",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    0,
+    40,
+    41
+   ],
+   "xdr_regroup_notice": {
+    "enabled": true
+   }
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   2,
+   5
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "chain",
+    9002,
+    [
+     "40",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    5,
+    [
+     "40",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "notice",
+    2,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ],
+   [
+    "notice",
+    5,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ]
+  ]
+ },
+ {
+  "name": "row_not_listed",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    0,
+    40
+   ]
+  },
+  "row": 125,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "filter",
+    "regroup_kept",
+    {
+     "remaining": [
+      101,
+      102
+     ],
+     "leaver": 100,
+     "row": 125,
+     "rows": [
+      0,
+      40
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "row_not_listed_one_left",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    0,
+    40
+   ]
+  },
+  "row": 125,
+  "leaver": 0,
+  "remaining": [
+   1
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": []
+ },
+ {
+  "name": "not_the_host",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    0,
+    40
+   ]
+  },
+  "row": 40,
+  "leaver": 2,
+  "remaining": [
+   0,
+   1
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": []
+ },
+ {
+  "name": "one_left",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   3
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": []
+ },
+ {
+  "name": "rows_unset_every_row",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_delay": 10,
+   "ah_mm_regroup_stagger": 30
+  },
+  "row": 125,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "chain",
+    9001,
+    [
+     "125",
+     "10"
+    ]
+   ],
+   [
+    "later",
+    40.0,
+    2,
+    [
+     "125",
+     "noend",
+     "orbit"
+    ]
+   ]
+  ]
+ },
+ {
+  "name": "chained_left_out",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    40
+   ]
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2,
+   3
+  ],
+  "kind14": false,
+  "chained": [
+   101
+  ],
+  "leaders": {},
+  "trace": [
+   [
+    "filter",
+    "regroup_filter",
+    {
+     "left_out": [
+      101
+     ],
+     "remaining": [
+      102,
+      103
+     ]
+    }
+   ],
+   [
+    "chain",
+    9002,
+    [
+     "40",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    3,
+    [
+     "40",
+     "noend",
+     "orbit"
+    ]
+   ]
+  ]
+ },
+ {
+  "name": "chained_leaves_one",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    40
+   ]
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [
+   101
+  ],
+  "leaders": {},
+  "trace": [
+   [
+    "filter",
+    "regroup_filter",
+    {
+     "left_out": [
+      101
+     ],
+     "remaining": [
+      102
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "name": "followers_on_kind14",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    40
+   ],
+   "xdr_regroup_notice": {
+    "enabled": true,
+    "extra_ttl_s": 5
+   }
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "kind14": true,
+  "chained": [],
+  "leaders": {
+   "101": 100,
+   "103": 100
+  },
+  "trace": [
+   [
+    "filter",
+    "regroup_filter",
+    {
+     "left_out": [
+      101,
+      103
+     ],
+     "remaining": [
+      102,
+      104
+     ],
+     "leader": 100
+    }
+   ],
+   [
+    "chain",
+    9002,
+    [
+     "40",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    4,
+    [
+     "40",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "notice",
+    1,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    20.0,
+    "world"
+   ],
+   [
+    "notice",
+    2,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    20.0,
+    "world"
+   ],
+   [
+    "notice",
+    3,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    20.0,
+    "world"
+   ],
+   [
+    "notice",
+    4,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    20.0,
+    "world"
+   ]
+  ]
+ },
+ {
+  "name": "followers_on_close_stay",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "ah_mm_regroup_rows": [
+    40
+   ]
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2,
+   3
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {
+   "101": 100
+  },
+  "trace": [
+   [
+    "chain",
+    9001,
+    [
+     "40",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    2,
+    [
+     "40",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    3,
+    [
+     "40",
+     "noend",
+     "orbit"
+    ]
+   ]
+  ]
+ },
+ {
+  "name": "notice_custom_titles",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "xdr_regroup_notice": {
+    "enabled": true,
+    "title": "T",
+    "sub": "S",
+    "titles": {
+     "41": [
+      "MOON",
+      "back soon"
+     ]
+    }
+   }
+  },
+  "row": 41,
+  "leaver": 1,
+  "remaining": [
+   2,
+   3
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "chain",
+    9002,
+    [
+     "41",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    3,
+    [
+     "41",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "notice",
+    2,
+    "regroup",
+    "MOON",
+    "back soon",
+    15.0,
+    18.0,
+    "world"
+   ],
+   [
+    "notice",
+    3,
+    "regroup",
+    "MOON",
+    "back soon",
+    15.0,
+    18.0,
+    "world"
+   ]
+  ]
+ },
+ {
+  "name": "notice_custom_titles_other_row",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true,
+   "xdr_regroup_notice": {
+    "enabled": true,
+    "titles": {
+     "41": [
+      "MOON",
+      "back soon"
+     ]
+    }
+   }
+  },
+  "row": 0,
+  "leaver": 1,
+  "remaining": [
+   2,
+   3
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "chain",
+    9002,
+    [
+     "0",
+     "15"
+    ]
+   ],
+   [
+    "later",
+    75.0,
+    3,
+    [
+     "0",
+     "noend",
+     "orbit"
+    ]
+   ],
+   [
+    "notice",
+    2,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ],
+   [
+    "notice",
+    3,
+    "regroup",
+    "THE PATROL IS REGROUPING",
+    "The patrol's host left. Back in the patrol in a moment.",
+    15.0,
+    18.0,
+    "world"
+   ]
+  ]
+ },
+ {
+  "name": "no_activity_index",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": true
+  },
+  "row": -1,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": [
+   [
+    "skipped",
+    "no activity index in the instance key"
+   ]
+  ]
+ },
+ {
+  "name": "regroup_off",
+  "settings": {
+   "ah_mm_regroup": false,
+   "ah_mm_host": true
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": []
+ },
+ {
+  "name": "mm_host_off",
+  "settings": {
+   "ah_mm_regroup": true,
+   "ah_mm_host": "0"
+  },
+  "row": 40,
+  "leaver": 0,
+  "remaining": [
+   1,
+   2
+  ],
+  "kind14": false,
+  "chained": [],
+  "leaders": {},
+  "trace": []
+ }
+]

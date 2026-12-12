@@ -1,0 +1,4 @@
+# Five owners build in this workspace at once and the disk is ~98 % full: one shared target dir (cargo serialises builds on
+# it), a bounded job count: 4 (two machine freezes 2026-10-28 with 8 jobs and five owners; see tools/capped.sh).
+[build]
+jobs = 4

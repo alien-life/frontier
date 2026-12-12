@@ -1,0 +1,2244 @@
+{
+ "_comment": [
+  "rasputin chain (act_cosmo_m6_rasputin, row 331), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/rasputin.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "60AA1F18/1/10",
+  "60AA1F18/1/11",
+  "60AA1F18/1/12",
+  "60AA1F18/1/14",
+  "60AA1F18/1/16",
+  "60AA1F18/1/17",
+  "60AA1F18/1/26",
+  "60AA1F18/1/28",
+  "60AA1F18/1/30",
+  "60AA1F18/1/32",
+  "60AA1F18/1/49",
+  "60AA1F18/1/51",
+  "60AA1F18/1/53",
+  "60AA1F18/1/54",
+  "60AA1F18/1/55",
+  "60AA1F18/1/56",
+  "60AA1F18/1/57",
+  "60AA1F18/1/58",
+  "60AA1F18/1/59",
+  "60AA1F18/1/60",
+  "60AA1F18/1/61",
+  "60AA1F18/1/62",
+  "60AA1F18/1/63",
+  "60AA1F18/1/64",
+  "60AA1F18/1/65",
+  "60AA1F18/1/8",
+  "60AA1F18/1/9"
+ ],
+ "boss_squad": "60AA1F18/1/32",
+ "start_bubble": 18,
+ "beats": [
+  {
+   "name": "rasputin_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 18
+   },
+   "delay": 2.0,
+   "note": "s1: Recon the Bunker (A303830E/32/12), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 17,
+       "pos": [
+        -120.478,
+        -81.313,
+        -23.959
+       ],
+       "target": "60AA1F18/58/164"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 29,
+      "index": 69
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 29,
+      "index": 71
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 29,
+      "index": 26
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "BC9A36C7",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "BC9A36C7",
+      "type": 4,
+      "index": 1
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_s1_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "60AA1F18/29/69"
+    },
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "60AA1F18/29/71"
+    },
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "A303830E/29/26"
+    },
+    {
+     "event": "bubble",
+     "bubble": 17,
+     "delay": 40.0
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_s1_shown",
+     "delay": 240
+    }
+   ],
+   "note": "s1 ends: trigger; trigger; trigger; bubble; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "rasputin_s1_shown"
+  },
+  {
+   "name": "rasputin_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: Eliminate the Hive (A303830E/32/15), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 17,
+       "pos": [
+        -120.478,
+        -81.313,
+        -23.959
+       ],
+       "target": "60AA1F18/1/8"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+521704"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+586917"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 10
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+652130"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+717343"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 16
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+1043408"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+1108621"
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_s2_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/8"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/9"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/10"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/11"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/16"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/17"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_s2_shown",
+     "delay": 240
+    }
+   ],
+   "note": "s2 ends: wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "rasputin_s2_shown"
+  },
+  {
+   "name": "rasputin_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_s2_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Defeat the Ogre (A303830E/32/18), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 18
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 18
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 17,
+       "pos": [
+        -85.23,
+        -46.341,
+        -29.952
+       ],
+       "target": "A303830E/58/38"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 4,
+      "index": 2
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 4,
+      "index": 3
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 4,
+      "index": 4
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 2,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 32
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+2086816",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 33
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "rasputin_boss_p1",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/53 from story beat c2:60AA1F18/1/53",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 53
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3456289"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p2",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/54 from story beat c2:60AA1F18/1/54",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 54
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3521502"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p3",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/57 from story beat c2:60AA1F18/1/57",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 57
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3717141"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p4",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/55 from story beat c2:60AA1F18/1/55",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 55
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3586715"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p5",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/56 from story beat c2:60AA1F18/1/56",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 56
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3651928"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p6",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/58 from story beat c2:60AA1F18/1/58",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 58
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3782354"
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p7",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/12 from story beat c2:60AA1F18/1/12",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+782556",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 13
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p8",
+   "on": {
+    "event": "beat",
+    "name": "rasputin_boss_shown"
+   },
+   "delay": 6.0,
+   "note": "60AA1F18/1/14 from story beat c2:60AA1F18/1/14",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 14
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+912982",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 15
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p9",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/59 from story beat c2:60AA1F18/1/59 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 59
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3847567"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p10",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/60 from story beat c2:60AA1F18/1/60 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 60
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3912780"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p11",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/61 from story beat c2:60AA1F18/1/61 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 61
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3977993"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p12",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/62 from story beat c2:60AA1F18/1/62 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 62
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+4043206"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p13",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/63 from story beat c2:60AA1F18/1/63 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 63
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+4108419"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p14",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/64 from story beat c2:60AA1F18/1/64 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 64
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+4173632"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p15",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/65 from story beat c2:60AA1F18/1/65 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 65
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+4238845"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p16",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/26 from story beat c2:60AA1F18/1/26 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 26
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+1695538",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 27
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p17",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/28 from story beat c2:60AA1F18/1/28 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 28
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+1825964",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 29
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p18",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/53"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/54"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/57"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/55"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/56"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/58"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/12"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/14"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/30 from story beat c2:60AA1F18/1/30 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 30
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+1956390",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 31
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p19",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/8 from story beat c2:60AA1F18/1/8#g2 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 2,
+      "hold": 2,
+      "seed": "$time+521704"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p20",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/9 from story beat c2:60AA1F18/1/9#g2 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 2,
+      "hold": 2,
+      "seed": "$time+586917"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p21",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/10 from story beat c2:60AA1F18/1/10#g2 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 10
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 2,
+      "hold": 2,
+      "seed": "$time+652130"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p22",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/11 from story beat c2:60AA1F18/1/11#g2 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 2,
+      "hold": 2,
+      "seed": "$time+717343"
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p23",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/49 from story beat c2:60AA1F18/1/49 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 49
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3195437",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 50
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_p24",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/59"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/60"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/61"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/62"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/63"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/64"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/65"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "60AA1F18/1/30"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 360.0
+    }
+   ],
+   "delay": 3.0,
+   "note": "60AA1F18/1/51 from story beat c2:60AA1F18/1/51 when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 1,
+      "index": 51
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+3325863",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1621761816,
+        "0x4": 3,
+        "0x6": 5
+       },
+       -1,
+       -1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "60AA1F18",
+      "type": 2,
+      "index": 52
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown",
+   "unless": "rasputin_boss_done"
+  },
+  {
+   "name": "rasputin_boss_done",
+   "on": [
+    {
+     "event": "squad_wiped",
+     "slot": "60AA1F18/1/32"
+    },
+    {
+     "event": "beat",
+     "name": "rasputin_boss_shown",
+     "delay": 720
+    }
+   ],
+   "note": "boss ends: wiped; fall-back 720 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "A303830E",
+      "type": 32,
+      "index": 18
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "rasputin_boss_shown"
+  }
+ ]
+}

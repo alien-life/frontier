@@ -1,0 +1,11587 @@
+{
+"data": {
+"_what": [
+"CROTA-E2 (research/crota/NOTES_INFIL1.md): INFILTRATE THE COMPOUND in Patrol the Moon's HELLMOUTH (bubble 2), written by research/crota/infil/infil_data.py from the disc decode (objectives_b2.json, spawns_b2.json, pop_moon_census.json). A waypoint is an AI objective + a task (its firing areas; c = the task's +0xC, the +0x54 the live host sends with that task, NOTES_INFIL1 INFIL1-3); a squad walks its route's waypoints in a cycle, one server task change per dwell."
+],
+"bubble": 2,
+"compound": {
+"_what": "the village's firing areas (deck_a, anchor_a, dropship_village, sniper_rear) and the target, padded 4 m",
+"max": [
+-96.0,
+-131.8
+],
+"min": [
+-181.6,
+-236.9
+]
+},
+"numbers": {
+"_what": "one unit per cell; the bubble's population (27 units) is taken back while the event runs, so the event's units plus corpses share the client's ~40 (F714 / CF1-6: a corpse is reclaimed when a spawn needs its room)",
+"client_budget": 40,
+"squads": 9,
+"units": 25
+},
+"objectives": {
+"BB01BFEA/3/19": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_bridge._objective",
+"tasks": 2
+},
+"BB01BFEA/3/35": {
+"c": [
+1
+],
+"name": "pf_simple_village_sniper_rear._objective",
+"tasks": 1
+},
+"BB01BFEA/3/37": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_village_deck_a._objective",
+"tasks": 2
+},
+"BB01BFEA/3/39": {
+"c": [
+2,
+1
+],
+"name": "pf_simple_village_anchor_a._objective",
+"tasks": 2
+},
+"BB01BFEA/3/43": {
+"c": [
+1
+],
+"name": "pf_dropship_village._objective",
+"tasks": 1
+},
+"E95E66C4/3/65": {
+"c": [
+1,
+2,
+3,
+4
+],
+"name": "pf_event_patrol[2].obj_boss_path",
+"tasks": 4
+}
+},
+"scenario": "moon_patrols_1",
+"squads": [
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0,
+50.0,
+200.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_shank",
+"fallen_vandal"
+],
+"name": "pf_simple_village_deck_a._squad[0]",
+"route": [
+"deck_in",
+"deck",
+"deck_in",
+"village"
+],
+"spawn": [
+-164.98,
+-142.42,
+11.95
+],
+"spawn_to_target_m": 7.4,
+"squad": "BB01BFEA/1/36"
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0,
+100.0,
+100.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_dreg",
+"fallen_dreg"
+],
+"name": "pf_simple_village_anchor_a._squad[0]",
+"route": [
+"village",
+"deck_in",
+"front",
+"deck"
+],
+"spawn": [
+-154.96,
+-201.73,
+4.77
+],
+"spawn_to_target_m": 67.3,
+"squad": "BB01BFEA/1/38"
+},
+{
+"cells": [
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0
+],
+"kinds": [
+"fallen_vandal"
+],
+"name": "pf_simple_village_sniper_rear._squad[0]",
+"route": [
+"rear",
+"roof"
+],
+"spawn": [
+-141.28,
+-222.26,
+15.88
+],
+"spawn_to_target_m": 90.6,
+"squad": "BB01BFEA/1/34"
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "dropship",
+"hp": [
+800.0,
+100.0,
+100.0
+],
+"kinds": [
+"fallen_captain_major",
+"fallen_dreg",
+"fallen_dreg"
+],
+"name": "pf_dropship_village._squad[0]",
+"route": [
+"roof",
+"village",
+"deck_in",
+"front"
+],
+"spawn": [
+-124.47,
+-190.92,
+11.85
+],
+"spawn_to_target_m": 70.4,
+"squad": "BB01BFEA/1/40"
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "event",
+"hp": [
+100.0,
+100.0,
+100.0,
+200.0,
+200.0,
+250.0
+],
+"kinds": [
+"fallen_dreg",
+"fallen_dreg",
+"fallen_dreg",
+"fallen_vandal",
+"fallen_vandal",
+"fallen_captain"
+],
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[0].sq_event_dropship_troops",
+"route": [
+"front",
+"village",
+"deck",
+"rear"
+],
+"spawn": [
+-157.48,
+-206.38,
+18.13
+],
+"spawn_to_target_m": 71.4,
+"squad": "E95E66C4/1/138"
+},
+{
+"cells": [
+1,
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+100.0,
+50.0
+],
+"kinds": [
+"fallen_dreg",
+"fallen_shank"
+],
+"name": "pf_simple_bridge._squad[0]",
+"route": [
+"bridge",
+"deck_in",
+"village",
+"deck"
+],
+"spawn": [
+-145.76,
+-81.54,
+-1.98
+],
+"spawn_to_target_m": 58.7,
+"squad": "BB01BFEA/1/17"
+},
+{
+"cells": [
+1
+],
+"faction": "fallen",
+"group": "post",
+"hp": [
+200.0
+],
+"kinds": [
+"fallen_vandal"
+],
+"name": "pf_simple_bridge._squad[1]",
+"route": [
+"bridge",
+"deck",
+"deck_in"
+],
+"spawn": [
+-145.76,
+-81.54,
+-1.98
+],
+"spawn_to_target_m": 58.7,
+"squad": "BB01BFEA/1/18"
+},
+{
+"cells": [
+1,
+1
+],
+"faction": "fallen",
+"group": "dropship",
+"hp": [
+500.0,
+50.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_shank"
+],
+"name": "pf_dropship_ledge._squad[0]",
+"route": [
+"hill",
+"front",
+"roof",
+"village"
+],
+"spawn": [
+-50.18,
+-116.0,
+13.93
+],
+"spawn_to_target_m": 119.7,
+"squad": "BB01BFEA/1/26"
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"faction": "fallen",
+"group": "event",
+"hp": [
+200.0,
+200.0,
+500.0,
+500.0
+],
+"kinds": [
+"fallen_vandal",
+"fallen_vandal",
+"fallen_vandal_major",
+"fallen_vandal_major"
+],
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[2].sq_event_dropship_troops",
+"route": [
+"hill",
+"village",
+"deck_in",
+"front"
+],
+"spawn": [
+-25.53,
+-156.56,
+24.03
+],
+"spawn_to_target_m": 144.2,
+"squad": "E95E66C4/1/160"
+}
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"waypoints": {
+"bridge": {
+"areas": [
+{
+"centre": [
+-115.5,
+-90.1,
+3.8
+],
+"max": [
+-101.6,
+-71.4,
+6.8
+],
+"min": [
+-129.5,
+-108.7,
+0.8
+],
+"name": "fa_under_bridge",
+"slot": "BB01BFEA/41/161",
+"to_target_m": 69.8
+},
+{
+"centre": [
+-96.4,
+-112.8,
+8.1
+],
+"max": [
+-84.9,
+-100.6,
+12.1
+],
+"min": [
+-107.9,
+-125.1,
+4.1
+],
+"name": "fa_bridge_right",
+"slot": "BB01BFEA/41/159",
+"to_target_m": 75.5
+},
+{
+"centre": [
+-114.8,
+-50.3,
+5.2
+],
+"max": [
+-101.7,
+-37.1,
+9.2
+],
+"min": [
+-127.9,
+-63.4,
+1.2
+],
+"name": "fa_bridge_left",
+"slot": "BB01BFEA/41/160",
+"to_target_m": 100.8
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/19",
+"objective_name": "pf_simple_bridge._objective",
+"task": 0
+},
+"deck": {
+"areas": [
+{
+"centre": [
+-154.1,
+-168.9,
+13.0
+],
+"max": [
+-134.7,
+-151.0,
+15.0
+],
+"min": [
+-173.5,
+-186.8,
+11.0
+],
+"name": "fa_deck",
+"slot": "BB01BFEA/41/79",
+"to_target_m": 36.0
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/37",
+"objective_name": "pf_simple_village_deck_a._objective",
+"task": 1
+},
+"deck_in": {
+"areas": [
+{
+"centre": [
+-164.6,
+-159.1,
+13.5
+],
+"max": [
+-151.5,
+-145.7,
+15.0
+],
+"min": [
+-177.6,
+-172.6,
+12.0
+],
+"name": "fa_deck_inside",
+"slot": "BB01BFEA/41/78",
+"to_target_m": 23.6
+},
+{
+"centre": [
+-154.1,
+-168.9,
+13.0
+],
+"max": [
+-134.7,
+-151.0,
+15.0
+],
+"min": [
+-173.5,
+-186.8,
+11.0
+],
+"name": "fa_deck",
+"slot": "BB01BFEA/41/79",
+"to_target_m": 36.0
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/37",
+"objective_name": "pf_simple_village_deck_a._objective",
+"task": 0
+},
+"front": {
+"areas": [
+{
+"centre": [
+-124.9,
+-168.6,
+8.3
+],
+"max": [
+-110.6,
+-153.2,
+11.3
+],
+"min": [
+-139.2,
+-183.9,
+5.3
+],
+"name": "fa_village_front",
+"slot": "BB01BFEA/41/89",
+"to_target_m": 54.4
+},
+{
+"centre": [
+-111.3,
+-193.9,
+8.8
+],
+"max": [
+-100.0,
+-183.0,
+11.8
+],
+"min": [
+-122.6,
+-204.8,
+5.8
+],
+"name": "fa_flat_out",
+"slot": "BB01BFEA/41/90",
+"to_target_m": 81.4
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/39",
+"objective_name": "pf_simple_village_anchor_a._objective",
+"task": 1
+},
+"hill": {
+"areas": [
+{
+"centre": [
+-122.7,
+-189.4,
+14.9
+],
+"max": [
+-115.6,
+-182.1,
+17.9
+],
+"min": [
+-129.9,
+-196.7,
+11.9
+],
+"name": "fa_event_patrol_hill",
+"slot": "E95E66C4/41/219",
+"to_target_m": 70.4
+},
+{
+"centre": [
+-62.5,
+-172.9,
+13.0
+],
+"max": [
+-58.5,
+-167.7,
+18.0
+],
+"min": [
+-66.6,
+-178.0,
+8.0
+],
+"name": "fa_event_patrol_hill",
+"slot": "E95E66C4/41/221",
+"to_target_m": 112.1
+}
+],
+"c": 1,
+"objective": "E95E66C4/3/65",
+"objective_name": "pf_event_patrol[2].obj_boss_path",
+"task": 0
+},
+"rear": {
+"areas": [
+{
+"centre": [
+-142.8,
+-223.8,
+17.7
+],
+"max": [
+-133.7,
+-214.7,
+19.2
+],
+"min": [
+-151.9,
+-232.9,
+16.2
+],
+"name": "fa_sniper_rear",
+"slot": "BB01BFEA/41/180",
+"to_target_m": 91.6
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/35",
+"objective_name": "pf_simple_village_sniper_rear._objective",
+"task": 0
+},
+"roof": {
+"areas": [
+{
+"centre": [
+-120.7,
+-187.5,
+13.2
+],
+"max": [
+-104.5,
+-175.1,
+14.7
+],
+"min": [
+-136.9,
+-200.0,
+11.7
+],
+"name": "fa_flat_roof",
+"slot": "BB01BFEA/41/101",
+"to_target_m": 70.3
+}
+],
+"c": 1,
+"objective": "BB01BFEA/3/43",
+"objective_name": "pf_dropship_village._objective",
+"task": 0
+},
+"village": {
+"areas": [
+{
+"centre": [
+-143.4,
+-185.2,
+7.5
+],
+"max": [
+-127.3,
+-171.4,
+10.0
+],
+"min": [
+-159.4,
+-199.0,
+5.0
+],
+"name": "fa_village_mid",
+"slot": "BB01BFEA/41/88",
+"to_target_m": 55.3
+},
+{
+"centre": [
+-124.9,
+-168.6,
+8.3
+],
+"max": [
+-110.6,
+-153.2,
+11.3
+],
+"min": [
+-139.2,
+-183.9,
+5.3
+],
+"name": "fa_village_front",
+"slot": "BB01BFEA/41/89",
+"to_target_m": 54.4
+},
+{
+"centre": [
+-120.6,
+-187.5,
+9.1
+],
+"max": [
+-108.0,
+-175.1,
+10.6
+],
+"min": [
+-133.2,
+-200.0,
+7.6
+],
+"name": "fa_flat_under",
+"slot": "BB01BFEA/41/91",
+"to_target_m": 70.3
+},
+{
+"centre": [
+-111.3,
+-193.9,
+8.8
+],
+"max": [
+-100.0,
+-183.0,
+11.8
+],
+"min": [
+-122.6,
+-204.8,
+5.8
+],
+"name": "fa_flat_out",
+"slot": "BB01BFEA/41/90",
+"to_target_m": 81.4
+}
+],
+"c": 2,
+"objective": "BB01BFEA/3/39",
+"objective_name": "pf_simple_village_anchor_a._objective",
+"task": 0
+}
+}
+},
+"hellmouth": {
+"abandon_s": 20,
+"area": "patrol",
+"breach_s": 75,
+"bubble": 2,
+"close_warn_s": 20,
+"confirm_s": 8,
+"cooldown_s": 420,
+"count_lost": true,
+"enabled": true,
+"fail_at": 6,
+"first_after_s": 60,
+"grace_s": 40,
+"hide_after_s": 8,
+"hud": null,
+"hud_beat": "defend:hud:hellmouth_defend",
+"id": "hellmouth_defend",
+"log_note": "moon_defend",
+"marker": false,
+"name": "DEFEND THE TRANSMISSION",
+"notice_id": "cosmo_defend",
+"notices": true,
+"rolls": {
+"bronze": 1,
+"gold": 2,
+"silver": 1
+},
+"scenario": "moon_patrols_1",
+"settle_s": 12,
+"source": "moon hellmouth defend",
+"structure": {
+"centre": [
+-160.79,
+-153.62,
+18.02
+],
+"name": "pf_simple_village_deck_a._objective task 0 = fa_deck_inside (-164.6, -159.1) + fa_deck (-154.1, -168.9)",
+"objective": "BB01BFEA/3/37",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+"structure_name": "the relay",
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 300,
+"warn_s": 20,
+"wave_delay_s": 6,
+"waves": [
+{
+"squads": [
+{
+"cells": [
+1,
+1,
+1,
+1,
+0,
+0
+],
+"squad": "E95E66C4/1/138"
+},
+{
+"cells": [
+0,
+1,
+1
+],
+"squad": "BB01BFEA/1/40"
+}
+]
+},
+{
+"squads": [
+{
+"cells": [
+1,
+1,
+1,
+0
+],
+"squad": "E95E66C4/1/160"
+},
+{
+"cells": [
+1,
+1
+],
+"squad": "BB01BFEA/1/26"
+}
+]
+},
+{
+"squads": [
+{
+"cells": [
+1,
+1,
+1
+],
+"squad": "BB01BFEA/1/40"
+},
+{
+"cells": [
+1,
+0,
+0,
+0,
+1,
+1
+],
+"squad": "E95E66C4/1/171"
+}
+]
+}
+],
+"waypoint": {
+"label": "DEFEND",
+"lift_m": 1.0,
+"sub": "{structure}",
+"ttl_s": 3.0
+}
+},
+"infil": {
+"abandon_s": 30.0,
+"approach_m": 150.0,
+"cooldown_s": 480.0,
+"data": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/moon_infiltrate/compound.json",
+"dwell_s": [
+20.0,
+32.0
+],
+"dz_m": 4.0,
+"enabled": true,
+"end_clear_s": 6.0,
+"first_after_s": 90.0,
+"first_dwell_s": [
+24.0,
+36.0
+],
+"hold_s": 10.0,
+"holder_rolls": 1,
+"id": "infiltrate_the_compound",
+"key": "compound",
+"name": "INFILTRATE THE COMPOUND",
+"radius_m": 5.0,
+"respawn_s": 45.0,
+"restore_after_s": 60.0,
+"rolls": 1,
+"tables": [
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+"timeout_s": 300.0
+},
+"scenarios": {
+"defend_complete_then_infil": {
+"changes": [
+{
+"alive": {
+"BB01BFEA/1/40": 2,
+"E95E66C4/1/138": 2
+},
+"t": 36
+},
+{
+"alive": {
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/138": 0
+},
+"t": 44
+},
+{
+"alive": {
+"BB01BFEA/1/26": 2,
+"E95E66C4/1/160": 2
+},
+"t": 56
+},
+{
+"alive": {
+"BB01BFEA/1/26": 0,
+"E95E66C4/1/160": 0
+},
+"t": 62
+},
+{
+"alive": {
+"BB01BFEA/1/40": 2,
+"E95E66C4/1/171": 2
+},
+"t": 74
+},
+{
+"alive": {
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/171": 0
+},
+"t": 80
+}
+],
+"defend": {
+"cooldown_s": 60,
+"first_after_s": 10
+},
+"infil": {
+"approach_m": 0,
+"first_after_s": 20,
+"pause_population": false,
+"timeout_s": 60
+},
+"seconds": 200,
+"trace": [
+[
+10,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+10,
+"defend",
+"warn",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Fallen inbound. Hold the relay.",
+20.0,
+20.0
+],
+[
+10,
+"defend",
+"warn",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "warn",
+"warn_s": 20,
+"waves": 3
+}
+],
+[
+10,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+12,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+14,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+16,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+18,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+20,
+"infil",
+"idle",
+"log",
+{
+"hint": "another event runs in this bubble: this one waits (one event at a time)",
+"phase": "held",
+"why": "xdr_defend:moon:hellmouth_defend (DEFEND THE TRANSMISSION)"
+}
+],
+[
+20,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+22,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+24,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+26,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+28,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"participants": [
+101,
+202
+],
+"phase": "start",
+"structure": "BB01BFEA/3/37"
+}
+],
+[
+30,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+1,
+0,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+30,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+0,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 0
+}
+],
+[
+30,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+52,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 1
+}
+],
+[
+52,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+0,
+0,
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/171",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+70,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"E95E66C4/1/171",
+[
+1,
+0,
+0,
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 2
+}
+],
+[
+70,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+72,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+74,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+76,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+78,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+82,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+84,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+86,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+88,
+"defend",
+"idle",
+"waypoint",
+null
+],
+[
+88,
+"defend",
+"idle",
+"clear",
+[
+"E95E66C4/1/138",
+"BB01BFEA/1/40",
+"E95E66C4/1/160",
+"BB01BFEA/1/26",
+"BB01BFEA/1/40",
+"E95E66C4/1/171"
+]
+],
+[
+88,
+"defend",
+"idle",
+"reward",
+101,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+2,
+"hellmouth_defend:gold"
+],
+[
+88,
+"defend",
+"idle",
+"reward",
+202,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+2,
+"hellmouth_defend:gold"
+],
+[
+88,
+"defend",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"breaches": 0,
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 58.0,
+"id": "hellmouth_defend",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"tier": "gold",
+"title": "DEFEND THE TRANSMISSION"
+}
+],
+[
+88,
+"defend",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"breaches": 0,
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 58.0,
+"id": "hellmouth_defend",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"tier": "gold",
+"title": "DEFEND THE TRANSMISSION"
+}
+],
+[
+88,
+"defend",
+"idle",
+"notice",
+"DEFEND THE TRANSMISSION",
+"The relay held. Gold tier.",
+6.0,
+null
+],
+[
+88,
+"defend",
+"idle",
+"log",
+{
+"breaches": 0,
+"duration_s": 58.0,
+"event_id": "hellmouth_defend",
+"paid": {
+"101": [
+"moon_chest"
+],
+"202": [
+"moon_chest"
+]
+},
+"participants": [
+101,
+202
+],
+"phase": "end",
+"reason": null,
+"result": "complete",
+"tier": "gold",
+"waves_cleared": 3
+}
+],
+[
+89,
+"infil",
+"run",
+"objectives"
+],
+[
+89,
+"infil",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+89,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+89,
+"infil",
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+89,
+"infil",
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+89,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+90,
+"infil",
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"59 s left",
+4.0,
+null,
+null
+],
+[
+90,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+90,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+91,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+91,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+92,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+92,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+93,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+93,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+94,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+94,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+95,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+95,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+96,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+96,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+97,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+97,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+98,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+98,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+99,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+99,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+100,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+100,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+101,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+101,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+102,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+102,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+103,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+103,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+104,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+104,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+105,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+105,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+106,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+106,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+107,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+107,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+108,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+108,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+109,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+109,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+110,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+110,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+111,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+111,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+112,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+112,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+113,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+113,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+114,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+114,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+115,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+115,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+116,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+116,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+117,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+117,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+118,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+118,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+119,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+119,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+120,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+120,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+121,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+121,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+122,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+122,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+123,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+123,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+124,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+124,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+125,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+125,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+126,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+126,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+127,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+127,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+128,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+128,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+129,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+129,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+130,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+130,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+131,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+131,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+132,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+132,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+133,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+133,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+134,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+134,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+135,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+135,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+136,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+136,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+137,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+137,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+138,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+138,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+139,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+139,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+140,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+140,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+141,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+141,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+142,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+142,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+143,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+143,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+144,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+144,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+145,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+145,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+146,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+146,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+147,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+147,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+148,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+148,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+149,
+"infil",
+"idle",
+"waypoint",
+null
+],
+[
+149,
+"infil",
+"idle",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Failed. Out of time.",
+6.0,
+null,
+null
+],
+[
+149,
+"infil",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 60.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+149,
+"infil",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 60.0,
+"holder": null,
+"id": "infiltrate_the_compound",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+149,
+"infil",
+"idle",
+"log",
+{
+"duration_s": 60.0,
+"event_id": "infiltrate_the_compound",
+"holder": null,
+"paid": null,
+"participants": [
+101,
+202
+],
+"patrol_moves": {
+"BB01BFEA/1/17": 0,
+"BB01BFEA/1/18": 0,
+"BB01BFEA/1/26": 0,
+"BB01BFEA/1/34": 0,
+"BB01BFEA/1/36": 0,
+"BB01BFEA/1/38": 0,
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/138": 0,
+"E95E66C4/1/160": 0
+},
+"phase": "end",
+"reason": "time",
+"result": "fail"
+}
+],
+[
+149,
+"infil",
+"idle",
+"clear",
+[
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+],
+[
+149,
+"infil",
+"idle",
+"log",
+{
+"phase": "taken_back",
+"squads": [
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+}
+],
+[
+150,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+150,
+"defend",
+"warn",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Fallen inbound. Hold the relay.",
+20.0,
+20.0
+],
+[
+150,
+"defend",
+"warn",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "warn",
+"warn_s": 20,
+"waves": 3
+}
+],
+[
+150,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+152,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+154,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+156,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+158,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+160,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+162,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+164,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+166,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+168,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+170,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"participants": [
+101,
+202
+],
+"phase": "start",
+"structure": "BB01BFEA/3/37"
+}
+],
+[
+170,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+1,
+0,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+170,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+0,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 0
+}
+],
+[
+170,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+172,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+174,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+176,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+178,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+180,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+182,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+184,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+186,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+188,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+190,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+192,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+194,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+196,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+198,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+200,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+]
+]
+},
+"defend_up_infil_waits": {
+"changes": [
+{
+"alive": {
+"BB01BFEA/1/40": 1,
+"E95E66C4/1/138": 1
+},
+"t": 50
+}
+],
+"defend": {
+"first_after_s": 20,
+"timeout_s": 60
+},
+"infil": {
+"approach_m": 0,
+"first_after_s": 40,
+"pause_population": false
+},
+"seconds": 160,
+"trace": [
+[
+20,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+20,
+"defend",
+"warn",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Fallen inbound. Hold the relay.",
+20.0,
+20.0
+],
+[
+20,
+"defend",
+"warn",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "warn",
+"warn_s": 20,
+"waves": 3
+}
+],
+[
+20,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+22,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+24,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+26,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+28,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"infil",
+"idle",
+"log",
+{
+"hint": "another event runs in this bubble: this one waits (one event at a time)",
+"phase": "held",
+"why": "xdr_defend:moon:hellmouth_defend (DEFEND THE TRANSMISSION)"
+}
+],
+[
+40,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"participants": [
+101,
+202
+],
+"phase": "start",
+"structure": "BB01BFEA/3/37"
+}
+],
+[
+40,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+1,
+0,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+40,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+0,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 0
+}
+],
+[
+40,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+72,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+74,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+76,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+78,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+82,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+84,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+86,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+88,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+90,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+92,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+94,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+96,
+"defend",
+"run",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Fallen closing on the relay. Stop them.",
+4.0,
+null
+],
+[
+96,
+"defend",
+"run",
+"log",
+{
+"in_s": 19.0,
+"phase": "closing",
+"wave": 0
+}
+],
+[
+96,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+98,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+100,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+102,
+"defend",
+"idle",
+"waypoint",
+null
+],
+[
+102,
+"defend",
+"idle",
+"clear",
+[
+"E95E66C4/1/138",
+"BB01BFEA/1/40"
+]
+],
+[
+102,
+"defend",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"breaches": 0,
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 62.0,
+"id": "hellmouth_defend",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"tier": null,
+"title": "DEFEND THE TRANSMISSION"
+}
+],
+[
+102,
+"defend",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"breaches": 0,
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 62.0,
+"id": "hellmouth_defend",
+"reason": "time",
+"result": "fail",
+"scenario": "moon_patrols_1",
+"tier": null,
+"title": "DEFEND THE TRANSMISSION"
+}
+],
+[
+102,
+"defend",
+"idle",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Failed. Out of time.",
+6.0,
+null
+],
+[
+102,
+"defend",
+"idle",
+"log",
+{
+"breaches": 0,
+"duration_s": 62.0,
+"event_id": "hellmouth_defend",
+"paid": null,
+"participants": [
+101,
+202
+],
+"phase": "end",
+"reason": "time",
+"result": "fail",
+"tier": null,
+"waves_cleared": 0
+}
+],
+[
+103,
+"infil",
+"run",
+"objectives"
+],
+[
+103,
+"infil",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+103,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+103,
+"infil",
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+103,
+"infil",
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+103,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+104,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+104,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+105,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+105,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+106,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+106,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+107,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+107,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+108,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+108,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+109,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+109,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+110,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+110,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+111,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+111,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+112,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+112,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+113,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+113,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+114,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+114,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+115,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+115,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+116,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+116,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+117,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+117,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+118,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+118,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+119,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+119,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+120,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+120,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+121,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+121,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+122,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+122,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+123,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+123,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+124,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+124,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+125,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+125,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+126,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+126,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+127,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+127,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+128,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+128,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+129,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+129,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+130,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+130,
+"infil",
+"run",
+"retask",
+"E95E66C4/1/138",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+130,
+"infil",
+"run",
+"log",
+{
+"alive": 1,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+130,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+131,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+131,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+132,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+132,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+133,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+133,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+134,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+134,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+135,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+135,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+136,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+136,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+137,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+137,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+138,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+138,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+139,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+139,
+"infil",
+"run",
+"retask",
+"BB01BFEA/1/40",
+"BB01BFEA/3/39",
+0,
+2
+],
+[
+139,
+"infil",
+"run",
+"log",
+{
+"alive": 1,
+"i54": 2,
+"moves": 1,
+"objective": "BB01BFEA/3/39",
+"phase": "patrol",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"waypoint": "village"
+}
+],
+[
+139,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+140,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+140,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+141,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+141,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+142,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+142,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+143,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+143,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+144,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+144,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+145,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+145,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+146,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+146,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+147,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+147,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+148,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+148,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+149,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+149,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+150,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+150,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+151,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+151,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+152,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+152,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+153,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+153,
+"infil",
+"run",
+"retask",
+"E95E66C4/1/138",
+"BB01BFEA/3/37",
+1,
+1
+],
+[
+153,
+"infil",
+"run",
+"log",
+{
+"alive": 1,
+"i54": 1,
+"moves": 2,
+"objective": "BB01BFEA/3/37",
+"phase": "patrol",
+"squad": "E95E66C4/1/138",
+"task": 1,
+"waypoint": "deck"
+}
+],
+[
+153,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+154,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+154,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+155,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+155,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+156,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+156,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+157,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+157,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+158,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+158,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+159,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+159,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+160,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+160,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+]
+]
+},
+"infil_up_defend_holds": {
+"changes": [
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 70
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 71
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 72
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 73
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 74
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 75
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 76
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 77
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 78
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 79
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 80
+},
+{
+"read": [
+"P1",
+[
+-167.0,
+-136.5,
+13.5
+]
+],
+"t": 81
+}
+],
+"defend": {
+"first_after_s": 60
+},
+"infil": {
+"approach_m": 0,
+"first_after_s": 30,
+"pause_population": false
+},
+"seconds": 200,
+"trace": [
+[
+30,
+"infil",
+"run",
+"objectives"
+],
+[
+30,
+"infil",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/37",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/36",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/38",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/35",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/34",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/43",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "BB01BFEA/3/39",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/138",
+"task": 1,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/17",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1
+],
+"i54": 2,
+"n": 1,
+"objective": "BB01BFEA/3/19",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/18",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1,
+1,
+1
+],
+"i54": 1,
+"n": 1,
+"objective": "E95E66C4/3/65",
+"respawn": {
+"after": "wipe",
+"seconds": 45.0
+},
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1,
+1,
+1
+]
+}
+]
+],
+[
+30,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+30,
+"infil",
+"run",
+"notice",
+"INFILTRATE THE COMPOUND",
+"Fallen hold the compound. Reach the marker.",
+8.0,
+null,
+null
+],
+[
+30,
+"infil",
+"run",
+"log",
+{
+"event_id": "infiltrate_the_compound",
+"hold_s": 10.0,
+"participants": [
+101,
+202
+],
+"paused": [],
+"phase": "start",
+"radius_m": 5.0,
+"squads": [
+[
+"BB01BFEA/1/36",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/38",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+0
+],
+[
+"BB01BFEA/1/34",
+[
+1
+],
+"BB01BFEA/3/35",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/43",
+0
+],
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+1,
+1
+],
+"BB01BFEA/3/39",
+1
+],
+[
+"BB01BFEA/1/17",
+[
+1,
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/18",
+[
+1
+],
+"BB01BFEA/3/19",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"E95E66C4/3/65",
+0
+],
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+1
+],
+"E95E66C4/3/65",
+0
+]
+],
+"target": [
+-168.27,
+-135.8,
+12.94
+],
+"units": 25,
+"why": "timer"
+}
+],
+[
+30,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+31,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+32,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+32,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+33,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+33,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+34,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+34,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+35,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+35,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+36,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+36,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+37,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+37,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+38,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+38,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+39,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+39,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+40,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+40,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+41,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+41,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+42,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+42,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+43,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+43,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+44,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+44,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+45,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+45,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+46,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+46,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+47,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+47,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+48,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+48,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+49,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+49,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+50,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+50,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+51,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+51,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+52,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+52,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+53,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+53,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+54,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+54,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+55,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+55,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+56,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+56,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+57,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+57,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+58,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+58,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+59,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+59,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+60,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+60,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+61,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+61,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+62,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+62,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+63,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+63,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+64,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+64,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+65,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+65,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+66,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+66,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+67,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+67,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+68,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+68,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+69,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+69,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+70,
+"infil",
+"run",
+"notice",
+"HOLD THE POSITION",
+"Stay on the marker",
+10.5,
+10.0,
+[
+"P1"
+]
+],
+[
+70,
+"infil",
+"run",
+"log",
+{
+"dist_m": 1.45,
+"phase": "hold_start",
+"player": "P1",
+"pos": [
+-167.0,
+-136.5,
+13.5
+]
+}
+],
+[
+70,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+70,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+71,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+71,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+72,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+72,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+73,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+73,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+74,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+74,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+75,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+75,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+76,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+76,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+77,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+77,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+78,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+78,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+79,
+"infil",
+"run",
+"poll",
+[
+"P1",
+"P2"
+],
+0.5
+],
+[
+79,
+"infil",
+"run",
+"waypoint",
+{
+"id": "infil:infiltrate_the_compound",
+"kind": "objective",
+"label": "INFILTRATE",
+"pos": [
+-168.27,
+-135.8,
+13.94
+],
+"sub": "hold 10 s",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"infil",
+"idle",
+"log",
+{
+"dist_m": 1.45,
+"held_s": 10.0,
+"phase": "hold_done",
+"player": "P1"
+}
+],
+[
+80,
+"infil",
+"idle",
+"waypoint",
+null
+],
+[
+80,
+"infil",
+"idle",
+"notice",
+"COMPOUND INFILTRATED",
+"The position is held.",
+6.0,
+null,
+null
+],
+[
+80,
+"infil",
+"idle",
+"reward",
+101,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+1,
+"infiltrate_the_compound:complete"
+],
+[
+80,
+"infil",
+"idle",
+"reward",
+101,
+[
+[
+"moon_chest"
+]
+],
+1,
+"infiltrate_the_compound:holder"
+],
+[
+80,
+"infil",
+"idle",
+"reward",
+202,
+[
+[
+"moon_chest"
+],
+[
+"fr2:cosmo_event",
+"event_complete",
+"squad_kill"
+]
+],
+1,
+"infiltrate_the_compound:complete"
+],
+[
+80,
+"infil",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+101
+],
+"duration_s": 50.0,
+"holder": "P1",
+"id": "infiltrate_the_compound",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+80,
+"infil",
+"idle",
+"emit",
+"public_event",
+{
+"area": "patrol",
+"bubble": 2,
+"character_ids": [
+202
+],
+"duration_s": 50.0,
+"holder": "P1",
+"id": "infiltrate_the_compound",
+"reason": null,
+"result": "complete",
+"scenario": "moon_patrols_1",
+"title": "INFILTRATE THE COMPOUND"
+}
+],
+[
+80,
+"infil",
+"idle",
+"log",
+{
+"duration_s": 50.0,
+"event_id": "infiltrate_the_compound",
+"holder": "P1",
+"paid": {
+"101": [
+"moon_chest"
+],
+"202": [
+"moon_chest"
+]
+},
+"participants": [
+101,
+202
+],
+"patrol_moves": {
+"BB01BFEA/1/17": 0,
+"BB01BFEA/1/18": 0,
+"BB01BFEA/1/26": 0,
+"BB01BFEA/1/34": 0,
+"BB01BFEA/1/36": 0,
+"BB01BFEA/1/38": 0,
+"BB01BFEA/1/40": 0,
+"E95E66C4/1/138": 0,
+"E95E66C4/1/160": 0
+},
+"phase": "end",
+"reason": null,
+"result": "complete"
+}
+],
+[
+80,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+80,
+"defend",
+"warn",
+"notice",
+"DEFEND THE TRANSMISSION",
+"Fallen inbound. Hold the relay.",
+20.0,
+20.0
+],
+[
+80,
+"defend",
+"warn",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "warn",
+"warn_s": 20,
+"waves": 3
+}
+],
+[
+80,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+82,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+84,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+86,
+"infil",
+"idle",
+"clear",
+[
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+],
+[
+86,
+"infil",
+"idle",
+"log",
+{
+"phase": "taken_back",
+"squads": [
+"BB01BFEA/1/36",
+"BB01BFEA/1/38",
+"BB01BFEA/1/34",
+"BB01BFEA/1/40",
+"E95E66C4/1/138",
+"BB01BFEA/1/17",
+"BB01BFEA/1/18",
+"BB01BFEA/1/26",
+"E95E66C4/1/160"
+]
+}
+],
+[
+86,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+88,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+90,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+92,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+94,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+96,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+98,
+"defend",
+"warn",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+100,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"participants": [
+101,
+202
+],
+"phase": "start",
+"structure": "BB01BFEA/3/37"
+}
+],
+[
+100,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+1,
+0,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/138",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+100,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/138",
+[
+1,
+1,
+1,
+1,
+0,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/40",
+[
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 0
+}
+],
+[
+100,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+102,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+104,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+106,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+108,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+110,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+112,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+114,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+116,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+118,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+120,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+122,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+124,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+126,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+128,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+130,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+132,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+134,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+136,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+138,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+140,
+"defend",
+"run",
+"clear",
+[
+"E95E66C4/1/138",
+"BB01BFEA/1/40"
+]
+],
+[
+140,
+"defend",
+"run",
+"log",
+{
+"hint": "the client reported no units for these squads within grace_s: taken back",
+"phase": "gave_up",
+"squads": [
+"E95E66C4/1/138",
+"BB01BFEA/1/40"
+],
+"wave": 0
+}
+],
+[
+140,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+142,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+144,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+146,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+148,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1,
+0
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/160",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/26",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+148,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"E95E66C4/1/160",
+[
+1,
+1,
+1,
+0
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"BB01BFEA/1/26",
+[
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 1
+}
+],
+[
+148,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+150,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+152,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+154,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+156,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+158,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+160,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+162,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+164,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+166,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+168,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+170,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+172,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+174,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+176,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+178,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+180,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+182,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+184,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+186,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+188,
+"defend",
+"run",
+"clear",
+[
+"E95E66C4/1/160",
+"BB01BFEA/1/26"
+]
+],
+[
+188,
+"defend",
+"run",
+"log",
+{
+"hint": "the client reported no units for these squads within grace_s: taken back",
+"phase": "gave_up",
+"squads": [
+"E95E66C4/1/160",
+"BB01BFEA/1/26"
+],
+"wave": 1
+}
+],
+[
+188,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+190,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+192,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+194,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+196,
+"defend",
+"run",
+"place",
+[
+{
+"cells": [
+1,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "BB01BFEA/1/40",
+"task": 0,
+"tasks": [
+1,
+1
+]
+},
+{
+"cells": [
+1,
+0,
+0,
+0,
+1,
+1
+],
+"objective": "BB01BFEA/3/37",
+"respawn": "never",
+"squad": "E95E66C4/1/171",
+"task": 0,
+"tasks": [
+1,
+1
+]
+}
+]
+],
+[
+196,
+"defend",
+"run",
+"log",
+{
+"event_id": "hellmouth_defend",
+"phase": "wave",
+"squads": [
+[
+"BB01BFEA/1/40",
+[
+1,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+],
+[
+"E95E66C4/1/171",
+[
+1,
+0,
+0,
+0,
+1,
+1
+],
+"BB01BFEA/3/37",
+0
+]
+],
+"wave": 2
+}
+],
+[
+196,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+198,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+],
+[
+200,
+"defend",
+"run",
+"waypoint",
+{
+"id": "defend:hellmouth_defend",
+"kind": "objective",
+"label": "DEFEND",
+"pos": [
+-160.79,
+-153.62,
+19.02
+],
+"sub": "the relay",
+"ttl_s": 3.0
+}
+]
+]
+}
+}
+}

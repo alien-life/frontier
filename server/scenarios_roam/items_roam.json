@@ -1,0 +1,1318 @@
+{
+ "_what": "P3 / L2: catalog entries for the weapons and armour pieces of the boss tables (bucket, equip slot, pattern, class from the 360 disc's item table); read by handlers/cosmo_roam_x360.py",
+ "items": {
+  "903": {
+   "name": "item_903",
+   "tier": "Rare",
+   "type": "Currency",
+   "bucket": 5,
+   "equip_slot": null,
+   "instanced": false
+  },
+  "934": {
+   "name": "item_934",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "936": {
+   "name": "item_936",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "941": {
+   "name": "item_941",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "944": {
+   "name": "item_944",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "945": {
+   "name": "item_945",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "946": {
+   "name": "item_946",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "947": {
+   "name": "item_947",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "948": {
+   "name": "item_948",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "952": {
+   "name": "item_952",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "953": {
+   "name": "item_953",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "955": {
+   "name": "item_955",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "956": {
+   "name": "item_956",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "957": {
+   "name": "item_957",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "959": {
+   "name": "item_959",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "963": {
+   "name": "item_963",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "966": {
+   "name": "item_966",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "968": {
+   "name": "item_968",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "969": {
+   "name": "item_969",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "970": {
+   "name": "item_970",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "971": {
+   "name": "item_971",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "975": {
+   "name": "item_975",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "976": {
+   "name": "item_976",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "978": {
+   "name": "item_978",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "979": {
+   "name": "item_979",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "980": {
+   "name": "item_980",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "981": {
+   "name": "item_981",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "982": {
+   "name": "item_982",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "983": {
+   "name": "item_983",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "986": {
+   "name": "item_986",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "987": {
+   "name": "item_987",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "989": {
+   "name": "item_989",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "990": {
+   "name": "item_990",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "991": {
+   "name": "item_991",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "992": {
+   "name": "item_992",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "994": {
+   "name": "item_994",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "995": {
+   "name": "item_995",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Hunter"
+  },
+  "1096": {
+   "name": "item_1096",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1098": {
+   "name": "item_1098",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1103": {
+   "name": "item_1103",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1106": {
+   "name": "item_1106",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1107": {
+   "name": "item_1107",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1108": {
+   "name": "item_1108",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1109": {
+   "name": "item_1109",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1110": {
+   "name": "item_1110",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1114": {
+   "name": "item_1114",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1115": {
+   "name": "item_1115",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1117": {
+   "name": "item_1117",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1118": {
+   "name": "item_1118",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1119": {
+   "name": "item_1119",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1121": {
+   "name": "item_1121",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1125": {
+   "name": "item_1125",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1128": {
+   "name": "item_1128",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1130": {
+   "name": "item_1130",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1131": {
+   "name": "item_1131",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1132": {
+   "name": "item_1132",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1133": {
+   "name": "item_1133",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1137": {
+   "name": "item_1137",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1138": {
+   "name": "item_1138",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1140": {
+   "name": "item_1140",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1141": {
+   "name": "item_1141",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1142": {
+   "name": "item_1142",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1143": {
+   "name": "item_1143",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1144": {
+   "name": "item_1144",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1145": {
+   "name": "item_1145",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1148": {
+   "name": "item_1148",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1149": {
+   "name": "item_1149",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1151": {
+   "name": "item_1151",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1152": {
+   "name": "item_1152",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1153": {
+   "name": "item_1153",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1154": {
+   "name": "item_1154",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1156": {
+   "name": "item_1156",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1157": {
+   "name": "item_1157",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Titan"
+  },
+  "1258": {
+   "name": "item_1258",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1260": {
+   "name": "item_1260",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1265": {
+   "name": "item_1265",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1268": {
+   "name": "item_1268",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1269": {
+   "name": "item_1269",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1270": {
+   "name": "item_1270",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1271": {
+   "name": "item_1271",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1272": {
+   "name": "item_1272",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1276": {
+   "name": "item_1276",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1277": {
+   "name": "item_1277",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1279": {
+   "name": "item_1279",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1280": {
+   "name": "item_1280",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1281": {
+   "name": "item_1281",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1283": {
+   "name": "item_1283",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1287": {
+   "name": "item_1287",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1290": {
+   "name": "item_1290",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1292": {
+   "name": "item_1292",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1293": {
+   "name": "item_1293",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1294": {
+   "name": "item_1294",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1295": {
+   "name": "item_1295",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1299": {
+   "name": "item_1299",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1300": {
+   "name": "item_1300",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1302": {
+   "name": "item_1302",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1303": {
+   "name": "item_1303",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1304": {
+   "name": "item_1304",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1305": {
+   "name": "item_1305",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1306": {
+   "name": "item_1306",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1307": {
+   "name": "item_1307",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1310": {
+   "name": "item_1310",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1311": {
+   "name": "item_1311",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1313": {
+   "name": "item_1313",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1314": {
+   "name": "item_1314",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1315": {
+   "name": "item_1315",
+   "tier": "Legendary",
+   "type": "Gauntlets",
+   "bucket": 8,
+   "equip_slot": 2,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1316": {
+   "name": "item_1316",
+   "tier": "Legendary",
+   "type": "Chest Armor",
+   "bucket": 9,
+   "equip_slot": 3,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1318": {
+   "name": "item_1318",
+   "tier": "Legendary",
+   "type": "Helmet",
+   "bucket": 7,
+   "equip_slot": 1,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "1319": {
+   "name": "item_1319",
+   "tier": "Legendary",
+   "type": "Leg Armor",
+   "bucket": 10,
+   "equip_slot": 4,
+   "instanced": true,
+   "item_class": "Warlock"
+  },
+  "2083": {
+   "name": "item_2083",
+   "tier": "Legendary",
+   "type": "Auto Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 5
+  },
+  "2084": {
+   "name": "item_2084",
+   "tier": "Legendary",
+   "type": "Fusion Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 16
+  },
+  "2085": {
+   "name": "item_2085",
+   "tier": "Legendary",
+   "type": "Hand Cannon",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 17
+  },
+  "2086": {
+   "name": "item_2086",
+   "tier": "Legendary",
+   "type": "Machine Gun",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 19
+  },
+  "2087": {
+   "name": "item_2087",
+   "tier": "Legendary",
+   "type": "Rocket Launcher",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 20
+  },
+  "2088": {
+   "name": "item_2088",
+   "tier": "Legendary",
+   "type": "Scout Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 14
+  },
+  "2089": {
+   "name": "item_2089",
+   "tier": "Legendary",
+   "type": "Shotgun",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 15
+  },
+  "2090": {
+   "name": "item_2090",
+   "tier": "Legendary",
+   "type": "Sniper Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 18
+  },
+  "2091": {
+   "name": "item_2091",
+   "tier": "Legendary",
+   "type": "Fusion Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 16
+  },
+  "2092": {
+   "name": "item_2092",
+   "tier": "Legendary",
+   "type": "Hand Cannon",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 17
+  },
+  "2093": {
+   "name": "item_2093",
+   "tier": "Legendary",
+   "type": "Machine Gun",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 19
+  },
+  "2094": {
+   "name": "item_2094",
+   "tier": "Legendary",
+   "type": "Pulse Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 9
+  },
+  "2095": {
+   "name": "item_2095",
+   "tier": "Legendary",
+   "type": "Rocket Launcher",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 20
+  },
+  "2096": {
+   "name": "item_2096",
+   "tier": "Legendary",
+   "type": "Scout Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 14
+  },
+  "2097": {
+   "name": "item_2097",
+   "tier": "Legendary",
+   "type": "Shotgun",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 15
+  },
+  "2098": {
+   "name": "item_2098",
+   "tier": "Legendary",
+   "type": "Sniper Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 18
+  },
+  "2099": {
+   "name": "item_2099",
+   "tier": "Legendary",
+   "type": "Auto Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 5
+  },
+  "2100": {
+   "name": "item_2100",
+   "tier": "Legendary",
+   "type": "Fusion Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 16
+  },
+  "2101": {
+   "name": "item_2101",
+   "tier": "Legendary",
+   "type": "Hand Cannon",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 17
+  },
+  "2102": {
+   "name": "item_2102",
+   "tier": "Legendary",
+   "type": "Machine Gun",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 19
+  },
+  "2103": {
+   "name": "item_2103",
+   "tier": "Legendary",
+   "type": "Pulse Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 9
+  },
+  "2104": {
+   "name": "item_2104",
+   "tier": "Legendary",
+   "type": "Rocket Launcher",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 20
+  },
+  "2105": {
+   "name": "item_2105",
+   "tier": "Legendary",
+   "type": "Scout Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 14
+  },
+  "2106": {
+   "name": "item_2106",
+   "tier": "Legendary",
+   "type": "Shotgun",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 15
+  },
+  "2107": {
+   "name": "item_2107",
+   "tier": "Legendary",
+   "type": "Sniper Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 18
+  },
+  "2108": {
+   "name": "item_2108",
+   "tier": "Legendary",
+   "type": "Auto Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 5
+  },
+  "2109": {
+   "name": "item_2109",
+   "tier": "Legendary",
+   "type": "Fusion Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 16
+  },
+  "2110": {
+   "name": "item_2110",
+   "tier": "Legendary",
+   "type": "Hand Cannon",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 17
+  },
+  "2111": {
+   "name": "item_2111",
+   "tier": "Legendary",
+   "type": "Machine Gun",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 19
+  },
+  "2112": {
+   "name": "item_2112",
+   "tier": "Legendary",
+   "type": "Rocket Launcher",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 20
+  },
+  "2113": {
+   "name": "item_2113",
+   "tier": "Legendary",
+   "type": "Scout Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 14
+  },
+  "2114": {
+   "name": "item_2114",
+   "tier": "Legendary",
+   "type": "Shotgun",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 15
+  },
+  "2115": {
+   "name": "item_2115",
+   "tier": "Legendary",
+   "type": "Sniper Rifle",
+   "bucket": 3,
+   "equip_slot": 7,
+   "instanced": true,
+   "pattern": 18
+  },
+  "2118": {
+   "name": "item_2118",
+   "tier": "Legendary",
+   "type": "Machine Gun",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 19
+  },
+  "2119": {
+   "name": "item_2119",
+   "tier": "Legendary",
+   "type": "Pulse Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 9
+  },
+  "2120": {
+   "name": "item_2120",
+   "tier": "Legendary",
+   "type": "Rocket Launcher",
+   "bucket": 4,
+   "equip_slot": 8,
+   "instanced": true,
+   "pattern": 20
+  },
+  "2121": {
+   "name": "item_2121",
+   "tier": "Legendary",
+   "type": "Scout Rifle",
+   "bucket": 2,
+   "equip_slot": 6,
+   "instanced": true,
+   "pattern": 14
+  }
+ }
+}

@@ -1,0 +1,5648 @@
+{
+ "about": "tools/beacon_ref.py: the real instance_beacon_x360 over test_instance_beacon's fakes",
+ "fixture": {
+  "_about": "PT5-E2 beacon spots (research/playtest/NOTES_PT5E2.md); PT6-A2 (research/playtest/NOTES_PT6A2.md): every EXIT is its area's ENTRY spot (pos, bubble and bubbles are the entry's; the measured exit of PT5-E2 is kept in `_was`). pos = [x, y, z] of a ground point the player can stand on (measured live: teleport, where 2 s later holds). null = not measured yet: nothing is shown for that beacon. Labels are the words the Xenia markers and prompts show; levels and rows come from scenarios_roam/areas.json (the Lair's row 234 and its scenario cosmo_portal_1 are in the lair entry and exit). PT7-B (research/playtest/BEACON_SPOTS.md, NOTES_PT7B.md): entries at the user's picks (any bubble: the entry's bubble is the return's launch bubble); a beacon console arrives at its area's EXIT spot (the leave beacon); an exit marked at_arrival is a teleport destination, not the entry spot (Rasputin: the Seraphim Vault).",
+  "radius_m": 3.0,
+  "entries": {
+   "array": {
+    "label": "THE LAST ARRAY",
+    "prompt": "ENTER THE LAST ARRAY",
+    "pos": [
+     -653.73,
+     -377.85,
+     78.78
+    ],
+    "bubble": 0,
+    "note": "PT7-B 2026-10-15: the user's pick, research/playtest/BEACON_SPOTS.md (the user's picks, run 20261015T195801Z-play-patrol); screenshot research/playtest/beacon_spots/array.jpg",
+    "_was": {
+     "pos": [
+      -600.7,
+      -263.1,
+      61.2
+     ],
+     "bubble": 9,
+     "note": "bubble 9: 2 m in front of the closed shutter (-600.7,-265.1,62.2), patrol side; live run l2b: prompt enabled at 0.3 m"
+    }
+   },
+   "crota": {
+    "label": "CROTA'S HILLSIDE",
+    "prompt": "ENTER CROTA'S HILLSIDE",
+    "pos": [
+     -651.06,
+     -204.01,
+     56.02
+    ],
+    "bubble": 9
+   },
+   "rasputin": {
+    "label": "RASPUTIN'S BUNKER",
+    "prompt": "ENTER RASPUTIN'S BUNKER",
+    "pos": [
+     76.68,
+     5.85,
+     16.69
+    ],
+    "bubble": 15,
+    "note": "PT7-B 2026-10-15: the user's pick, research/playtest/BEACON_SPOTS.md (the user's picks, run 20261015T195801Z-play-patrol); screenshot research/playtest/beacon_spots/rasputin.jpg",
+    "_was": {
+     "pos": [
+      182.6,
+      -221.84,
+      11.91
+     ],
+     "bubble": 19,
+     "note": "bubble 19, 9.5 m from the Refinery's spot (measured held, run l1b ring19)"
+    }
+   },
+   "dome_c": {
+    "label": "DOME C",
+    "prompt": "ENTER DOME C",
+    "pos": [
+     -604.86,
+     -240.81,
+     61.31
+    ],
+    "bubble": 9
+   },
+   "refinery": {
+    "label": "THE REFINERY",
+    "prompt": "ENTER THE REFINERY",
+    "pos": [
+     187.35,
+     -230.07,
+     11.61
+    ],
+    "bubble": 19
+   },
+   "command": {
+    "label": "THE COMMAND LEVEL",
+    "prompt": "ENTER THE COMMAND LEVEL",
+    "pos": [
+     192.1,
+     -221.84,
+     9.61
+    ],
+    "bubble": 19
+   },
+   "lair": {
+    "label": "THE DEVILS' LAIR",
+    "prompt": "ENTER THE DEVILS' LAIR",
+    "pos": [
+     359.3,
+     -448.48,
+     6.58
+    ],
+    "bubble": 20
+   }
+  },
+  "exits": {
+   "array": {
+    "label": "LEAVE THE LAST ARRAY",
+    "prompt": "LEAVE THE LAST ARRAY",
+    "pos": [
+     -653.73,
+     -377.85,
+     78.78
+    ],
+    "bubble": 0,
+    "bubbles": [
+     0
+    ],
+    "scenario": "act_cosmo_m4_dome_c",
+    "_was": {
+     "pos": [
+      -600.859,
+      -240.808,
+      61.783
+     ],
+     "bubble": 9,
+     "bubbles": [
+      8,
+      9
+     ],
+     "note": "PT5-E2 measured exit (where the player landed inside the instance): the leave beacon was not the enter beacon (PT6 note 1)"
+    },
+    "_pt6": {
+     "pos": [
+      -600.7,
+      -263.1,
+      61.2
+     ],
+     "bubble": 9,
+     "bubbles": [
+      9
+     ]
+    }
+   },
+   "crota": {
+    "label": "LEAVE CROTA'S HILLSIDE",
+    "prompt": "LEAVE CROTA'S HILLSIDE",
+    "pos": [
+     -651.06,
+     -204.01,
+     56.02
+    ],
+    "bubble": 9,
+    "bubbles": [
+     9
+    ],
+    "scenario": "cosmo_portal_2"
+   },
+   "rasputin": {
+    "label": "LEAVE RASPUTIN'S BUNKER",
+    "prompt": "LEAVE RASPUTIN'S BUNKER",
+    "pos": [
+     -240.33,
+     0.3,
+     -4.61
+    ],
+    "bubble": 18,
+    "bubbles": [
+     18
+    ],
+    "scenario": "act_cosmo_m6_rasputin",
+    "_was": {
+     "pos": [
+      -222.389,
+      -42.503,
+      -27.18
+     ],
+     "bubble": 17,
+     "bubbles": [
+      17
+     ],
+     "note": "PT5-E2 measured exit (where the player landed inside the instance): the leave beacon was not the enter beacon (PT6 note 1)"
+    },
+    "_pt6": {
+     "pos": [
+      182.6,
+      -221.84,
+      11.91
+     ],
+     "bubble": 19,
+     "bubbles": [
+      19
+     ]
+    },
+    "at_arrival": true,
+    "note": "PT7-B 2026-10-15 (user decision): entering Rasputin's bunker teleports the player into the Seraphim Vault (bubble 17, the bunker); the leave beacon stands where the player arrives (at_arrival: instance_x360 places the arrival at the exit spot). The spot is PT5-E2's measured landing in bubble 17 (held), the vault's west end; leaving returns the player to the entry beacon in the Grottos (bubble 15).",
+    "arrive": "spawn",
+    "_pt8": {
+     "note": "X650 2026-10-16: the user's pick 'East end (game's spawn)': the leave beacon at the client's own spawn of the launch in bubble 17 (the first position read 4.5 s after the spawn, run 20261016T030356Z-play-patrol, the arrival's `from`); no arrival teleport (arrive=spawn). The west-end spot is in _was_pt7b.",
+     "_was_pt7b": {
+      "pos": [
+       -222.389,
+       -42.503,
+       -27.18
+      ],
+      "bubble": 17,
+      "bubbles": [
+       17
+      ]
+     }
+    },
+    "_ras2": {
+     "note": "RAS-2 2026-10-24 (the user: 'rasputins bunker should start here', snapshot 20261024T015107Z, bubble 18 (-250.04, -12.24, -12.91)): the launch starts in bubble 18 at spawn zone 2EA8FB98 (tools/cosmo_build.py), the nearest spawn of the scenario to the user's spot (15.9 m, run 20261024T023243Z-ras2-s2); the leave beacon stands at that spawn (arrive=spawn: no arrival teleport). The PT8 east-end spot is in _was_pt8.",
+     "_was_pt8": {
+      "pos": [
+       -57.81,
+       -20.64,
+       -26.66
+      ],
+      "bubble": 17,
+      "bubbles": [
+       17
+      ]
+     }
+    }
+   },
+   "dome_c": {
+    "label": "LEAVE DOME C",
+    "prompt": "LEAVE DOME C",
+    "pos": [
+     -604.86,
+     -240.81,
+     61.31
+    ],
+    "bubble": 9,
+    "bubbles": [
+     9
+    ],
+    "scenario": "act_cosmo_m2_dome_c"
+   },
+   "refinery": {
+    "label": "LEAVE THE REFINERY",
+    "prompt": "LEAVE THE REFINERY",
+    "pos": [
+     187.35,
+     -230.07,
+     11.61
+    ],
+    "bubble": 19,
+    "bubbles": [
+     19
+    ],
+    "scenario": "act_cosmo_m5_refinery"
+   },
+   "command": {
+    "label": "LEAVE THE COMMAND LEVEL",
+    "prompt": "LEAVE THE COMMAND LEVEL",
+    "pos": [
+     192.1,
+     -221.84,
+     9.61
+    ],
+    "bubble": 19,
+    "bubbles": [
+     19
+    ],
+    "scenario": "act_cosmo_m7_command"
+   },
+   "lair": {
+    "label": "LEAVE THE DEVILS' LAIR",
+    "prompt": "LEAVE THE DEVILS' LAIR",
+    "pos": [
+     359.3,
+     -448.48,
+     6.58
+    ],
+    "bubble": 20,
+    "bubbles": [
+     20
+    ],
+    "scenario": "cosmo_portal_1"
+   }
+  },
+  "_launch": "X648 2026-10-16 (the user: only the Last Array, Omnigul's Will and Rasputin's Bunker for launch): the beacons of dome C, the Refinery, the command level and the Devils' Lair are removed; their spots are in git history (XeniaDestiny 9f11094 and earlier)."
+ },
+ "areas": {
+  "dome_c": {
+   "id": "dome_c",
+   "name": "Dome C",
+   "scenario": "act_cosmo_m2_dome_c",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 7
+  },
+  "array": {
+   "id": "array",
+   "name": "The Last Array",
+   "scenario": "act_cosmo_m4_dome_c",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 8
+  },
+  "crota": {
+   "id": "crota",
+   "name": "Crota's hillside",
+   "scenario": "cosmo_portal_2",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 10
+  },
+  "refinery": {
+   "id": "refinery",
+   "name": "The Refinery",
+   "scenario": "act_cosmo_m5_refinery",
+   "land": 19,
+   "gateway": 19,
+   "min_level": 18
+  },
+  "rasputin": {
+   "id": "rasputin",
+   "name": "Rasputin's bunker",
+   "scenario": "act_cosmo_m6_rasputin",
+   "land": 17,
+   "gateway": 19,
+   "min_level": 18
+  },
+  "command": {
+   "id": "command",
+   "name": "The command level",
+   "scenario": "act_cosmo_m7_command",
+   "land": 4,
+   "gateway": 19,
+   "min_level": 20
+  },
+  "lair": {
+   "id": "lair",
+   "name": "The Devils' Lair",
+   "scenario": "cosmo_portal_1",
+   "row": 234,
+   "land": 20,
+   "gateway": 20,
+   "min_level": null
+  }
+ },
+ "inside": {
+  "dome_c": [
+   9
+  ],
+  "array": [
+   8,
+   9
+  ],
+  "crota": [
+   9,
+   10
+  ],
+  "refinery": [
+   13,
+   19
+  ],
+  "rasputin": [
+   17
+  ],
+  "command": [
+   4,
+   15,
+   19
+  ],
+  "lair": [
+   20
+  ]
+ },
+ "scenarios": [
+  {
+   "name": "patrol_entry",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    }
+   },
+   "links": {
+    "L1": {
+     "player": "P1",
+     "account": 1,
+     "scenario": "cosmo_patrols_1@cosmo",
+     "bubble": 9,
+     "level": 10
+    },
+    "L2": {
+     "player": "P2",
+     "account": 2,
+     "scenario": "cosmo_patrols_1@cosmo",
+     "bubble": 9,
+     "level": 3
+    },
+    "L3": {
+     "player": "P3",
+     "account": 3,
+     "scenario": "cosmo_patrols_1@cosmo",
+     "bubble": 9,
+     "level": 10,
+     "member": true
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 1000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "patrol",
+          null
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P1",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P1",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -598.86,
+       -240.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:1",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:1",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "nonsense"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "stale",
+         "id": "nonsense",
+         "current": "entry:dome_c:1",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "entry:dome_c:1"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "entry:dome_c:1",
+         "kind": "entry",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -598.86,
+       -240.81,
+       61.48
+      ],
+      "now": 1001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "STAND AT THE BEACON",
+        "",
+        3.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "notice",
+        {
+         "title": "STAND AT THE BEACON",
+         "sub": null,
+         "reached": 1
+        }
+       ],
+       [
+        "prompt_done",
+        {
+         "why": "out_of_range",
+         "id": "entry:dome_c:1",
+         "dist_m": 6.0
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:1",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:1",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "entry:dome_c:1"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "entry:dome_c:1",
+         "kind": "entry",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ],
+      "now": 1002.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "ENTERING DOME C",
+        "",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [
+       [
+        "enter",
+        "P1",
+        "dome_c"
+       ]
+      ],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "entry",
+        {
+         "ok": true,
+         "mode": "fireteam",
+         "why": null,
+         "area": "dome_c",
+         "gateway": 9,
+         "at": [
+          -603.86,
+          -239.81,
+          61.48
+         ],
+         "present": 1,
+         "skipped": [],
+         "character_id": 144115188075855873
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "ENTERING DOME C",
+         "sub": null,
+         "reached": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "entry:dome_c:1"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "duplicate",
+         "id": "entry:dome_c:1",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 1003.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -598.86,
+       -240.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ],
+      "now": 1004.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:2",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:2",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "entry:dome_c:2"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "entry:dome_c:2",
+         "kind": "entry",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ],
+      "now": 1010.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "entry",
+        {
+         "why": "already_entering",
+         "area": "dome_c",
+         "after_s": 8.0
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ],
+      "now": 1030.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:2",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:2",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "entry:dome_c:2"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "entry:dome_c:2",
+         "kind": "entry",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ],
+      "now": 1030.5
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "ENTERING DOME C",
+        "",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [
+       [
+        "enter",
+        "P1",
+        "dome_c"
+       ]
+      ],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "entry",
+        {
+         "why": "launch_lost",
+         "area": "dome_c",
+         "after_s": 28.5,
+         "character_id": 144115188075855873,
+         "hint": "ENTER-1: no sign of the launch 20 s after the hold: the entering state is cleared and this hold enters again"
+        }
+       ],
+       [
+        "entry",
+        {
+         "ok": true,
+         "mode": "fireteam",
+         "why": null,
+         "area": "dome_c",
+         "gateway": 9,
+         "at": [
+          -603.86,
+          -239.81,
+          61.48
+         ],
+         "present": 1,
+         "skipped": [],
+         "character_id": 144115188075855873
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "ENTERING DOME C",
+         "sub": null,
+         "reached": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L2",
+      "now": 1031.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P2",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "patrol",
+          null
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P2",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P2",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P2",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:3",
+         "text": "ENTER DOME C",
+         "sub": "REQUIRES LEVEL 7",
+         "enabled": false,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:3",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": false,
+         "sub": "REQUIRES LEVEL 7",
+         "dist_m": 1.41,
+         "character_id": 144115188075855874
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L2",
+      "id": "entry:dome_c:3"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "disabled",
+         "id": "entry:dome_c:3",
+         "player": "P2"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L3",
+      "now": 1032.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P3",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P3",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "patrol",
+          null
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P3",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P3",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P3",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:4",
+         "text": "ENTER DOME C",
+         "sub": "ONLY THE FIRETEAM LEADER",
+         "enabled": false,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:4",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": false,
+         "sub": "ONLY THE FIRETEAM LEADER",
+         "dist_m": 1.41,
+         "character_id": 144115188075855875
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P3",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P3",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 1033.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "transferring": true
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 1034.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [],
+         "ttl_s": 0.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {
+    "dome_c": [
+     -604.86,
+     -240.81,
+     61.48
+    ]
+   }
+  },
+  {
+   "name": "area_exit",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    }
+   },
+   "links": {
+    "L1": {
+     "player": "P1",
+     "account": 1,
+     "scenario": "act_cosmo_m2_dome_c@cosmo",
+     "bubble": 9
+    },
+    "L2": {
+     "player": "P2",
+     "account": 2,
+     "scenario": "act_cosmo_m2_dome_c@cosmo",
+     "bubble": 9,
+     "member": true
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 2000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "exit:dome_c",
+           "pos": [
+            -590.0,
+            -270.0,
+            62.0
+           ],
+           "label": "LEAVE DOME C",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "area",
+          "dome_c"
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P1",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P1",
+         "scope": [
+          "area",
+          "dome_c"
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -589.5,
+       -270.0,
+       62.0
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "exit:dome_c:1",
+         "text": "LEAVE DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "exit:dome_c:1",
+         "kind": "exit",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 0.5,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "exit:dome_c:1"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "exit:dome_c:1",
+         "kind": "exit",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "NO POSITION",
+        "TRY THE BEACON AGAIN",
+        3.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "notice",
+        {
+         "title": "NO POSITION",
+         "sub": "TRY THE BEACON AGAIN",
+         "reached": 1
+        }
+       ],
+       [
+        "prompt_done",
+        {
+         "why": "no_position",
+         "id": "exit:dome_c:1",
+         "answer": "the player has no object"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       0,
+       0,
+       0
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -589.5,
+       -270.0,
+       62.0
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "exit:dome_c:2",
+         "text": "LEAVE DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "exit:dome_c:2",
+         "kind": "exit",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 0.5,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "exit:dome_c:2"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "exit:dome_c:2",
+         "kind": "exit",
+         "area": "dome_c",
+         "player": "P1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -589.5,
+       -270.0,
+       62.0
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "LEAVING DOME C",
+        "",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [
+       [
+        "leave",
+        "P1",
+        true
+       ]
+      ],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "notice",
+        {
+         "title": "LEAVING DOME C",
+         "sub": null,
+         "reached": 1
+        }
+       ],
+       [
+        "leave",
+        {
+         "ok": true,
+         "mode": "fireteam",
+         "why": null,
+         "area": "dome_c",
+         "returned": 1,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L2",
+      "now": 2001.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P2",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "exit:dome_c",
+           "pos": [
+            -590.0,
+            -270.0,
+            62.0
+           ],
+           "label": "LEAVE DOME C",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "area",
+          "dome_c"
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P2",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P2",
+         "scope": [
+          "area",
+          "dome_c"
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -589.5,
+       -270.0,
+       62.0
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P2",
+        {
+         "type": "prompt",
+         "id": "exit:dome_c:3",
+         "text": "LEAVE DOME C",
+         "sub": "ONLY THE FIRETEAM LEADER CAN LEAVE",
+         "enabled": false,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "exit:dome_c:3",
+         "kind": "exit",
+         "area": "dome_c",
+         "enabled": false,
+         "sub": "ONLY THE FIRETEAM LEADER CAN LEAVE",
+         "dist_m": 0.5,
+         "character_id": 144115188075855874
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "auto_leave",
+      "link": "L2",
+      "area": "dome_c"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "auto_leave",
+        {
+         "ok": false,
+         "why": "not_leader: the leader's return takes this member",
+         "area": "dome_c"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "auto_leave",
+      "link": "L1",
+      "area": "dome_c",
+      "now": 2100.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "P1",
+        "beacon",
+        "LEAVING DOME C",
+        "",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [
+       [
+        "leave",
+        "P1",
+        true
+       ]
+      ],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "notice",
+        {
+         "title": "LEAVING DOME C",
+         "sub": null,
+         "reached": 1
+        }
+       ],
+       [
+        "leave",
+        {
+         "ok": true,
+         "mode": "fireteam",
+         "why": null,
+         "area": "dome_c",
+         "returned": 1,
+         "character_id": 144115188075855873
+        }
+       ],
+       [
+        "auto_leave",
+        {
+         "ok": true,
+         "area": "dome_c",
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "bubble": 3
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 2103.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "exit:dome_c",
+           "pos": [
+            -590.0,
+            -270.0,
+            62.0
+           ],
+           "label": "LEAVE DOME C",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "left": true
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -589.5,
+       -270.0,
+       62.0
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P2",
+        {
+         "type": "prompt",
+         "id": "exit:dome_c:3",
+         "text": "LEAVE DOME C",
+         "sub": "ONLY THE FIRETEAM LEADER CAN LEAVE",
+         "enabled": false,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {
+    "dome_c": [
+     -604.86,
+     -240.81,
+     61.48
+    ],
+    "exit:dome_c": [
+     -590.0,
+     -270.0,
+     62.0
+    ]
+   }
+  },
+  {
+   "name": "owner_link",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    }
+   },
+   "links": {
+    "L1": {
+     "player": "P1",
+     "account": 1,
+     "scenario": "cosmo_patrols_1@cosmo",
+     "bubble": 9,
+     "level": 10
+    },
+    "L4": {
+     "player": "P1",
+     "account": 1,
+     "scenario": "cosmo_patrols_1@cosmo",
+     "bubble": 9,
+     "level": 10
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 3000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "patrol",
+          null
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P1",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P1",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L4"
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "patrol",
+          null
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "P1",
+         "here": 9
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P1",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:1",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:1",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 3003.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:1",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L4",
+      "attrs": {
+       "left": true
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 3004.0
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "array",
+           "pos": [
+            -653.73,
+            -377.85,
+            78.78
+           ],
+           "label": "THE LAST ARRAY",
+           "sub": "LEVEL 8",
+           "kind": "entry"
+          },
+          {
+           "id": "crota",
+           "pos": [
+            -651.06,
+            -204.01,
+            56.02
+           ],
+           "label": "CROTA'S HILLSIDE",
+           "sub": "LEVEL 10",
+           "kind": "entry"
+          },
+          {
+           "id": "rasputin",
+           "pos": [
+            76.68,
+            5.85,
+            16.69
+           ],
+           "label": "RASPUTIN'S BUNKER",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "dome_c",
+           "pos": [
+            -604.86,
+            -240.81,
+            61.48
+           ],
+           "label": "DOME C",
+           "sub": "LEVEL 7",
+           "kind": "entry"
+          },
+          {
+           "id": "refinery",
+           "pos": [
+            187.35,
+            -230.07,
+            11.61
+           ],
+           "label": "THE REFINERY",
+           "sub": "LEVEL 18",
+           "kind": "entry"
+          },
+          {
+           "id": "command",
+           "pos": [
+            192.1,
+            -221.84,
+            9.61
+           ],
+           "label": "THE COMMAND LEVEL",
+           "sub": "LEVEL 20",
+           "kind": "entry"
+          },
+          {
+           "id": "lair",
+           "pos": [
+            359.3,
+            -448.48,
+            6.58
+           ],
+           "label": "THE DEVILS' LAIR",
+           "sub": "",
+           "kind": "entry"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "P1",
+         "scope": [
+          "patrol",
+          null
+         ],
+         "gen": 2
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -603.86,
+       -239.81,
+       61.48
+      ]
+     },
+     "out": {
+      "sends": [
+       [
+        "P1",
+        {
+         "type": "prompt",
+         "id": "entry:dome_c:2",
+         "text": "ENTER DOME C",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "entry:dome_c:2",
+         "kind": "entry",
+         "area": "dome_c",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 1.41,
+         "character_id": 144115188075855873
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "P1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {
+    "dome_c": [
+     -604.86,
+     -240.81,
+     61.48
+    ]
+   }
+  },
+  {
+   "name": "moon_light_exit",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "M1",
+     "account": 11,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 7,
+     "inst": "i1",
+     "team": [
+      "L1",
+      "L2"
+     ]
+    },
+    "L2": {
+     "player": "M2",
+     "account": 12,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 7,
+     "inst": "i1",
+     "member": true
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 5000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "M1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_abyss_exit",
+           "pos": [
+            -2.84,
+            268.61,
+            -874.68
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          7
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "M1",
+         "here": 7
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "M1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          7
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       196.0,
+       976.25,
+       -875.0
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -4.0,
+       1176.25,
+       -875.0
+      ],
+      "now": 5000.5
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "M1",
+        {
+         "bubble": 8,
+         "members": [
+          "020000000000000b",
+          "020000000000000c"
+         ],
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon": "raid_light"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "warp",
+        {
+         "ok": true,
+         "mode": "trigger",
+         "beacon": "raid_light",
+         "at": [
+          -4.0,
+          1176.25,
+          -875.0
+         ],
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "targets": 2,
+         "given": [
+          11
+         ],
+         "members": 2,
+         "why": null,
+         "character_id": 144115188075855883
+        }
+       ],
+       [
+        "trigger",
+        {
+         "ok": true,
+         "beacon": "raid_light",
+         "at": [
+          -4.0,
+          1176.25,
+          -875.0
+         ],
+         "targets": 2,
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "character_id": 144115188075855883
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "bubble": 8
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "set",
+      "link": "L2",
+      "attrs": {
+       "bubble": 8
+      }
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 5005.0
+     },
+     "out": {
+      "sends": [
+       [
+        "M1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 5009.0
+     },
+     "out": {
+      "sends": [
+       [
+        "M1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 5009.5
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -695.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 5010.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_arrival",
+        {
+         "end": "body",
+         "beacon": "raid_light",
+         "bubble": 8,
+         "pos": [
+          -695.31,
+          784.58,
+          -1124.57
+         ],
+         "after_s": 9.5,
+         "character_id": 144115188075855883
+        }
+       ],
+       [
+        "warp_arrival",
+        {
+         "end": "arrived in bubble 8 after 9.5 s",
+         "character_id": 144115188075855883
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -695.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -675.31,
+       784.58,
+       -1124.57
+      ],
+      "now": 5012.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -695.31,
+       784.58,
+       -1124.57
+      ],
+      "now": 5021.0
+     },
+     "out": {
+      "sends": [
+       [
+        "M1",
+        {
+         "type": "prompt",
+         "id": "warp:raid_m6_exit:2",
+         "text": "LEAVE THE CHAMBER OF FLIES",
+         "sub": "HOLD [X]",
+         "enabled": true,
+         "hold_ms": 1000,
+         "ttl_s": 1.5
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": [
+       [
+        "prompt",
+        {
+         "id": "warp:raid_m6_exit:2",
+         "kind": "warp",
+         "area": "raid_m6_exit",
+         "enabled": true,
+         "sub": "HOLD [X]",
+         "dist_m": 0.0,
+         "character_id": 144115188075855883
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "done",
+      "link": "L1",
+      "id": "warp:raid_m6_exit:2"
+     },
+     "out": {
+      "sends": [
+       [
+        "M1",
+        {
+         "type": "prompt_clear"
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "M1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "prompt_done",
+        {
+         "why": "accepted: fresh where asked",
+         "id": "warp:raid_m6_exit:2",
+         "kind": "warp",
+         "area": "raid_m6_exit",
+         "player": "M1"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -695.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [
+       [
+        "M2",
+        "beacon",
+        "RETURNING TO THE HELLMOUTH",
+        "",
+        4.0
+       ],
+       [
+        "M1",
+        "beacon",
+        "RETURNING TO THE HELLMOUTH",
+        "",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [
+       [
+        144115188075855883,
+        41,
+        3.0,
+        "beacon:enter:raid:41:1"
+       ]
+      ],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [
+       [
+        "020000000000000b",
+        41,
+        "return",
+        "beacon:enter:raid:41:1"
+       ],
+       [
+        "020000000000000c",
+        41,
+        "return",
+        "beacon:enter:raid:41:2"
+       ]
+      ],
+      "sched": [
+       1.0
+      ],
+      "logs": [
+       [
+        "launch",
+        {
+         "ok": true,
+         "row": 41,
+         "phase": "return",
+         "via": "beacon:raid_m6_exit",
+         "serial": "beacon:enter:raid:41:1",
+         "character_id": 144115188075855883,
+         "delay_s": 0.0,
+         "chain_s": 3.0,
+         "start": [
+          2,
+          "767553F6"
+         ],
+         "place": [
+          0.4,
+          -49.42,
+          -2.78
+         ]
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RETURNING TO THE HELLMOUTH",
+         "sub": null,
+         "reached": 1
+        }
+       ],
+       [
+        "launch",
+        {
+         "ok": true,
+         "row": 41,
+         "phase": "return",
+         "via": "beacon:raid_m6_exit",
+         "serial": "beacon:enter:raid:41:2",
+         "character_id": 144115188075855884,
+         "delay_s": 1.0,
+         "chain_s": 3.0,
+         "start": [
+          2,
+          "767553F6"
+         ],
+         "place": [
+          0.4,
+          -49.42,
+          -2.78
+         ]
+        }
+       ],
+       [
+        "warp",
+        {
+         "ok": true,
+         "mode": "launch",
+         "beacon": "raid_m6_exit",
+         "at": [
+          -695.31,
+          784.58,
+          -1124.57
+         ],
+         "row": 41,
+         "phase": "return",
+         "targets": 2,
+         "given": 2,
+         "character_id": 144115188075855883
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RETURNING TO THE HELLMOUTH",
+         "sub": null,
+         "reached": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L2",
+      "now": 5022.0
+     },
+     "out": {
+      "sends": [
+       [
+        "M2",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "M2",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [
+       [
+        "020000000000000b",
+        41,
+        "return",
+        "beacon:enter:raid:41:1"
+       ],
+       [
+        "020000000000000c",
+        41,
+        "return",
+        "beacon:enter:raid:41:2"
+       ]
+      ],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "M2",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "M2",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "measured": {}
+  },
+  {
+   "name": "hellmouth_death",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "H1",
+     "account": 21,
+     "scenario": "moon_patrols_1@moon",
+     "bubble": 2,
+     "inst": "i2",
+     "team": [
+      "L1",
+      "L2"
+     ]
+    },
+    "L2": {
+     "player": "H2",
+     "account": 22,
+     "scenario": "moon_patrols_1@moon",
+     "bubble": 2,
+     "inst": "i2",
+     "member": true
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 6000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "H1",
+        {
+         "type": "markers",
+         "items": [],
+         "ttl_s": 0.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "H1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "moon_patrols_1",
+          2
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "H1",
+         "here": 2
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "H1",
+         "scope": [
+          "world",
+          "moon_patrols_1",
+          2
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       400.0,
+       -20.0,
+       24.740000000000002
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "H1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       750,
+       649
+      ],
+      "names": [
+       "player_death"
+      ],
+      "now": 6001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "trigger",
+        {
+         "ok": false,
+         "beacon": "hellmouth_jump",
+         "how": "death",
+         "why": "not a death by the map (ints)",
+         "ints": [
+          750,
+          649
+         ],
+         "character_id": 144115188075855893,
+         "trace": [
+          [
+           -1.0,
+           [
+            400.0,
+            -20.0,
+            24.74
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       1.0,
+       -20.0,
+       24.740000000000002
+      ],
+      "now": 6002.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "H1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       1.0,
+       -20.0,
+       -12.629999999999999
+      ],
+      "now": 6003.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.1
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "H1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       270,
+       510,
+       750,
+       1187,
+       976
+      ],
+      "names": [
+       "player_death"
+      ],
+      "now": 6003.5
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [
+       [
+        144115188075855893,
+        177,
+        2.5,
+        "beacon:enter:raid:177:1"
+       ]
+      ],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [
+       [
+        "0200000000000015",
+        177,
+        "sardok",
+        "beacon:enter:raid:177:1"
+       ],
+       [
+        "0200000000000016",
+        177,
+        "sardok",
+        "beacon:enter:raid:177:2"
+       ]
+      ],
+      "sched": [
+       1.0
+      ],
+      "logs": [
+       [
+        "launch_lead",
+        {
+         "row": 177,
+         "phase": "sardok",
+         "via": "beacon:hellmouth_jump",
+         "targets": 2,
+         "chain_s": 2.5,
+         "asked_s": 0.0,
+         "stagger_s": 1.0,
+         "hint": "HELL-3: every target's activity record before the first Lifetime 8 (with no stranger in the instance one Lifetime 8 reaches every member); solo launches keep their chain_s"
+        }
+       ],
+       [
+        "launch",
+        {
+         "ok": true,
+         "row": 177,
+         "phase": "sardok",
+         "via": "beacon:hellmouth_jump",
+         "serial": "beacon:enter:raid:177:1",
+         "character_id": 144115188075855893,
+         "delay_s": 0.0,
+         "chain_s": 2.5,
+         "start": null,
+         "place": null
+        }
+       ],
+       [
+        "launch",
+        {
+         "ok": true,
+         "row": 177,
+         "phase": "sardok",
+         "via": "beacon:hellmouth_jump",
+         "serial": "beacon:enter:raid:177:2",
+         "character_id": 144115188075855894,
+         "delay_s": 1.0,
+         "chain_s": 2.5,
+         "start": null,
+         "place": null
+        }
+       ],
+       [
+        "warp",
+        {
+         "ok": true,
+         "mode": "launch",
+         "beacon": "hellmouth_jump",
+         "at": [
+          1.0,
+          -20.0,
+          -12.63
+         ],
+         "row": 177,
+         "phase": "sardok",
+         "targets": 2,
+         "given": 2,
+         "character_id": 144115188075855893
+        }
+       ],
+       [
+        "trigger",
+        {
+         "ok": true,
+         "beacon": "hellmouth_jump",
+         "mode": "launch",
+         "how": "death",
+         "row": 177,
+         "ints": [
+          270,
+          510,
+          750,
+          1187,
+          976
+         ],
+         "pit": {
+          "read": [
+           1.0,
+           -20.0,
+           -12.63
+          ],
+          "read_before_s": 0.5,
+          "top_z": 24.74,
+          "drop_m": 37.37
+         },
+         "targets": 2,
+         "members": [
+          "0200000000000015",
+          "0200000000000016"
+         ],
+         "leader": true,
+         "via_link": null,
+         "character_id": 144115188075855893,
+         "trace": [
+          [
+           -3.5,
+           [
+            400.0,
+            -20.0,
+            24.74
+           ]
+          ],
+          [
+           -1.5,
+           [
+            1.0,
+            -20.0,
+            24.74
+           ]
+          ],
+          [
+           -0.5,
+           [
+            1.0,
+            -20.0,
+            -12.63
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "run",
+      "now": 6004.5
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [
+       [
+        144115188075855894,
+        177,
+        2.5,
+        "beacon:enter:raid:177:2"
+       ]
+      ],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [
+       [
+        "0200000000000015",
+        177,
+        "sardok",
+        "beacon:enter:raid:177:1"
+       ],
+       [
+        "0200000000000016",
+        177,
+        "sardok",
+        "beacon:enter:raid:177:2"
+       ]
+      ],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {}
+  },
+  {
+   "name": "moon_stranded",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "S1",
+     "account": 31,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 8,
+     "inst": "i3"
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 7000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "S1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "S1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "S1",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "S1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "S1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 7001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "S1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1500.0
+      ],
+      "now": 7002.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "S1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 7013.0
+     },
+     "out": {
+      "sends": [
+       [
+        "S1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [
+       [
+        "S1",
+        "beacon",
+        "RESPAWNING",
+        "RETURNING",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "S1",
+        {
+         "bubble": 8,
+         "members": "self",
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon_fallback": "raid_m6_exit:respawn"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_fallback",
+        {
+         "ok": true,
+         "beacon": "raid_m6_exit:respawn",
+         "why": "no living body for 13 s in bubble 8 (below z -1200 (-1500.0): falling out of the map); respawn in place",
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "character_id": 144115188075855903
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RESPAWNING",
+         "sub": "RETURNING",
+         "reached": 1
+        }
+       ],
+       [
+        "stranded",
+        {
+         "ok": true,
+         "why": "no living body for 13 s in bubble 8 (below z -1200 (-1500.0): falling out of the map)",
+         "bubble": 8,
+         "mode": "in_place",
+         "to_bubble": 8,
+         "character_id": 144115188075855903
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 7020.0
+     },
+     "out": {
+      "sends": [
+       [
+        "S1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {}
+  }
+ ]
+}

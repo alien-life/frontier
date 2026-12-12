@@ -1,0 +1,4 @@
+{
+ "_what": "FR22-5 (research/playtest/pt_20261022/NOTES_ECON.md ECON-5; the user 2026-10-22: 'exotics/legendaries bought from vendors dont seem to scale properly, I just bought a red death with 358 attack even though my hawkmoon is 222 attack'): deep-merged over economy_fr2.json by server/layers/econ.txt (bap-gateway.xdr_fr2_config_extra). vendor_stage mode 'buyer': a purchase (vendor, the Speaker) is stamped at min(its old band's top, max(20, the buyer's base) + rare 0 / legendary 1 / exotic 2), the base = max(gear level, the highest stamp of the earned (non-purchase, non-world) weapons / armour the character holds); purchases already held are re-stamped once at the next login (existing 'restamp'). Off: remove the econ.txt line (mode 'band', the EC7b bands rare 21 / legendary 24 / exotic 26).",
+ "vendor_stage": {"mode": "buyer"}
+}

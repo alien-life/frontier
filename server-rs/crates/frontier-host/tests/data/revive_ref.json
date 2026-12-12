@@ -1,0 +1,2414 @@
+{
+ "about": "tools/revive_ref.py: instance_beacon_x360 stranded rules with / without xdr_revive_only",
+ "fixture": {
+  "_about": "PT5-E2 beacon spots (research/playtest/NOTES_PT5E2.md); PT6-A2 (research/playtest/NOTES_PT6A2.md): every EXIT is its area's ENTRY spot (pos, bubble and bubbles are the entry's; the measured exit of PT5-E2 is kept in `_was`). pos = [x, y, z] of a ground point the player can stand on (measured live: teleport, where 2 s later holds). null = not measured yet: nothing is shown for that beacon. Labels are the words the Xenia markers and prompts show; levels and rows come from scenarios_roam/areas.json (the Lair's row 234 and its scenario cosmo_portal_1 are in the lair entry and exit). PT7-B (research/playtest/BEACON_SPOTS.md, NOTES_PT7B.md): entries at the user's picks (any bubble: the entry's bubble is the return's launch bubble); a beacon console arrives at its area's EXIT spot (the leave beacon); an exit marked at_arrival is a teleport destination, not the entry spot (Rasputin: the Seraphim Vault).",
+  "radius_m": 3.0,
+  "entries": {
+   "array": {
+    "label": "THE LAST ARRAY",
+    "prompt": "ENTER THE LAST ARRAY",
+    "pos": [
+     -653.73,
+     -377.85,
+     78.78
+    ],
+    "bubble": 0,
+    "note": "PT7-B 2026-10-15: the user's pick, research/playtest/BEACON_SPOTS.md (the user's picks, run 20261015T195801Z-play-patrol); screenshot research/playtest/beacon_spots/array.jpg",
+    "_was": {
+     "pos": [
+      -600.7,
+      -263.1,
+      61.2
+     ],
+     "bubble": 9,
+     "note": "bubble 9: 2 m in front of the closed shutter (-600.7,-265.1,62.2), patrol side; live run l2b: prompt enabled at 0.3 m"
+    }
+   },
+   "crota": {
+    "label": "CROTA'S HILLSIDE",
+    "prompt": "ENTER CROTA'S HILLSIDE",
+    "pos": [
+     -651.06,
+     -204.01,
+     56.02
+    ],
+    "bubble": 9
+   },
+   "rasputin": {
+    "label": "RASPUTIN'S BUNKER",
+    "prompt": "ENTER RASPUTIN'S BUNKER",
+    "pos": [
+     76.68,
+     5.85,
+     16.69
+    ],
+    "bubble": 15,
+    "note": "PT7-B 2026-10-15: the user's pick, research/playtest/BEACON_SPOTS.md (the user's picks, run 20261015T195801Z-play-patrol); screenshot research/playtest/beacon_spots/rasputin.jpg",
+    "_was": {
+     "pos": [
+      182.6,
+      -221.84,
+      11.91
+     ],
+     "bubble": 19,
+     "note": "bubble 19, 9.5 m from the Refinery's spot (measured held, run l1b ring19)"
+    }
+   },
+   "dome_c": {
+    "label": "DOME C",
+    "prompt": "ENTER DOME C",
+    "pos": [
+     -604.86,
+     -240.81,
+     61.31
+    ],
+    "bubble": 9
+   },
+   "refinery": {
+    "label": "THE REFINERY",
+    "prompt": "ENTER THE REFINERY",
+    "pos": [
+     187.35,
+     -230.07,
+     11.61
+    ],
+    "bubble": 19
+   },
+   "command": {
+    "label": "THE COMMAND LEVEL",
+    "prompt": "ENTER THE COMMAND LEVEL",
+    "pos": [
+     192.1,
+     -221.84,
+     9.61
+    ],
+    "bubble": 19
+   },
+   "lair": {
+    "label": "THE DEVILS' LAIR",
+    "prompt": "ENTER THE DEVILS' LAIR",
+    "pos": [
+     359.3,
+     -448.48,
+     6.58
+    ],
+    "bubble": 20
+   }
+  },
+  "exits": {
+   "array": {
+    "label": "LEAVE THE LAST ARRAY",
+    "prompt": "LEAVE THE LAST ARRAY",
+    "pos": [
+     -653.73,
+     -377.85,
+     78.78
+    ],
+    "bubble": 0,
+    "bubbles": [
+     0
+    ],
+    "scenario": "act_cosmo_m4_dome_c",
+    "_was": {
+     "pos": [
+      -600.859,
+      -240.808,
+      61.783
+     ],
+     "bubble": 9,
+     "bubbles": [
+      8,
+      9
+     ],
+     "note": "PT5-E2 measured exit (where the player landed inside the instance): the leave beacon was not the enter beacon (PT6 note 1)"
+    },
+    "_pt6": {
+     "pos": [
+      -600.7,
+      -263.1,
+      61.2
+     ],
+     "bubble": 9,
+     "bubbles": [
+      9
+     ]
+    }
+   },
+   "crota": {
+    "label": "LEAVE CROTA'S HILLSIDE",
+    "prompt": "LEAVE CROTA'S HILLSIDE",
+    "pos": [
+     -651.06,
+     -204.01,
+     56.02
+    ],
+    "bubble": 9,
+    "bubbles": [
+     9
+    ],
+    "scenario": "cosmo_portal_2"
+   },
+   "rasputin": {
+    "label": "LEAVE RASPUTIN'S BUNKER",
+    "prompt": "LEAVE RASPUTIN'S BUNKER",
+    "pos": [
+     -240.33,
+     0.3,
+     -4.61
+    ],
+    "bubble": 18,
+    "bubbles": [
+     18
+    ],
+    "scenario": "act_cosmo_m6_rasputin",
+    "_was": {
+     "pos": [
+      -222.389,
+      -42.503,
+      -27.18
+     ],
+     "bubble": 17,
+     "bubbles": [
+      17
+     ],
+     "note": "PT5-E2 measured exit (where the player landed inside the instance): the leave beacon was not the enter beacon (PT6 note 1)"
+    },
+    "_pt6": {
+     "pos": [
+      182.6,
+      -221.84,
+      11.91
+     ],
+     "bubble": 19,
+     "bubbles": [
+      19
+     ]
+    },
+    "at_arrival": true,
+    "note": "PT7-B 2026-10-15 (user decision): entering Rasputin's bunker teleports the player into the Seraphim Vault (bubble 17, the bunker); the leave beacon stands where the player arrives (at_arrival: instance_x360 places the arrival at the exit spot). The spot is PT5-E2's measured landing in bubble 17 (held), the vault's west end; leaving returns the player to the entry beacon in the Grottos (bubble 15).",
+    "arrive": "spawn",
+    "_pt8": {
+     "note": "X650 2026-10-16: the user's pick 'East end (game's spawn)': the leave beacon at the client's own spawn of the launch in bubble 17 (the first position read 4.5 s after the spawn, run 20261016T030356Z-play-patrol, the arrival's `from`); no arrival teleport (arrive=spawn). The west-end spot is in _was_pt7b.",
+     "_was_pt7b": {
+      "pos": [
+       -222.389,
+       -42.503,
+       -27.18
+      ],
+      "bubble": 17,
+      "bubbles": [
+       17
+      ]
+     }
+    },
+    "_ras2": {
+     "note": "RAS-2 2026-10-24 (the user: 'rasputins bunker should start here', snapshot 20261024T015107Z, bubble 18 (-250.04, -12.24, -12.91)): the launch starts in bubble 18 at spawn zone 2EA8FB98 (tools/cosmo_build.py), the nearest spawn of the scenario to the user's spot (15.9 m, run 20261024T023243Z-ras2-s2); the leave beacon stands at that spawn (arrive=spawn: no arrival teleport). The PT8 east-end spot is in _was_pt8.",
+     "_was_pt8": {
+      "pos": [
+       -57.81,
+       -20.64,
+       -26.66
+      ],
+      "bubble": 17,
+      "bubbles": [
+       17
+      ]
+     }
+    }
+   },
+   "dome_c": {
+    "label": "LEAVE DOME C",
+    "prompt": "LEAVE DOME C",
+    "pos": [
+     -604.86,
+     -240.81,
+     61.31
+    ],
+    "bubble": 9,
+    "bubbles": [
+     9
+    ],
+    "scenario": "act_cosmo_m2_dome_c"
+   },
+   "refinery": {
+    "label": "LEAVE THE REFINERY",
+    "prompt": "LEAVE THE REFINERY",
+    "pos": [
+     187.35,
+     -230.07,
+     11.61
+    ],
+    "bubble": 19,
+    "bubbles": [
+     19
+    ],
+    "scenario": "act_cosmo_m5_refinery"
+   },
+   "command": {
+    "label": "LEAVE THE COMMAND LEVEL",
+    "prompt": "LEAVE THE COMMAND LEVEL",
+    "pos": [
+     192.1,
+     -221.84,
+     9.61
+    ],
+    "bubble": 19,
+    "bubbles": [
+     19
+    ],
+    "scenario": "act_cosmo_m7_command"
+   },
+   "lair": {
+    "label": "LEAVE THE DEVILS' LAIR",
+    "prompt": "LEAVE THE DEVILS' LAIR",
+    "pos": [
+     359.3,
+     -448.48,
+     6.58
+    ],
+    "bubble": 20,
+    "bubbles": [
+     20
+    ],
+    "scenario": "cosmo_portal_1"
+   }
+  },
+  "_launch": "X648 2026-10-16 (the user: only the Last Array, Omnigul's Will and Rasputin's Bunker for launch): the beacons of dome C, the Refinery, the command level and the Devils' Lair are removed; their spots are in git history (XeniaDestiny 9f11094 and earlier)."
+ },
+ "areas": {
+  "dome_c": {
+   "id": "dome_c",
+   "name": "Dome C",
+   "scenario": "act_cosmo_m2_dome_c",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 7
+  },
+  "array": {
+   "id": "array",
+   "name": "The Last Array",
+   "scenario": "act_cosmo_m4_dome_c",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 8
+  },
+  "crota": {
+   "id": "crota",
+   "name": "Crota's hillside",
+   "scenario": "cosmo_portal_2",
+   "land": 9,
+   "gateway": 9,
+   "min_level": 10
+  },
+  "refinery": {
+   "id": "refinery",
+   "name": "The Refinery",
+   "scenario": "act_cosmo_m5_refinery",
+   "land": 19,
+   "gateway": 19,
+   "min_level": 18
+  },
+  "rasputin": {
+   "id": "rasputin",
+   "name": "Rasputin's bunker",
+   "scenario": "act_cosmo_m6_rasputin",
+   "land": 17,
+   "gateway": 19,
+   "min_level": 18
+  },
+  "command": {
+   "id": "command",
+   "name": "The command level",
+   "scenario": "act_cosmo_m7_command",
+   "land": 4,
+   "gateway": 19,
+   "min_level": 20
+  },
+  "lair": {
+   "id": "lair",
+   "name": "The Devils' Lair",
+   "scenario": "cosmo_portal_1",
+   "row": 234,
+   "land": 20,
+   "gateway": 20,
+   "min_level": null
+  }
+ },
+ "inside": {
+  "dome_c": [
+   9
+  ],
+  "array": [
+   8,
+   9
+  ],
+  "crota": [
+   9,
+   10
+  ],
+  "refinery": [
+   13,
+   19
+  ],
+  "rasputin": [
+   17
+  ],
+  "command": [
+   4,
+   15,
+   19
+  ],
+  "lair": [
+   20
+  ]
+ },
+ "scenarios": [
+  {
+   "name": "raid_revive_only",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "R1",
+     "account": 41,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 8,
+     "inst": "i5"
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "xdr_revive_only": "raid_sardok"
+      },
+      "now": 8000.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "R1",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "R1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       750
+      ],
+      "names": [
+       "player_death"
+      ],
+      "now": 8001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 8002.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8013.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8025.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       214,
+       758,
+       726,
+       972,
+       1277,
+       535
+      ],
+      "now": 8040.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ],
+      "now": 8041.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 8042.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8055.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8075.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1500.0
+      ],
+      "now": 8076.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 8120.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [
+       [
+        "R1",
+        "beacon",
+        "RESPAWNING",
+        "RETURNING",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "R1",
+        {
+         "bubble": 8,
+         "members": "self",
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon_fallback": "raid_m6_exit:respawn"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_fallback",
+        {
+         "ok": true,
+         "beacon": "raid_m6_exit:respawn",
+         "why": "no living body for 79 s in bubble 8 (below z -1200 (-1500.0): falling out of the map); respawn in place",
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "character_id": 144115188075855913
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RESPAWNING",
+         "sub": "RETURNING",
+         "reached": 1
+        }
+       ],
+       [
+        "stranded",
+        {
+         "ok": true,
+         "why": "no living body for 79 s in bubble 8 (below z -1200 (-1500.0): falling out of the map)",
+         "bubble": 8,
+         "mode": "in_place",
+         "to_bubble": 8,
+         "character_id": 144115188075855913
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "measured": {}
+  },
+  {
+   "name": "raid_no_revive_only",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "R1",
+     "account": 41,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 8,
+     "inst": "i5"
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "R1",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "R1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       750
+      ],
+      "names": [
+       "player_death"
+      ],
+      "now": 9001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 9002.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9013.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [
+       [
+        "R1",
+        "beacon",
+        "RESPAWNING",
+        "RETURNING",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "R1",
+        {
+         "bubble": 8,
+         "members": "self",
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon_fallback": "raid_m6_exit:respawn"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_fallback",
+        {
+         "ok": true,
+         "beacon": "raid_m6_exit:respawn",
+         "why": "no living body for 13 s in bubble 8 (the player has no object); respawn in place",
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "character_id": 144115188075855913
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RESPAWNING",
+         "sub": "RETURNING",
+         "reached": 1
+        }
+       ],
+       [
+        "stranded",
+        {
+         "ok": true,
+         "why": "no living body for 13 s in bubble 8 (the player has no object)",
+         "bubble": 8,
+         "mode": "in_place",
+         "to_bubble": 8,
+         "character_id": 144115188075855913
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9025.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "death",
+      "link": "L1",
+      "ints": [
+       214,
+       758,
+       726,
+       972,
+       1277,
+       535
+      ],
+      "now": 9040.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ],
+      "now": 9041.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 9042.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9055.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9075.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [
+       [
+        "R1",
+        "beacon",
+        "RESPAWNING",
+        "RETURNING",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "R1",
+        {
+         "bubble": 8,
+         "members": "self",
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon_fallback": "raid_m6_exit:respawn"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_arrival",
+        {
+         "end": "no valid read 20 s after the arrival (no answer): no fallback (no read said the player has no body)",
+         "character_id": 144115188075855913
+        }
+       ],
+       [
+        "warp_fallback",
+        {
+         "ok": true,
+         "beacon": "raid_m6_exit:respawn",
+         "why": "no living body for 34 s in bubble 8 (the player has no object); respawn in place",
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "character_id": 144115188075855913
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RESPAWNING",
+         "sub": "RETURNING",
+         "reached": 1
+        }
+       ],
+       [
+        "stranded",
+        {
+         "ok": true,
+         "why": "no living body for 34 s in bubble 8 (the player has no object)",
+         "bubble": 8,
+         "mode": "in_place",
+         "to_bubble": 8,
+         "character_id": 144115188075855913
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1500.0
+      ],
+      "now": 9076.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 9120.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {}
+  },
+  {
+   "name": "raid_body_gone",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "R1",
+     "account": 41,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 8,
+     "inst": "i5"
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "R1",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "R1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 10001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10006.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10012.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [
+       [
+        "R1",
+        "beacon",
+        "RESPAWNING",
+        "RETURNING",
+        4.0
+       ]
+      ],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [
+       [
+        "R1",
+        {
+         "bubble": 8,
+         "members": "self",
+         "settle": 2.0,
+         "zone": "DC84314B",
+         "why": {
+          "beacon_fallback": "raid_m6_exit:respawn"
+         }
+        }
+       ]
+      ],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "warp_fallback",
+        {
+         "ok": true,
+         "beacon": "raid_m6_exit:respawn",
+         "why": "no living body for 12 s in bubble 8 (the player has no object); respawn in place",
+         "to_bubble": 8,
+         "zone": "DC84314B",
+         "place": null,
+         "character_id": 144115188075855913
+        }
+       ],
+       [
+        "notice",
+        {
+         "title": "RESPAWNING",
+         "sub": "RETURNING",
+         "reached": 1
+        }
+       ],
+       [
+        "stranded",
+        {
+         "ok": true,
+         "why": "no living body for 12 s in bubble 8 (the player has no object)",
+         "bubble": 8,
+         "mode": "in_place",
+         "to_bubble": 8,
+         "character_id": 144115188075855913
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "measured": {}
+  },
+  {
+   "name": "raid_body_gone_revive_only",
+   "settings": {
+    "xdr_instance_beacon": {
+     "radius_m": 3.0,
+     "poll_s": 0.4,
+     "marker_s": 2.0,
+     "marker_ttl_s": 3.0,
+     "prompt_ttl_s": 1.5,
+     "hold_ms": 1000,
+     "confirm_s": 4.0,
+     "lock_s": 60.0,
+     "grant_flags": true
+    },
+    "world_beacons_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/instances/moon_beacons.json",
+    "world_consoles": [
+     "*"
+    ],
+    "raid": true,
+    "hellmouth_jump": true,
+    "stranded_in_place": true
+   },
+   "links": {
+    "L1": {
+     "player": "R1",
+     "account": 41,
+     "scenario": "act_moon_m6_reactor@moon",
+     "bubble": 8,
+     "inst": "i5"
+    }
+   },
+   "steps": [
+    {
+     "step": {
+      "op": "set",
+      "link": "L1",
+      "attrs": {
+       "xdr_revive_only": "raid_sardok"
+      },
+      "now": 10000.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10000.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": [
+       [
+        "scope",
+        {
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "caps": [
+          "markers",
+          "prompt"
+         ],
+         "player": "R1",
+         "here": 8
+        }
+       ],
+       [
+        "poll",
+        {
+         "why": "started",
+         "player": "R1",
+         "scope": [
+          "world",
+          "act_moon_m6_reactor",
+          8
+         ],
+         "gen": 1
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "pos": [
+       -665.31,
+       784.58,
+       -1124.57
+      ]
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "answer",
+      "ok": false,
+      "now": 10001.0
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [
+       0.4
+      ],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "run"
+     },
+     "out": {
+      "sends": [],
+      "notices": [],
+      "requests": [
+       [
+        "R1",
+        "where"
+       ]
+      ],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10006.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    },
+    {
+     "step": {
+      "op": "tick",
+      "link": "L1",
+      "now": 10012.0
+     },
+     "out": {
+      "sends": [
+       [
+        "R1",
+        {
+         "type": "markers",
+         "items": [
+          {
+           "id": "warp:raid_m6_exit",
+           "pos": [
+            -695.31,
+            784.58,
+            -1124.57
+           ],
+           "label": "LEAVE THE RAID",
+           "sub": "",
+           "kind": "exit"
+          }
+         ],
+         "ttl_s": 3.0
+        }
+       ]
+      ],
+      "notices": [],
+      "requests": [],
+      "fleet": [],
+      "chains": [],
+      "orders": [],
+      "returns": [],
+      "placed": [],
+      "launches": [],
+      "sched": [],
+      "logs": []
+     }
+    }
+   ],
+   "measured": {}
+  }
+ ]
+}

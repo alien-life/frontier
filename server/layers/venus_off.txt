@@ -1,0 +1,21 @@
+# REL1-E VENUS OFF (the user 2026-10-23, release playtest: "venus can be disabled for now"; research/playtest/pt_20261023/NOTES_REL1W3.md).
+# Compose AFTER venus.txt and the Vault layers (venus_vault.txt, vault*.txt) and BEFORE moon.txt: the world composes it with
+# XDR_AWS_VENUS=off (tools/aws/xdr_aws.sh, prod and staging); a play session with `--layer server/layers/venus_off.txt`. Remove the knob /
+# the --layer and Venus is back as it was (nothing here is persisted: the flags are sent per session, the war file is only left alone).
+#
+# What it switches off:
+#  * the director: character flag 68 (Patrol Venus, row 42 visible and launchable) and 57 (draws the VENUS planet; also the Moon's row 41)
+#    are sent as 0. On prod (no Moon) the system map has no Venus at all. moon.txt, composed later on staging, sets 57 again for the Moon:
+#    VENUS is then drawn with Exclusion Zone 150 / 151 and A Stranger's Call 201 / 202, which the map lock refuses (status 10, "Locked"), and
+#    no EXPLORE VENUS (no 68).
+#  * the server: handlers/venus_launch_x360.py with "off" lays no Venus stand-ins / variants and refuses a launch of the rows below (no 0x07,
+#    no instance; the console's notice hub shows VENUS IS CLOSED): Patrol Venus 42, the Vault of Glass 121, Exclusion Zone 150 / 151,
+#    A Stranger's Call 201 (the Vault gate's chain row) / 202. So the Vault of Glass is closed with Venus (its only way in is the Waking Ruins
+#    gate in Patrol Venus).
+#  * the Venus war (handlers/fr3_world_x360.py): no population, respawn, tick, HUD lines or events (only its kill counter stays wrapped, and it
+#    counts Venus kills only); the state file is kept as it is.
+# Not touched: the Venus public events and the contested zone are not in the prod / staging composition (venus_level.txt, zone.txt are
+# opt-in); the Venus level overlay is off there (--venus-levels off).
+bap-gateway.ws_character_unlocks+={"68": 0, "57": 0}
+bap-gateway.xdr_venus+={"off": true, "off_rows": [42, 121, 150, 151, 201, 202]}
+bap-gateway.xdr_fr3_world+={"population": false, "live": false, "hud": false, "emit": false}

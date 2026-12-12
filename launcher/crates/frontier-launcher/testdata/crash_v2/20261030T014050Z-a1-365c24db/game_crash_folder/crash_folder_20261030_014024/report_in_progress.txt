@@ -1,0 +1,28 @@
+10.30.26 01:40:24.941 [Misc] 100% Frame buffers dumped.
+10.30.26 01:40:24.943 [Misc]   0% crash_info.txt
+10.30.26 01:40:24.944 [Misc] 100% crash_info.txt
+10.30.26 01:40:24.944 [Dump]   0% minidump.dmp   This may take a few minutes.
+10.30.26 01:40:24.945 [Dump] 100% minidump.dmp
+10.30.26 01:40:24.945 [Misc] 100% User input skipped.  Renderer not enabled.
+10.30.26 01:40:24.945 [Misc]   0% generating core save
+10.30.26 01:40:24.945 [Misc] 100% generating core save: complete
+10.30.26 01:40:24.945 [Misc]   0% Searching for package files
+10.30.26 01:40:24.946 [Misc] 100% Done searching for package files
+10.30.26 01:40:24.947 [Misc]   0% Gathering header info
+10.30.26 01:40:24.948 [Misc]  50% processing.metadata.xml
+10.30.26 01:40:24.948 [Misc] 100% Done gathering header info
+10.30.26 01:40:24.948 [Compress]   0% 
+10.30.26 01:40:24.950 [Compress]  12% bug_screenshot.bmp
+10.30.26 01:40:24.996 [Compress]  25% crash_info.txt
+10.30.26 01:40:24.997 [Compress]  50% active_packages.txt
+10.30.26 01:40:24.997 [Compress]  62% processing.metadata.xml
+10.30.26 01:40:24.998 [Compress]  75% report_in_progress.txt
+10.30.26 01:40:24.998 [Compress]  87% d:\sku_config.txt
+10.30.26 01:40:24.999 [Compress] 100% Successfully wrote zip file.
+10.30.26 01:40:24.999 [Upload]   0% 
+10.30.26 01:40:25.252 [Upload]   0% Upload failed!!  Retrying #2 of 3 attempts
+10.30.26 01:40:25.504 [Upload]   0% Upload failed!!  Retrying #3 of 3 attempts
+10.30.26 01:40:25.755 [Upload]   0% Upload failed!!  Retrying #4 of 3 attempts
+10.30.26 01:40:25.756 [Upload] 100% UPLOAD FAILED!!  Try uploading the file manually.
+10.30.26 01:40:25.756 [Upload] 100% cache1:\temp\crash_folder\crash_folder_20261030_014024\crash_archive.zip
+10.30.26 01:40:25.756 [Done with errors] 100% 

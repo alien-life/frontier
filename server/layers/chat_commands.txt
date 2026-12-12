@@ -1,0 +1,21 @@
+# CMD-1 CHAT COMMANDS layer (research/chat/PLAN_CHATCMD.md, research/chat/NOTES_CHATCMD1.md; server/handlers/chat_cmd_x360.py): slash
+# commands, titles and /reset-instance in the in-game chat. Opt-in: no world changes until a composition names this file. Compose it AFTER
+# chat.txt (it hooks the chat layer; without it nothing happens), and after admin.txt / the world's admin list when admins should have the
+# admin commands (/give /mute /unmute /say /goto /join /pull /lead; the admin list is bap-gateway.xdr_admin.admins, the one admin_x360 uses):
+#   ... --layer server/layers/chat.txt [--layer server/layers/raid_first.txt] --layer server/layers/chat_commands.txt
+# On a world: XDR_AWS_EXTRA_LAYERS="...,chat_commands.txt" (chat.txt is already composed there).
+# Player commands: /help /who /where /roll /bug /report /titles /title /playtime; leader: /reset-instance (/reset) /cancel (10 s countdown in
+# fireteam chat, 3 min cooldown per fireteam; refused in orbit, with a stranger in the instance, and once the instance's boss is dead).
+# Every command is a `chat_cmd` server log line; /bug and /report also a `player_report` line and a line of reports<sfx>/<UTC date>.jsonl next
+# to the account file; a reset a `softlock` line. Titles (titles<sfx>.json beside the account file): CROTA BREAKER (the raid_first record's
+# CHAMBER OF FLIES players), PLAYTESTER (id alpha; titles.alpha: every account at the first start, then each sign-in), DEV (titles.devs; null = the admin
+# list). Shown in chat as "[Crota Breaker] name" to today's clients, as title + title_rgb to clients with the "titles" cap (chat v2, CMD-2).
+# /playtime counts each account's notice-link presence from the first start of this layer (playtime<sfx>.json).
+# KC-1 (Rust server only; research/chat/NOTES_KC1.md): kill counts per account in kills<sfx>.json beside the account file - every raid phase's boss
+# (SARDOK / PHOGOTH / CROTA), every raid completion (CHAMBER OF FLIES), every Nightfall clear; each player hears "Your Crota kill count is: 4." as a
+# grey line (a chat_ack note the alpha.8 client draws grey); /kc [player] lists them; a world's seed (prod: prod_kc.txt) is a floor. Drop lines: an
+# exotic or legendary engram / item in a loot grant, and an exotic out of a Cryptarch decrypt, as a gold server line to everyone in the finder's
+# instance (not kept in the chat history); legendary-only lines at most legendary_burst per instance per legendary_window_s. kc.on / drops.on false
+# turn either off.
+bap-gateway.xdr_handlers+=["chat_cmd_x360.py"]
+bap-gateway.xdr_chat_cmd={"reset_countdown_s": 10, "reset_cooldown_s": 180, "reset_raid_delay_s": 2.0, "give": true, "give_max": 10, "playtime": true, "titles": {"on": true, "alpha": true, "devs": null, "crota_raid": "CHAMBER OF FLIES"}, "kc": {"on": true}, "drops": {"on": true, "tiers": ["exotic", "legendary"], "decrypt_tiers": ["exotic"], "items_max": 4, "legendary_burst": 8, "legendary_window_s": 60, "exclude_buckets": [19]}}

@@ -1,0 +1,5 @@
+{
+ "_what": "FR22-3 (research/playtest/pt_20261022/NOTES_ECON.md ECON-3; the user 2026-10-22: 'uncommon gear seems to have the same power scaling as rare gear. It should be less powerful'): merged over gear_bands.json by server/layers/pt1018_fixes.txt (bap-gateway.xdr_fr2_gear_bands is a list). level_scale: the fraction of the player's gear level a tier's world gear follows (and banded gear below level_send.full_from); the tier's offset_tenths is added after. At level 20: common 15.0 (Attack 100), uncommon 17.0 (132), rare 20.0 (180), legendary 21.0 (208), exotic 21.5 (222). Remove this file from the layer's list for the PF6 numbers (common 18.0 / 148, uncommon 19.0 / 164).",
+ "level_scale": {"common": 0.75, "basic": 0.75, "uncommon": 0.85},
+ "offset_tenths": {"common": 0, "basic": 0, "uncommon": 0}
+}

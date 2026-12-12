@@ -1,0 +1,19 @@
+# XeniaDestiny bounties (2026-10-08, research/bounties/PLAN_BOUNTIES.md): Vanguard and Crucible bounties in the user's play session.
+# play_x360.sh composes this file after the patrol layers (and the Crucible layer) and before the account lines (`--bounties auto|on|off`,
+# env XDR_BOUNTIES; auto = --accounts user, --layers play, --activity patrol | tower | raid). Agent runs compose without it unless they ask.
+#
+# Who hands them out: Commander Zavala. Xander 99-40's interact point does not appear in our Tower (NOTES_B5), so play_x360.sh starts
+# tools/xbounty_watch.py next to the session: each time the Tower loads it rewrites Zavala's point to the Bounty Tracker's vendor (row 8,
+# 5B06D63A; tools/xbounty_standin.py, NOTES_B6 B6-10). Zavala's own Vanguard screen is not reachable while it is applied.
+#
+# Same form as settings_x360.txt: make_rules.py applies the lines in order; a line replaces the whole value of its key. The paths are
+# relative to destiny_re/ inside the server container, i.e. the snapshotted server tree (destiny_re/play/stable/server by default).
+
+# The bounty path (destiny_re/server/sre_server/bounties.py, B4): bucket 26 and the 254 bounty items in the catalog, accept (901 at vendor 8),
+# progress pushed from the server's events (B4b: PvE kills, patrol missions / public events, Crucible kills and match results), the
+# completed token, turn-in (901 with the token as price), abandon (402 in the bag). Objectives: server/bounty_objectives.json (152 entries).
+bap-gateway.ws_bounties_file="server/bounties.json"
+
+# The vendor file for the 901 answers: all 31 vendor rows read from the 360 disc (research/make_bounties.py). Rows 13, 19 and 26 are equal to
+# play/handover/vendors_live.json, which play used before; row 8 (the Bounty Tracker) is only in this one.
+bap-gateway.ws_vendor_file="server/vendors_disc.json"

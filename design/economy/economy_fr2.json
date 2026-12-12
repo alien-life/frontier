@@ -1,0 +1,274 @@
+{
+ "routes": {
+  "scenario_stage": {
+   "cosmo": "cosmo",
+   "venus": "venus"
+  },
+  "default_stage": "cosmo",
+  "zone_bubbles": {
+   "venus_patrols_1": []
+  },
+  "unit_rank": {
+   "dreg": "fodder",
+   "thrall": "fodder",
+   "goblin": "fodder",
+   "shank": "fodder",
+   "trooper": "fodder",
+   "legionary": "fodder",
+   "harpy": "fodder",
+   "pike": "fodder",
+   "vandal": "standard",
+   "acolyte": "standard",
+   "knight": "standard",
+   "phalanx": "standard",
+   "hobgoblin": "standard",
+   "psion": "standard",
+   "nightmask": "standard",
+   "servitor": "standard",
+   "captain": "major",
+   "ogre": "major",
+   "wizard": "major",
+   "centurion": "major",
+   "colossus": "major",
+   "minotaur": "major",
+   "walker": "ultra"
+  },
+  "kill_table": "fr2:{stage}:{rank}",
+  "unknown_rank": "standard",
+  "_zone": "bubble indices of the contested zone per scenario (FR3 / FR4 fill it)"
+ },
+ "decrypt": {
+  "profile": "frontier",
+  "profiles": {
+   "d1_launch": {
+    "common": {
+     "common": 100.0
+    },
+    "uncommon": {
+     "common": 23.45,
+     "uncommon": 69.31,
+     "rare": 7.24
+    },
+    "rare": {
+     "uncommon": 21.2,
+     "rare": 74.4,
+     "legendary": 4.4
+    },
+    "legendary": {
+     "uncommon": 3.64,
+     "rare": 60.0,
+     "legendary": 34.55,
+     "exotic": 1.82
+    },
+    "exotic": {
+     "exotic": 100.0
+    }
+   },
+   "frontier": {
+    "common": {
+     "uncommon": 100.0
+    },
+    "uncommon": {
+     "uncommon": 85.0,
+     "rare": 15.0
+    },
+    "rare": {
+     "uncommon": 8.0,
+     "rare": 80.0,
+     "legendary": 12.0
+    },
+    "legendary": {
+     "rare": 5.0,
+     "legendary": 90.0,
+     "exotic": 5.0
+    },
+    "exotic": {
+     "exotic": 100.0
+    }
+   }
+  },
+  "exclude_file": "XeniaDestiny/design/economy/raid_only.json"
+ },
+ "ilvl": {
+  "cosmo": {
+   "rare": null,
+   "legendary": null,
+   "exotic": null
+  },
+  "venus": {
+   "rare": [
+    21,
+    23
+   ],
+   "legendary": [
+    22,
+    25
+   ],
+   "exotic": [
+    25,
+    25
+   ]
+  },
+  "zone": {
+   "rare": [
+    22,
+    24
+   ],
+   "legendary": [
+    24,
+    29
+   ],
+   "exotic": [
+    29,
+    29
+   ]
+  },
+  "vog": {
+   "rare": [
+    26,
+    28
+   ],
+   "legendary": [
+    28,
+    30
+   ],
+   "exotic": [
+    30,
+    30
+   ]
+  },
+  "crucible": {
+   "rare": [
+    21,
+    23
+   ],
+   "legendary": [
+    22,
+    26
+   ],
+   "exotic": [
+    26,
+    26
+   ]
+  },
+  "vendor": {
+   "rare": [
+    21,
+    21
+   ],
+   "legendary": [
+    24,
+    24
+   ],
+   "exotic": [
+    26,
+    26
+   ]
+  },
+  "speaker": {
+   "legendary": [
+    25,
+    25
+   ]
+  },
+  "quest": {
+   "exotic": [
+    26,
+    26
+   ]
+  }
+ },
+ "roll_quality": {
+  "cosmo": [
+   0.0,
+   0.5
+  ],
+  "venus": [
+   0.2,
+   0.8
+  ],
+  "zone": [
+   0.4,
+   1.0
+  ],
+  "crucible": [
+   0.2,
+   0.8
+  ],
+  "vog": [
+   0.7,
+   1.0
+  ]
+ },
+ "armour_rolls": {
+  "tiers": [
+   "uncommon",
+   "rare",
+   "legendary"
+  ],
+  "existing": "keep_bought",
+  "seed_nodes": "design/economy/armour_seed_nodes.json",
+  "note": "PLAN_AR (research/weapons/armour_rolls/; the user 2026-10-22): fr2 feature armour_rolls - an armour drop of these tiers (not a purchase) rolls its seed-picked perk columns (seed bytes 3 / 4; a piece without seeds gets those two bytes only, so its stat roll stays); existing pieces once: keep_bought (a bought column keeps its perk), reroll, or keep_all"
+ },
+ "bounty_xp_scale": 0.165,
+ "alias": {
+  "squad_kill": "fr2:cosmo:standard",
+  "event_complete": "fr2:cosmo_event",
+  "beacon_complete": "fr2:cosmo_beacon",
+  "_about": "the shipped loot file's tables that the existing triggers and beats name, replaced by FR2 tables"
+ },
+ "pools": "XeniaDestiny/design/economy/pools_by_tier.json",
+ "light": {
+  "slots": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "note": "armour helmet / gauntlets / chest / legs carry Light on Rare, Legendary, Exotic grids"
+ },
+ "vendor_stage": {
+  "speaker_row": 30,
+  "quest_book": "XeniaDestiny/server/tower/quests.json",
+  "note": "EC7b: a vendor purchase is stamped with the 'vendor' band (ilvl), 'speaker' for the speaker_row, 'quest' for a quest exotic",
+  "mode": "band",
+  "buyer_stages": [
+   "vendor",
+   "speaker"
+  ],
+  "buyer_add": {
+   "rare": 0,
+   "legendary": 1,
+   "exotic": 2
+  },
+  "existing": "restamp",
+  "buyer_note": "FR22-5: mode 'buyer' stamps a purchase of a buyer_stages stage at min(the band's top, max(level_send.full_from, base) + buyer_add[tier]); base = max(the character's gear level, the highest stamp of the weapons / armour it holds that it earned - not a purchase, not world gear). existing 'restamp': held / vaulted purchases are re-stamped once at the next login ('keep' leaves them). mode 'band' = the EC7b rule (the fixed bands). The frontier turns 'buyer' on with design/economy/economy_fr22.json (xdr_fr2_config_extra in server/layers/econ.txt)."
+ },
+ "level_send": {
+  "full_from": 20,
+  "note": "EC7b: sent item level = min(stamp, gear level) below full_from; the stamp from full_from"
+ },
+ "dismantle": {
+  "kinds": [
+   "weapon",
+   "armour"
+  ],
+  "glimmer_item": 899,
+  "motes_item": 902,
+  "glimmer": {
+   "common": 0,
+   "uncommon": 20,
+   "rare": 50,
+   "legendary": 100,
+   "exotic": 200
+  },
+  "motes": {
+   "common": 0,
+   "uncommon": 0,
+   "rare": 0,
+   "legendary": 1,
+   "exotic": 3
+  },
+  "note": "EC7b: dismantling a weapon or armour piece grants glimmer / motes by tier on top of the dismantle tables"
+ }
+}

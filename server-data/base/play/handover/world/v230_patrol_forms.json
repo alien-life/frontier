@@ -1,0 +1,951 @@
+{
+ "_comment": [
+  "World agent 2026-10-04: the live V230 patrol hosts' squad forms per bundle, from the public captures (kallsyms/d1-re@04b7d1bf2c: sessions 20260616-161919, 20260726-224401, 20260730-222358; every patrol fireteam and group-host link). CAPTURE slot numbers (map with index_rules.py). start = squads placed in an instance's first snapshot (most common values; seen = instances); hold2_cells = later hold-2 placements (cells per placement); ai_objective_tasks = task-byte count of the objective's delta rows (bits - 60) / 7."
+ ],
+ "bundles": {
+  "4E11EC55": {
+   "instances": 5,
+   "start": {
+    "3": {
+     "cells": [
+      5
+     ],
+     "i54": 1,
+     "objective": 2,
+     "task": 0,
+     "seen": 5
+    }
+   },
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "B41E2F1D": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "7556A7BB": {
+   "instances": 2,
+   "start": {
+    "5": {
+     "cells": [
+      3,
+      2
+     ],
+     "i54": 5,
+     "objective": 0,
+     "task": 3,
+     "seen": 2
+    },
+    "6": {
+     "cells": [
+      2,
+      2
+     ],
+     "i54": 7,
+     "objective": 0,
+     "task": 5,
+     "seen": 2
+    }
+   },
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "D7F68DA0": {
+   "instances": 4,
+   "start": {
+    "34": {
+     "cells": [
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 35,
+     "task": 1,
+     "seen": 2
+    },
+    "42": {
+     "cells": [
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 43,
+     "task": 0,
+     "seen": 2
+    },
+    "16": {
+     "cells": [
+      1,
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 19,
+     "task": 1,
+     "seen": 3
+    }
+   },
+   "hold2_cells": {
+    "30": [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      4
+     ]
+    ],
+    "46": [
+     [
+      1,
+      2
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      2
+     ]
+    ],
+    "34": [
+     [
+      4,
+      2
+     ]
+    ]
+   },
+   "ai_objective_tasks": {
+    "35": [
+     2
+    ],
+    "43": [
+     1
+    ],
+    "31": [
+     2
+    ],
+    "19": [
+     2
+    ],
+    "23": [
+     2
+    ]
+   }
+  },
+  "ED3C5B0A": {
+   "instances": 4,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "358EBAE1": {
+   "instances": 4,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "41D61614": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "A2F66E1A": {
+   "instances": 4,
+   "start": {
+    "6": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 8,
+     "task": 1,
+     "seen": 2
+    },
+    "7": {
+     "cells": [
+      3
+     ],
+     "i54": 1,
+     "objective": 8,
+     "task": 1,
+     "seen": 2
+    },
+    "16": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 17,
+     "task": 0,
+     "seen": 2
+    },
+    "18": {
+     "cells": [
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 19,
+     "task": 0,
+     "seen": 2
+    },
+    "22": {
+     "cells": [
+      2
+     ],
+     "i54": 2,
+     "objective": 24,
+     "task": 1,
+     "seen": 4
+    },
+    "23": {
+     "cells": [
+      1
+     ],
+     "i54": 1,
+     "objective": 24,
+     "task": 0,
+     "seen": 4
+    },
+    "4": {
+     "cells": [
+      1,
+      2,
+      2
+     ],
+     "i54": 1,
+     "objective": 5,
+     "task": 1,
+     "seen": 1
+    },
+    "11": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 13,
+     "task": 1,
+     "seen": 2
+    },
+    "12": {
+     "cells": [
+      2
+     ],
+     "i54": 1,
+     "objective": 13,
+     "task": 1,
+     "seen": 2
+    },
+    "14": {
+     "cells": [
+      2,
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 15,
+     "task": 1,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "20": [
+     [
+      2
+     ]
+    ],
+    "9": [
+     [
+      1,
+      3
+     ]
+    ],
+    "22": [
+     [
+      4
+     ]
+    ],
+    "23": [
+     [
+      2
+     ]
+    ]
+   },
+   "ai_objective_tasks": {
+    "24": [
+     2
+    ],
+    "17": [
+     1
+    ],
+    "19": [
+     1
+    ],
+    "21": [
+     1
+    ],
+    "5": [
+     2
+    ],
+    "13": [
+     2
+    ],
+    "10": [
+     2
+    ]
+   }
+  },
+  "D2C22DCF": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "EE6DD1F3": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "85639451": {
+   "instances": 1,
+   "start": {
+    "11": {
+     "cells": [
+      2
+     ],
+     "i54": 4,
+     "objective": 1,
+     "task": 0,
+     "seen": 1
+    },
+    "12": {
+     "cells": [
+      1
+     ],
+     "i54": 5,
+     "objective": 1,
+     "task": 1,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "30": [
+     [
+      4,
+      0
+     ]
+    ],
+    "31": [
+     [
+      2,
+      0
+     ]
+    ],
+    "32": [
+     [
+      3,
+      0,
+      1
+     ]
+    ],
+    "33": [
+     [
+      4,
+      1
+     ]
+    ],
+    "35": [
+     [
+      4,
+      1
+     ]
+    ],
+    "37": [
+     [
+      2
+     ]
+    ],
+    "38": [
+     [
+      2
+     ]
+    ],
+    "39": [
+     [
+      2
+     ]
+    ],
+    "40": [
+     [
+      0,
+      3
+     ]
+    ],
+    "42": [
+     [
+      0,
+      3
+     ]
+    ]
+   },
+   "ai_objective_tasks": {}
+  },
+  "0EAC8B67": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "96268DC5": {
+   "instances": 1,
+   "start": {
+    "14": {
+     "cells": [
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 16,
+     "task": 1,
+     "seen": 1
+    },
+    "15": {
+     "cells": [
+      3
+     ],
+     "i54": 1,
+     "objective": 16,
+     "task": 1,
+     "seen": 1
+    },
+    "29": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 27,
+     "task": 1,
+     "seen": 1
+    },
+    "31": {
+     "cells": [
+      2,
+      1
+     ],
+     "i54": 1,
+     "objective": 33,
+     "task": 1,
+     "seen": 1
+    },
+    "32": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 2,
+     "objective": 33,
+     "task": 0,
+     "seen": 1
+    },
+    "34": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 35,
+     "task": 1,
+     "seen": 1
+    },
+    "36": {
+     "cells": [
+      2
+     ],
+     "i54": 1,
+     "objective": 37,
+     "task": 1,
+     "seen": 1
+    },
+    "38": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 1,
+     "objective": 39,
+     "task": 1,
+     "seen": 1
+    },
+    "25": {
+     "cells": [
+      2
+     ],
+     "i54": 1,
+     "objective": 26,
+     "task": 0,
+     "seen": 1
+    },
+    "45": {
+     "cells": [
+      2
+     ],
+     "i54": 1,
+     "objective": 46,
+     "task": 0,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "14": [
+     [
+      4,
+      2
+     ]
+    ],
+    "15": [
+     [
+      6
+     ]
+    ],
+    "31": [
+     [
+      4,
+      2
+     ]
+    ],
+    "32": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "ai_objective_tasks": {
+    "33": [
+     2
+    ],
+    "35": [
+     2
+    ],
+    "37": [
+     2
+    ],
+    "28": [
+     2
+    ],
+    "27": [
+     2
+    ],
+    "16": [
+     2
+    ],
+    "39": [
+     2
+    ],
+    "26": [
+     1
+    ]
+   }
+  },
+  "85639457": {
+   "instances": 1,
+   "start": {
+    "11": {
+     "cells": [
+      2
+     ],
+     "i54": 3,
+     "objective": 4,
+     "task": 1,
+     "seen": 1
+    },
+    "12": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 5,
+     "objective": 4,
+     "task": 2,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "18": [
+     [
+      2
+     ]
+    ],
+    "19": [
+     [
+      1,
+      1
+     ]
+    ],
+    "38": [
+     [
+      2,
+      2
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      6,
+      6
+     ],
+     [
+      8,
+      8
+     ]
+    ]
+   },
+   "ai_objective_tasks": {}
+  },
+  "41D61611": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "34E80EED": {
+   "instances": 1,
+   "start": {
+    "6": {
+     "cells": [
+      2
+     ],
+     "i54": 2,
+     "objective": 8,
+     "task": 0,
+     "seen": 1
+    },
+    "7": {
+     "cells": [
+      2
+     ],
+     "i54": 2,
+     "objective": 8,
+     "task": 0,
+     "seen": 1
+    },
+    "9": {
+     "cells": [
+      2,
+      2
+     ],
+     "i54": 1,
+     "objective": 11,
+     "task": 0,
+     "seen": 1
+    },
+    "10": {
+     "cells": [
+      2
+     ],
+     "i54": 1,
+     "objective": 11,
+     "task": 0,
+     "seen": 1
+    },
+    "14": {
+     "cells": [
+      3,
+      1,
+      2
+     ],
+     "i54": 1,
+     "objective": 15,
+     "task": 0,
+     "seen": 1
+    },
+    "18": {
+     "cells": [
+      4,
+      2
+     ],
+     "i54": 1,
+     "objective": 19,
+     "task": 0,
+     "seen": 1
+    },
+    "20": {
+     "cells": [
+      3
+     ],
+     "i54": 1,
+     "objective": 21,
+     "task": 0,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "12": [
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "ai_objective_tasks": {
+    "13": [
+     2
+    ]
+   }
+  },
+  "5F241E51": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "C7F6C067": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "EB6A66ED": {
+   "instances": 1,
+   "start": {
+    "13": {
+     "cells": [
+      1,
+      2
+     ],
+     "i54": 2,
+     "objective": 14,
+     "task": 0,
+     "seen": 1
+    },
+    "17": {
+     "cells": [
+      3
+     ],
+     "i54": 2,
+     "objective": 18,
+     "task": 0,
+     "seen": 1
+    },
+    "23": {
+     "cells": [
+      1,
+      1
+     ],
+     "i54": 2,
+     "objective": 24,
+     "task": 0,
+     "seen": 1
+    },
+    "25": {
+     "cells": [
+      3,
+      1
+     ],
+     "i54": 2,
+     "objective": 26,
+     "task": 0,
+     "seen": 1
+    },
+    "31": {
+     "cells": [
+      2
+     ],
+     "i54": 2,
+     "objective": 32,
+     "task": 0,
+     "seen": 1
+    },
+    "19": {
+     "cells": [
+      1,
+      3
+     ],
+     "i54": 2,
+     "objective": 22,
+     "task": 0,
+     "seen": 1
+    },
+    "27": {
+     "cells": [
+      4,
+      1
+     ],
+     "i54": 2,
+     "objective": 30,
+     "task": 0,
+     "seen": 1
+    }
+   },
+   "hold2_cells": {
+    "15": [
+     [
+      3
+     ],
+     [
+      6
+     ]
+    ],
+    "13": [
+     [
+      2,
+      4
+     ]
+    ],
+    "31": [
+     [
+      2
+     ]
+    ],
+    "23": [
+     [
+      2,
+      2
+     ]
+    ]
+   },
+   "ai_objective_tasks": {
+    "16": [
+     2
+    ],
+    "14": [
+     2
+    ],
+    "22": [
+     2
+    ],
+    "32": [
+     2
+    ],
+    "24": [
+     2
+    ]
+   }
+  },
+  "7C2845CF": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {},
+   "ai_objective_tasks": {}
+  },
+  "C5394763": {
+   "instances": 1,
+   "start": {},
+   "hold2_cells": {
+    "34": [
+     [
+      3
+     ],
+     [
+      5
+     ],
+     [
+      6
+     ]
+    ],
+    "24": [
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ],
+    "13": [
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ],
+    "1": [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      4
+     ],
+     [
+      5
+     ]
+    ],
+    "0": [
+     [
+      1
+     ]
+    ],
+    "2": [
+     [
+      1
+     ]
+    ],
+    "23": [
+     [
+      1
+     ],
+     [
+      3
+     ]
+    ],
+    "3": [
+     [
+      1
+     ]
+    ],
+    "12": [
+     [
+      1
+     ]
+    ],
+    "11": [
+     [
+      1
+     ]
+    ],
+    "14": [
+     [
+      1
+     ]
+    ],
+    "33": [
+     [
+      1
+     ]
+    ],
+    "36": [
+     [
+      1
+     ],
+     [
+      2
+     ]
+    ]
+   },
+   "ai_objective_tasks": {}
+  }
+ }
+}

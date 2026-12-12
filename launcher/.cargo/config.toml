@@ -1,0 +1,5 @@
+# THE FRONTIER on Windows: the C runtime linked into frontier.exe, so it starts on a PC without the Visual C++ Redistributable
+# (2026-10-18: the alpha's frontier.exe imported VCRUNTIME140.dll). The embedded xenia.exe does the same (premake staticruntime,
+# XeniaSource xeniadestiny-winport 6da8b488d). Check a build with: objdump -p frontier.exe | grep -i 'DLL Name' (no VCRUNTIME* / MSVCP*).
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

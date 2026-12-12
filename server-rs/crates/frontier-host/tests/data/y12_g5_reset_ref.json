@@ -1,0 +1,397 @@
+{
+ "fire_reset": {
+  "calls": [
+   {
+    "by": "reset:0009F10000000002",
+    "cfg": {
+     "h": "F"
+    },
+    "delay_s": 2.0,
+    "origin": "F",
+    "phase": "phogoth"
+   },
+   {
+    "by": "reset:0009F10000000002",
+    "cfg": {
+     "h": "A"
+    },
+    "delay_s": 2.0,
+    "origin": "A",
+    "phase": "phogoth"
+   },
+   {
+    "by": "reset:0009F10000000002",
+    "cfg": {
+     "h": "A"
+    },
+    "delay_s": 2.0,
+    "origin": "A",
+    "phase": "phogoth"
+   }
+  ],
+  "lines": [
+   "Resetting the instance now.",
+   "Resetting the instance now.",
+   "The reset did not start."
+  ],
+  "results": [
+   {
+    "cooldown": [
+     "0009F10000000021"
+    ],
+    "res": {
+     "by": "reset:0009F10000000002",
+     "dup": false,
+     "how": "raid_restart",
+     "ok": true,
+     "phase": "phogoth",
+     "restart_in_s": 2.0
+    }
+   },
+   {
+    "cooldown": [
+     "0009F10000000021"
+    ],
+    "res": {
+     "by": "reset:0009F10000000002",
+     "dup": false,
+     "how": "raid_restart",
+     "ok": true,
+     "phase": "phogoth",
+     "restart_in_s": 2.0
+    }
+   },
+   {
+    "cooldown": [],
+    "res": {
+     "by": "reset:0009F10000000002",
+     "dup": false,
+     "how": "raid_restart",
+     "ok": false,
+     "phase": "phogoth",
+     "restart_in_s": 2.0
+    }
+   }
+  ]
+ },
+ "raid_restart": {
+  "phase": "phogoth",
+  "row": 176,
+  "steps": [
+   {
+    "answer": {
+     "by": "reset:0009F10000000002",
+     "dup": false,
+     "ok": true,
+     "phase": "phogoth",
+     "restart_in_s": 2.0
+    },
+    "args": {
+     "by": "reset:0009F10000000002",
+     "delay_s": 2.0,
+     "origin": "F"
+    },
+    "now": 1000.0,
+    "op": "reset",
+    "out": {
+     "chains": [],
+     "events": [],
+     "host": [],
+     "logs": [
+      {
+       "fields": {
+        "by": "reset:0009F10000000002",
+        "gate_forgotten": false,
+        "hint": "RAID-DZ: the encounter restarts at the phase's start (lens cleared, clones / gate / shield reset, relaunch)",
+        "members": 2,
+        "n": 1,
+        "notice": null,
+        "phase": "phogoth",
+        "restart_in_s": 2.0,
+        "shield_windows": null,
+        "what": "restart"
+       },
+       "note": "raid_restart"
+      }
+     ],
+     "notices": [],
+     "timers": [
+      2.0
+     ]
+    }
+   },
+   {
+    "answer": null,
+    "args": {
+     "to": 1001.0
+    },
+    "now": 1001.0,
+    "op": "advance",
+    "out": {
+     "chains": [],
+     "events": [],
+     "host": [],
+     "logs": [],
+     "notices": [],
+     "timers": [
+      1.0
+     ]
+    }
+   },
+   {
+    "answer": {
+     "by": "reset:0009F10000000002",
+     "dup": true,
+     "ok": true,
+     "phase": "phogoth",
+     "restart_in_s": 1.0
+    },
+    "args": {
+     "by": "reset:0009F10000000021",
+     "delay_s": 2.0,
+     "origin": "A"
+    },
+    "now": 1001.0,
+    "op": "reset",
+    "out": {
+     "chains": [],
+     "events": [],
+     "host": [],
+     "logs": [
+      {
+       "fields": {
+        "asks": 2,
+        "by": "reset:0009F10000000021",
+        "first_by": "reset:0009F10000000002",
+        "hint": "RAID-DZ: one restart per wipe",
+        "phase": "phogoth",
+        "restart_in_s": 1.0,
+        "what": "same_wipe"
+       },
+       "note": "raid_restart"
+      }
+     ],
+     "notices": [],
+     "timers": [
+      1.0
+     ]
+    }
+   },
+   {
+    "answer": null,
+    "args": {
+     "to": 1002.0
+    },
+    "now": 1002.0,
+    "op": "advance",
+    "out": {
+     "chains": [
+      {
+       "chain_s": 3.0,
+       "character": 22,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:1"
+      }
+     ],
+     "events": [],
+     "host": [],
+     "logs": [
+      {
+       "fields": {
+        "chain_s": 3.0,
+        "character_id": 22,
+        "delay_s": 0.0,
+        "ok": true,
+        "phase": "phogoth",
+        "place": null,
+        "row": 176,
+        "serial": "beacon:enter:raid:176:1",
+        "start": null,
+        "via": "raid:wipe:phogoth"
+       },
+       "note": "launch"
+      },
+      {
+       "fields": {
+        "chain_s": 3.0,
+        "character_id": 24,
+        "delay_s": 1.0,
+        "ok": true,
+        "phase": "phogoth",
+        "place": null,
+        "row": 176,
+        "serial": "beacon:enter:raid:176:2",
+        "start": null,
+        "via": "raid:wipe:phogoth"
+       },
+       "note": "launch"
+      },
+      {
+       "fields": {
+        "by": "reset:0009F10000000002",
+        "chains": 2,
+        "members": 2,
+        "phase": "phogoth",
+        "row": 176,
+        "what": "relaunch"
+       },
+       "note": "raid_clones"
+      }
+     ],
+     "notices": [],
+     "timers": [
+      1.0
+     ]
+    }
+   },
+   {
+    "answer": null,
+    "args": {
+     "to": 1004.0
+    },
+    "now": 1004.0,
+    "op": "advance",
+    "out": {
+     "chains": [
+      {
+       "chain_s": 3.0,
+       "character": 24,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:2"
+      }
+     ],
+     "events": [],
+     "host": [],
+     "logs": [],
+     "notices": [],
+     "timers": []
+    }
+   },
+   {
+    "answer": null,
+    "args": {
+     "to": 1030.0
+    },
+    "now": 1030.0,
+    "op": "advance",
+    "out": {
+     "chains": [],
+     "events": [],
+     "host": [],
+     "logs": [],
+     "notices": [],
+     "timers": []
+    }
+   },
+   {
+    "answer": {
+     "by": "reset:0009F10000000002",
+     "dup": false,
+     "ok": true,
+     "phase": "phogoth",
+     "restart_in_s": 2.0
+    },
+    "args": {
+     "by": "reset:0009F10000000002",
+     "delay_s": 2.0,
+     "origin": "A"
+    },
+    "now": 1030.0,
+    "op": "reset",
+    "out": {
+     "chains": [],
+     "events": [],
+     "host": [],
+     "logs": [
+      {
+       "fields": {
+        "by": "reset:0009F10000000002",
+        "gate_forgotten": false,
+        "hint": "RAID-DZ: the encounter restarts at the phase's start (lens cleared, clones / gate / shield reset, relaunch)",
+        "members": 2,
+        "n": 2,
+        "notice": null,
+        "phase": "phogoth",
+        "restart_in_s": 2.0,
+        "shield_windows": null,
+        "what": "restart"
+       },
+       "note": "raid_restart"
+      }
+     ],
+     "notices": [],
+     "timers": [
+      2.0
+     ]
+    }
+   },
+   {
+    "answer": null,
+    "args": {
+     "to": 1032.0
+    },
+    "now": 1032.0,
+    "op": "advance",
+    "out": {
+     "chains": [
+      {
+       "chain_s": 3.0,
+       "character": 22,
+       "row": 176,
+       "serial": "beacon:enter:raid:176:3"
+      }
+     ],
+     "events": [],
+     "host": [],
+     "logs": [
+      {
+       "fields": {
+        "chain_s": 3.0,
+        "character_id": 22,
+        "delay_s": 0.0,
+        "ok": true,
+        "phase": "phogoth",
+        "place": null,
+        "row": 176,
+        "serial": "beacon:enter:raid:176:3",
+        "start": null,
+        "via": "raid:wipe:phogoth"
+       },
+       "note": "launch"
+      },
+      {
+       "fields": {
+        "chain_s": 3.0,
+        "character_id": 24,
+        "delay_s": 1.0,
+        "ok": true,
+        "phase": "phogoth",
+        "place": null,
+        "row": 176,
+        "serial": "beacon:enter:raid:176:4",
+        "start": null,
+        "via": "raid:wipe:phogoth"
+       },
+       "note": "launch"
+      },
+      {
+       "fields": {
+        "by": "reset:0009F10000000002",
+        "chains": 2,
+        "members": 2,
+        "phase": "phogoth",
+        "row": 176,
+        "what": "relaunch"
+       },
+       "note": "raid_clones"
+      }
+     ],
+     "notices": [],
+     "timers": [
+      1.0
+     ]
+    }
+   }
+  ]
+ }
+}

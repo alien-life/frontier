@@ -1,0 +1,29 @@
+[package]
+name = "frontier-host"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+frontier-shell = { path = "../frontier-shell" }
+frontier-actor = { path = "../frontier-actor" }
+frontier-connect = { path = "../frontier-connect" }
+frontier-codec = { path = "../frontier-codec" }
+frontier-ah = { path = "../frontier-ah" }
+frontier-instance = { path = "../frontier-instance" }
+frontier-features = { path = "../frontier-features" }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+# activityhost._host_id: sha1("destiny_re activity host:" + machine) (the version frontier-connect already uses)
+sha1 = "0.11.0"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
+flate2 = "1.1.10"
+frontier-codec = { path = "../frontier-codec" }

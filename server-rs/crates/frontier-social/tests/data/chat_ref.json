@@ -1,0 +1,4049 @@
+{
+ "about": "chat_x360.py reference run (frontier-social tools/chat_ref.py)",
+ "account_ids": {
+  "0009000000E00001": 72179782666849623,
+  "0009000000E00002": 72299532022718995,
+  "0009000000E00003": 72319325535286332,
+  "0009000000E00004": 72250426481981820,
+  "0009000000E00005": 72181226803263955
+ },
+ "accounts": [
+  {
+   "char": 24576,
+   "class": 1,
+   "level": 20,
+   "name": "Alphaname",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": "00584452000000010a4d6e0b111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "char": 24577,
+   "class": 2,
+   "level": 7,
+   "name": "Betaname",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": "00584452000000010a4d6e0b111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "char": 24578,
+   "class": 0,
+   "level": 25,
+   "name": "Gammanamewaytoolongforit",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": "005844520000000900000000222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222222",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "char": 24579,
+   "class": 1,
+   "level": 3,
+   "name": "Deltaname",
+   "profile_ago": 600,
+   "selected_ago": 600,
+   "session": "00584452000000010a4d6e0b111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "xuid": "0009000000E00004"
+  },
+  {
+   "char": 24580,
+   "class": 1,
+   "level": 3,
+   "name": "",
+   "profile_ago": 600,
+   "selected_ago": 600,
+   "session": null,
+   "xuid": "0009000000E00005"
+  }
+ ],
+ "outputs": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "logs": [],
+   "reqs": [
+    [
+     "0009000000E00001",
+     "fireteam",
+     {
+      "on": true,
+      "op": "watch"
+     }
+    ],
+    [
+     "0009000000E00002",
+     "fireteam",
+     {
+      "on": true,
+      "op": "watch"
+     }
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 2
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 2
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 3,
+    "state": 3,
+    "watch": 2
+   }
+  },
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": [],
+   "tick": {
+    "history": 0,
+    "state": 0,
+    "watch": 0
+   }
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00001",
+      "id": 1,
+      "label": null,
+      "n": 3,
+      "name": "Alphaname",
+      "reached": 3,
+      "source": null,
+      "text": "hello world there!"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 1,
+      "t": 1761000000,
+      "text": "hello world there!",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 1,
+      "t": 1761000000,
+      "text": "hello world there!",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 1,
+      "t": 1761000000,
+      "text": "hello world there!",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "instance",
+      "chars": 11,
+      "cid": 12,
+      "from_x": "0009000000E00001",
+      "text": "nobody here",
+      "why": "no_channel"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "cid": 12,
+      "msg": "You are not in an instance.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "no_channel"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "nope",
+      "chars": 1,
+      "cid": 13,
+      "from_x": "0009000000E00001",
+      "text": "x",
+      "why": "no_channel"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "cid": 13,
+      "msg": "No such chat.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "no_channel"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 3,
+      "cid": 14,
+      "from_x": "0009000000E00001",
+      "text": "   ",
+      "why": "empty"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "cid": 14,
+      "msg": "Nothing to send.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "empty"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 2,
+      "cid": 15,
+      "from_x": "0009000000E00001",
+      "text": "42",
+      "why": "empty"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "cid": 15,
+      "msg": "Nothing to send.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "empty"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 2001,
+      "cid": 16,
+      "from_x": "0009000000E00001",
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "why": "too_long"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00001",
+      "id": 2,
+      "label": null,
+      "n": 3,
+      "name": "Alphaname",
+      "reached": 3,
+      "source": null,
+      "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 2,
+      "t": 1761000000,
+      "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 2,
+      "t": 1761000000,
+      "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 2,
+      "t": 1761000000,
+      "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "chars": 6,
+      "cid": 18,
+      "from_x": "0009000000E00004",
+      "text": "no cap",
+      "why": "no_cap"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00001",
+      "id": 3,
+      "label": null,
+      "n": 3,
+      "name": "Alphaname",
+      "reached": 3,
+      "source": null,
+      "text": "Caf\u00e9 \u00df"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 3,
+      "t": 1761000000,
+      "text": "Caf\u00e9 \u00df",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 3,
+      "t": 1761000000,
+      "text": "Caf\u00e9 \u00df",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 3,
+      "t": 1761000000,
+      "text": "Caf\u00e9 \u00df",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "instance",
+      "from_x": "0009000000E00001",
+      "id": 4,
+      "label": "PATROL: COSMODROME",
+      "n": 2,
+      "name": "Alphaname",
+      "reached": 2,
+      "source": null,
+      "text": "inside the patrol"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "instance",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 4,
+      "t": 1761000000,
+      "text": "inside the patrol",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "instance",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 4,
+      "t": 1761000000,
+      "text": "inside the patrol",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "instance",
+      "from_x": "0009000000E00002",
+      "id": 5,
+      "label": "CRUCIBLE",
+      "n": 1,
+      "name": "Betaname",
+      "reached": 1,
+      "source": null,
+      "text": "crucible chat"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "ch": "instance",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 5,
+      "t": 1761000000,
+      "text": "crucible chat",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 2
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 2
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 0,
+    "state": 3,
+    "watch": 0
+   }
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00001",
+      "id": 6,
+      "label": null,
+      "n": 2,
+      "name": "Alphaname",
+      "reached": 2,
+      "source": "session",
+      "text": "fireteam via session"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "fireteam",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 6,
+      "t": 1761000000,
+      "text": "fireteam via session",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "fireteam",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 6,
+      "t": 1761000000,
+      "text": "fireteam via session",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00003",
+      "id": 7,
+      "label": null,
+      "n": 1,
+      "name": "Gammanamewaytoo",
+      "reached": 1,
+      "source": "self",
+      "text": "solo me"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00003",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 7,
+      "t": 1761000000,
+      "text": "solo me",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00003",
+      "id": 8,
+      "label": null,
+      "n": 2,
+      "name": "Gammanamewaytoo",
+      "reached": 2,
+      "source": "family7",
+      "text": "family 7 now"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 8,
+      "t": 1761000000,
+      "text": "family 7 now",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 8,
+      "t": 1761000000,
+      "text": "family 7 now",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00003",
+      "id": 9,
+      "label": null,
+      "n": 2,
+      "name": "Gammanamewaytoo",
+      "reached": 2,
+      "source": "client",
+      "text": "the console's view"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 9,
+      "t": 1761000000,
+      "text": "the console's view",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 9,
+      "t": 1761000000,
+      "text": "the console's view",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00003",
+      "id": 10,
+      "label": null,
+      "n": 2,
+      "name": "Gammanamewaytoo",
+      "reached": 2,
+      "source": "last_seen",
+      "text": "last seen"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 10,
+      "t": 1761000000,
+      "text": "last seen",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 10,
+      "t": 1761000000,
+      "text": "last seen",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000E00003",
+      "id": 11,
+      "label": null,
+      "n": 1,
+      "name": "Gammanamewaytoo",
+      "reached": 1,
+      "source": "self",
+      "text": "alone again"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00003",
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 11,
+      "t": 1761000700,
+      "text": "alone again",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 12,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "same"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 12,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 12,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 12,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 13,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "SAME"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 13,
+      "t": 1761000700,
+      "text": "SAME",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 13,
+      "t": 1761000700,
+      "text": "SAME",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 13,
+      "t": 1761000700,
+      "text": "SAME",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 14,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "same"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 14,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 14,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 14,
+      "t": 1761000700,
+      "text": "same",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 4,
+      "cid": 33,
+      "from_x": "0009000000E00002",
+      "text": "same",
+      "why": "dup"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "cid": 33,
+      "msg": "You already said that.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "rate"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 15,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a1"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 15,
+      "t": 1761000731,
+      "text": "a1",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 15,
+      "t": 1761000731,
+      "text": "a1",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 15,
+      "t": 1761000731,
+      "text": "a1",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 16,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a2"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 16,
+      "t": 1761000731,
+      "text": "a2",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 16,
+      "t": 1761000731,
+      "text": "a2",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 16,
+      "t": 1761000731,
+      "text": "a2",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 17,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a3"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 17,
+      "t": 1761000731,
+      "text": "a3",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 17,
+      "t": 1761000731,
+      "text": "a3",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 17,
+      "t": 1761000731,
+      "text": "a3",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 18,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a4"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 18,
+      "t": 1761000731,
+      "text": "a4",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 18,
+      "t": 1761000731,
+      "text": "a4",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 18,
+      "t": 1761000731,
+      "text": "a4",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 19,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a5"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 19,
+      "t": 1761000731,
+      "text": "a5",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 19,
+      "t": 1761000731,
+      "text": "a5",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 19,
+      "t": 1761000731,
+      "text": "a5",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 20,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a6"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 20,
+      "t": 1761000731,
+      "text": "a6",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 20,
+      "t": 1761000731,
+      "text": "a6",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 20,
+      "t": 1761000731,
+      "text": "a6",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 21,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a7"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 21,
+      "t": 1761000731,
+      "text": "a7",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 21,
+      "t": 1761000731,
+      "text": "a7",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 21,
+      "t": 1761000731,
+      "text": "a7",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 22,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a8"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 22,
+      "t": 1761000731,
+      "text": "a8",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 22,
+      "t": 1761000731,
+      "text": "a8",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 22,
+      "t": 1761000731,
+      "text": "a8",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 23,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a9"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 23,
+      "t": 1761000731,
+      "text": "a9",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 23,
+      "t": 1761000731,
+      "text": "a9",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 23,
+      "t": 1761000731,
+      "text": "a9",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 24,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "a10"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 24,
+      "t": 1761000731,
+      "text": "a10",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 24,
+      "t": 1761000731,
+      "text": "a10",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 24,
+      "t": 1761000731,
+      "text": "a10",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 3,
+      "cid": 50,
+      "from_x": "0009000000E00002",
+      "text": "a11",
+      "why": "rate"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "cid": 50,
+      "msg": "Slow down: wait a moment before sending more.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "rate"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 3,
+      "cid": 51,
+      "from_x": "0009000000E00002",
+      "text": "a12",
+      "why": "rate"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "cid": 51,
+      "msg": "Slow down: wait a moment before sending more.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "rate"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 25,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "after a refill"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 25,
+      "t": 1761000734,
+      "text": "after a refill",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 25,
+      "t": 1761000734,
+      "text": "after a refill",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 25,
+      "t": 1761000734,
+      "text": "after a refill",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00002",
+      "id": 26,
+      "label": null,
+      "n": 3,
+      "name": "Betaname",
+      "reached": 3,
+      "source": null,
+      "text": "too soon"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 26,
+      "t": 1761000734,
+      "text": "too soon",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 26,
+      "t": 1761000734,
+      "text": "too soon",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Betaname",
+      "from_x": "0009000000E00002",
+      "id": 26,
+      "t": 1761000734,
+      "text": "too soon",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "minutes": 2.5,
+    "name": "Gammanamewaytoo",
+    "perm": false,
+    "saved": true,
+    "told": 1,
+    "until": 1761000884.0,
+    "xuid": "0009000000E00003"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "minutes": 2.5,
+      "op": "mute",
+      "perm": false,
+      "target": "0009000000E00003"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00003",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 27,
+      "t": 1761000734,
+      "text": "You are muted for 3 more minutes.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 10,
+      "cid": 60,
+      "from_x": "0009000000E00003",
+      "text": "am I muted",
+      "why": "muted"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00003",
+     {
+      "cid": 60,
+      "msg": "You are muted for 3 more minutes.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "muted"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 5,
+      "cid": 61,
+      "from_x": "0009000000E00003",
+      "text": "still",
+      "why": "muted"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00003",
+     {
+      "cid": 61,
+      "msg": "You are muted for less than a minute.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "muted"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "count": 1,
+    "file": "<tmp>/chat_mutes.json",
+    "mutes": [
+     {
+      "by": "0009F10000000002",
+      "minutes_left": 0.8,
+      "name": "Gammanamewaytoo",
+      "perm": false,
+      "since_s": 100.0,
+      "xuid": "0009000000E00003"
+     }
+    ]
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00003",
+      "id": 28,
+      "label": null,
+      "n": 3,
+      "name": "Gammanamewaytoo",
+      "reached": 3,
+      "source": null,
+      "text": "free again"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 28,
+      "t": 1761000894,
+      "text": "free again",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 28,
+      "t": 1761000894,
+      "text": "free again",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 28,
+      "t": 1761000894,
+      "text": "free again",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "minutes": null,
+    "name": "Alphaname",
+    "perm": true,
+    "saved": true,
+    "told": 1,
+    "until": null,
+    "xuid": "0009000000E00001"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "minutes": null,
+      "op": "mute",
+      "perm": true,
+      "target": "0009000000E00001"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 29,
+      "t": 1761000894,
+      "text": "You are muted.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 10,
+      "cid": 63,
+      "from_x": "0009000000E00001",
+      "text": "perm muted",
+      "why": "muted"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "cid": 63,
+      "msg": "You are muted.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "muted"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "minutes": 60.0,
+    "name": "Betaname",
+    "perm": false,
+    "saved": true,
+    "told": 1,
+    "until": 1761004494.0,
+    "xuid": "0009000000E00002"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "minutes": 60.0,
+      "op": "mute",
+      "perm": false,
+      "target": "0009000000E00002"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 30,
+      "t": 1761000894,
+      "text": "You are muted for 60 more minutes.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "count": 2,
+    "file": "<tmp>/chat_mutes.json",
+    "mutes": [
+     {
+      "by": "0009F10000000002",
+      "minutes_left": null,
+      "name": "Alphaname",
+      "perm": true,
+      "since_s": 0.0,
+      "xuid": "0009000000E00001"
+     },
+     {
+      "by": "0009F10000000002",
+      "minutes_left": 60.0,
+      "name": "Betaname",
+      "perm": false,
+      "since_s": 0.0,
+      "xuid": "0009000000E00002"
+     }
+    ]
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "api": {
+    "name": "Alphaname",
+    "saved": true,
+    "told": 1,
+    "was_muted": true,
+    "xuid": "0009000000E00001"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "op": "unmute",
+      "target": "0009000000E00001",
+      "was_muted": true
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 31,
+      "t": 1761000894,
+      "text": "You can chat again.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "name": "Guardian 0005",
+    "saved": true,
+    "was_muted": false,
+    "xuid": "0009000000E00005"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "op": "unmute",
+      "target": "0009000000E00005",
+      "was_muted": false
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "api": {
+    "count": 1,
+    "file": "<tmp>/chat_mutes.json",
+    "mutes": [
+     {
+      "by": "0009F10000000002",
+      "minutes_left": 60.0,
+      "name": "Betaname",
+      "perm": false,
+      "since_s": 0.0,
+      "xuid": "0009000000E00002"
+     }
+    ]
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "api": {
+    "id": 32,
+    "n": 3,
+    "ok": true,
+    "reached": 3,
+    "text": "server says hi"
+   },
+   "logs": [
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "op": "say",
+      "target": null,
+      "text": "server says hi"
+     }
+    ],
+    [
+     "chat",
+     {
+      "ch": "server",
+      "from_x": null,
+      "id": 32,
+      "label": null,
+      "n": 3,
+      "name": null,
+      "reached": 3,
+      "source": "admin",
+      "text": "server says hi"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "t": 1761000894,
+      "text": "server says hi",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "t": 1761000894,
+      "text": "server says hi",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "t": 1761000894,
+      "text": "server says hi",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "ok": false,
+    "why": "empty"
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "logs": [],
+   "reqs": [
+    [
+     "0009000000E00005",
+     "fireteam",
+     {
+      "on": true,
+      "op": "watch"
+     }
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "lines": [
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 1,
+        "t": 1761000000,
+        "text": "hello world there!",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 2,
+        "t": 1761000000,
+        "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 3,
+        "t": 1761000000,
+        "text": "Caf\u00e9 \u00df",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 12,
+        "t": 1761000700,
+        "text": "same",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 13,
+        "t": 1761000700,
+        "text": "SAME",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 14,
+        "t": 1761000700,
+        "text": "same",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 15,
+        "t": 1761000731,
+        "text": "a1",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 16,
+        "t": 1761000731,
+        "text": "a2",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 17,
+        "t": 1761000731,
+        "text": "a3",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 18,
+        "t": 1761000731,
+        "text": "a4",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 19,
+        "t": 1761000731,
+        "text": "a5",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 20,
+        "t": 1761000731,
+        "text": "a6",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 21,
+        "t": 1761000731,
+        "text": "a7",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 22,
+        "t": 1761000731,
+        "text": "a8",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 23,
+        "t": 1761000731,
+        "text": "a9",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 24,
+        "t": 1761000731,
+        "text": "a10",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 25,
+        "t": 1761000734,
+        "text": "after a refill",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 26,
+        "t": 1761000734,
+        "text": "too soon",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 28,
+        "t": 1761000894,
+        "text": "free again",
+        "type": "chat"
+       },
+       {
+        "ch": "server",
+        "from": "",
+        "from_x": "",
+        "id": 32,
+        "t": 1761000894,
+        "text": "server says hi",
+        "type": "chat"
+       }
+      ],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 1,
+    "state": 4,
+    "watch": 1
+   }
+  },
+  null,
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 0,
+    "state": 4,
+    "watch": 0
+   }
+  },
+  null,
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 0,
+    "state": 3,
+    "watch": 0
+   }
+  },
+  null,
+  {
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "lines": [
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 1,
+        "t": 1761000000,
+        "text": "hello world there!",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 2,
+        "t": 1761000000,
+        "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 3,
+        "t": 1761000000,
+        "text": "Caf\u00e9 \u00df",
+        "type": "chat"
+       },
+       {
+        "ch": "instance",
+        "from": "Alphaname",
+        "from_x": "0009000000E00001",
+        "id": 4,
+        "t": 1761000000,
+        "text": "inside the patrol",
+        "type": "chat"
+       },
+       {
+        "ch": "fireteam",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 7,
+        "t": 1761000000,
+        "text": "solo me",
+        "type": "chat"
+       },
+       {
+        "ch": "fireteam",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 8,
+        "t": 1761000000,
+        "text": "family 7 now",
+        "type": "chat"
+       },
+       {
+        "ch": "fireteam",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 9,
+        "t": 1761000000,
+        "text": "the console's view",
+        "type": "chat"
+       },
+       {
+        "ch": "fireteam",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 10,
+        "t": 1761000000,
+        "text": "last seen",
+        "type": "chat"
+       },
+       {
+        "ch": "fireteam",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 11,
+        "t": 1761000700,
+        "text": "alone again",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 12,
+        "t": 1761000700,
+        "text": "same",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 13,
+        "t": 1761000700,
+        "text": "SAME",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 14,
+        "t": 1761000700,
+        "text": "same",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 15,
+        "t": 1761000731,
+        "text": "a1",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 16,
+        "t": 1761000731,
+        "text": "a2",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 17,
+        "t": 1761000731,
+        "text": "a3",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 18,
+        "t": 1761000731,
+        "text": "a4",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 19,
+        "t": 1761000731,
+        "text": "a5",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 20,
+        "t": 1761000731,
+        "text": "a6",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 21,
+        "t": 1761000731,
+        "text": "a7",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 22,
+        "t": 1761000731,
+        "text": "a8",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 23,
+        "t": 1761000731,
+        "text": "a9",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 24,
+        "t": 1761000731,
+        "text": "a10",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 25,
+        "t": 1761000734,
+        "text": "after a refill",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Betaname",
+        "from_x": "0009000000E00002",
+        "id": 26,
+        "t": 1761000734,
+        "text": "too soon",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Gammanamewaytoo",
+        "from_x": "0009000000E00003",
+        "id": 28,
+        "t": 1761000894,
+        "text": "free again",
+        "type": "chat"
+       },
+       {
+        "ch": "server",
+        "from": "",
+        "from_x": "",
+        "id": 32,
+        "t": 1761000894,
+        "text": "server says hi",
+        "type": "chat"
+       }
+      ],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "history": 1,
+    "state": 4,
+    "watch": 0
+   }
+  },
+  {
+   "api": {
+    "count": 5,
+    "directory": "<tmp>/chat",
+    "lines": [
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "minutes": 60.0,
+      "name": "Betaname",
+      "op": "mute",
+      "perm": false,
+      "t": 1761000894.0,
+      "target": "0009000000E00002"
+     },
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "name": "Alphaname",
+      "op": "unmute",
+      "t": 1761000894.0,
+      "target": "0009000000E00001",
+      "was_muted": true
+     },
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "name": "Guardian 0005",
+      "op": "unmute",
+      "t": 1761000894.0,
+      "target": "0009000000E00005",
+      "was_muted": false
+     },
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "name": null,
+      "op": "say",
+      "t": 1761000894.0,
+      "target": null,
+      "text": "server says hi"
+     },
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "kind": "line",
+      "n": 3,
+      "reached": 3,
+      "t": 1761000894,
+      "text": "server says hi"
+     }
+    ],
+    "player": null
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "api": {
+    "count": 7,
+    "directory": "<tmp>/chat",
+    "lines": [
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 7,
+      "kind": "line",
+      "n": 1,
+      "reached": 1,
+      "t": 1761000000,
+      "text": "solo me",
+      "to": [
+       "0009000000E00003"
+      ]
+     },
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 8,
+      "kind": "line",
+      "n": 2,
+      "reached": 2,
+      "t": 1761000000,
+      "text": "family 7 now",
+      "to": [
+       "0009000000E00001",
+       "0009000000E00003"
+      ]
+     },
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 9,
+      "kind": "line",
+      "n": 2,
+      "reached": 2,
+      "t": 1761000000,
+      "text": "the console's view",
+      "to": [
+       "0009000000E00002",
+       "0009000000E00003"
+      ]
+     },
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 10,
+      "kind": "line",
+      "n": 2,
+      "reached": 2,
+      "t": 1761000000,
+      "text": "last seen",
+      "to": [
+       "0009000000E00002",
+       "0009000000E00003"
+      ]
+     },
+     {
+      "ch": "fireteam",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 11,
+      "kind": "line",
+      "n": 1,
+      "reached": 1,
+      "t": 1761000700,
+      "text": "alone again",
+      "to": [
+       "0009000000E00003"
+      ]
+     },
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "minutes": 2.5,
+      "name": "Gammanamewaytoo",
+      "op": "mute",
+      "perm": false,
+      "t": 1761000734.0,
+      "target": "0009000000E00003"
+     },
+     {
+      "ch": "global",
+      "from": "Gammanamewaytoo",
+      "from_x": "0009000000E00003",
+      "id": 28,
+      "kind": "line",
+      "n": 3,
+      "reached": 3,
+      "t": 1761000894,
+      "text": "free again"
+     }
+    ],
+    "player": "0009000000E00003"
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "label": null,
+      "n": 4,
+      "name": "Alphaname",
+      "reached": 4,
+      "source": null,
+      "text": "next day"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000E00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "t": 1761087325,
+      "text": "next day",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "t": 1761087325,
+      "text": "next day",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00003",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "t": 1761087325,
+      "text": "next day",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000E00005",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "t": 1761087325,
+      "text": "next day",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "api": {
+    "count": 3,
+    "directory": "<tmp>/chat",
+    "lines": [
+     {
+      "by": "0009F10000000002",
+      "kind": "admin",
+      "name": null,
+      "op": "say",
+      "t": 1761000894.0,
+      "target": null,
+      "text": "server says hi"
+     },
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "kind": "line",
+      "n": 3,
+      "reached": 3,
+      "t": 1761000894,
+      "text": "server says hi"
+     },
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000E00001",
+      "id": 33,
+      "kind": "line",
+      "n": 4,
+      "reached": 4,
+      "t": 1761087325,
+      "text": "next day"
+     }
+    ],
+    "player": null
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  }
+ ],
+ "steps": [
+  {
+   "chat": {
+    "burst": 10,
+    "channels": [
+     "instance",
+     "fireteam",
+     "global"
+    ],
+    "dup_max": 3,
+    "dup_window_s": 30,
+    "fireteam_keep_s": 600,
+    "fireteam_watch": true,
+    "history_n": 30,
+    "history_window_s": 1800,
+    "log_days": 14,
+    "max_chars": 200,
+    "max_raw": 2000,
+    "mute_default_min": 60,
+    "refill_s": 1.5,
+    "state_push_s": 30
+   },
+   "op": "settings"
+  },
+  {
+   "name": "2025-01-01.jsonl",
+   "op": "old_day"
+  },
+  {
+   "caps": [
+    "chat",
+    "fireteam"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "caps": [
+    "chat",
+    "fireteam"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "caps": [
+    "chat"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "caps": [
+    "markers"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00004"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 11,
+    "event": "chat_send",
+    "text": "hello  world\tthere\u200b\u202e!"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "instance",
+    "cid": 12,
+    "event": "chat_send",
+    "text": "nobody here"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "nope",
+    "cid": 13,
+    "event": "chat_send",
+    "text": "x"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 14,
+    "event": "chat_send",
+    "text": "   "
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 15,
+    "event": "chat_send",
+    "text": 42
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 16,
+    "event": "chat_send",
+    "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 17,
+    "event": "chat_send",
+    "text": "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 18,
+    "event": "chat_send",
+    "text": "no cap"
+   },
+   "op": "send",
+   "xuid": "0009000000E00004"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 19,
+    "event": "chat_send",
+    "text": "who"
+   },
+   "op": "send",
+   "xuid": "not-a-xuid"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 20,
+    "event": "chat_send",
+    "text": "Cafe\u0301 \u00df"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "age": 100,
+   "host_id": 119,
+   "key": [
+    "activity",
+    40
+   ],
+   "members": [
+    [
+     "0009000000E00001",
+     7
+    ],
+    [
+     "0009000000E00003",
+     7
+    ],
+    [
+     "0009000000E00004",
+     3
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "age": 50,
+   "host_id": 120,
+   "key": [
+    "activity",
+    46
+   ],
+   "members": [
+    [
+     "0009000000E00002",
+     1
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "msg": {
+    "ch": "instance",
+    "cid": 21,
+    "event": "chat_send",
+    "text": "inside the patrol"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "instance",
+    "cid": 22,
+    "event": "chat_send",
+    "text": "crucible chat"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 23,
+    "event": "chat_send",
+    "text": "fireteam via session"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 24,
+    "event": "chat_send",
+    "text": "solo me"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "leaders",
+   "pairs": [
+    [
+     "0009000000E00003",
+     "0009000000E00001"
+    ]
+   ]
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 25,
+    "event": "chat_send",
+    "text": "family 7 now"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "leaders",
+   "pairs": []
+  },
+  {
+   "msg": {
+    "event": "fireteam",
+    "leader": "0009000000E00003",
+    "members": [
+     "0009000000E00003",
+     "0009000000E00002"
+    ]
+   },
+   "op": "ft_event",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 26,
+    "event": "chat_send",
+    "text": "the console's view"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "msg": {
+    "event": "fireteam",
+    "leader": null,
+    "members": []
+   },
+   "op": "ft_event",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 27,
+    "event": "chat_send",
+    "text": "last seen"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "advance",
+   "s": 700
+  },
+  {
+   "msg": {
+    "ch": "fireteam",
+    "cid": 28,
+    "event": "chat_send",
+    "text": "alone again"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 30,
+    "event": "chat_send",
+    "text": "same"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 31,
+    "event": "chat_send",
+    "text": "SAME"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 32,
+    "event": "chat_send",
+    "text": "same"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 33,
+    "event": "chat_send",
+    "text": "same"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "op": "advance",
+   "s": 31
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 40,
+    "event": "chat_send",
+    "text": "a1"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 41,
+    "event": "chat_send",
+    "text": "a2"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 42,
+    "event": "chat_send",
+    "text": "a3"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 43,
+    "event": "chat_send",
+    "text": "a4"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 44,
+    "event": "chat_send",
+    "text": "a5"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 45,
+    "event": "chat_send",
+    "text": "a6"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 46,
+    "event": "chat_send",
+    "text": "a7"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 47,
+    "event": "chat_send",
+    "text": "a8"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 48,
+    "event": "chat_send",
+    "text": "a9"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 49,
+    "event": "chat_send",
+    "text": "a10"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 50,
+    "event": "chat_send",
+    "text": "a11"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 51,
+    "event": "chat_send",
+    "text": "a12"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "op": "advance",
+   "s": 3
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 52,
+    "event": "chat_send",
+    "text": "after a refill"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 53,
+    "event": "chat_send",
+    "text": "too soon"
+   },
+   "op": "send",
+   "xuid": "0009000000E00002"
+  },
+  {
+   "args": [
+    "0009000000E00003",
+    2.5,
+    "0009F10000000002"
+   ],
+   "call": "mute",
+   "op": "api"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 60,
+    "event": "chat_send",
+    "text": "am I muted"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "advance",
+   "s": 100
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 61,
+    "event": "chat_send",
+    "text": "still"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "args": [],
+   "call": "mutes",
+   "op": "api"
+  },
+  {
+   "op": "advance",
+   "s": 60
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 62,
+    "event": "chat_send",
+    "text": "free again"
+   },
+   "op": "send",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "args": [
+    "0009000000E00001",
+    "inf",
+    "0009F10000000002"
+   ],
+   "call": "mute",
+   "op": "api"
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 63,
+    "event": "chat_send",
+    "text": "perm muted"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "args": [
+    "0009000000E00002",
+    null,
+    "0009F10000000002"
+   ],
+   "call": "mute",
+   "op": "api"
+  },
+  {
+   "args": [],
+   "call": "mutes",
+   "op": "api"
+  },
+  {
+   "args": [
+    "0009000000E00001",
+    "0009F10000000002"
+   ],
+   "call": "unmute",
+   "op": "api"
+  },
+  {
+   "args": [
+    "0009000000E00005",
+    "0009F10000000002"
+   ],
+   "call": "unmute",
+   "op": "api"
+  },
+  {
+   "op": "reload_mutes"
+  },
+  {
+   "args": [],
+   "call": "mutes",
+   "op": "api"
+  },
+  {
+   "args": [
+    "  server says hi  ",
+    "0009F10000000002"
+   ],
+   "call": "say",
+   "op": "api"
+  },
+  {
+   "args": [
+    "\u200b",
+    "0009F10000000002"
+   ],
+   "call": "say",
+   "op": "api"
+  },
+  {
+   "caps": [
+    "chat",
+    "fireteam"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00005"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "op": "advance",
+   "s": 31
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "op": "disconnect",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "caps": [
+    "chat"
+   ],
+   "op": "connect",
+   "xuid": "0009000000E00003"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "args": [
+    5,
+    null
+   ],
+   "call": "chatlog",
+   "op": "api"
+  },
+  {
+   "args": [
+    50,
+    "0009000000E00003"
+   ],
+   "call": "chatlog",
+   "op": "api"
+  },
+  {
+   "op": "advance",
+   "s": 86400
+  },
+  {
+   "msg": {
+    "ch": "global",
+    "cid": 70,
+    "event": "chat_send",
+    "text": "next day"
+   },
+   "op": "send",
+   "xuid": "0009000000E00001"
+  },
+  {
+   "args": [
+    3,
+    null
+   ],
+   "call": "chatlog",
+   "op": "api"
+  }
+ ],
+ "t0": 1761000000.0
+}

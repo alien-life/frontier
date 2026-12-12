@@ -1,0 +1,8 @@
+# CROTA-M1 MOON CHAMBER layer (2026-10-21; research/crota/NOTES_MOON1.md): Chamber of Night (rows 191-195, scenario `act_moon_m5_strength`) launchable.
+# Compose AFTER the moon layer: play_x360.sh ... --layer server/layers/moon.txt --layer server/layers/moon_chamber.txt   (a session without it is unchanged)
+#
+#  * the moon layer already serves rows 191-195 from server/scenarios_moon/act_moon_m5_strength/ (start bubble 2 'hellmouth', zone 2EA8FB98), but without
+#    character flag 56 (n148, rows 191 / 192's condition) the client refuses the launch in orbit: "You do not have access to this activity" (urchin;
+#    run 20261021T011253Z-moon1-b). This layer adds flag 56. Rows 193-195 also need the universe node n1677 (not set here).
+#  * no mission script and no population: the mission's world only (its objective chain, the o_laser_* devices, enemies are later steps).
+bap-gateway.ws_character_unlocks+={"56": 2}

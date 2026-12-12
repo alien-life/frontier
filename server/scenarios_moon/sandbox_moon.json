@@ -1,0 +1,941 @@
+{
+ "_comment": [
+  "Sandbox section of Patrol the Moon (XeniaDestiny CROTA-P1; written by research/crota/scripts/pop_moon_census.py build from research/crota/out/pop_moon_census.json, the disc's squads). Laid over the base sandbox document by handlers/m4_earth_x360.py (xdr_earth_sandbox_extra) - a scenario named here replaces the base's section."
+ ],
+ "scenarios": {
+  "moon_patrols_1": {
+   "strict_slots": true,
+   "on_leave": "clear",
+   "unit_budget": 30,
+   "bubbles": {
+    "1": {
+     "squads": [
+      {
+       "select": "C91E47BB/1/14",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/15",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/17",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/19",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/21",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/23",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/25",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/27",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/29",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/31",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/33",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C91E47BB/1/35",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'accelerator' (ARCHER'S LINE; 12 squads, 28 units, one per cell; first alternatives: fallen_captain x1, fallen_dreg x9, fallen_servitor x1, fallen_shank x3, fallen_vandal x12, hive_knight_major x2); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "2": {
+     "squads": [
+      {
+       "select": "BB01BFEA/1/17",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/18",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/20",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/21",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/23",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/24",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/34",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/36",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/38",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/44",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/45",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/47",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/48",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/50",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/51",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/53",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "BB01BFEA/1/54",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'hellmouth' (HELLMOUTH; 17 squads, 27 units, one per cell; first alternatives: fallen_dreg x4, fallen_shank x2, fallen_vandal x6, fallen_vandal_major x1, hive_knight x2, hive_knight_major x2, hive_trooper x10); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "3": {
+     "squads": [
+      {
+       "select": "43F9E8C3/1/4",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/5",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/6",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/7",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/8",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/9",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/10",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/11",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/12",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/17",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/18",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/19",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/20",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/21",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/22",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/23",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/24",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/25",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/26",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "43F9E8C3/1/30",
+       "units": [
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'launchtubes' (TEMPLE OF CROTA; 20 squads, 28 units, one per cell; first alternatives: hive_knight x2, hive_nightmask x2, hive_ogre x2, hive_thrall x12, hive_trooper x10); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "5": {
+     "squads": [
+      {
+       "select": "651AC41F/1/7",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/8",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/9",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/10",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/11",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/12",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/13",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/14",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/15",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "651AC41F/1/16",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'lowercitadel' (CIRCLE OF BONES; 10 squads, 15 units, one per cell; first alternatives: hive_knight x1, hive_knight_major x2, hive_thrall x2, hive_trooper x9, hive_wizard x1); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "6": {
+     "squads": [
+      {
+       "select": "C4E501EC/1/16",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/18",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/20",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/22",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/24",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/25",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/27",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/29",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/31",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/33",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/35",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/37",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/39",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/41",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/43",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/45",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "C4E501EC/1/47",
+       "units": [
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'moonbase' (ANCHOR OF LIGHT; 17 squads, 28 units, one per cell; first alternatives: fallen_captain x3, fallen_dreg x13, fallen_servitor x2, fallen_shank x2, fallen_vandal x8); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "11": {
+     "squads": [
+      {
+       "select": "26F3186D/1/6",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/7",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/8",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/9",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/10",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/11",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/12",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/13",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "26F3186D/1/14",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'strength' (THE WORLD'S GRAVE; 9 squads, 15 units, one per cell; first alternatives: hive_knight x4, hive_ogre x1, hive_thrall x1, hive_trooper x8, hive_wizard x1); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    },
+    "12": {
+     "squads": [
+      {
+       "select": "78A23570/1/2",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/3",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/4",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/5",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/6",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/7",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/8",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/9",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/10",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/11",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/12",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "78A23570/1/13",
+       "units": [
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'uppercitadel' (THE GATEHOUSE; 12 squads, 12 units, one per cell; first alternatives: hive_knight x1, hive_thrall x3, hive_trooper x7, hive_wizard x1); patrol events, dropship squads, bounty VIPs and anchors are not placed",
+     "devices": [
+      "78A23570/4/0"
+     ]
+    },
+    "13": {
+     "squads": [
+      {
+       "select": "61B7EE6B/1/1",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/2",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/3",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/4",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/5",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/6",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/7",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/8",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/9",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/10",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/11",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/12",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/13",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/14",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "61B7EE6B/1/15",
+       "units": [
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0,
+     "respawn": {
+      "after": "wipe",
+      "seconds": 120.0
+     },
+     "_what": "CROTA-P1: the disc's resident squads of 'wisdom' (HALL OF WISDOM; 15 squads, 19 units, one per cell; first alternatives: hive_knight x3, hive_nightmask x1, hive_ogre x1, hive_thrall x4, hive_trooper x8, hive_wizard x2); patrol events, dropship squads, bounty VIPs and anchors are not placed"
+    }
+   }
+  }
+ }
+}

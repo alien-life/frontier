@@ -1,0 +1,18 @@
+# XeniaDestiny overlay settings: the smallest set that should put an existing character into Patrol Cosmodrome
+# (play_x360.sh --activity patrol --layers min; install as XeniaDestiny/server/settings_patrol_min_x360.txt).
+# Read after settings_x360.txt. Same form: RULE.KEY=JSON. Every line is taken from destiny_re/play (read-only there).
+
+# Orbit instead of the opening + first mission, the patrol node on the Old Russia map, the Tower, the gear-screen frames
+# (destiny_re/play/patrol_settings.txt; F447: flag 40 lights EXPLORE COSMODROME; F806: this set replaces the default
+# {"489": 2}, so login lands in orbit). ws_all_activities alone does nothing in game (F759) but is what play uses.
+bap-gateway.ws_all_activities=true
+bap-gateway.ws_character_unlocks={"38": 2, "40": 2, "455": 2, "458": 2, "459": 2, "460": 2, "461": 2}
+
+# Activity 40's scenario: destiny_re/play/handover/scenarios/a40/ (cosmo_patrols_1, start bubble 7 = handle 56, the PS3
+# checksum D0661526 in transition.json, bubble slot lists). Resolved by the server as /rpcs3/destiny_re/play/... (read-only).
+bap-gateway.ah_scenarios_dir="play/handover/scenarios"
+bap-gateway.ah_scenario_by_activity={"0": "city_tower_default1"}
+
+# A rifle that fires, merged into the existing character's empty slots (destiny_re/play/server_settings.txt, F345/F346, R72).
+bap-gateway.ws_loadout_file="play/handover/loadout_rifle_p22.json"
+bap-gateway.ws_loadout_apply="merge"

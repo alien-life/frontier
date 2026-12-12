@@ -1,0 +1,1455 @@
+{
+"map": "vex_tube",
+"slots": [
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 0,
+"type": 15,
+"name": "scoreboard",
+"auth": "808008D0",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 1,
+"type": 17,
+"name": "lifetime_timer",
+"auth": "80800725",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 2,
+"type": 16,
+"name": "lifetime",
+"auth": "808008A3",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 3,
+"type": 14,
+"name": "team_picker",
+"auth": null,
+"sense": "80802884",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 4,
+"type": 39,
+"name": "new_user_experience",
+"auth": "80802AEF",
+"sense": "80802B18",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 5,
+"type": 12,
+"name": "players[0]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 6,
+"type": 12,
+"name": "players[1]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 7,
+"type": 12,
+"name": "players[2]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 8,
+"type": 12,
+"name": "players[3]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 9,
+"type": 12,
+"name": "players[4]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 10,
+"type": 12,
+"name": "players[5]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 11,
+"type": 12,
+"name": "players[6]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 12,
+"type": 12,
+"name": "players[7]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 13,
+"type": 12,
+"name": "players[8]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 14,
+"type": 12,
+"name": "players[9]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 15,
+"type": 12,
+"name": "players[10]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "C2DACAF7",
+"slot": 16,
+"type": 12,
+"name": "players[11]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 0,
+"type": 4,
+"name": "special_ammo[0]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 1,
+"type": 4,
+"name": "special_ammo[1]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 2,
+"type": 4,
+"name": "special_ammo[2]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 3,
+"type": 4,
+"name": "special_ammo[3]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 4,
+"type": 4,
+"name": "special_ammo[4]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 5,
+"type": 13,
+"name": "team1",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 6,
+"type": 13,
+"name": "team2",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 7,
+"type": 13,
+"name": "team3",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 8,
+"type": 13,
+"name": "team4",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 9,
+"type": 13,
+"name": "team5",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 10,
+"type": 13,
+"name": "team6",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 11,
+"type": 6,
+"name": "pvp_controller.landing_cinematic[0]",
+"auth": "8080254D",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 12,
+"type": 6,
+"name": "pvp_controller.landing_cinematic[1]",
+"auth": "8080254D",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 13,
+"type": 6,
+"name": "pvp_controller.ffa_landing_cinematic",
+"auth": "8080254D",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 14,
+"type": 6,
+"name": "pvp_controller.establishing_cinematic",
+"auth": "8080254D",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 15,
+"type": 4,
+"name": "pvp_controller.pvp_announcer_shaxx",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 16,
+"type": 4,
+"name": "pvp_controller.pvp_announcer_dor",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 17,
+"type": 4,
+"name": "pvp_controller.pvp_announcer_fwc",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 18,
+"type": 4,
+"name": "pvp_controller.pvp_announcer_nmo",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 19,
+"type": 32,
+"name": "salvage.player_objective",
+"auth": "80802A1B",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 20,
+"type": 4,
+"name": "salvage.capture_zone",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 21,
+"type": 4,
+"name": "salvage.probe",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 22,
+"type": 4,
+"name": "salvage.relics[0]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 23,
+"type": 4,
+"name": "salvage.relics[1]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 24,
+"type": 4,
+"name": "salvage.relics[2]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 25,
+"type": 4,
+"name": "salvage.relics[3]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 26,
+"type": 4,
+"name": "salvage.relics[4]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 27,
+"type": 4,
+"name": "salvage.relics[5]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 28,
+"type": 4,
+"name": "salvage.relics[6]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 29,
+"type": 32,
+"name": "dominion.player_objective",
+"auth": "80802A1B",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 30,
+"type": 4,
+"name": "dominion.zones[0]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 31,
+"type": 4,
+"name": "dominion.zones[1]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 32,
+"type": 4,
+"name": "dominion.zones[2]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 33,
+"type": 32,
+"name": "slayer.player_objective",
+"auth": "80802A1B",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 34,
+"type": 32,
+"name": "slayer_ffa.player_objective",
+"auth": "80802A1B",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 35,
+"type": 32,
+"name": "slayer_3v3.player_objective",
+"auth": "80802A1B",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 36,
+"type": 4,
+"name": "heavy_ammo_manager.heavy_ammo[0]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 37,
+"type": 4,
+"name": "heavy_ammo_manager.heavy_ammo[1]",
+"auth": "808007D9",
+"sense": "80800387",
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 38,
+"type": 5,
+"name": "pvp_music.pvp_music_sequence",
+"auth": "808029A1",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 39,
+"type": 33,
+"name": "pvp_controller.team_filters[0]",
+"auth": "80800750",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 40,
+"type": 33,
+"name": "pvp_controller.team_filters[1]",
+"auth": "80800750",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 41,
+"type": 33,
+"name": "salvage.probe_interaction_filter",
+"auth": "80800750",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 42,
+"type": 47,
+"name": "spawnpoint_5",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 43,
+"type": 47,
+"name": "spawnpoint_59",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 44,
+"type": 47,
+"name": "spawnpoint_60",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 45,
+"type": 47,
+"name": "spawnpoint_10",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 46,
+"type": 47,
+"name": "spawnpoint_12",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 47,
+"type": 47,
+"name": "spawnpoint_31",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 48,
+"type": 47,
+"name": "spawnpoint_43",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 49,
+"type": 47,
+"name": "spawnpoint_32",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 50,
+"type": 47,
+"name": "spawnpoint_34",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 51,
+"type": 47,
+"name": "spawnpoint_39",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 52,
+"type": 47,
+"name": "spawnpoint_61",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 53,
+"type": 47,
+"name": "spawnpoint_47",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 54,
+"type": 47,
+"name": "spawnpoint_44",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 55,
+"type": 47,
+"name": "spawnpoint_58",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 56,
+"type": 47,
+"name": "spawnpoint_62",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 57,
+"type": 47,
+"name": "spawnpoint_64",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 58,
+"type": 47,
+"name": "spawnpoint_65",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 59,
+"type": 47,
+"name": "spawnpoint_66",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 60,
+"type": 47,
+"name": "spawnpoint_67",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 61,
+"type": 47,
+"name": "spawnpoint_68",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 62,
+"type": 47,
+"name": "spawnpoint_72",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 63,
+"type": 47,
+"name": "spawnpoint_73",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 64,
+"type": 47,
+"name": "spawnpoint_74",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 65,
+"type": 47,
+"name": "spawnpoint_75",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 66,
+"type": 47,
+"name": "spawnpoint_76",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 67,
+"type": 47,
+"name": "spawnpoint_77",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 68,
+"type": 59,
+"name": "pvp_controller",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 69,
+"type": 58,
+"name": "tumbler_danger_1",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 70,
+"type": 58,
+"name": "kv_failsafe",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 71,
+"type": 58,
+"name": "kv_soft",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 72,
+"type": 58,
+"name": "kv_outside",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 73,
+"type": 58,
+"name": "kv_outside2",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 74,
+"type": 58,
+"name": "kv_outside3",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 75,
+"type": 58,
+"name": "kv_newstuff",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 76,
+"type": 58,
+"name": "kv_soft_icarus",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 77,
+"type": 59,
+"name": "salvage",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 78,
+"type": 58,
+"name": "kv_blewis",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 79,
+"type": 58,
+"name": "tumbler_danger",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 80,
+"type": 46,
+"name": "landingpoint",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 81,
+"type": 46,
+"name": "landingpoint_1",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 82,
+"type": 46,
+"name": "landingpoint_4",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 83,
+"type": 46,
+"name": "landingpoint_26",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 84,
+"type": 46,
+"name": "landingpoint_27",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 85,
+"type": 46,
+"name": "landingpoint_28",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 86,
+"type": 46,
+"name": "landingpoint_6",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 87,
+"type": 46,
+"name": "landingpoint_9",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 88,
+"type": 59,
+"name": "dominion",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 89,
+"type": 46,
+"name": "landingpoint_10",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 90,
+"type": 46,
+"name": "landingpoint_23",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 91,
+"type": 46,
+"name": "landingpoint_24",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 92,
+"type": 46,
+"name": "landingpoint_25",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 93,
+"type": 59,
+"name": "slayer",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 94,
+"type": 46,
+"name": "landingpoint_20",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 95,
+"type": 59,
+"name": "slayer_ffa",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 96,
+"type": 46,
+"name": "landingpoint_22",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 97,
+"type": 59,
+"name": "slayer_3v3",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 98,
+"type": 46,
+"name": "landingpoint_17",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 99,
+"type": 59,
+"name": "heavy_ammo_manager",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 100,
+"type": 46,
+"name": "landingpoint_18",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 101,
+"type": 47,
+"name": "spawnpoint_3",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 102,
+"type": 59,
+"name": "pvp_music",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 103,
+"type": 47,
+"name": "spawnpoint_49",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 104,
+"type": 47,
+"name": "spawnpoint_26",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 105,
+"type": 47,
+"name": "spawnpoint_41",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3D5",
+"bundle": "44CEFBEC",
+"slot": 106,
+"type": 47,
+"name": "spawnpoint_29",
+"auth": null,
+"sense": null,
+"record": false
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 0,
+"type": 15,
+"name": "scoreboard",
+"auth": "808008D0",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 1,
+"type": 34,
+"name": "hard_wipe_globals",
+"auth": "808004A4",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 2,
+"type": 17,
+"name": "lifetime_timer",
+"auth": "80800725",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 3,
+"type": 16,
+"name": "lifetime",
+"auth": "808008A3",
+"sense": null,
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 4,
+"type": 39,
+"name": "new_user_experience",
+"auth": "80802AEF",
+"sense": "80802B18",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 5,
+"type": 12,
+"name": "players[0]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 6,
+"type": 12,
+"name": "players[1]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 7,
+"type": 12,
+"name": "players[2]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 8,
+"type": 12,
+"name": "players[3]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 9,
+"type": 12,
+"name": "players[4]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 10,
+"type": 12,
+"name": "players[5]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 11,
+"type": 12,
+"name": "players[6]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 12,
+"type": 12,
+"name": "players[7]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 13,
+"type": 12,
+"name": "players[8]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 14,
+"type": 12,
+"name": "players[9]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 15,
+"type": 12,
+"name": "players[10]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 16,
+"type": 12,
+"name": "players[11]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 17,
+"type": 12,
+"name": "players[12]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 18,
+"type": 12,
+"name": "players[13]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 19,
+"type": 12,
+"name": "players[14]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+},
+{
+"package": "0x3DC",
+"bundle": "4786C0E0",
+"slot": 20,
+"type": 12,
+"name": "players[15]",
+"auth": "808022A5",
+"sense": "80802C30",
+"record": true
+}
+]
+}

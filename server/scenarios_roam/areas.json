@@ -1,0 +1,629 @@
+{
+ "hangar": {
+  "id": "hangar",
+  "name": "item_hangar",
+  "rows": [
+   128,
+   129
+  ],
+  "level": [
+   2,
+   5
+  ],
+  "scenario": "act_cosmo_m0_5_hangar",
+  "section": "act_cosmo_m0_5_hangar@cosmo",
+  "start_bubble": 7,
+  "land_bubble": 13,
+  "roam_bubbles": [
+   10,
+   13
+  ],
+  "gateway_bubble": 13,
+  "min_level": 5,
+  "max_level": null,
+  "where": "the hangar and Dock 13 (Restoration)",
+  "tutorial_only": true,
+  "squads": 15,
+  "units_asked": 20,
+  "gate_rows": [],
+  "boss": {
+   "bubble": 10,
+   "slot": "5E133F76/1/1",
+   "name": "item_boss",
+   "units": [
+    [
+     "hive_knight",
+     "minor",
+     450.0
+    ],
+    [
+     "hive_wizard",
+     "minor",
+     250.0
+    ]
+   ],
+   "spawn_points": [],
+   "table": "cosmo_boss_hangar",
+   "legendary": [
+    2119,
+    "The Messenger"
+   ],
+   "curated": [
+    [
+     2083,
+     "Unwilling Soul-09"
+    ],
+    [
+     2089,
+     "Hide and Seek-42"
+    ],
+    [
+     2086,
+     "Deviant Gravity-A"
+    ]
+   ],
+   "armour_set": "exodus",
+   "ilvl": [
+    2,
+    5
+   ],
+   "stage": "cosmo_hangar",
+   "respawn_s": 900
+  }
+ },
+ "dome_c": {
+  "id": "dome_c",
+  "name": "item_dome_c",
+  "rows": [
+   139,
+   140
+  ],
+  "level": [
+   4,
+   7
+  ],
+  "scenario": "act_cosmo_m2_dome_c",
+  "section": "act_cosmo_m2_dome_c@cosmo",
+  "start_bubble": 7,
+  "land_bubble": 9,
+  "roam_bubbles": [
+   9
+  ],
+  "gateway_bubble": 9,
+  "min_level": 7,
+  "max_level": null,
+  "where": "dome C, the Fallen fight (The Warmind)",
+  "tutorial_only": false,
+  "squads": 5,
+  "units_asked": 13,
+  "gate_rows": [
+   "85639451/4/0",
+   "85639451/4/47"
+  ],
+  "boss": {
+   "bubble": 9,
+   "slot": "85639451/1/16",
+   "name": "item_boss",
+   "units": [
+    [
+     "fallen_dreg",
+     "minor",
+     100.0
+    ],
+    [
+     "fallen_captain",
+     "minor",
+     250.0
+    ]
+   ],
+   "spawn_points": [
+    [
+     -578.7,
+     -305.2,
+     61.4
+    ],
+    [
+     -578.7,
+     -305.2,
+     61.4
+    ],
+    [
+     -578.7,
+     -305.2,
+     61.4
+    ]
+   ],
+   "table": "cosmo_boss_dome_c",
+   "legendary": [
+    2121,
+    "The Scholar"
+   ],
+   "curated": [
+    [
+     2088,
+     "Crypt Dweller SR1"
+    ],
+    [
+     2091,
+     "The Calming"
+    ],
+    [
+     2093,
+     "The Culling"
+    ]
+   ],
+   "armour_set": "notomorrow",
+   "ilvl": [
+    4,
+    7
+   ],
+   "stage": "cosmo_dome_c",
+   "respawn_s": 900
+  }
+ },
+ "array": {
+  "id": "array",
+  "name": "item_array",
+  "rows": [
+   144,
+   145
+  ],
+  "level": [
+   5,
+   8
+  ],
+  "scenario": "act_cosmo_m4_dome_c",
+  "section": "act_cosmo_m4_dome_c@cosmo",
+  "start_bubble": 6,
+  "land_bubble": 9,
+  "roam_bubbles": [
+   9,
+   8
+  ],
+  "gateway_bubble": 0,
+  "min_level": 8,
+  "max_level": null,
+  "where": "the Last Array's corridors and Hive assault (The Last Array)",
+  "tutorial_only": false,
+  "squads": 23,
+  "units_asked": 28,
+  "gate_rows": [],
+  "boss": {
+   "bubble": 9,
+   "slot": "85639457/1/30",
+   "name": "item_boss",
+   "units": [
+    [
+     "fallen_vandal",
+     "minor",
+     200.0
+    ],
+    [
+     "fallen_captain",
+     "minor",
+     250.0
+    ]
+   ],
+   "spawn_points": [
+    [
+     -611.8,
+     -322.9,
+     81.4
+    ],
+    [
+     -611.8,
+     -322.9,
+     81.4
+    ],
+    [
+     -611.8,
+     -322.9,
+     81.4
+    ]
+   ],
+   "table": "cosmo_boss_array",
+   "legendary": [
+    2101,
+    "Timur's Lash"
+   ],
+   "curated": [
+    [
+     2094,
+     "The Conduit"
+    ],
+    [
+     2097,
+     "The Crash"
+    ],
+    [
+     2095,
+     "The Cure"
+    ]
+   ],
+   "armour_set": "ironregalia",
+   "ilvl": [
+    5,
+    8
+   ],
+   "stage": "cosmo_array",
+   "respawn_s": 900
+  }
+ },
+ "crota": {
+  "id": "crota",
+  "name": "item_crota",
+  "rows": [
+   348,
+   346
+  ],
+  "level": [
+   10,
+   10
+  ],
+  "scenario": "cosmo_portal_2",
+  "section": "cosmo_portal_2@cosmo",
+  "start_bubble": 10,
+  "land_bubble": 10,
+  "roam_bubbles": [
+   10
+  ],
+  "gateway_bubble": 10,
+  "min_level": 10,
+  "max_level": null,
+  "where": "the Hive dome of the Jovian Complex and Omnigul's arena (the end of The Will of Crota)",
+  "tutorial_only": false,
+  "squads": 1,
+  "units_asked": 1,
+  "gate_rows": [
+   "7EDBC161/4/13",
+   "7EDBC161/4/21",
+   "7EDBC161/4/22",
+   "7EDBC161/4/23"
+  ],
+  "boss": {
+   "bubble": 10,
+   "slot": "74D68DD5/1/48",
+   "name": "item_boss",
+   "units": [
+    [
+     "hive_wizard",
+     "ultra",
+     null
+    ]
+   ],
+   "spawn_points": [],
+   "table": "cosmo_boss_crota",
+   "legendary": [
+    2106,
+    "Felwinter's Lie"
+   ],
+   "curated": [
+    [
+     2092,
+     "The Chance"
+    ],
+    [
+     2098,
+     "The Chosen"
+    ],
+    [
+     2104,
+     "Radegast's Fury"
+    ]
+   ],
+   "armour_set": "justicar",
+   "ilvl": [
+    10,
+    10
+   ],
+   "stage": "cosmo_crota",
+   "respawn_s": 900
+  }
+ },
+ "refinery": {
+  "id": "refinery",
+  "name": "item_refinery",
+  "rows": [
+   330,
+   329
+  ],
+  "level": [
+   18,
+   18
+  ],
+  "scenario": "act_cosmo_m5_refinery",
+  "section": "act_cosmo_m5_refinery@cosmo",
+  "start_bubble": 7,
+  "land_bubble": 19,
+  "roam_bubbles": [
+   19,
+   13
+  ],
+  "gateway_bubble": 19,
+  "min_level": 18,
+  "max_level": null,
+  "where": "the Refinery (expansion rows, level 18)",
+  "tutorial_only": false,
+  "squads": 12,
+  "units_asked": 16,
+  "gate_rows": [],
+  "boss": {
+   "bubble": 19,
+   "slot": "9E5185DB/1/3",
+   "name": "item_boss",
+   "units": [
+    [
+     "hive_trooper",
+     "minor",
+     125.0
+    ],
+    [
+     "hive_knight",
+     "minor",
+     450.0
+    ]
+   ],
+   "spawn_points": [
+    [
+     154.5,
+     -187.0,
+     9.0
+    ],
+    [
+     151.4,
+     -167.7,
+     9.0
+    ],
+    [
+     151.4,
+     -167.7,
+     9.0
+    ]
+   ],
+   "table": "cosmo_boss_refinery",
+   "legendary": [
+    2100,
+    "Perun's Fire"
+   ],
+   "curated": [
+    [
+     2096,
+     "The Calling"
+    ],
+    [
+     2109,
+     "Purifier VII"
+    ],
+    [
+     2111,
+     "Prestige IV"
+    ]
+   ],
+   "armour_set": "order",
+   "ilvl": [
+    18,
+    18
+   ],
+   "stage": "cosmo_refinery",
+   "respawn_s": 900
+  }
+ },
+ "rasputin": {
+  "id": "rasputin",
+  "name": "item_rasputin",
+  "rows": [
+   332,
+   331
+  ],
+  "level": [
+   18,
+   18
+  ],
+  "scenario": "act_cosmo_m6_rasputin",
+  "section": "act_cosmo_m6_rasputin@cosmo",
+  "start_bubble": 18,
+  "land_bubble": 17,
+  "roam_bubbles": [
+   17
+  ],
+  "gateway_bubble": 15,
+  "min_level": 18,
+  "max_level": null,
+  "where": "Rasputin's bunker (Siege of the Warmind, level 18)",
+  "tutorial_only": false,
+  "start_zone": "2EA8FB98",
+  "squads": 0,
+  "units_asked": 0,
+  "gate_rows": [],
+  "boss": {
+   "bubble": 17,
+   "slot": "60AA1F18/1/32",
+   "name": "item_boss",
+   "units": [
+    [
+     "hive_ogre",
+     "ultra",
+     null
+    ]
+   ],
+   "spawn_points": [],
+   "table": "cosmo_boss_rasputin",
+   "legendary": [
+    2107,
+    "Efrideet's Spear"
+   ],
+   "curated": [
+    [
+     2099,
+     "Silimar's Wrath"
+    ],
+    [
+     2114,
+     "Judgment VI"
+    ],
+    [
+     2112,
+     "Admonisher III"
+    ]
+   ],
+   "armour_set": "exile",
+   "ilvl": [
+    18,
+    18
+   ],
+   "stage": "cosmo_rasputin",
+   "respawn_s": 900
+  }
+ },
+ "command": {
+  "id": "command",
+  "name": "item_command",
+  "rows": [
+   428,
+   427
+  ],
+  "level": [
+   20,
+   20
+  ],
+  "scenario": "act_cosmo_m7_command",
+  "section": "act_cosmo_m7_command@cosmo",
+  "start_bubble": 7,
+  "land_bubble": 4,
+  "roam_bubbles": [
+   4,
+   15,
+   19
+  ],
+  "gateway_bubble": 19,
+  "min_level": 20,
+  "max_level": null,
+  "where": "the command centre (expansion rows, level 20)",
+  "tutorial_only": false,
+  "squads": 8,
+  "units_asked": 12,
+  "gate_rows": [],
+  "boss": {
+   "bubble": 15,
+   "slot": "7E8FD315/1/9",
+   "name": "item_boss",
+   "units": [
+    [
+     "fallen_servitor_major",
+     "major",
+     1400.0
+    ]
+   ],
+   "spawn_points": [
+    [
+     3.5,
+     -117.2,
+     -13.7
+    ]
+   ],
+   "table": "cosmo_boss_command",
+   "legendary": [
+    2102,
+    "Jolder's Hammer"
+   ],
+   "curated": [
+    [
+     2103,
+     "Skorri's Revenge"
+    ],
+    [
+     2115,
+     "Prudence II"
+    ],
+    [
+     2118,
+     "The Infinite Theorem"
+    ]
+   ],
+   "armour_set": "queens",
+   "ilvl": [
+    20,
+    20
+   ],
+   "stage": "cosmo_command",
+   "respawn_s": 900
+  }
+ },
+ "patrol_lookout": {
+  "id": "lookout",
+  "name": "item_lookout",
+  "patrol_boss": true,
+  "bubble": 4,
+  "slot": "2045EDED/1/7",
+  "units": [
+   [
+    "fallen_captain_ultra",
+    "ultra",
+    3000.0
+   ]
+  ],
+  "table": "cosmo_boss_lookout",
+  "legendary": [
+   2113,
+   "Crusader I"
+  ],
+  "curated": [
+   [
+    2105,
+    "Gheleon's Demise"
+   ],
+   [
+    2086,
+    "Deviant Gravity-A"
+   ]
+  ],
+  "armour_set": "watchers",
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_lookout",
+  "respawn_s": 900
+ },
+ "patrol_skywatch_ogre": {
+  "id": "skywatch_ogre",
+  "name": "item_skywatch_ogre",
+  "patrol_boss": true,
+  "bubble": 0,
+  "slot": "34E80EED/1/23",
+  "units": [
+   [
+    "hive_ogre_major",
+    "major",
+    1600.0
+   ],
+   [
+    "hive_knight_major",
+    "major",
+    800.0
+   ]
+  ],
+  "table": "cosmo_boss_skywatch_ogre",
+  "legendary": [
+   2110,
+   "Red Hand IX"
+  ],
+  "curated": [
+   [
+    2085,
+    "Venation III"
+   ],
+   [
+    2089,
+    "Hide and Seek-42"
+   ]
+  ],
+  "armour_set": "exodus",
+  "ilvl": [
+   4,
+   6
+  ],
+  "stage": "cosmo_skywatch_ogre",
+  "respawn_s": 900
+ }
+}

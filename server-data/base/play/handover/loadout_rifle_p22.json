@@ -1,0 +1,107 @@
+{
+ "titan": {
+  "equipped": {
+   "1": 199,
+   "2": 193,
+   "3": 195,
+   "4": 201,
+   "5": 197,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 776,
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "12": 856
+  },
+  "abilities": [
+   30,
+   2,
+   5,
+   7,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "hunter": {
+  "equipped": {
+   "1": 11,
+   "2": 5,
+   "3": 7,
+   "4": 13,
+   "5": 9,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 775,
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "12": 853
+  },
+  "abilities": [
+   31,
+   3,
+   6,
+   1,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "warlock": {
+  "equipped": {
+   "1": 387,
+   "2": 381,
+   "3": 383,
+   "4": 389,
+   "5": 385,
+   "6": {
+    "index": 3159,
+    "pattern": 22
+   },
+   "11": 892,
+   "0": 779,
+   "9": {
+    "index": 3084,
+    "pattern": 21
+   },
+   "10": 3090,
+   "12": 859
+  },
+  "abilities": [
+   23,
+   8,
+   13,
+   4,
+   11
+  ],
+  "perks": [
+   45,
+   46,
+   47
+  ]
+ },
+ "_comment": [
+  "orchestrator, 2026-10-03: subclass in slot 0 (Titan 776 Striker, Hunter 775 Gunslinger, Warlock 779 Voidwalker), the five ability entries [grenade, super, melee, jump, sprint] and the base perks [45, 46, 47]. Titan verified live (H42 rerun, F561); Hunter and Warlock read from their own talent grids (tester-2's dumps, R105 reply), not yet seen in the world. With ws_subclass_unlock=\"all\" (play/server_settings.txt) every ability is unlocked.",
+  "mitm-watcher, 2026-10-03 (orchestrator: ship and arsenal first): slot 9 = 3084 Arcadia Class Jumpship (the starter ship; hash 8E7BF3BA, the first of the pair 3084 / 3085 as for the starter armour) and slot 10 = 3090 Sparrow S-10 (hash 603AB101; resident at the class screen in bucket 13 / equipment slot 10, run H23b items_all_post_spawn_2.json). Equipment slots 9 ship / 10 vehicle by the slots' name hashes (game/ITEMS.md section 7). The ship's family-0 gear entry carries pattern 21 (game-modding R115 / game/arsenal.json: INFERRED, database 19 + 2); the sparrow's pattern is unknown and not sent (entry +0xA stays -1). Merge mode puts both into the empty slots of existing characters at their next login.",
+  "mitm-watcher, 2026-10-04 (orchestrator: customization): slot 12 = the class's emblem - Titan 856 Officer Crest, Hunter 853 Aspect of Blood, Warlock 859 Rune of the Disciple: the three emblems resident at the class screen (run H23b: bucket 25, equipment slot 12, instanced); which class each belongs to is INFERRED from their names. Merge mode gives it to existing characters at their next login (their slot 12 is empty).",
+  "orchestrator, 2026-10-04: default class emblems restored (slot 12) with the promotion of f1152def0, whose server knows emblems; tester-2 saw 856 on the character tab (F626)."
+ ]
+}

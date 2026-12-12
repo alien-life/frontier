@@ -1,0 +1,1566 @@
+{
+ "_source": "server/research/make_customization.py from research/refs/items/items_by_hash.tsv - do not edit",
+ "_slots": "12 emblem, 13 shader (game/ITEMS.md section 7); bucket = that of the slot, instanced",
+ "class_emblems": {
+  "titan": 856,
+  "hunter": 853,
+  "warlock": 859
+ },
+ "_class_emblems": "the three emblems resident at the class screen (run H23b); class by name INFERRED",
+ "emblems": [
+  {
+   "index": 853,
+   "hash": 855333071,
+   "name": "item_853",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 856,
+   "hash": 1723894001,
+   "name": "item_856",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 859,
+   "hash": 776529032,
+   "name": "item_859",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1549,
+   "hash": 1592588006,
+   "name": "item_1549",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1554,
+   "hash": 1592588003,
+   "name": "item_1554",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1586,
+   "hash": 1443409308,
+   "name": "item_1586",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1587,
+   "hash": 1325965968,
+   "name": "item_1587",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1588,
+   "hash": 1325965969,
+   "name": "item_1588",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1589,
+   "hash": 1325965970,
+   "name": "item_1589",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1594,
+   "hash": 2267965728,
+   "name": "item_1594",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1595,
+   "hash": 2267965729,
+   "name": "item_1595",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1600,
+   "hash": 2765416092,
+   "name": "item_1600",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1601,
+   "hash": 2765416093,
+   "name": "item_1601",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1602,
+   "hash": 2326927634,
+   "name": "item_1602",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1603,
+   "hash": 2326927635,
+   "name": "item_1603",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1608,
+   "hash": 2259618125,
+   "name": "item_1608",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1609,
+   "hash": 2259618124,
+   "name": "item_1609",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1610,
+   "hash": 3300361771,
+   "name": "item_1610",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1611,
+   "hash": 3300361770,
+   "name": "item_1611",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1612,
+   "hash": 1722936867,
+   "name": "item_1612",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1613,
+   "hash": 1722936866,
+   "name": "item_1613",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1614,
+   "hash": 1722936865,
+   "name": "item_1614",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1615,
+   "hash": 1722936864,
+   "name": "item_1615",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1616,
+   "hash": 1722936871,
+   "name": "item_1616",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1617,
+   "hash": 1722936870,
+   "name": "item_1617",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1618,
+   "hash": 1722936869,
+   "name": "item_1618",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1619,
+   "hash": 1722936868,
+   "name": "item_1619",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1620,
+   "hash": 1722936875,
+   "name": "item_1620",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1621,
+   "hash": 1722936874,
+   "name": "item_1621",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1622,
+   "hash": 3424247734,
+   "name": "item_1622",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1623,
+   "hash": 3424247735,
+   "name": "item_1623",
+   "tier": "Legendary",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1541,
+   "hash": 2840347249,
+   "name": "item_1541",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1542,
+   "hash": 2840347248,
+   "name": "item_1542",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1543,
+   "hash": 1600609907,
+   "name": "item_1543",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1544,
+   "hash": 1600609906,
+   "name": "item_1544",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1545,
+   "hash": 3357380906,
+   "name": "item_1545",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1546,
+   "hash": 3357380907,
+   "name": "item_1546",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1548,
+   "hash": 1592588005,
+   "name": "item_1548",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1550,
+   "hash": 1592588007,
+   "name": "item_1550",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1553,
+   "hash": 1592588002,
+   "name": "item_1553",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1555,
+   "hash": 1592588012,
+   "name": "item_1555",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1556,
+   "hash": 1592588013,
+   "name": "item_1556",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1557,
+   "hash": 1409854031,
+   "name": "item_1557",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1558,
+   "hash": 1409854030,
+   "name": "item_1558",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1559,
+   "hash": 1409854029,
+   "name": "item_1559",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1560,
+   "hash": 1409854028,
+   "name": "item_1560",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1565,
+   "hash": 1409854023,
+   "name": "item_1565",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1592,
+   "hash": 2267965734,
+   "name": "item_1592",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1593,
+   "hash": 2267965735,
+   "name": "item_1593",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1598,
+   "hash": 2765416090,
+   "name": "item_1598",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1599,
+   "hash": 2765416091,
+   "name": "item_1599",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1606,
+   "hash": 2259618123,
+   "name": "item_1606",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1607,
+   "hash": 2259618122,
+   "name": "item_1607",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1624,
+   "hash": 2211817409,
+   "name": "item_1624",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1625,
+   "hash": 2211817408,
+   "name": "item_1625",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1626,
+   "hash": 2211817411,
+   "name": "item_1626",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1627,
+   "hash": 2211817410,
+   "name": "item_1627",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1628,
+   "hash": 2211817413,
+   "name": "item_1628",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1629,
+   "hash": 2211817412,
+   "name": "item_1629",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1630,
+   "hash": 2211817415,
+   "name": "item_1630",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1631,
+   "hash": 2211817414,
+   "name": "item_1631",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1632,
+   "hash": 2211817417,
+   "name": "item_1632",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1633,
+   "hash": 2211817416,
+   "name": "item_1633",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1634,
+   "hash": 1230443376,
+   "name": "item_1634",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1635,
+   "hash": 1230443377,
+   "name": "item_1635",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1636,
+   "hash": 1230443378,
+   "name": "item_1636",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1637,
+   "hash": 1230443379,
+   "name": "item_1637",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1638,
+   "hash": 1230443380,
+   "name": "item_1638",
+   "tier": "Rare",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 862,
+   "hash": 2121165345,
+   "name": "item_862",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 863,
+   "hash": 2121165344,
+   "name": "item_863",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 864,
+   "hash": 2121165347,
+   "name": "item_864",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 865,
+   "hash": 2121165346,
+   "name": "item_865",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 866,
+   "hash": 2121165349,
+   "name": "item_866",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 867,
+   "hash": 2121165348,
+   "name": "item_867",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 868,
+   "hash": 2121165351,
+   "name": "item_868",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 869,
+   "hash": 2121165350,
+   "name": "item_869",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 870,
+   "hash": 2121165353,
+   "name": "item_870",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 871,
+   "hash": 2121165352,
+   "name": "item_871",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 872,
+   "hash": 668012624,
+   "name": "item_872",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 873,
+   "hash": 668012625,
+   "name": "item_873",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 874,
+   "hash": 668012626,
+   "name": "item_874",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 875,
+   "hash": 668012627,
+   "name": "item_875",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 876,
+   "hash": 668012628,
+   "name": "item_876",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 877,
+   "hash": 668012629,
+   "name": "item_877",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 878,
+   "hash": 668012630,
+   "name": "item_878",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 879,
+   "hash": 668012631,
+   "name": "item_879",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 880,
+   "hash": 668012632,
+   "name": "item_880",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 881,
+   "hash": 668012633,
+   "name": "item_881",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 882,
+   "hash": 718345513,
+   "name": "item_882",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 883,
+   "hash": 718345512,
+   "name": "item_883",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 884,
+   "hash": 718345515,
+   "name": "item_884",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 885,
+   "hash": 718345514,
+   "name": "item_885",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 886,
+   "hash": 718345517,
+   "name": "item_886",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 887,
+   "hash": 718345516,
+   "name": "item_887",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 888,
+   "hash": 718345519,
+   "name": "item_888",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 889,
+   "hash": 718345518,
+   "name": "item_889",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 890,
+   "hash": 718345505,
+   "name": "item_890",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 891,
+   "hash": 718345504,
+   "name": "item_891",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1547,
+   "hash": 1592588004,
+   "name": "item_1547",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1551,
+   "hash": 1592588000,
+   "name": "item_1551",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1552,
+   "hash": 1592588001,
+   "name": "item_1552",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1561,
+   "hash": 1409854027,
+   "name": "item_1561",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1562,
+   "hash": 1409854026,
+   "name": "item_1562",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1563,
+   "hash": 1409854025,
+   "name": "item_1563",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1564,
+   "hash": 1409854024,
+   "name": "item_1564",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1566,
+   "hash": 1409854022,
+   "name": "item_1566",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1567,
+   "hash": 1426631714,
+   "name": "item_1567",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1568,
+   "hash": 1426631715,
+   "name": "item_1568",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1569,
+   "hash": 1426631712,
+   "name": "item_1569",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1570,
+   "hash": 1426631713,
+   "name": "item_1570",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1571,
+   "hash": 1426631718,
+   "name": "item_1571",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1572,
+   "hash": 1426631719,
+   "name": "item_1572",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1573,
+   "hash": 1426631716,
+   "name": "item_1573",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1574,
+   "hash": 1426631717,
+   "name": "item_1574",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1575,
+   "hash": 1426631722,
+   "name": "item_1575",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1576,
+   "hash": 1426631723,
+   "name": "item_1576",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1577,
+   "hash": 1443409301,
+   "name": "item_1577",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1578,
+   "hash": 1443409300,
+   "name": "item_1578",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1579,
+   "hash": 1443409303,
+   "name": "item_1579",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1580,
+   "hash": 1443409302,
+   "name": "item_1580",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1581,
+   "hash": 1443409297,
+   "name": "item_1581",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1582,
+   "hash": 1443409296,
+   "name": "item_1582",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1583,
+   "hash": 1443409299,
+   "name": "item_1583",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1584,
+   "hash": 1443409298,
+   "name": "item_1584",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1585,
+   "hash": 1443409309,
+   "name": "item_1585",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1590,
+   "hash": 2267965732,
+   "name": "item_1590",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1591,
+   "hash": 2267965733,
+   "name": "item_1591",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1596,
+   "hash": 2765416088,
+   "name": "item_1596",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1597,
+   "hash": 2765416089,
+   "name": "item_1597",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1604,
+   "hash": 2259618121,
+   "name": "item_1604",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 1605,
+   "hash": 2259618120,
+   "name": "item_1605",
+   "tier": "Uncommon",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 854,
+   "hash": 855333070,
+   "name": "item_854",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 855,
+   "hash": 855333069,
+   "name": "item_855",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 857,
+   "hash": 1723894000,
+   "name": "item_857",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 858,
+   "hash": 1723894003,
+   "name": "item_858",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 860,
+   "hash": 776529033,
+   "name": "item_860",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  },
+  {
+   "index": 861,
+   "hash": 776529034,
+   "name": "item_861",
+   "tier": "Common",
+   "type": "Emblem",
+   "slot": 12
+  }
+ ],
+ "shaders": [
+  {
+   "index": 3007,
+   "hash": 4248210736,
+   "name": "item_3007",
+   "tier": "Common",
+   "type": "Restore Defaults",
+   "slot": 13
+  },
+  {
+   "index": 1804,
+   "hash": 3060686469,
+   "name": "item_1804",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1805,
+   "hash": 3060686468,
+   "name": "item_1805",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1806,
+   "hash": 3060686471,
+   "name": "item_1806",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1807,
+   "hash": 3060686470,
+   "name": "item_1807",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1808,
+   "hash": 861576217,
+   "name": "item_1808",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1809,
+   "hash": 861576216,
+   "name": "item_1809",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1810,
+   "hash": 861576219,
+   "name": "item_1810",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1811,
+   "hash": 861576218,
+   "name": "item_1811",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1812,
+   "hash": 3367786035,
+   "name": "item_1812",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1813,
+   "hash": 3367786034,
+   "name": "item_1813",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1814,
+   "hash": 4112903824,
+   "name": "item_1814",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1815,
+   "hash": 4112903825,
+   "name": "item_1815",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1816,
+   "hash": 4112903826,
+   "name": "item_1816",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1817,
+   "hash": 4112903827,
+   "name": "item_1817",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1818,
+   "hash": 594938645,
+   "name": "item_1818",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1819,
+   "hash": 594938644,
+   "name": "item_1819",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1820,
+   "hash": 3753095826,
+   "name": "item_1820",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1821,
+   "hash": 3753095827,
+   "name": "item_1821",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1822,
+   "hash": 1759332261,
+   "name": "item_1822",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1823,
+   "hash": 1759332260,
+   "name": "item_1823",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1824,
+   "hash": 1759332263,
+   "name": "item_1824",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1825,
+   "hash": 1759332262,
+   "name": "item_1825",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1830,
+   "hash": 407626698,
+   "name": "item_1830",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1831,
+   "hash": 407626699,
+   "name": "item_1831",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1837,
+   "hash": 194424265,
+   "name": "item_1837",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1838,
+   "hash": 194424264,
+   "name": "item_1838",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1839,
+   "hash": 194424267,
+   "name": "item_1839",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1840,
+   "hash": 194424266,
+   "name": "item_1840",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1841,
+   "hash": 194424269,
+   "name": "item_1841",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1842,
+   "hash": 194424268,
+   "name": "item_1842",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1843,
+   "hash": 194424271,
+   "name": "item_1843",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1844,
+   "hash": 194424270,
+   "name": "item_1844",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 2550,
+   "hash": 1906496743,
+   "name": "item_2550",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 2551,
+   "hash": 1906496742,
+   "name": "item_2551",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 2812,
+   "hash": 4033743764,
+   "name": "item_2812",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 2813,
+   "hash": 4033743765,
+   "name": "item_2813",
+   "tier": "Legendary",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1826,
+   "hash": 3720866502,
+   "name": "item_1826",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1827,
+   "hash": 3720866503,
+   "name": "item_1827",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1828,
+   "hash": 3720866500,
+   "name": "item_1828",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1829,
+   "hash": 3720866501,
+   "name": "item_1829",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1833,
+   "hash": 651681368,
+   "name": "item_1833",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1834,
+   "hash": 651681369,
+   "name": "item_1834",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1835,
+   "hash": 651681370,
+   "name": "item_1835",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1836,
+   "hash": 651681371,
+   "name": "item_1836",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1845,
+   "hash": 3671454768,
+   "name": "item_1845",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1846,
+   "hash": 3671454769,
+   "name": "item_1846",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1847,
+   "hash": 3671454770,
+   "name": "item_1847",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1848,
+   "hash": 3671454771,
+   "name": "item_1848",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1849,
+   "hash": 3671454772,
+   "name": "item_1849",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1850,
+   "hash": 3671454773,
+   "name": "item_1850",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1851,
+   "hash": 3671454774,
+   "name": "item_1851",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1852,
+   "hash": 3671454775,
+   "name": "item_1852",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1853,
+   "hash": 3671454776,
+   "name": "item_1853",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1854,
+   "hash": 3671454777,
+   "name": "item_1854",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1855,
+   "hash": 2949605651,
+   "name": "item_1855",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  },
+  {
+   "index": 1856,
+   "hash": 2949605650,
+   "name": "item_1856",
+   "tier": "Rare",
+   "type": "Armor Shader",
+   "slot": 13
+  }
+ ]
+}

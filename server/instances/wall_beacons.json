@@ -1,0 +1,94 @@
+{
+ "_about": "WALL-B (research/npe/NOTES_WALL_B.md): the Wall instance's spots, merged over beacons.json by handlers/instance_beacon_x360.py when a layer names this file in xdr_instance_beacon.extra_beacons_files (server/layers/wall.txt). The format is beacons.json's plus \"objectives\" (load_objectives).",
+ "entries": {
+  "wall": {
+   "label": "THE WALL",
+   "prompt": "ENTER THE WALL",
+   "pos": [
+    411.8,
+    -684.6,
+    9.4
+   ],
+   "bubble": 3,
+   "note": "DEFAULT spot until the user picks one: the Breach's north door (patrol bubble 3, spawn zone 10FF7418 - a spawn point of both the patrol and row 126: NOTES_WALL WALL-3 / WALL-10). The name THE WALL is a proposal."
+  }
+ },
+ "exits": {
+  "wall": {
+   "label": "LEAVE THE WALL",
+   "prompt": "LEAVE THE WALL",
+   "pos": [
+    411.8,
+    -684.6,
+    9.4
+   ],
+   "bubble": 3,
+   "bubbles": [
+    3
+   ],
+   "scenario": "act_cosmo_m0_highway@wall",
+   "arrive": "spawn",
+   "note": "the exit is the entry spot (PT6-A2): in row 126's scenario the same point is the garage's north door, past the finale (the end of the route). The arrival is the game's own spawn of the launch (the car graveyard's wake-up spot, bubble 14): instance_x360 reads only beacons.json for arrival spots, so it finds none here and does not teleport. The scenario is the variant section (xdr_instance own_sections), so the first mission never shows it."
+  }
+ },
+ "objectives": {
+  "wall_gate": {
+   "area": "wall",
+   "label": "OPEN THE GATE",
+   "prompt": "OPEN THE GATE",
+   "pos": [
+    409.6,
+    -789.21,
+    17.59
+   ],
+   "bubble": 3,
+   "radius_m": 4.5,
+   "active": {
+    "after": "wall_s2_shown",
+    "until": [
+     "wall_s2_done"
+    ]
+   },
+   "do": {
+    "cmd": "devices",
+    "args": [
+     3,
+     "FC0E45A3/4/4",
+     "1.0"
+    ],
+    "runner": "bubble"
+   },
+   "event": "wall_gate_open",
+   "once": true,
+   "note": "the user's mark (snapshot 20261023T185539Z), 0.6 m from the gate FC0E45A3/4/4; radius 4.5 m (the bars stop a body ~3.4 m north of the mark, WALL-3 (410.3, -785.8)). `devices 3 FC0E45A3/4/4 1.0` opened it live (WALL-3)."
+  },
+  "wall_enter": {
+   "area": "wall",
+   "label": "ENTER THE WALL",
+   "prompt": "ENTER THE WALL",
+   "pos": [
+    325.79,
+    -820.05,
+    3.8
+   ],
+   "bubble": 14,
+   "radius_m": 4.0,
+   "active": {
+    "after": "wall_s1_shown",
+    "until": [
+     "wall_s1_done"
+    ]
+   },
+   "do": {
+    "cmd": "transfer",
+    "args": [
+     3,
+     "68935472"
+    ],
+    "runner": "self"
+   },
+   "once": false,
+   "note": "the climb's fall-back (WALL-9: the doorway climb is unproven on foot): at the Wall's entrance (bubble 14, spawn zone 68935472) the hold moves the holder to the doorway inside (324.5, -795.7, 13.06) by `transfer 3 68935472` (live, wall-d1)."
+  }
+ }
+}

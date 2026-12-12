@@ -1,0 +1,549 @@
+{
+ "_comment": [
+  "refinery chain (act_cosmo_m5_refinery, row 329), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/refinery.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "9E5185DB/1/1",
+  "9E5185DB/1/10",
+  "9E5185DB/1/11",
+  "9E5185DB/1/2",
+  "9E5185DB/1/3",
+  "9E5185DB/1/6",
+  "9E5185DB/1/7",
+  "9E5185DB/1/8",
+  "9E5185DB/1/9"
+ ],
+ "boss_squad": "9E5185DB/1/3",
+ "start_bubble": 19,
+ "beats": [
+  {
+   "name": "refinery_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 19
+   },
+   "delay": 2.0,
+   "note": "s1: Secure the Refinery (0C9A2327/32/7), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "refinery_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 19,
+       "pos": [
+        175.4,
+        -202.7,
+        9.0
+       ],
+       "target": "9E5185DB/1/2"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 1
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+65213",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 2
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+130426",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_s1_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/1"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/2"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "refinery_s1_shown",
+     "delay": 240
+    }
+   ],
+   "note": "s1 ends: wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "refinery_s1_shown"
+  },
+  {
+   "name": "refinery_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "refinery_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: Hack Mesh Generator (0C9A2327/32/10), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "refinery_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 19,
+       "pos": [
+        82.15,
+        -139.78,
+        3.64
+       ],
+       "target": "0C9A2327/58/21"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+391278",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 7
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+456491",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 8
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+521704",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+586917",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 10
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+652130",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+717343",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_s2_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/6"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/7"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/8"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/9"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/10"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "9E5185DB/1/11"
+      }
+     ]
+    },
+    {
+     "event": "beat",
+     "name": "refinery_s2_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s2 ends: wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "refinery_s2_shown"
+  },
+  {
+   "name": "refinery_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "refinery_s2_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Secure the Refinery (0C9A2327/32/7), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "refinery_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 19,
+       "pos": [
+        154.5,
+        -187.0,
+        9.0
+       ],
+       "target": "9E5185DB/1/3"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "9E5185DB",
+      "type": 1,
+      "index": 3
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+195639",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2656142811,
+        "0x4": 3,
+        "0x6": 0
+       },
+       1,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "refinery_boss_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "9E5185DB/1/3",
+     "member": "0x18.4",
+     "at_least": 2,
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "refinery_boss_shown",
+     "delay": 720
+    }
+   ],
+   "note": "boss ends: wiped; fall-back 720 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "0C9A2327",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "refinery_boss_shown"
+  }
+ ]
+}

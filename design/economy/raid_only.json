@@ -1,0 +1,453 @@
+{
+ "_about": "Raid-only gear: never a decrypt result (fr2 tiered_decrypt skips these indices; economy_fr2.json decrypt.exclude_file). The user 2026-10-22: a Vex Mythoclast came out of a legendary primary engram - 'remove all raid drops from the engram drop pool'. Vault of Glass = every gear item of server/vault/loot_vault.json plus 1035 Mantic Zealot Greaves (VoG Hunter legs, missing from that table); Crota's End = the legendary gear of server/moon_raid_loot/loot_raid.json (its exotics are the general exotics and stay decryptable). The items stay in design/economy/pools_by_tier.json (its info block puts them in the server's catalog, and the raid loot generators read them from there), so the raids still drop them.",
+ "items": [
+  {
+   "index": 1026,
+   "name": "Prime Zealot Gloves",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1027,
+   "name": "Mantic Zealot Gloves",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1028,
+   "name": "Prime Zealot Cuirass",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1029,
+   "name": "Mantic Zealot Cuirass",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1030,
+   "name": "Shattered Vault Cloak",
+   "type": "Hunter Cloak",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1031,
+   "name": "Cloak of the Unfactorable",
+   "type": "Hunter Cloak",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1032,
+   "name": "Prime Zealot Helm",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1033,
+   "name": "Mantic Zealot Helm",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1034,
+   "name": "Prime Zealot Greaves",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1035,
+   "name": "Mantic Zealot Greaves",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1188,
+   "name": "Kabr's Brazen Grips",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1189,
+   "name": "Kabr's Defending Grasp",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1190,
+   "name": "Kabr's Wrath",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1191,
+   "name": "Kabr's Might",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1192,
+   "name": "Light of the Great Prism",
+   "type": "Titan Mark",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1193,
+   "name": "Order of the Lost Saint",
+   "type": "Titan Mark",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1194,
+   "name": "Battlecage of Kabr",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1195,
+   "name": "Faceguard of Kabr",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1196,
+   "name": "Kabr's Forceful Greaves",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1197,
+   "name": "Kabr's Lifegiving Treads",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1350,
+   "name": "Gloves of the Hezen Lords",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1351,
+   "name": "Grips of the Hezen Lords",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1352,
+   "name": "Cuirass of the Hezen Lords",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1353,
+   "name": "Robe of the Hezen Lords",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1354,
+   "name": "Fragment of the Prime",
+   "type": "Warlock Bond",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1355,
+   "name": "Captured Solar Remnant",
+   "type": "Warlock Bond",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1356,
+   "name": "Façade of the Hezen Lords",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1357,
+   "name": "Cowl of the Hezen Lords",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1358,
+   "name": "Tread of the Hezen Lords",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 1359,
+   "name": "Boots of the Hezen Lords",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2067,
+   "name": "Vex Mythoclast",
+   "type": "Fusion Rifle",
+   "tier": "Exotic",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2202,
+   "name": "Atheon's Epilogue",
+   "type": "Auto Rifle",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2203,
+   "name": "Praetorian Foil",
+   "type": "Fusion Rifle",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2204,
+   "name": "Fatebringer",
+   "type": "Hand Cannon",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2205,
+   "name": "Corrective Measure",
+   "type": "Machine Gun",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2206,
+   "name": "Praedyth's Timepiece",
+   "type": "Pulse Rifle",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2207,
+   "name": "Hezen Vengeance",
+   "type": "Rocket Launcher",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2208,
+   "name": "Vision of Confluence",
+   "type": "Scout Rifle",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2209,
+   "name": "Found Verdict",
+   "type": "Shotgun",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2210,
+   "name": "Praedyth's Revenge",
+   "type": "Sniper Rifle",
+   "tier": "Legendary",
+   "raid": "Vault of Glass"
+  },
+  {
+   "index": 2372,
+   "name": "Dogged Gage",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2373,
+   "name": "Relentless Harness",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2374,
+   "name": "Shroud of Flies",
+   "type": "Hunter Cloak",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2375,
+   "name": "Unyielding Casque",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2376,
+   "name": "Tireless Striders",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2440,
+   "name": "Willbreaker's Fists",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2441,
+   "name": "Willbreaker's Resolve",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2442,
+   "name": "Mark of the Pit",
+   "type": "Titan Mark",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2443,
+   "name": "Willbreaker's Watch",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2444,
+   "name": "Willbreaker's Greaves",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2508,
+   "name": "Deathsinger's Grip",
+   "type": "Gauntlets",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2509,
+   "name": "Deathsinger's Mantle",
+   "type": "Chest Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2510,
+   "name": "Bone Circlet",
+   "type": "Warlock Bond",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2511,
+   "name": "Deathsinger's Gaze",
+   "type": "Helmet",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2512,
+   "name": "Deathsinger's Herald",
+   "type": "Leg Armor",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2652,
+   "name": "Abyss Defiant",
+   "type": "Auto Rifle",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2653,
+   "name": "Light of the Abyss",
+   "type": "Fusion Rifle",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2654,
+   "name": "Word of Crota",
+   "type": "Hand Cannon",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2655,
+   "name": "Song of Ir Yût",
+   "type": "Machine Gun",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2656,
+   "name": "Oversoul Edict",
+   "type": "Pulse Rifle",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2657,
+   "name": "Hunger of Crota",
+   "type": "Rocket Launcher",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2658,
+   "name": "Fang of Ir Yût",
+   "type": "Scout Rifle",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2659,
+   "name": "Swordbreaker",
+   "type": "Shotgun",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  },
+  {
+   "index": 2660,
+   "name": "Black Hammer",
+   "type": "Sniper Rifle",
+   "tier": "Legendary",
+   "raid": "Crota's End"
+  }
+ ]
+}

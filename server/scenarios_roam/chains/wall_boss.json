@@ -1,0 +1,1482 @@
+{
+ "_comment": [
+  "wall_boss chain (act_cosmo_m0_highway, row 126) for consoles WITH the Wall overlay (research/npe/NOTES_WALL_O.md): written by research/npe/wall/make_wall_boss.py from server/scenarios_roam/chains/wall.json (gen_chains, specs/wall.json) - edit those.",
+  "Steps s1-s3 are the wave chain's; the finale places the Ultra Captain 5DFE907A/1/2 + escort 1/5, 1/6 (slots 453+ exist only with the overlay: handlers/wall_x360.py serves this file with the overlay slot list, to an all-holder fireteam only)."
+ ],
+ "fill_hold": [
+  "5DFE907A/1/2",
+  "5DFE907A/1/5",
+  "5DFE907A/1/6",
+  "FC0E45A3/1/21",
+  "FC0E45A3/1/24",
+  "FC0E45A3/1/38",
+  "FC0E45A3/1/42",
+  "FC0E45A3/1/44",
+  "FC0E45A3/1/47",
+  "FC0E45A3/1/49",
+  "FC0E45A3/1/51",
+  "FC0E45A3/1/53",
+  "FC0E45A3/1/55",
+  "FC0E45A3/1/56",
+  "FC0E45A3/1/58"
+ ],
+ "boss_squad": "5DFE907A/1/2",
+ "start_bubble": 14,
+ "beats": [
+  {
+   "name": "wall_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 14
+   },
+   "delay": 2.0,
+   "note": "s1: Enter The Wall (992BB471/32/3), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "wall_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 30
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": "$time"
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s1_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "992BB471/29/30",
+     "delay": 0.5
+    },
+    {
+     "event": "bubble",
+     "bubble": 3,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s1_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s1 ends: trigger; bubble; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "wall_s1_shown"
+  },
+  {
+   "name": "wall_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "wall_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: Find a weapon (992BB471/32/7), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "wall_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 3,
+       "pos": [
+        409.6,
+        -789.21,
+        17.59
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 4
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 39
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 1009737429,
+       "0x4": 44,
+       "0x6": 66
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 34
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s2_done",
+   "on": [
+    {
+     "event": "beat",
+     "name": "wall_gate_open",
+     "delay": 0.5
+    },
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "992BB471/29/34",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s2_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s2 ends: beat; trigger; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 4
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "requires": "wall_s2_shown"
+  },
+  {
+   "name": "wall_s3_show",
+   "on": {
+    "event": "beat",
+    "name": "wall_s2_done"
+   },
+   "delay": 1.0,
+   "note": "s3: Fight through the Wall (992BB471/32/14), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s3_shown",
+   "on": {
+    "event": "beat",
+    "name": "wall_s3_show"
+   },
+   "delay": 2.0,
+   "note": "s3 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 3,
+       "pos": [
+        430.0,
+        -713.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 104
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 106
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 107
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 108
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 110
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 111
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 112
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 114
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 115
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 116
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 118
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_s3_p1",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/108",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/21 from story beat fight1 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 21
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 1,
+       "0x4": [
+        1
+       ]
+      },
+      "0x44": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x4": [
+        1620998552
+       ]
+      },
+      "0x48": "$time+1369473",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 12,
+      "0x58": 9
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p2",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/110",
+      "FC0E45A3/29/118"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/24 from story beat wall2 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 24
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+1565112",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 10,
+      "0x58": 8
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 25
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p3",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/110",
+      "FC0E45A3/29/118"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/38 from story beat wall2 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 38
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2478094",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 14,
+      "0x58": 12
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 39
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p4",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/111",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/42 from story beat wall3 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 42
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2738946",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 7,
+      "0x58": 6
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 43
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p5",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/112",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/56 from story beat wall4 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 56
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3651928",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 21,
+      "0x58": 18
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 57
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p6",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/112",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/58 from story beat wall4 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 58
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 21,
+      "0x58": 18
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 59
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 60
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p7",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/114",
+      "FC0E45A3/29/104",
+      "FC0E45A3/29/115"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/44 from story beat wall5 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 44
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2869372",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 15,
+      "0x58": 13
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 45
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 46
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p8",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/114",
+      "FC0E45A3/29/104",
+      "FC0E45A3/29/115"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/47 from story beat wall5 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 47
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3065011",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 16,
+      "0x58": 14
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 48
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p9",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/114",
+      "FC0E45A3/29/104",
+      "FC0E45A3/29/115"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/49 from story beat wall5 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 49
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3195437",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 16,
+      "0x58": 14
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 50
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p10",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/116",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/51 from story beat wall6 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 51
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3325863",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 17,
+      "0x58": 15
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 52
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p11",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/116",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/53 from story beat wall6 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 53
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3456289",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 17,
+      "0x58": 15
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 54
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_p12",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "FC0E45A3/29/116",
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "FC0E45A3/1/55 from story beat wall6 when trigger",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 55
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 2,
+       "0x4": [
+        1,
+        1
+       ]
+      },
+      "0x44": 1,
+      "0x48": "$time+3586715",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 18,
+      "0x58": 16
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_s3_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/106",
+      "FC0E45A3/29/107"
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wall_s3_shown",
+     "delay": 450.0
+    }
+   ],
+   "note": "s3 ends: trigger; fall-back 450 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "wall_s3_shown"
+  },
+  {
+   "name": "wall_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "wall_s3_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Clear out the Fallen (992BB471/32/26), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 26
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "wall_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3); the Ultra Captain 5DFE907A/1/2 (the Wall overlay's bundle)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 26
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 3,
+       "pos": [
+        430.0,
+        -713.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5DFE907A",
+      "type": 1,
+      "index": 2
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+130426"
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_boss_p1",
+   "on": {
+    "event": "beat",
+    "name": "wall_boss_shown"
+   },
+   "delay": 4.0,
+   "note": "the Ultra Captain's escort 5DFE907A/1/5 (vandal), 1/6 (dreg, shank)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5DFE907A",
+      "type": 1,
+      "index": 5
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+326065"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5DFE907A",
+      "type": 1,
+      "index": 6
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 2,
+      "seed": "$time+391278"
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_boss_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "5DFE907A/1/2"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "5DFE907A/1/5"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "5DFE907A/1/6"
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "wall_boss_shown",
+     "delay": 900
+    }
+   ],
+   "note": "boss ends: the Ultra Captain and his escort wiped; fall-back as the wave's",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 26
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "wall_boss_shown"
+  }
+ ]
+}

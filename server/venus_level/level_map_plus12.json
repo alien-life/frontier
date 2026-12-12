@@ -1,0 +1,263 @@
+{
+ "_about": "P6 VENUS-LEVEL: the enemy level lever of Patrol Venus as data (research/impl/p6/NOTES_P6.md P6-2 / P6-5). The level of a squad's units is the level TABLE entry its cell tag's key names (table tag 0x80FF5507, package 0x3FA, entry 5383, class 0x808008B9, records {key, scope, f32 level} from +0x20). `by_key` gives the new level of the keys the patrol's squads use (30 of the table's 79); every other record is left as the disc has it (the raid's own keys 037938DF 0483DB73 9556F999 AE54646E D74C0B84 are 27-30). The rule (also implemented by tools/venus_level_cave.py): 8 <= L <= 14 -> L + 12, 20 <= L <= 22 -> L + 6, everything else unchanged. Numbers are PROPOSAL (GAME_DESIGN 4: enemies within about 4 levels of the players of the place; Venus patrol gear is effective level 21-24).",
+ "by_key": {
+  "0F20DB28": {
+   "bubbles": [
+    15
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 4
+  },
+  "0F68B457": {
+   "bubbles": [
+    4
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 18
+  },
+  "13FA6956": {
+   "bubbles": [
+    10
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 9
+  },
+  "18D033AE": {
+   "bubbles": [
+    4
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 9
+  },
+  "1AD5E415": {
+   "bubbles": [
+    15
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 7
+  },
+  "2642B9DC": {
+   "bubbles": [
+    9
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 7
+  },
+  "2B0497A7": {
+   "bubbles": [
+    5
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 5
+  },
+  "365FBB52": {
+   "bubbles": [
+    10
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 1
+  },
+  "3905A673": {
+   "bubbles": [
+    23
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 6
+  },
+  "3D06F231": {
+   "bubbles": [
+    13
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 4
+  },
+  "5AEB75F8": {
+   "bubbles": [
+    9
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 3
+  },
+  "66D09E68": {
+   "bubbles": [
+    9,
+    10
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 2
+  },
+  "66D09E6E": {
+   "bubbles": [
+    9
+   ],
+   "new": 24.0,
+   "old": 12.0,
+   "squads": 1
+  },
+  "66D09E6F": {
+   "bubbles": [
+    9
+   ],
+   "new": 25.0,
+   "old": 13.0,
+   "squads": 1
+  },
+  "6796A864": {
+   "bubbles": [
+    12
+   ],
+   "new": 28.0,
+   "old": 22.0,
+   "squads": 8
+  },
+  "69D0A325": {
+   "bubbles": [
+    4
+   ],
+   "new": 26.0,
+   "old": 20.0,
+   "squads": 1
+  },
+  "73EDB4E0": {
+   "bubbles": [
+    6
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 8
+  },
+  "7E6C4219": {
+   "bubbles": [
+    9
+   ],
+   "new": 25.0,
+   "old": 13.0,
+   "squads": 1
+  },
+  "7F10DA56": {
+   "bubbles": [
+    4
+   ],
+   "new": 25.0,
+   "old": 13.0,
+   "squads": 2
+  },
+  "8865F2D7": {
+   "bubbles": [
+    4
+   ],
+   "new": 25.0,
+   "old": 13.0,
+   "squads": 12
+  },
+  "9E5CD0CF": {
+   "bubbles": [
+    8
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "C23547E1": {
+   "bubbles": [
+    10
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 9
+  },
+  "C3EBD61C": {
+   "bubbles": [
+    20
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "D0D37FAF": {
+   "bubbles": [
+    10
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 12
+  },
+  "DE8CDE2F": {
+   "bubbles": [
+    10
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 13
+  },
+  "DEA676B5": {
+   "bubbles": [
+    0
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 8
+  },
+  "E2FA37F1": {
+   "bubbles": [
+    15
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 10
+  },
+  "EE38FD63": {
+   "bubbles": [
+    21
+   ],
+   "new": 22.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "F9934702": {
+   "bubbles": [
+    7
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 10
+  },
+  "FA6D5564": {
+   "bubbles": [
+    9
+   ],
+   "new": 23.0,
+   "old": 11.0,
+   "squads": 1
+  }
+ },
+ "ladder": {
+  "10": 22.0,
+  "11": 23.0,
+  "12": 24.0,
+  "13": 25.0,
+  "14": 26.0,
+  "20": 26.0,
+  "22": 28.0
+ },
+ "table": {
+  "class": "808008B9",
+  "entry": 5383,
+  "handle": "80FF5507",
+  "package": "3FA",
+  "records": 79,
+  "scope_none": "811C9DC5"
+ }
+}

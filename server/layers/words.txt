@@ -1,0 +1,19 @@
+# P4 WORDS layer (research/impl/PLAN_IMPL.md section 3, P4; research/impl/p4/NOTES_P4.md): the string-bank API for the other slices and, when a story frame
+# is named, the Venus story-beat engine. One RULE.KEY=JSON per line; `+=` merges so other layers can add to the same tables. Compose with:
+#   play_x360.sh ... --layer server/layers/words.txt
+#
+# What this layer does on its own: loads handlers/words_x360.py, which makes handlers/words_api.py's bank lookups available (they return nothing until
+# `tools/xtext.py bank build` has been run on this machine) and does nothing else. Text that shows ON SCREEN comes from the client side, not from this layer:
+# the text packs (content/text/*.json) are compiled by `tools/xtext.py build <pack>` into overlay packages and served by Xenia (XDR_CONTENT_OVERLAY, P10's
+# overlay + the signature boot patch). The orchestrator wires that; see research/impl/p4/NOTES_P4.md section 5.
+bap-gateway.xdr_handlers+=["words_x360.py"]
+
+# The bank built from your disc (default: content/build/text/bank.sqlite next to the server tree). Missing = lookups return None, nothing breaks.
+bap-gateway.xdr_words_bank="/rpcs3/XeniaDestiny/content/build/text/bank.sqlite"
+
+# The Venus story frame whose beats run: null (default; the user has not picked one, GAME_DESIGN 11b-1), or "venus_a" / "venus_b" / "venus_c"
+# (content/text/story/). Pick one with `--setting 'bap-gateway.xdr_words_story="venus_a"'` and build the matching card pack (story_venus_a ...).
+bap-gateway.xdr_words_story=null
+
+# Informational: the text pack ids the client side was built with (logged once at install).
+bap-gateway.xdr_words_packs=[]

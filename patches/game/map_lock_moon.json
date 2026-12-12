@@ -1,0 +1,27 @@
+{
+ "format": "xdr-patch/1",
+ "build": 41375,
+ "platform": "x360",
+ "pkg": "map",
+ "about": "CROTA staging: EXPLORE THE MOON (row 41) added to the PT2-E lock - one bitmap byte (word 1, bit 9 = row 41; make_map_lock.py) stacked on map_lock.json, whose own byte there is 0xF5. Load it AFTER map_lock.json: without it the site reads 0x00, the patch is refused and row 41 stays locked. Enabled by XDR_MAP_LOCK_MOON=on (research/crota/PLAN_STAGING_MOON.md).",
+ "stacks_on": ["map_lock.json"],
+ "layer": "server/layers/moon.txt",
+ "default_on": false,
+ "patches": [
+  {
+   "name": "map_lock_open_41",
+   "group": "map_lock_moon",
+   "trigger": "boot",
+   "kind": "data",
+   "sites": [
+    {
+     "addr": "0x833251A6",
+     "orig": "F5",
+     "new": "F7",
+     "notes_site": "open-row bitmap of map_lock_gate's cave: word 1 0x..F5 -> 0x..F7 sets bit 9 (row 41)"
+    }
+   ],
+   "status": "INFERRED"
+  }
+ ]
+}

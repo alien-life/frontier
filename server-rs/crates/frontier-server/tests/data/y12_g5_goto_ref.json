@@ -1,0 +1,125 @@
+{
+ "cases": [
+  {
+   "admin": "F",
+   "bubble": 8,
+   "commands": {
+    "A": [],
+    "F": [
+     {
+      "character": 24,
+      "cmd": "transfer",
+      "machine": "5c000000000000f2",
+      "member": 1,
+      "player": "24",
+      "serial": "admin:j1:transfer",
+      "why": "player 24 = member 1"
+     }
+    ]
+   },
+   "memberships": {
+    "A": {
+     "bubble": 64,
+     "state": 1
+    },
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "orders": {
+    "A": {
+     "bubble": 64,
+     "state": 1
+    },
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "settings": {
+    "ah_bubble_protocol": "bt2"
+   },
+   "took": "F"
+  },
+  {
+   "admin": "A",
+   "bubble": 8,
+   "commands": {
+    "A": [
+     {
+      "character": 22,
+      "cmd": "transfer",
+      "machine": "5c000000000000a1",
+      "member": 0,
+      "player": "22",
+      "serial": "admin:j1:transfer",
+      "why": "player 22 = member 0"
+     }
+    ],
+    "F": []
+   },
+   "memberships": {
+    "A": {
+     "bubble": 64,
+     "state": 1
+    },
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "orders": {
+    "A": {
+     "bubble": 64,
+     "state": 1
+    },
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "settings": {
+    "ah_bubble_protocol": "bt2"
+   },
+   "took": "A"
+  },
+  {
+   "admin": "F",
+   "bubble": 8,
+   "commands": {
+    "A": [],
+    "F": [
+     {
+      "character": 24,
+      "cmd": "transfer",
+      "machine": "5c000000000000f2",
+      "member": 1,
+      "player": "24",
+      "serial": "admin:j1:transfer",
+      "why": "player 24 = member 1"
+     }
+    ]
+   },
+   "memberships": {
+    "A": {
+     "bubble": 64,
+     "state": 1
+    },
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "orders": {
+    "A": null,
+    "F": {
+     "bubble": 64,
+     "state": 1
+    }
+   },
+   "settings": {},
+   "took": "F"
+  }
+ ]
+}

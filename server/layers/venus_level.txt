@@ -1,0 +1,19 @@
+# P6 VENUS-LEVEL layer (frontier build, 2026-10-10/11; research/impl/p6/NOTES_P6.md): the Venus public events and the server side of the enemy-level lever.
+# Compose with: play_x360.sh ... --layer server/layers/venus.txt --layer server/layers/venus_level.txt   (a session without this layer is unchanged)
+#
+# Public events (FR3-I8): the seven disc events, run by the server per area (handlers/venus_events_x360.py; data server/venus_events/events.json and the waves as sandbox forms in
+# sandbox_venus_events.json, both built by research/impl/p6/p6_events_build.py): the player stands in an area for first_after_s, the disc's "EVENT INCOMING" banner shows for warn_s,
+# the waves come as the squads before them are wiped, a completed event pays its reward table (P1's fr2:venus_event, else p6:venus_event below) 1-3 times by the time used and
+# emits `public_event`; a failed or abandoned one takes its squads back. Events: vex_block_cliffs, vex_block_citadel, skirmish_commons, pike_gang_caves, tank_drop_caves,
+# dropship_caves (boss_path_citadel is experimental: list it in "events" to try it). Needs the Venus launch layer (server/layers/venus.txt).
+bap-gateway.xdr_handlers_early+=["venus_level_x360.py", "venus_events_x360.py"]
+bap-gateway.xdr_earth_overlay+=["scenarios", "sandbox"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/venus_events/sandbox_venus_events.json"]
+bap-gateway.xdr_venus_events={"file": "/rpcs3/XeniaDestiny/server/venus_events/events.json", "scenario": "venus_patrols_1", "first_after_s": 120, "cooldown_s": 600, "warn_s": 45, "reward_table": "fr2:venus_event", "reward_fallback": "p6:venus_event"}
+# the fallback reward when the economy layer is not composed (the table P1 ships is fr2:venus_event: engrams, Glimmer, reputation 121)
+bap-gateway.ws_loot_tables+={"p6:venus_event": {"_what": "P6 Venus public event, the table used when the FR2 economy is not composed", "xp": 60, "currency": {"index": 899, "min": 150, "max": 300}, "rolls": 1, "drops": [{"weight": 100, "_what": "nothing"}]}}
+# the enemy-level lever: a CLIENT change; the server only knows what the levels are (handlers/venus_level_x360.py logs the area's expected enemy levels on entering a Venus bubble).
+# Status after five live sessions (research/impl/p6/NOTES_P6.md P6-8, P6-9): the CONTENT route (the changed level table of package 0x3FA as a P10 overlay, research/impl/p6/p6_overlay_build.py, XDR_CONTENT_OVERLAY +
+# the signature bypass pokes) is built and verified offline but NOT proven in the game (the one session that carried it died with exit 139 in the first world, cause open); the boot CAVE
+# (patches/game/venus_level_boot.json) was applied and is INERT (units still 10/12/14). Nothing in this layer changes a level by itself: "lever" is only what the log line assumes.
+bap-gateway.xdr_venus_level={"map": "/rpcs3/XeniaDestiny/server/venus_level/level_map.json", "lever": "none", "scenario": "venus_patrols_1"}

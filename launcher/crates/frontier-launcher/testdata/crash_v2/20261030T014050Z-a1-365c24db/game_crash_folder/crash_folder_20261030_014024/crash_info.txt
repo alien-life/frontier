@@ -1,0 +1,34 @@
+stack:
+session_id:
+Fri_10302026_013454_000001@xe@pn-Guardian1@02000A630003
+halt:
+  RELEASE_VHALT
+halt information:
+  Injecting an update into gameworld with a blank update mask.
+fatal error detected, current status was:
+    version: live tiger_final release xenon 41375.14.07.03.1501.live 14.07.03 1501
+    defrag_mode: 2
+    running from dvd: yes
+    session_id: Fri_10302026_013454_000001@xe@pn-Guardian1@02000A630003
+    state:: activity:in_world
+    silo_id: 0
+    signon_server_reported_content_version: none reported
+    change-world: loaded city_tower_default1
+    game_instance: 8EF2AF2AAE1C9BA9
+    game_tick: time 4839
+    activity_tier: e_activity_tier.one
+    activity-slice-set-index: 24
+    map-slice-set-index: 3
+    in-public-bubble: false
+    activity_host_fireteam_is_connected: yes
+    activity_host_last_fireteam_session_id: destiny_re_local_host
+    system_milliseconds: time 331599
+    timezone_seconds_offset_from_UTC: 0
+    is_current_bubble_authority: false
+    system_version: 2.65535.65535.00
+    crash_folder_location: cache1:\temp\crash_folder\crash_folder_20261030_014024\
+    primary_bap_server_ip_address: 198.19.0.1
+    primary_bap_server_port: 7500
+    player_position_x: -2.316716
+    player_position_y: 37.334812
+    player_position_z: -6.676828

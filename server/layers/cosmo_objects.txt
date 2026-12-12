@@ -1,0 +1,16 @@
+# PT-C layer (playtest 2026-10-12, notes 5-7; research/playtest/NOTES_PTC.md). One RULE.KEY=JSON per line; `+=` merges. Compose AFTER the Cosmodrome layer:
+#   play_x360.sh ... --layer server/layers/cosmodrome.txt --layer server/layers/cosmo_objects.txt --chain-pokes
+# What it does (handlers/cosmo_objects_x360.py; nothing is sent unless the layer is composed):
+#   patrol_bubbles  the patrol's bubbles that the hand-over dir lacks (1 5 10 14 15 16 17 18 21) are served from server/scenarios_roam/patrol_bubbles/
+#                   (a40's own files win where they exist): the Grottos (bubble 15) get a snapshot.
+#   sandbox_rows    the Grottos' squads (bubble 15 of the patrol) and the free-roam doors that the mission scripts open at the bubble's entry
+#                   (the Refinery's pod door 9E5185DB/4/20 in bubble 19, the Hive dome's door and gate 41D61614/4/0 and /4/46 in bubble 8, Dome C's
+#                   basement door 85639451/4/0 and 85639451/4/47 in bubble 9): server/scenarios_roam/roam_objects.json.
+#   (PT4 B1-B2, 2026-10-15; NOTES_PT4B.md) the Lunar Complex (activity 135) is removed from the free-roam data; the patrol's Terrestrial Complex doors
+#                   (07DE2805/4/0 and /4/1, bubble 9) are open rows of the patrol's own extras (beat pt4_terrestrial_doors in sandbox_roam.json, built by
+#                   tools/cosmo_build.py from the mission scripts), not a row of this file.
+#   instance_fill   (PT2-C, 2026-10-13; NOTES_PT2C.md) the free-roam areas (activity 140 ... 427, cosmo_portal_2) get the open world's squads in every
+#                   patrol bubble they do not populate themselves (the patrol's 2 3 4 9 12 13 15 19 20 minus each area's own bubbles and the squads behind
+#                   a closed door): the data's "fill" key in roam_objects.json. The patrol's bubbles 0 6 7 11 are already copied by the area sections.
+bap-gateway.xdr_handlers+=["cosmo_objects_x360.py"]
+bap-gateway.xdr_cosmo_objects={"features":["patrol_bubbles","sandbox_rows","instance_fill"],"data":"/rpcs3/XeniaDestiny/server/scenarios_roam/roam_objects.json","patrol_dir":"/rpcs3/XeniaDestiny/server/scenarios_roam/patrol_bubbles"}

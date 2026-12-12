@@ -1,0 +1,40 @@
+{
+  "duration_s": 347,
+  "exit": {
+    "code": 1,
+    "signal": null
+  },
+  "info": {
+    "ended": "20261030T014040Z",
+    "gpu": "AMD Radeon RX 6700 XT (RADV NAVI22)",
+    "kind": "exit_code",
+    "launcher": "0.1.0-alpha.8 prod",
+    "note": "",
+    "os": "Ubuntu 22.04.5 LTS, kernel 6.8.0-138-generic",
+    "reason": "exit code 1",
+    "session": "20261030T013453Z",
+    "xenia": "feace2121dec"
+  },
+  "schema": "frontier-crash/1",
+  "settings": {
+    "audio": true,
+    "draw_scale": 2,
+    "extra_args": "",
+    "fov": 105,
+    "fullscreen": false,
+    "gpu_index": -1,
+    "resolution": "1080p",
+    "scale_cap": null,
+    "smooth_shaders": true,
+    "upscale": "Native",
+    "vsync": true
+  },
+  "system": {
+    "arch": "x86_64",
+    "cpu": "AMD Ryzen 7 3700X 8-Core Processor",
+    "gpu": "AMD Radeon RX 6700 XT (RADV NAVI22)",
+    "os": "Ubuntu 22.04.5 LTS, kernel 6.8.0-138-generic",
+    "ram_mb": 32018,
+    "threads": 16
+  }
+}

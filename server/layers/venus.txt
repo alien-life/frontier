@@ -1,0 +1,22 @@
+# P5 VENUS-WORLD (frontier build, 2026-10-10; research/impl/p5/NOTES_P5.md): Patrol Venus as the persistent frontier.
+# Compose with: play_x360.sh ... --layer server/layers/venus.txt   (a session without this layer is unchanged)
+#
+# Launch layer (FR3-I1 / I2 / I3):
+#  * the character flags: 68 makes row 42 (Patrol Venus) visible and launchable; 57 (the Moon-patrol flag) makes the VENUS planet appear on the orbit
+#    map (research/impl/p5/NOTES_P5.md P5-2: flag 68 alone draws no Venus). The route is SET DESTINATION > VENUS (Ishtar Sink) > EXPLORE VENUS > LAUNCH.
+#    57 also exposes rows 41 / 150 / 151 / 201 / 202, which no directory serves: handlers/venus_launch_x360.py gives them Patrol Venus as a stand-in
+#    (research/impl/p5/venus_rows_check.py lists them from the client's own availability rule).
+#  * the scenario `venus_patrols_1` is served from the directory built offline from the disc (server/scenarios_dest/, start zone = the Cliffs' own
+#    spawn zone), the Earth overlay lays our sandbox sections over the session's.
+bap-gateway.xdr_earth_overlay+=["scenarios", "sandbox"]
+bap-gateway.xdr_earth_scenarios_extra+=["/rpcs3/XeniaDestiny/server/scenarios_dest"]
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/scenarios_dest/sandbox_venus.json"]
+bap-gateway.ws_character_unlocks+={"68": 2, "57": 2}
+bap-gateway.xdr_handlers_early+=["venus_launch_x360.py"]
+bap-gateway.xdr_venus={"standins": [41, 150, 151, 201, 202], "scenario": "venus_patrols_1"}
+
+# The persistent world (FR3-I7, handlers/fr3_world*.py): per area a control meter per side; a player's kill moves it (minor 1 / major 3 / elite 10 x 0.8,
+# `gain` multiplies), an area flips to the guardians at 20 and is retaken at 50; the enemy pushes back 1 point per 5 minutes of play (a quarter of
+# that while nobody plays, up to a day). The state file survives server restarts. Population: units per cell `density`, wiped squads come back after the
+# area's own seconds; HUD lines announce a flip; events: kill, area_flip (xdr_events).
+bap-gateway.xdr_fr3_world={"file": "/rpcs3/destiny_re/server/state/fr3_world.json", "squadmap": "/rpcs3/XeniaDestiny/server/scenarios_dest/venus_squadmap.json", "scenario": "venus_patrols_1", "gain": 1.0, "density": 2, "tick_s": 20, "hud": true, "live": true}

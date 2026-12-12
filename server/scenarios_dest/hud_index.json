@@ -1,0 +1,374 @@
+[
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/0",
+  "name": "venus_patrols_controller._meta_objective",
+  "form": "fr3_hud_01F44D54_0"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/12",
+  "name": "patrol_kill_enemy._player_objective",
+  "form": "fr3_hud_01F44D54_12"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/13",
+  "name": "patrol_kill_enemy_1._player_objective",
+  "form": "fr3_hud_01F44D54_13"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/14",
+  "name": "patrol_loot_vex_all_armor_a._player_objective",
+  "form": "fr3_hud_01F44D54_14"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/16",
+  "name": "patrol_loot_vex_all_armor_b._player_objective",
+  "form": "fr3_hud_01F44D54_16"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/18",
+  "name": "patrol_loot_vex_all_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_18"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/20",
+  "name": "patrol_loot_vex_goblin_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_20"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/23",
+  "name": "patrol_loot_vex_harpy_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_23"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/27",
+  "name": "patrol_loot_vex_hob_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_27"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/31",
+  "name": "patrol_loot_vex_minotaur_armor._player_objective",
+  "form": "fr3_hud_01F44D54_31"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/37",
+  "name": "patrol_loot_vex_minotaur_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_37"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/43",
+  "name": "patrol_loot_vex_multi_armor_a._player_objective",
+  "form": "fr3_hud_01F44D54_43"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/48",
+  "name": "patrol_loot_vex_multi_armor_b._player_objective",
+  "form": "fr3_hud_01F44D54_48"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/54",
+  "name": "patrol_loot_fallen_vandal_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_54"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/63",
+  "name": "patrol_loot_fallen_all_weapon._player_objective",
+  "form": "fr3_hud_01F44D54_63"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/65",
+  "name": "patrol_loot_fallen_all_armor_a._player_objective",
+  "form": "fr3_hud_01F44D54_65"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/67",
+  "name": "patrol_loot_fallen_dreg_armor._player_objective",
+  "form": "fr3_hud_01F44D54_67"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/70",
+  "name": "patrol_loot_fallen_multi_armor._player_objective",
+  "form": "fr3_hud_01F44D54_70"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/81",
+  "name": "patrol_loot_fallen_shank_armor._player_objective",
+  "form": "fr3_hud_01F44D54_81"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/86",
+  "name": "patrol_kill_vip_mino_eng._player_objective",
+  "form": "fr3_hud_01F44D54_86"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/87",
+  "name": "patrol_kill_vip_hobgob_eng._player_objective",
+  "form": "fr3_hud_01F44D54_87"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/88",
+  "name": "patrol_kill_vip_serv_ent._player_objective",
+  "form": "fr3_hud_01F44D54_88"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/89",
+  "name": "patrol_kill_vip_mino_ent._player_objective",
+  "form": "fr3_hud_01F44D54_89"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/90",
+  "name": "patrol_kill_vip_serv_arc._player_objective",
+  "form": "fr3_hud_01F44D54_90"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/91",
+  "name": "patrol_kill_vip_shank_arc._player_objective",
+  "form": "fr3_hud_01F44D54_91"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/92",
+  "name": "patrol_kill_vip_mino_low._player_objective",
+  "form": "fr3_hud_01F44D54_92"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/93",
+  "name": "patrol_kill_vip_hobgob_low._player_objective",
+  "form": "fr3_hud_01F44D54_93"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/94",
+  "name": "patrol_kill_vip_capt_sou._player_objective",
+  "form": "fr3_hud_01F44D54_94"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/95",
+  "name": "patrol_kill_vip_vand_sou._player_objective",
+  "form": "fr3_hud_01F44D54_95"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/96",
+  "name": "patrol_scan_nm._player_objective",
+  "form": "fr3_hud_01F44D54_96"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/98",
+  "name": "patrol_scan_nm_1._player_objective",
+  "form": "fr3_hud_01F44D54_98"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/100",
+  "name": "patrol_scan_fwc._player_objective",
+  "form": "fr3_hud_01F44D54_100"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/102",
+  "name": "patrol_scan_fwc_1._player_objective",
+  "form": "fr3_hud_01F44D54_102"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/104",
+  "name": "patrol_scan_do._player_objective",
+  "form": "fr3_hud_01F44D54_104"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/106",
+  "name": "patrol_scan_do_1._player_objective",
+  "form": "fr3_hud_01F44D54_106"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/108",
+  "name": "patrol_scan_crypt._player_objective",
+  "form": "fr3_hud_01F44D54_108"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/110",
+  "name": "patrol_scan_crypt_1._player_objective",
+  "form": "fr3_hud_01F44D54_110"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/112",
+  "name": "patrol_scan_ship._player_objective",
+  "form": "fr3_hud_01F44D54_112"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/114",
+  "name": "patrol_scan_ship_1._player_objective",
+  "form": "fr3_hud_01F44D54_114"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/116",
+  "name": "patrol_scan_weap._player_objective",
+  "form": "fr3_hud_01F44D54_116"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/118",
+  "name": "patrol_scan_weap_1._player_objective",
+  "form": "fr3_hud_01F44D54_118"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/120",
+  "name": "patrol_scan_shader._player_objective",
+  "form": "fr3_hud_01F44D54_120"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/122",
+  "name": "patrol_scan_shader_1._player_objective",
+  "form": "fr3_hud_01F44D54_122"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/124",
+  "name": "patrol_sighting_shat._player_objective",
+  "form": "fr3_hud_01F44D54_124"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/126",
+  "name": "patrol_sighting_shat_1._player_objective",
+  "form": "fr3_hud_01F44D54_126"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/128",
+  "name": "patrol_sighting_caldera._player_objective",
+  "form": "fr3_hud_01F44D54_128"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/130",
+  "name": "patrol_sighting_warpruins._player_objective",
+  "form": "fr3_hud_01F44D54_130"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/132",
+  "name": "patrol_sighting_headlands._player_objective",
+  "form": "fr3_hud_01F44D54_132"
+ },
+ {
+  "bubble": 10,
+  "slot": "01F44D54/32/134",
+  "name": "patrol_sighting_plaza._player_objective",
+  "form": "fr3_hud_01F44D54_134"
+ },
+ {
+  "bubble": 10,
+  "slot": "900B8F02/32/0",
+  "name": "pf_event_vex_block[0].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_900B8F02_0"
+ },
+ {
+  "bubble": 10,
+  "slot": "900B8F02/32/43",
+  "name": "pf_event_vex_block[1].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_900B8F02_43"
+ },
+ {
+  "bubble": 10,
+  "slot": "900B8F02/32/86",
+  "name": "pf_event_vex_block[2].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_900B8F02_86"
+ },
+ {
+  "bubble": 4,
+  "slot": "5E4D227E/32/0",
+  "name": "pf_event_vex_block[0].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_5E4D227E_0"
+ },
+ {
+  "bubble": 4,
+  "slot": "5E4D227E/32/43",
+  "name": "pf_event_vex_block[1].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_5E4D227E_43"
+ },
+ {
+  "bubble": 4,
+  "slot": "5E4D227E/32/86",
+  "name": "pf_event_vex_block[2].pf_preset.po_event_vex_block",
+  "form": "fr3_hud_5E4D227E_86"
+ },
+ {
+  "bubble": 4,
+  "slot": "5E4D227E/32/131",
+  "name": "pf_event_patrol[0].pf_preset.po_event_patrol",
+  "form": "fr3_hud_5E4D227E_131"
+ },
+ {
+  "bubble": 4,
+  "slot": "5E4D227E/32/153",
+  "name": "pf_event_patrol[1].pf_preset.po_event_patrol",
+  "form": "fr3_hud_5E4D227E_153"
+ },
+ {
+  "bubble": 9,
+  "slot": "5617FD19/32/0",
+  "name": "pf_event_tank_drop[0].pf_preset.po_event_tank",
+  "form": "fr3_hud_5617FD19_0"
+ },
+ {
+  "bubble": 9,
+  "slot": "5617FD19/32/43",
+  "name": "pf_event_dropship_multipoint_fallen[0].pf_preset.po_event_dropship_multipoint",
+  "form": "fr3_hud_5617FD19_43"
+ },
+ {
+  "bubble": 15,
+  "slot": "6B779E60/32/0",
+  "name": "pf_event_skirmish[0].pf_preset.po_event_skirmish_intro",
+  "form": "fr3_hud_6B779E60_0"
+ },
+ {
+  "bubble": 15,
+  "slot": "6B779E60/32/1",
+  "name": "pf_event_skirmish[0].pf_preset.po_event_skirmish_mid",
+  "form": "fr3_hud_6B779E60_1"
+ },
+ {
+  "bubble": 15,
+  "slot": "6B779E60/32/2",
+  "name": "pf_event_skirmish[0].pf_preset.po_event_skirmish_end",
+  "form": "fr3_hud_6B779E60_2"
+ }
+]

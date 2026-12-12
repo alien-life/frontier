@@ -1,0 +1,24 @@
+# CROTA-E2 MOON INFILTRATE layer (2026-10-22; research/crota/NOTES_INFIL1.md): the world event INFILTRATE THE COMPOUND in Patrol the Moon (row 41,
+# moon_patrols_1), bubble 2 HELLMOUTH, at the user's mark infiltrate_the_compound (research/crota/MOON_SPOTS.md: (-168.27, -135.80, 12.94); "the event
+# should fill the entire immediate area with patroling enemies, the goal is to get to my target location and hold it for 10 seconds").
+# OPT-IN. Compose AFTER server/layers/moon.txt (it serves the scenario and the population); the banners and the waypoint need the notice hub (the
+# frontier's instance layers, --frontier on); the Spinmetal reward needs moon_loot.txt:
+#   play_x360.sh ... --frontier on --layer server/layers/moon.txt --layer server/layers/moon_loot.txt --layer server/layers/moon_infiltrate.txt
+#   (a session without this layer is unchanged)
+# Handler: handlers/moon_infiltrate_x360.py. Data: server/moon_infiltrate/compound.json (research/crota/infil/infil_data.py, from the disc decode).
+#  * when: a member settled 12 s in bubble 2 comes within 150 m of the target (the server polls `where` over the notice link every 2 s), or 90 s
+#    after the first settle; then not again for 480 s; never while another event (the defend machine's) runs in bubble 2 of that instance.
+#  * start: the bubble's own population is taken back (the host's clear form, remembered); 9 Fallen squads (25 units, one per cell) are placed on
+#    the village's AI objectives and patrol: every 20-32 s each living squad gets the next waypoint of its route (a TASK CHANGE: objective + task,
+#    +0x54 = the task's c), across the deck (next to the target), the village front / middle / flats / roof, the sniper perch, the bridge and the
+#    disc's own patrol hill; a wiped squad comes back after 45 s on its current waypoint. The banner INFILTRATE THE COMPOUND and the overlay
+#    waypoint INFILTRATE on the target.
+#  * goal: stand within 5 m (horizontal; 4 m vertical) of the target for 10 s of continuous `where` reads (a 0.5 s poll): HOLD THE POSITION with
+#    a 10 s countdown; leaving, dying or a 2.5 s gap in the reads breaks it (POSITION LOST). 300 s to do it (a reminder at 60 s left); no member
+#    in the bubble for 30 s abandons it.
+#  * end: complete -> COMPOUND INFILTRATED, every participant 1 roll of the Moon chest (2-4 Spinmetal, 40-80 Glimmer) and 1 of the frontier's
+#    event table (fr2:cosmo_event, else event_complete / squad_kill), the holder 1 more Moon chest roll; public_event per participant. Every end:
+#    the event's squads taken back (6 s after the banner on success), the bubble's population back 60 s later.
+#   staging (proposed, not applied): XDR_AWS_EXTRA_LAYERS=moon.txt,moon_beacons.txt,moon_loot.txt,moon_infiltrate.txt
+bap-gateway.xdr_handlers_early+=["moon_infiltrate_x360.py"]
+bap-gateway.xdr_moon_infiltrate={"enabled":true,"events":{"compound":{"id":"infiltrate_the_compound","name":"INFILTRATE THE COMPOUND","data":"/rpcs3/XeniaDestiny/server/moon_infiltrate/compound.json","radius_m":5.0,"dz_m":4.0,"hold_s":10.0,"approach_m":150.0,"first_after_s":90.0,"cooldown_s":480.0,"timeout_s":300.0,"abandon_s":30.0,"dwell_s":[20.0,32.0],"first_dwell_s":[24.0,36.0],"respawn_s":45.0,"end_clear_s":6.0,"restore_after_s":60.0,"rolls":1,"holder_rolls":1,"tables":[["moon_chest"],["fr2:cosmo_event","event_complete","squad_kill"]]}}}

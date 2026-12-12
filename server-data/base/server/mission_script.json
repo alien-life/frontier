@@ -1,0 +1,3134 @@
+{
+ "_comment": [
+  "The first mission's beats as data for the server's host link (ah_script_file; sre_server/activityhost.py SCRIPT,",
+  "server/README.md 'Mission script'). Written by server/research/make_mission_script.py - edit a copy, or the",
+  "generator. Not in effect unless a rule names this file:",
+  "  --server-rule-set 'bap-gateway.ah_script_file=\"server/mission_script.json\"'",
+  "NOT RUN AS A SCRIPT YET: no run has had the server fire these beats. What 'live' on a beat says is narrower:",
+  "which of the beat's ROWS a run has shown to work when a tester sent them by hand, and what was seen (runs H24c,",
+  "H29c, H29E; FINDINGS F361-F368). A beat without 'live' has met the game in no form. Not verified for any beat:",
+  "the event that fires it, the delay, the order.",
+  "Verified as rows: the Ghost's squad, the banner, the lines (their subtitles), the objective states (1 = known,",
+  "3 = shown, 0 = removed so that the next one shows), armed triggers reporting [1191], objects created.",
+  "Not yet met by the game at all: the device record that switches the lights and opens the gate, squad rows with",
+  "a task, actor rows, sequences that drive an actor - i.e. every wall* beat, lights_on, gate, b3_enter.",
+  "Seen NOT to work in the form tried so far: the lights' object without its record changes nothing, the rifle",
+  "showed no model behind the closed grating and its trigger has not fired, trigger 992BB471/29/30 did not fire",
+  "at the Wall's doorway (it lies further in). Two beats have a fall-back event so that one silent trigger does",
+  "not stop everything behind it: wall_entered (entering bubble 3) and line_dark (30 s in bubble 3); remove the",
+  "second event of their 'on' to test the triggers alone.",
+  "Rows: game-modding's tools/ah_beats.py BEATS - for bubble 3 the later build's host rows member by member",
+  "(research's decode of the captures, FINDINGS F375 / F376; research/FIRST_MISSION_SCRIPT.md sections 0 and 8),",
+  "on the 1.00 definitions. The cues (which trigger fires which beat) are the capture's, as the tool's texts name",
+  "them and REQUESTS R62 lists them; the delays between chained beats in bubble 3 are the capture's (session A),",
+  "those of bubble 14 are made up.",
+  "A beat: 'on' = the event, or a list of events of which the first to happen fires it (an event's own 'delay'",
+  "wins over the beat's); 'delay' = seconds after the event (default ah_beat_delay 0.5); 'rows' = entries in the",
+  "format of ah_rows ('$time' = the activity time of the update that carries the row, '$time+N' = that plus N;",
+  "'reset': false = only the members given change); 'loot' = a table of ws_loot_*; 'see' = what a tester should",
+  "see or hear (not read by the server); 'live' = see above (logged as ah_beat.seen_live; a beat without it is",
+  "logged unverified).",
+  "The beats that answer a trigger wait for the incident naming that trigger's slot ('match': 'trigger', 'slot':",
+  "one slot or a list); the slot is read from the incident's data, no sensor dump is needed for it."
+ ],
+ "beats": [
+  {
+   "name": "ghost",
+   "on": {
+    "event": "spawn",
+    "bubble": 14
+   },
+   "delay": 2.0,
+   "live": "H24c, H29c: the squad row places a unit next to the player (a blue dot on the radar; the Ghost itself was above the view, F364)",
+   "see": "the Ghost stands next to the player [seen live: H24c]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "ECF574B5",
+      "type": 1,
+      "index": 28
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 1,
+       "0x4": [
+        1
+       ]
+      },
+      "0x44": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "mission_banner",
+   "on": {
+    "event": "beat",
+    "name": "ghost"
+   },
+   "delay": 1.0,
+   "live": "H29c (F366): the run's first state-1 objective row raised the banner 'NEW MISSION / A GUARDIAN RISES' for about 4 s; no objective text",
+   "note": "the later build's host never sends state 1 (F376: 2, then 3, then 0)",
+   "see": "the banner \"NEW MISSION / A GUARDIAN RISES\" [seen live: H29c, the first state-1 objective row]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x2C0": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "line1",
+   "on": {
+    "event": "beat",
+    "name": "ghost"
+   },
+   "delay": 3.0,
+   "live": "H29c (F364): the sequence row with the update's activity time is run by the client: the Ghost symbol lights for about 6 s and, with subtitles on, the first line is shown; it needs neither the squad nor an objective",
+   "see": "Ghost line [seen live with subtitles: H29c; it plays without the Ghost's squad]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 3
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "objective_enter_wall",
+   "on": {
+    "event": "beat",
+    "name": "line1"
+   },
+   "delay": 5.0,
+   "live": "H29c (F366, F367): state 3 puts 'ENTER THE WALL' on the HUD; triggers 31 and 32, armed while the player stood in the doorway, reported [1191] with their slot at once; trigger 30 (armed with since 1) did not fire anywhere on the walk to the doorway",
+   "see": "HUD objective \"ENTER THE WALL\" [seen live with state 3: H29c]; the triggers on the way (31, 32: at the doorway) and inside the Wall (30: in the capture it fires 12 s after 32 and 10 - 26 s before the next bubble) are armed: each sends a player_trigger incident [31 and 32 seen live]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 3,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 31
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 32
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 30
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": "$time"
+     }
+    }
+   ]
+  },
+  {
+   "name": "line_idle",
+   "on": {
+    "event": "beat",
+    "name": "objective_enter_wall"
+   },
+   "delay": 40.0,
+   "enabled": false,
+   "live": "H29c (F365): the line's subtitle",
+   "note": "the later build's host sends this only when the player dawdles; enable to hear it",
+   "see": "Ghost line",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 4
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall_entered",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "992BB471/29/30"
+    },
+    {
+     "event": "bubble",
+     "bubble": 3,
+     "delay": 0.2
+    }
+   ],
+   "live": "H29c (F365, F366), each row sent by hand: state 0 on objective 3 with objective 7 at state 3 moves the HUD to 'FIND A WEAPON'; the line of sequence 9; triggers 46 and 47 armed (not fired). Trigger 30 has not fired in any run",
+   "note": "the host's answer to trigger 30, which lies inside the Wall about 12 s past the doorway (the capture; F383). In run H29c (F367) 30 did not fire where the player walked, so the second event is a fall-back: at the latest when bubble 3 is entered the objective is completed - otherwise 'ENTER THE WALL' would stay on the HUD over every later objective",
+   "see": "objective 1 completes, Ghost line, HUD objective \"Find a weapon\" (the host's answer to trigger 992BB471/29/30)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 3
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 0,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 9
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 7
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 3,
+      "0x2C0": -1,
+      "0x4": {
+       "0x0": 2569778289,
+       "0x4": 58,
+       "0x6": 49
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 46
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 47
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "line_whisper",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": [
+     "3C2F5ED5/29/46",
+     "3C2F5ED5/29/47"
+    ]
+   },
+   "live": "H29c (F365): the line's subtitle; the triggers were armed and did not fire where the player stood",
+   "note": "the host's answer to triggers 46 / 47",
+   "see": "Ghost line (answer to triggers 46 / 47)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 10
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "b3_enter",
+   "on": {
+    "event": "bubble",
+    "bubble": 3
+   },
+   "delay": 0.5,
+   "note": "what the later build's host has in its snapshot of the bubble: the objects that later rows switch",
+   "see": "nothing to see yet: the rifle object exists from the start (in the fenced room), the gate, one more device and the nine trip mines are created unswitched",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 4,
+      "index": 6
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 0
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 4
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 8
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 11
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 12
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 13
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 14
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 15
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 16
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 17
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 18
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 19
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "b3_triggers",
+   "on": {
+    "event": "beat",
+    "name": "b3_enter"
+   },
+   "delay": 0.5,
+   "live": "H29c (F367), for other triggers: an armed trigger whose volume holds the player reports [1191] with its slot",
+   "note": "every trigger of the bubble armed, as in the host's snapshot: the beats below wait for them, and the log shows a player_trigger incident wherever the player walks into one",
+   "see": "every trigger of the bubble armed (the host's snapshot has them all armed): the server log then shows a player_trigger incident wherever the player walks into one - the map of the script's events",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 102
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 103
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 104
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 105
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 106
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 107
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 108
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 109
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 110
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 111
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 112
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 113
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 114
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 115
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 116
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 117
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 118
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 119
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 120
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 121
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 29,
+      "index": 122
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 48
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 49
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 50
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 52
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 53
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 55
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 56
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 57
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 29,
+      "index": 58
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 34
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 37
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "line_dark",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "FC0E45A3/29/103",
+      "992BB471/29/37"
+     ]
+    },
+    {
+     "event": "bubble",
+     "bubble": 3,
+     "delay": 30.0
+    }
+   ],
+   "delay": 0.5,
+   "live": "H29E (F365): the line's subtitle (8.5 s)",
+   "note": "the capture has it after triggers FC0E45A3/29/103 and 992BB471/29/37; the second event is a fall-back so that the chain to the rifle starts 30 s after the bubble is entered even if neither fires - remove it to see the triggers alone",
+   "see": "Ghost line [subtitle seen live: F365] (capture: after triggers FC0E45A3/29/103 and 992BB471/29/37)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 14
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "line_entropy",
+   "on": {
+    "event": "beat",
+    "name": "line_dark"
+   },
+   "delay": 3.0,
+   "live": "H29E (F365): the line's subtitle; H29c (F366): state 0 removes an objective",
+   "see": "the HUD objective \"Find a weapon\" goes; Ghost line [subtitle seen live: F365]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 7
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 0,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 15
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "lights",
+   "on": {
+    "event": "beat",
+    "name": "line_entropy"
+   },
+   "delay": 11.0,
+   "live": "H29E (F362, F368), without the device record: the object row creates one new object in the hall and the picture does not change",
+   "see": "the lights' object is created (unswitched: nothing changes in the picture) [seen live: H29E]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "lights_on",
+   "on": {
+    "event": "beat",
+    "name": "lights"
+   },
+   "delay": 0.4,
+   "note": "the object's property record with +0x18 = 1 and +0x20 = 1.0 (F376)",
+   "see": "THE HALL'S LIGHTS COME ON: the same object with its device record switched (capture: 0.4 s after `lights`, 11 s after line_entropy)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "lights_ghost",
+   "on": {
+    "event": "beat",
+    "name": "lights_on"
+   },
+   "delay": 0.1,
+   "see": "what the host sent with the lights: sequence 39 with the action point 3C2F5ED5/44/66 (where the Ghost goes) and sequence 45; effect not known",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 39
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 1009737429,
+       "0x4": 44,
+       "0x6": 66
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 45
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "gate",
+   "on": {
+    "event": "beat",
+    "name": "lights_on"
+   },
+   "delay": 8.0,
+   "note": "the same record on object 4 (F376)",
+   "see": "THE GATE of the fenced room with the rifle opens (capture: 8 s after the lights, 2.4 s before \"Grab the Rifle\"); needs b3_enter",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 4
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "rifle",
+   "on": {
+    "event": "beat",
+    "name": "gate"
+   },
+   "delay": 2.5,
+   "live": "H29E (F365, F366, F368), in part: objective 11 at state 3 shows 'GRAB THE RIFLE', the line's subtitle; trigger 35 (armed with since 1) read armed and did not fire 6 units away, behind the closed grating",
+   "see": "HUD objective \"Grab the Rifle\" [seen live: H29E], Ghost line; the pickup trigger is armed",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 18
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 11
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 3,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 29,
+      "index": 35
+     },
+     "auth": "80800463",
+     "has_sense": false,
+     "value": {
+      "0x0": 1,
+      "0x4": "$time"
+     }
+    }
+   ]
+  },
+  {
+   "name": "rifle_taken",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "992BB471/29/35"
+   },
+   "live": "H29E (F365): only the lines of sequence 19 ('I hope you know how to use that thing.' and 5 s later 'They're coming for us!'); the trigger has not fired in any run",
+   "note": "the host's answer to the pickup trigger; 'loot' grants the item through the gateway (table 'rifle' of server/loot_tables.json)",
+   "loot": "rifle",
+   "see": "the rifle object goes (generation 2, exists 0), HUD objective \"Fight through The Wall\", Ghost line (the item itself comes from the gateway: ws_loot)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 11
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 0,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 4,
+      "index": 6
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 2,
+      "0x4": 0,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 0
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "992BB471",
+      "type": 32,
+      "index": 14
+     },
+     "auth": "80802A1B",
+     "has_sense": false,
+     "value": {
+      "0x0": 3,
+      "0x2C0": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 19
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 23
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "fight1",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "FC0E45A3/29/108"
+   },
+   "live": "H29E (F368), another row for the same squad (counts [2], no task): two units stood at their post and never noticed the player",
+   "see": "wall 1 (capture: on trigger FC0E45A3/29/108): ONE unit, the one seen fleeing round the corner - squad 21, cell count [1], name hash 609E7998, task 9",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 21
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 1,
+       "0x4": [
+        1
+       ]
+      },
+      "0x44": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x4": [
+        1620998552
+       ]
+      },
+      "0x48": "$time+1369473",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 12,
+      "0x58": 9
+     }
+    }
+   ]
+  },
+  {
+   "name": "line_what",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "FC0E45A3/29/109"
+   },
+   "live": "H29E (F365): the line's subtitle",
+   "see": "Ghost line [subtitle seen live: F365] (capture: on trigger FC0E45A3/29/109)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 20
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall2",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": [
+     "FC0E45A3/29/110",
+     "FC0E45A3/29/118"
+    ]
+   },
+   "see": "wall 2, the corridor's second turn (capture: on triggers FC0E45A3/29/110 and /118): a unit climbs out on the left, one drops from the roof - squads 24 and 38, each one actor with its entrance sequence",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 24
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+1565112",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 10,
+      "0x58": 8
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 25
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 5,
+      "index": 96
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 4228793763,
+       "0x4": 2,
+       "0x6": 25
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 38
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2478094",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 14,
+      "0x58": 12
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 39
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 5,
+      "index": 99
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 4228793763,
+       "0x4": 2,
+       "0x6": 39
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall3",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "FC0E45A3/29/111"
+   },
+   "see": "wall 3, the hall past the fence (capture: on trigger FC0E45A3/29/111): squad 42 = actor 43 with its entrance sequence",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 42
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2738946",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 7,
+      "0x58": 6
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 43
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 5,
+      "index": 100
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 4228793763,
+       "0x4": 2,
+       "0x6": 43
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall4",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "FC0E45A3/29/112"
+   },
+   "see": "wall 4, 11 s later (capture: on trigger FC0E45A3/29/112): squad 21 moves to task 10; squads 56 (actor 57) and 58 (actors 59, 60) join; object FC0E45A3/4/3 appears",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 21
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x10": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 11,
+      "0x58": 10
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 56
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3651928",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 21,
+      "0x58": 18
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 57
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 3
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 0
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 58
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 21,
+      "0x58": 18
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 59
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 60
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall4_advance",
+   "on": {
+    "event": "beat",
+    "name": "wall4"
+   },
+   "delay": 7.0,
+   "see": "7 s after wall4: squads 56 and 58 move to task 19 (they should leave their posts)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 56
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 20,
+      "0x58": 19
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 58
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 20,
+      "0x58": 19
+     },
+     "reset": false
+    }
+   ]
+  },
+  {
+   "name": "line_more",
+   "on": {
+    "event": "beat",
+    "name": "wall4_advance"
+   },
+   "delay": 14.0,
+   "live": "H29E (F365): the line's subtitle",
+   "note": "the capture has it 14 s after wall4_advance",
+   "see": "Ghost line [subtitle seen live: F365]",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "3C2F5ED5",
+      "type": 5,
+      "index": 21
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall5",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": [
+     "FC0E45A3/29/114",
+     "FC0E45A3/29/104",
+     "FC0E45A3/29/115"
+    ]
+   },
+   "note": "the capture spreads these rows over three triggers (114, 104, 115); here the first of them sends all",
+   "see": "wall 5, the trip-mine corridor (capture: on triggers FC0E45A3/29/114, /104, /115): squads 44 (actors 45, 46), 47 and 49 (one actor each, with entrance sequences); the nine trip mines are armed",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 44
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+2869372",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 15,
+      "0x58": 13
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 45
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 46
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 47
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3065011",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 16,
+      "0x58": 14
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 48
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 5,
+      "index": 97
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 4228793763,
+       "0x4": 2,
+       "0x6": 48
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 49
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3195437",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 16,
+      "0x58": 14
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 50
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 5,
+      "index": 98
+     },
+     "auth": "808029A1",
+     "has_sense": false,
+     "value": {
+      "0x0": "$time",
+      "0x4": 1,
+      "0x8": {
+       "0x0": 0,
+       "0x4": []
+      },
+      "0x24": {
+       "0x0": 4228793763,
+       "0x4": 2,
+       "0x6": 50
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 11
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 12
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 13
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 14
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 15
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 16
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 17
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 18
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 4,
+      "index": 19
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall6",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "FC0E45A3/29/116"
+   },
+   "see": "wall 6, the corridor's end (capture: on trigger FC0E45A3/29/116): squads 51, 53 (one actor each) and 55 (cells [1, 1])",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 51
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3325863",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 17,
+      "0x58": 15
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 52
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 53
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x48": "$time+3456289",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 17,
+      "0x58": 15
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 54
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 55
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 2,
+       "0x4": [
+        1,
+        1
+       ]
+      },
+      "0x44": 1,
+      "0x48": "$time+3586715",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 18,
+      "0x58": 16
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall7",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": [
+     "FC0E45A3/29/106",
+     "FC0E45A3/29/107"
+    ]
+   },
+   "see": "wall 7, the large hall (capture: on triggers FC0E45A3/29/106, /107): squads 72, 74 (one actor each, name hash E3DDF849) and 68 (three actors)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 72
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x4": [
+        3822975049
+       ]
+      },
+      "0x48": "$time+4695336",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 6,
+      "0x58": 4
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 73
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 74
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x44": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x4": [
+        3822975049
+       ]
+      },
+      "0x48": "$time+4825762",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 6,
+      "0x58": 4
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 75
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 68
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 4,
+      "0x58": 2
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 69
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 70
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 2,
+      "index": 71
+     },
+     "auth": "80800868",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 0,
+      "0x5": 0,
+      "0x6": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wall7_advance",
+   "on": {
+    "event": "beat",
+    "name": "wall7"
+   },
+   "delay": 6.0,
+   "see": "6 - 12 s after wall7: squad 68 to task 3, squads 72 / 74 to task 5, squad 76 (cells [1, 1, 1], task 0) placed",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 68
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 3,
+      "0x58": 3
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 72
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 5,
+      "0x58": 5
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 74
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 5,
+      "0x58": 5
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "FC0E45A3",
+      "type": 1,
+      "index": 76
+     },
+     "auth": "8080071E",
+     "has_sense": true,
+     "value": {
+      "0x5C": 0,
+      "0x5D": 0,
+      "0x2C": {
+       "0x0": 3,
+       "0x4": [
+        1,
+        1,
+        1
+       ]
+      },
+      "0x44": 1,
+      "0x48": "$time+4956188",
+      "0x4C": 1,
+      "0x0": {
+       "0x0": 4228793763,
+       "0x4": 3,
+       "0x6": 20
+      },
+      "0x54": 1,
+      "0x58": 0
+     }
+    }
+   ]
+  }
+ ]
+}

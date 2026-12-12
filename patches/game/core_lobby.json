@@ -1,0 +1,33 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the lobby pokes of play_x360.sh (group lobby; the words are the same ones XDR_POKE applies)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "lobby_no_200s_timeout",
+      "group": "lobby",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8307D440",
+          "orig": "40990038",
+          "new": "48000038"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/scripts/run_lobby_timeout_x360.py 9/9"
+      ],
+      "notes": "No 200 s receive time-out in the lobby connection (on 360 the branch is made unconditional, on PS3 it is a nop: opposite polarity).",
+      "from": {
+        "platform": "ps3",
+        "patch": "Lobby: no 200 s receive time-out (#19)",
+        "addr": "0xA38A84"
+      }
+    }
+  ]
+}

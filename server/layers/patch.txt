@@ -1,0 +1,6 @@
+# P10 PATCH LAYER (research/impl/PLAN_IMPL.md section 3, P10; research/impl/p10/NOTES_P10.md): the client memory patch applier and the text overlay are CLIENT
+# side (Xenia: XDR_PATCH_FILES / XDR_CONTENT_OVERLAY, research/impl/p10/PATCH_FORMAT.md), so this slice has no server settings. The file exists so a session can
+# compose it like the other layers and so the orchestrator has one place to list what P10 needs from a session:
+#   * a Xenia binary built with the P10 change set (tools/build_xenia.sh);
+#   * the environment lines from `tools/xpatch.py stage <patch files> [--overlay DIR]` (play_x360.sh --patch-file / --overlay once wired).
+# Nothing below changes a session.

@@ -1,0 +1,6223 @@
+{
+ "_comment": [
+  "World agent 2026-10-04 - STAGING for H71 (written by play/handover/world/make_staging_room.py from play/sandbox_patrol.json 252924e06071f8e3): the play file with room. Arrival populations at most 30 units per bubble (F716: the client keeps 40 alive), a carrier in bubble 7 25 s after each arrival, an ambush on area trigger ED3C5B0A/29/174, and the Steppes public event (bundle ED3C5B0A, block A: HUD objective 32/0, waves 1/17, 1/28, 1/39) 60 s after each arrival. Needs ah_beat_rows_as_sent=true and ah_on_leave_held_only=true (F714).",
+  "Patrol Cosmodrome (cosmo_patrols_1): the H55-tested population of all 13 patrol bubbles with a slot list - a copy of",
+  "play/handover/world/sandbox_patrol_staging.json (sha256-16 f19bb078de71e06e, written by make_patrol_sandbox.py; walk run",
+  "runs/20261004T090721Z-play-Guardian_SlotB, FINDINGS F658, REQUESTS R156): ground squads drawn at random per visit ('pick'),",
+  "the live start forms where known, taken back when the player leaves a bubble ('on_leave': 'clear'), a Walker 20 s into",
+  "bubble 2 and 45 s into the Divide (12), a Hive ambush 30 s into bubble 19 repeating every 180 s. Needs a server with",
+  "R133 / R135 (3) / R147's entity-index grants and the claim / purge OFF (R156). Known limits: about 25 bubble changes per",
+  "activity instance before 'bird' (return to orbit and relaunch), and bubble 7 stays empty after you come back to it.",
+  "Only change from the staging file: 'strict_slots' moved into cosmo_patrols_1 (same effect there) so the first mission's",
+  "section below - unchanged from the previous play file (tester-2, 2026-10-03) - keeps its lights / gate devices as before.",
+  "Tower (city_tower_default1, added 2026-10-04 by the World agent, F679 / F686): its bubble 3 (hangar / courtyard) gets the",
+  "22 people the live host placed there (actors spawned, their type-40 rows), two walking characters (squads 24 / 25 on",
+  "objectives 3/1, 3/2) and two objects - from play/handover/world/sandbox_tower.json (make_tower_sandbox.py, variant 22).",
+  "Vendors still do not open (their tags are not loaded, F686).",
+  "TEST COPY for H78 (mitm-watcher, 2026-10-05): play/sandbox_patrol.json (sha256 83729b886d467b0a) with Tower bubbles 0 and 2 given \"actors\": all. Not the play file; the orchestrator promotes after the test.",
+  "mitm-watcher 2026-10-05, H95 TEST COPY (not play): play/sandbox_patrol.json (44217d567) plus the venus_raid_1 Spire section (R242 / F797). Use with ah_sandbox_file=\"server/sandbox_vog_h95.json\"."
+ ],
+ "default_units": [
+  1
+ ],
+ "forms": {
+  "walker": {
+   "cosmo_patrols_1": {
+    "12": {
+     "squads": [
+      {
+       "select": [
+        "7C2845CF/1/19",
+        "7C2845CF/1/25"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "_what": "the Divide's Walker (unit kind 80CCB8F5) with its 80CCB82B companion, placed directly on the ground, without the two carriers that bring it in the scenario"
+    },
+    "2": {
+     "squads": [
+      {
+       "select": [
+        "51F665BA/1/1"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "_what": "bubble 2's Walker (80CCB8F5), placed directly"
+    }
+   }
+  },
+  "hive": {
+   "cosmo_patrols_1": {
+    "0": {
+     "squads": [
+      {
+       "select": [
+        "34E80EED/1/21",
+        "D2C22DCF/1/18",
+        "D2C22DCF/1/20",
+        "D2C22DCF/1/21",
+        "D2C22DCF/1/22"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "34E80EED/1/17",
+        "34E80EED/1/19",
+        "D2C22DCF/1/135"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      },
+      {
+       "select": [
+        "34E80EED/1/15",
+        "D2C22DCF/1/136",
+        "D2C22DCF/1/140"
+       ],
+       "units": [
+        2,
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "8": {
+     "squads": [
+      {
+       "select": [
+        "706F79F3/1/10",
+        "706F79F3/1/11",
+        "706F79F3/1/12",
+        "706F79F3/1/7",
+        "706F79F3/1/9"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "706F79F3/1/8"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "19": {
+     "squads": [
+      {
+       "select": [
+        "BDF3E29C/1/0",
+        "BDF3E29C/1/1",
+        "BDF3E29C/1/3",
+        "BDF3E29C/1/6",
+        "FF6E402B/1/1",
+        "FF6E402B/1/2",
+        "FF6E402B/1/5"
+       ],
+       "units": [
+        2
+       ]
+      },
+      {
+       "select": [
+        "BDF3E29C/1/4",
+        "BDF3E29C/1/7"
+       ],
+       "units": [
+        2,
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    },
+    "20": {
+     "squads": [
+      {
+       "select": [
+        "3D2FA81A/1/62",
+        "3D2FA81A/1/63",
+        "3D2FA81A/1/64",
+        "F447F610/1/13",
+        "F447F610/1/14",
+        "F447F610/1/19",
+        "F447F610/1/20",
+        "F447F610/1/22",
+        "F447F610/1/23",
+        "F447F610/1/25"
+       ],
+       "units": [
+        2
+       ]
+      }
+     ],
+     "_what": "the Hive candidates of this bubble (unit kinds 80CD02E8 / 030C / 045D, F618), two units per cell"
+    }
+   }
+  },
+  "carrier_b7": {
+   "cosmo_patrols_1": {
+    "7": {
+     "squads": [
+      {
+       "select": "D7F68DA0/1/18",
+       "units": [
+        0
+       ],
+       "generation": 5
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "D7F68DA0/3/20",
+       "tasks": [
+        2,
+        2
+       ],
+       "n": 2
+      }
+     ],
+     "rows": [
+      {
+       "slot": "D7F68DA0/2/19",
+       "auth": "80800868",
+       "value": {
+        "0x0": 1,
+        "0x4": 0,
+        "0x5": 0,
+        "0x6": 1,
+        "0x90": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": {
+          "0x8": [
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 167
+             },
+             "0x8": 0,
+             "0xC": 1
+            },
+            "wait": {}
+           },
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 167
+             },
+             "0x8": 1,
+             "0xC": 1
+            },
+            "wait": {}
+           }
+          ]
+         }
+        }
+       }
+      }
+     ],
+     "_what": "F708 / F715: carrier squad 18 and the skiff (actor 2/19) on path 56/167"
+    }
+   }
+  },
+  "carrier_b7_drop": {
+   "cosmo_patrols_1": {
+    "7": {
+     "squads": [
+      {
+       "select": "D7F68DA0/1/17",
+       "objective": "D7F68DA0/3/20",
+       "units": [
+        2,
+        4,
+        2
+       ],
+       "generation": 5,
+       "i54": 1,
+       "task": 1,
+       "hold": 3
+      }
+     ],
+     "rows": [
+      {
+       "slot": "D7F68DA0/2/19",
+       "auth": "80800868",
+       "value": {
+        "0x0": 1,
+        "0x4": 0,
+        "0x5": 0,
+        "0x6": 1,
+        "0x90": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": {
+          "0x8": [
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 167
+             },
+             "0x8": 0,
+             "0xC": 1
+            },
+            "wait": {}
+           },
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 167
+             },
+             "0x8": 1,
+             "0xC": 1
+            },
+            "wait": {}
+           }
+          ]
+         }
+        },
+        "0x8A0": {
+         "0x0": {
+          "0x0": 1,
+          "0x4": [
+           {
+            "0x0": 3623259552,
+            "0x4": 1,
+            "0x6": 17
+           }
+          ]
+         },
+         "0x44": 1
+        }
+       }
+      }
+     ],
+     "_what": "squad 17 [2,4,2] in the carrier with the skiff's drop list"
+    }
+   }
+  },
+  "carrier_b7_release": {
+   "cosmo_patrols_1": {
+    "7": {
+     "squads": [
+      {
+       "select": "D7F68DA0/1/17",
+       "objective": "D7F68DA0/3/20",
+       "units": [
+        2,
+        4,
+        2
+       ],
+       "generation": 5,
+       "i54": 1,
+       "task": 1,
+       "hold": 2
+      }
+     ],
+     "_what": "squad 17 released"
+    }
+   }
+  },
+  "carrier_b7_depart": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "D7F68DA0/2/19",
+       "auth": "80800868",
+       "value": {
+        "0x0": 1,
+        "0x4": 0,
+        "0x5": 0,
+        "0x6": 1,
+        "0x90": {
+         "0x0": 2,
+         "0x4": 0,
+         "0x8": {
+          "0x8": [
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 169
+             },
+             "0x8": 0,
+             "0xC": 0
+            },
+            "wait": {}
+           },
+           {
+            "kind": 3,
+            "condition": 0,
+            "command": {
+             "0x0": {
+              "0x0": 3623259552,
+              "0x4": 56,
+              "0x6": 169
+             },
+             "0x8": 1,
+             "0xC": 0
+            },
+            "wait": {}
+           }
+          ]
+         }
+        },
+        "0x8A0": {
+         "0x0": {
+          "0x0": 1,
+          "0x4": [
+           {
+            "0x0": 3623259552,
+            "0x4": 1,
+            "0x6": 17
+           }
+          ]
+         },
+         "0x44": 1
+        }
+       }
+      }
+     ],
+     "_what": "the skiff leaves on 56/169"
+    }
+   }
+  },
+  "ambush_b7": {
+   "cosmo_patrols_1": {
+    "7": {
+     "squads": [
+      {
+       "select": [
+        "D7F68DA0/1/21",
+        "D7F68DA0/1/39"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1
+       ],
+       "generation": 3
+      }
+     ],
+     "_what": "ambush on trigger ED3C5B0A/29/174: squads 21 and 39 (not in the arrival placement), one unit per cell, 8 units"
+    }
+   }
+  },
+  "pe_start": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 1,
+        "0x2C0": -1,
+        "0x30": 0,
+        "0x34": 3,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 3000,
+         "0xC": 0,
+         "0x10": 3000,
+         "0x14": "$time",
+         "0x18": 1.0
+        }
+       }
+      },
+      {
+       "slot": "ED3C5B0A/5/1",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 1
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": [
+        "ED3C5B0A/1/17",
+        "ED3C5B0A/1/78",
+        "ED3C5B0A/1/142"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "generation": 3,
+       "pick": 1
+      }
+     ],
+     "_what": "public event start: HUD objective 32/0 at state 1 ('EVENT INCOMING'), mask -1 (the local player a participant), 0 of 3, a 300 s timer, sequence 5/1, wave 1 (one of 1/17, 1/78, 1/142, six units)"
+    }
+   }
+  },
+  "pe_show": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 0,
+        "0x34": 3,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 3000,
+         "0xC": 0,
+         "0x10": 3000,
+         "0x14": "$beat_time:pe_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "_what": "the event current: state 3 (title, counter), the same timer (its start is pe_start's)"
+    }
+   }
+  },
+  "pe_wave2": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 1,
+        "0x34": 3,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 3000,
+         "0xC": 0,
+         "0x10": 3000,
+         "0x14": "$beat_time:pe_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": [
+        "ED3C5B0A/1/28",
+        "ED3C5B0A/1/89",
+        "ED3C5B0A/1/153"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "generation": 3,
+       "pick": 1
+      }
+     ],
+     "_what": "wave 1 down: 1 of 3, wave 2 (one of 1/28, 1/89, 1/153)"
+    }
+   }
+  },
+  "pe_wave3": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 2,
+        "0x34": 3,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 3000,
+         "0xC": 0,
+         "0x10": 3000,
+         "0x14": "$beat_time:pe_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": [
+        "ED3C5B0A/1/39",
+        "ED3C5B0A/1/100"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "generation": 3,
+       "pick": 1
+      }
+     ],
+     "_what": "wave 2 down: 2 of 3, wave 3 (one of 1/39, 1/100)"
+    }
+   }
+  },
+  "pe_done": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 3,
+        "0x34": 3,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 3000,
+         "0xC": 0,
+         "0x10": 3000,
+         "0x14": "$beat_time:pe_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "_what": "wave 3 down: 3 of 3"
+    }
+   }
+  },
+  "pe_end": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0xC": 0
+       }
+      }
+     ],
+     "_what": "the event's objective off the HUD"
+    }
+   }
+  },
+  "pe_seq_probe": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "ED3C5B0A/5/2",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 2
+       }
+      },
+      {
+       "slot": "ED3C5B0A/5/3",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 2
+       }
+      },
+      {
+       "slot": "ED3C5B0A/5/4",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 2
+       }
+      },
+      {
+       "slot": "ED3C5B0A/5/5",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 2
+       }
+      }
+     ],
+     "_what": "test only: sequences 5/2-5 of block A (what they show or say)"
+    }
+   }
+  },
+  "pm_cordon_start": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/12",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x38": "$slot:D7F68DA0/1/25"
+       }
+      },
+      {
+       "slot": "2C634236/4/2",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$slot:4786C0E0/12/5",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/3",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/4",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/5",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/6",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/7",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/8",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/9",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/10",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/11",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": "D7F68DA0/1/25",
+       "units": [
+        2,
+        2,
+        2
+       ],
+       "generation": 7
+      }
+     ],
+     "_what": "COSMODROME CORDON: the target squad 1/25 (six units), progress from its kills"
+    }
+   }
+  },
+  "pm_cordon_done": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/12",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1,
+        "0x38": "$slot:D7F68DA0/1/25"
+       }
+      }
+     ],
+     "_what": "COSMODROME CORDON complete"
+    }
+   }
+  },
+  "pm_cordon_end": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/12",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/4/2",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$slot:4786C0E0/12/5",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/3",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/4",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/5",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/6",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/7",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/8",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/9",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/10",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/11",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE, beacons back"
+    }
+   }
+  },
+  "pm_south_start": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/68",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/4/2",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$slot:4786C0E0/12/5",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/3",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/4",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/5",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/6",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/7",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/8",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/9",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/10",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/11",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 0,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "ED3C5B0A/29/177",
+       "auth": "80800463",
+       "value": {
+        "0x0": 1,
+        "0x4": "$time"
+       }
+      }
+     ],
+     "_what": "SOUTHSIDE HOLDING: area trigger 29/177 armed"
+    }
+   }
+  },
+  "pm_south_done": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/68",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "ED3C5B0A/29/177",
+       "auth": "80800463",
+       "value": {
+        "0x0": 0,
+        "0x4": 0
+       }
+      }
+     ],
+     "_what": "SOUTHSIDE HOLDING complete; the trigger disarmed"
+    }
+   }
+  },
+  "pm_south_end": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/68",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/4/2",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$slot:4786C0E0/12/5",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/3",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/4",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/5",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/6",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/7",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/8",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/9",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/10",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/11",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE, beacons back"
+    }
+   }
+  },
+  "pm_reset": {
+   "cosmo_patrols_1": {
+    "7": {
+     "rows": [
+      {
+       "slot": "2C634236/32/12",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/13",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/60",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/68",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/78",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/110",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      }
+     ],
+     "_what": "every patrol mission off, MISSIONS AVAILABLE on (at each arrival)"
+    }
+   }
+  },
+  "pm_sweep_start": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/13",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x38": "$slot:EB6A66ED/1/27"
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": "EB6A66ED/1/27",
+       "units": [
+        3,
+        3
+       ],
+       "generation": 9
+      }
+     ],
+     "_what": "SWEEP AND CLEAR (32/13): start"
+    }
+   }
+  },
+  "pm_sweep_done": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/13",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1,
+        "0x38": "$slot:EB6A66ED/1/27"
+       }
+      }
+     ],
+     "_what": "SWEEP AND CLEAR complete"
+    }
+   }
+  },
+  "pm_sweep_end": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/13",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE"
+    }
+   }
+  },
+  "pm_ants_start": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/78",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "7C2845CF/29/129",
+       "auth": "80800463",
+       "value": {
+        "0x0": 1,
+        "0x4": "$time"
+       }
+      }
+     ],
+     "_what": "LIKE A BUNCH OF ANTS (32/78): start"
+    }
+   }
+  },
+  "pm_ants_done": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/78",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "7C2845CF/29/129",
+       "auth": "80800463",
+       "value": {
+        "0x0": 0,
+        "0x4": 0
+       }
+      }
+     ],
+     "_what": "LIKE A BUNCH OF ANTS complete"
+    }
+   }
+  },
+  "pm_ants_end": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "2C634236/32/78",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE"
+    }
+   }
+  },
+  "pm_goodfight_start": {
+   "cosmo_patrols_1": {
+    "3": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/60",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x38": "$slot:4E11EC55/1/2"
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": "4E11EC55/1/2",
+       "units": [
+        5
+       ],
+       "generation": 9
+      }
+     ],
+     "_what": "FIGHT THE GOOD FIGHT (32/60): start"
+    }
+   }
+  },
+  "pm_goodfight_done": {
+   "cosmo_patrols_1": {
+    "3": {
+     "rows": [
+      {
+       "slot": "2C634236/32/60",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1,
+        "0x38": "$slot:4E11EC55/1/2"
+       }
+      }
+     ],
+     "_what": "FIGHT THE GOOD FIGHT complete"
+    }
+   }
+  },
+  "pm_goodfight_end": {
+   "cosmo_patrols_1": {
+    "3": {
+     "rows": [
+      {
+       "slot": "2C634236/32/60",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE"
+    }
+   }
+  },
+  "pm_touchy_start": {
+   "cosmo_patrols_1": {
+    "13": {
+     "rows": [
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/110",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "7556A7BB/29/9",
+       "auth": "80800463",
+       "value": {
+        "0x0": 1,
+        "0x4": "$time"
+       }
+      }
+     ],
+     "_what": "TOUCHY LITTLE THINGS (32/110): start"
+    }
+   }
+  },
+  "pm_touchy_done": {
+   "cosmo_patrols_1": {
+    "13": {
+     "rows": [
+      {
+       "slot": "2C634236/32/110",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 4,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "7556A7BB/29/9",
+       "auth": "80800463",
+       "value": {
+        "0x0": 0,
+        "0x4": 0
+       }
+      }
+     ],
+     "_what": "TOUCHY LITTLE THINGS complete"
+    }
+   }
+  },
+  "pm_touchy_end": {
+   "cosmo_patrols_1": {
+    "13": {
+     "rows": [
+      {
+       "slot": "2C634236/32/110",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      }
+     ],
+     "_what": "back to MISSIONS AVAILABLE"
+    }
+   }
+  },
+  "refinery_a": {
+   "cosmo_portal_1": {
+    "19": {
+     "squads": [
+      {
+       "select": "4C63792C/1/50",
+       "objective": "4C63792C/3/20",
+       "units": [
+        2
+       ],
+       "generation": 0,
+       "i54": 3,
+       "task": 0,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/51",
+       "objective": "4C63792C/3/20",
+       "units": [
+        2
+       ],
+       "generation": 0,
+       "i54": 4,
+       "task": 1,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/52",
+       "objective": "4C63792C/3/20",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 0,
+       "i54": 5,
+       "task": 2,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/53",
+       "objective": "4C63792C/3/20",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 0,
+       "i54": 9,
+       "task": 6,
+       "hold": 2
+      }
+     ],
+     "_source": "capture 321.3 s, after trigger 42"
+    }
+   }
+  },
+  "refinery_b": {
+   "cosmo_portal_1": {
+    "19": {
+     "squads": [
+      {
+       "select": "4C63792C/1/59",
+       "objective": "4C63792C/3/23",
+       "units": [
+        3,
+        1
+       ],
+       "generation": 0,
+       "i54": 1,
+       "task": 0,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/60",
+       "objective": "4C63792C/3/23",
+       "units": [
+        1,
+        2
+       ],
+       "generation": 0,
+       "i54": 2,
+       "task": 1,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/57",
+       "objective": "4C63792C/3/23",
+       "units": [
+        2,
+        1,
+        2
+       ],
+       "generation": 0,
+       "i54": 3,
+       "task": 2,
+       "hold": 2
+      },
+      {
+       "select": "4C63792C/1/58",
+       "objective": "4C63792C/3/23",
+       "units": [
+        2
+       ],
+       "generation": 0,
+       "i54": 4,
+       "task": 3,
+       "hold": 2
+      }
+     ],
+     "_source": "capture 367.0 s, after trigger 43"
+    }
+   }
+  },
+  "waves": {
+   "cosmo_portal_1": {
+    "19": {
+     "squads": [],
+     "then": [
+      {
+       "delay": 0.5,
+       "squads": [],
+       "_what": "capture 497.5 s: objective 9 current (its marker left out), objective 16 done",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 3
+         }
+        },
+        {
+         "slot": "3C3EC728/32/16",
+         "builder": "player_objective",
+         "args": {
+          "state": 0
+         }
+        }
+       ]
+      },
+      {
+       "delay": 1.1,
+       "squads": [],
+       "_what": "capture 498.1 s: the two devices created (channel A 1.0)",
+       "devices": [
+        {
+         "slot": "4C63792C/4/11",
+         "generation": 1,
+         "value": null
+        },
+        {
+         "slot": "4C63792C/4/12",
+         "generation": 1,
+         "value": null
+        }
+       ]
+      },
+      {
+       "delay": 3.5,
+       "squads": [],
+       "_what": "capture 500.5 s: objective 9: the total, 3 waves",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 3,
+          "extra": {
+           "0x34": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "delay": 5.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/61",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 20,
+         "task": 18,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/62",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 25,
+         "task": 21,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/63",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 26,
+         "task": 22,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 502.4 s: 61, 62, 63"
+      },
+      {
+       "delay": 7.1,
+       "squads": [
+        {
+         "select": "4C63792C/1/24",
+         "objective": "4C63792C/3/22",
+         "units": [
+          5,
+          0
+         ],
+         "generation": 0,
+         "i54": 6,
+         "task": 4,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/25",
+         "objective": "4C63792C/3/22",
+         "units": [
+          5,
+          0
+         ],
+         "generation": 0,
+         "i54": 4,
+         "task": 2,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 504.1 s: 24, 25"
+      },
+      {
+       "delay": 41.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/24",
+         "objective": "4C63792C/3/22",
+         "units": [
+          5,
+          0
+         ],
+         "generation": 0,
+         "i54": 4,
+         "task": 2,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 538.4 s: 24"
+      },
+      {
+       "delay": 58.2,
+       "squads": [
+        {
+         "select": "4C63792C/1/26",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          3,
+          0
+         ],
+         "generation": 0,
+         "i54": 7,
+         "task": 5,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 555.2 s: 26"
+      },
+      {
+       "delay": 62.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/26",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          3,
+          0
+         ],
+         "generation": 0,
+         "i54": 4,
+         "task": 2,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 559.4 s: 26"
+      },
+      {
+       "delay": 89.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/27",
+         "objective": "4C63792C/3/22",
+         "units": [
+          0
+         ],
+         "generation": 0,
+         "i54": 2,
+         "task": 0,
+         "hold": 0,
+         "seed": false
+        },
+        {
+         "select": "4C63792C/1/32",
+         "objective": "4C63792C/3/22",
+         "units": [
+          0
+         ],
+         "generation": 0,
+         "i54": 3,
+         "task": 1,
+         "hold": 0,
+         "seed": false
+        }
+       ],
+       "_what": "capture 586.4 s: 27, 32"
+      },
+      {
+       "delay": 142.9,
+       "squads": [
+        {
+         "select": "4C63792C/1/62",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 23,
+         "task": -1,
+         "hold": 2,
+         "seed": false
+        },
+        {
+         "select": "4C63792C/1/63",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 27,
+         "task": 23,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 639.9 s: 62, 63"
+      },
+      {
+       "delay": 172.5,
+       "squads": [],
+       "_what": "capture 669.5 s: objective 9: wave 1 done",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 3,
+          "extra": {
+           "0x30": 1,
+           "0x34": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "delay": 178.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/62",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 23,
+         "task": -1,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/63",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 27,
+         "task": 23,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 675.4 s: 62, 63"
+      },
+      {
+       "delay": 180.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/38",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3,
+          0
+         ],
+         "generation": 0,
+         "i54": 9,
+         "task": 8,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/39",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3,
+          0
+         ],
+         "generation": 0,
+         "i54": 10,
+         "task": 7,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/64",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 21,
+         "task": 19,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/65",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 22,
+         "task": 20,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 677.4 s: 38, 39, 64, 65"
+      },
+      {
+       "delay": 202.0,
+       "squads": [
+        {
+         "select": "4C63792C/1/38",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3,
+          0
+         ],
+         "generation": 0,
+         "i54": 10,
+         "task": 7,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 699.0 s: 38"
+      },
+      {
+       "delay": 226.6,
+       "squads": [
+        {
+         "select": "4C63792C/1/40",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3
+         ],
+         "generation": 0,
+         "i54": 11,
+         "task": 10,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/41",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3
+         ],
+         "generation": 0,
+         "i54": 12,
+         "task": 9,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 723.6 s: 40, 41"
+      },
+      {
+       "delay": 281.5,
+       "squads": [
+        {
+         "select": "4C63792C/1/40",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          3
+         ],
+         "generation": 0,
+         "i54": 12,
+         "task": 9,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 778.5 s: 40"
+      },
+      {
+       "delay": 349.5,
+       "squads": [
+        {
+         "select": "4C63792C/1/62",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 27,
+         "task": 23,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 846.5 s: 62"
+      },
+      {
+       "delay": 366.6,
+       "squads": [],
+       "_what": "capture 863.6 s: objective 9: wave 2 done",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 3,
+          "extra": {
+           "0x30": 2,
+           "0x34": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "delay": 370.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/46",
+         "objective": "4C63792C/3/22",
+         "units": [
+          4
+         ],
+         "generation": 0,
+         "i54": 16,
+         "task": 14,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/47",
+         "objective": "4C63792C/3/22",
+         "units": [
+          1,
+          2
+         ],
+         "generation": 0,
+         "i54": 17,
+         "task": 15,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/61",
+         "objective": "4C63792C/3/22",
+         "units": [
+          4
+         ],
+         "generation": 0,
+         "i54": 20,
+         "task": 18,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/62",
+         "objective": "4C63792C/3/22",
+         "units": [
+          3
+         ],
+         "generation": 0,
+         "i54": 23,
+         "task": -1,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/63",
+         "objective": "4C63792C/3/22",
+         "units": [
+          3
+         ],
+         "generation": 0,
+         "i54": 27,
+         "task": 23,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 867.4 s: 46, 47, 61, 62, 63"
+      },
+      {
+       "delay": 373.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/42",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 0,
+         "i54": 13,
+         "task": 11,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/43",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          1
+         ],
+         "generation": 0,
+         "i54": 14,
+         "task": 12,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/64",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 21,
+         "task": 19,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/65",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 22,
+         "task": 20,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 870.4 s: 42, 43, 64, 65"
+      },
+      {
+       "delay": 411.2,
+       "squads": [
+        {
+         "select": "4C63792C/1/48",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 18,
+         "task": 16,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/49",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          2
+         ],
+         "generation": 0,
+         "i54": 19,
+         "task": 17,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 908.2 s: 48, 49"
+      },
+      {
+       "delay": 524.3,
+       "squads": [
+        {
+         "select": "4C63792C/1/40",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          6
+         ],
+         "generation": 0,
+         "i54": 11,
+         "task": 10,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/41",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          6
+         ],
+         "generation": 0,
+         "i54": 12,
+         "task": 9,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 1021.3 s: 40, 41"
+      },
+      {
+       "delay": 547.8,
+       "squads": [
+        {
+         "select": "4C63792C/1/40",
+         "objective": "4C63792C/3/22",
+         "units": [
+          2,
+          6
+         ],
+         "generation": 0,
+         "i54": 12,
+         "task": 9,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 1044.8 s: 40"
+      },
+      {
+       "delay": 564.4,
+       "squads": [
+        {
+         "select": "4C63792C/1/42",
+         "objective": "4C63792C/3/22",
+         "units": [
+          4,
+          2
+         ],
+         "generation": 0,
+         "i54": 13,
+         "task": 11,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/43",
+         "objective": "4C63792C/3/22",
+         "units": [
+          4,
+          2
+         ],
+         "generation": 0,
+         "i54": 14,
+         "task": 12,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 1061.4 s: 42, 43"
+      },
+      {
+       "delay": 571.2,
+       "squads": [
+        {
+         "select": "4C63792C/1/44",
+         "objective": "4C63792C/3/22",
+         "units": [
+          0,
+          2,
+          2
+         ],
+         "generation": 0,
+         "i54": 15,
+         "task": 13,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 1068.2 s: 44"
+      },
+      {
+       "delay": 734.7,
+       "squads": [],
+       "_what": "capture 1231.7 s: objective 9: wave 3 done",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 3,
+          "extra": {
+           "0x30": 3,
+           "0x34": 3
+          }
+         }
+        }
+       ]
+      },
+      {
+       "delay": 735.1,
+       "squads": [],
+       "_what": "capture 1232.1 s: the devices switched (channel C serial 1, 1.0)",
+       "devices": [
+        {
+         "slot": "4C63792C/4/11",
+         "generation": 1,
+         "value": 1.0,
+         "serial": 1
+        },
+        {
+         "slot": "4C63792C/4/12",
+         "generation": 1,
+         "value": 1.0,
+         "serial": 1
+        }
+       ]
+      },
+      {
+       "delay": 736.0,
+       "squads": [],
+       "_what": "capture 1233.0 s: the devices removed (generation 2, exists 0)",
+       "rows": [
+        {
+         "slot": "4C63792C/4/11",
+         "builder": "object",
+         "args": {
+          "exists": false,
+          "generation": 2
+         }
+        },
+        {
+         "slot": "4C63792C/4/12",
+         "builder": "object",
+         "args": {
+          "exists": false,
+          "generation": 2
+         }
+        }
+       ]
+      },
+      {
+       "delay": 738.9,
+       "squads": [
+        {
+         "select": "4C63792C/1/54",
+         "objective": "4C63792C/3/21",
+         "units": [
+          1,
+          1,
+          1
+         ],
+         "generation": 0,
+         "i54": 2,
+         "task": 0,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/55",
+         "objective": "4C63792C/3/21",
+         "units": [
+          1,
+          1,
+          1
+         ],
+         "generation": 0,
+         "i54": 3,
+         "task": 1,
+         "hold": 2
+        },
+        {
+         "select": "4C63792C/1/56",
+         "objective": "4C63792C/3/21",
+         "units": [
+          1
+         ],
+         "generation": 0,
+         "i54": 4,
+         "task": 2,
+         "hold": 2
+        }
+       ],
+       "_what": "capture 1235.9 s: 54, 55, 56"
+      },
+      {
+       "delay": 739.7,
+       "squads": [],
+       "_what": "capture 1236.7 s: objective 9 done (state 0)",
+       "rows": [
+        {
+         "slot": "3C3EC728/32/9",
+         "builder": "player_objective",
+         "args": {
+          "state": 0,
+          "extra": {
+           "0x30": 0,
+           "0x34": 0
+          }
+         }
+        }
+       ]
+      }
+     ],
+     "_source": "capture 502-1236 s: every squad row of the hack's three waves, as timed steps from its start (the client's kills drove the live host; here only the clock)"
+    }
+   }
+  },
+  "lair": {
+   "cosmo_portal_1": {
+    "2": {
+     "in_snapshot": true,
+     "squads": [
+      {
+       "select": "634863C2/1/11",
+       "objective": "634863C2/3/1",
+       "units": [
+        1,
+        2,
+        1
+       ],
+       "generation": 0,
+       "i54": 8,
+       "task": 6,
+       "hold": 2
+      },
+      {
+       "select": "634863C2/1/12",
+       "objective": "634863C2/3/1",
+       "units": [
+        2,
+        2
+       ],
+       "generation": 0,
+       "i54": 7,
+       "task": 5,
+       "hold": 2
+      },
+      {
+       "select": "634863C2/1/13",
+       "objective": "634863C2/3/1",
+       "units": [
+        1,
+        2
+       ],
+       "generation": 0,
+       "i54": 10,
+       "task": 7,
+       "hold": 2
+      },
+      {
+       "select": "634863C2/1/14",
+       "objective": "634863C2/3/1",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 0,
+       "i54": 11,
+       "task": 8,
+       "hold": 2
+      },
+      {
+       "select": "634863C2/1/15",
+       "objective": "634863C2/3/1",
+       "units": [
+        1
+       ],
+       "generation": 0,
+       "i54": 12,
+       "task": 9,
+       "hold": 2
+      },
+      {
+       "select": "634863C2/1/7",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/8",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/9",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/10",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/16",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/17",
+       "objective": "634863C2/3/1",
+       "units": [
+        0,
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/18",
+       "objective": "634863C2/3/2",
+       "units": [
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/19",
+       "objective": "634863C2/3/2",
+       "units": [
+        0
+       ],
+       "generation": 0,
+       "i54": -1,
+       "task": -1,
+       "hold": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/5",
+       "units": [
+        0
+       ],
+       "generation": 0,
+       "seed": false
+      },
+      {
+       "select": "634863C2/1/3",
+       "units": [
+        0
+       ],
+       "generation": 0,
+       "seed": false
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "634863C2/3/0",
+       "tasks": [],
+       "n": 0
+      },
+      {
+       "slot": "634863C2/3/1",
+       "tasks": [],
+       "n": 0
+      },
+      {
+       "slot": "634863C2/3/2",
+       "tasks": [],
+       "n": 0
+      }
+     ],
+     "devices": [
+      {
+       "slot": "3C3EC728/4/22",
+       "generation": 1,
+       "value": 0.0,
+       "serial": 1
+      }
+     ],
+     "rows": [
+      {
+       "slot": "634863C2/2/4",
+       "builder": "actor",
+       "args": {
+        "spawn": false,
+        "generation": 0,
+        "hold": 0,
+        "mode": 0
+       }
+      },
+      {
+       "slot": "634863C2/2/6",
+       "builder": "actor",
+       "args": {
+        "spawn": false,
+        "generation": 0,
+        "hold": 0,
+        "mode": 0
+       }
+      },
+      {
+       "slot": "634863C2/37/21",
+       "value": {
+        "0x0": 0,
+        "0x4": "$noslot"
+       }
+      },
+      {
+       "slot": "3C3EC728/29/48",
+       "builder": "trigger",
+       "args": {
+        "armed": true
+       }
+      },
+      {
+       "slot": "C65ADEEF/29/36",
+       "builder": "trigger",
+       "args": {
+        "armed": true
+       }
+      },
+      {
+       "slot": "C65ADEEF/29/37",
+       "builder": "trigger",
+       "args": {
+        "armed": true
+       }
+      },
+      {
+       "slot": "3C3EC728/32/23",
+       "builder": "player_objective",
+       "args": {
+        "state": 3
+       }
+      }
+     ],
+     "_source": "capture 1310.05 s, bubble 2's snapshot (research F575): residents 11-15, the squads assigned without cells, squads 3 / 5 at their defaults, actors 2/4 and 2/6 reset, the type-37 row reset, trigger 48 armed, objective 23 at state 3, the world object 3C3EC728/4/22"
+    }
+   }
+  },
+  "boss": {
+   "cosmo_portal_1": {
+    "2": {
+     "squads": [
+      {
+       "select": "634863C2/1/3",
+       "objective": "634863C2/3/0",
+       "units": [
+        0
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0,
+       "hold": 0
+      }
+     ],
+     "rows": [
+      {
+       "slot": "634863C2/2/4",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1,
+        "hold": 0,
+        "mode": 0
+       }
+      },
+      {
+       "slot": "C65ADEEF/5/22",
+       "builder": "sequence",
+       "args": {
+        "start": "$time-1",
+        "serial": 0
+       }
+      },
+      {
+       "slot": "634863C2/37/21",
+       "value": {
+        "0x0": 1,
+        "0x4": "$slot:634863C2/2/4"
+       }
+      }
+     ],
+     "then": [
+      {
+       "delay": 9.2,
+       "squads": [],
+       "rows": [
+        {
+         "slot": "634863C2/37/21",
+         "value": {
+          "0x0": 2,
+          "0x4": "$noslot"
+         }
+        }
+       ],
+       "_what": "capture 1322.4 s: the type-37 row back to {2, none}"
+      },
+      {
+       "delay": 45.7,
+       "squads": [
+        {
+         "select": "634863C2/1/18",
+         "objective": "634863C2/3/2",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 3,
+         "task": 1,
+         "hold": 3,
+         "seed": false
+        },
+        {
+         "select": "634863C2/1/19",
+         "objective": "634863C2/3/2",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 2,
+         "task": 0,
+         "hold": 3,
+         "seed": false
+        }
+       ],
+       "_what": "capture 1358.8 s: 18, 19",
+       "rows": [
+        {
+         "slot": "634863C2/2/4",
+         "builder": "actor",
+         "args": {
+          "spawn": true,
+          "generation": 1,
+          "hold": 0,
+          "mode": 0,
+          "extra": {
+           "0x8A0": {
+            "0x0": {
+             "0x0": 2,
+             "0x4": [
+              "$slot:634863C2/1/18",
+              "$slot:634863C2/1/19"
+             ]
+            },
+            "0x44": 1
+           }
+          }
+         }
+        }
+       ]
+      },
+      {
+       "delay": 78.8,
+       "squads": [
+        {
+         "select": "634863C2/1/18",
+         "objective": "634863C2/3/2",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 3,
+         "task": 1,
+         "hold": 2,
+         "seed": false
+        },
+        {
+         "select": "634863C2/1/19",
+         "objective": "634863C2/3/2",
+         "units": [
+          2
+         ],
+         "generation": 0,
+         "i54": 2,
+         "task": 0,
+         "hold": 2,
+         "seed": false
+        }
+       ],
+       "_what": "capture 1391.9 s: 18, 19"
+      }
+     ],
+     "_source": "capture 1313.15 s (boss squad 3, AI objective 0, generation 1) and the reinforcements 18 / 19 after it"
+    }
+   }
+  },
+  "pw_start": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "7C2845CF/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 1,
+        "0x2C0": -1,
+        "0x30": 0,
+        "0x34": 1,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 4800,
+         "0xC": 0,
+         "0x10": 4800,
+         "0x14": "$time",
+         "0x18": 1.0
+        }
+       }
+      },
+      {
+       "slot": "7C2845CF/5/1",
+       "builder": "sequence",
+       "args": {
+        "start": "$time",
+        "serial": 1
+       }
+      }
+     ],
+     "squads": [
+      {
+       "select": [
+        "7C2845CF/1/19",
+        "7C2845CF/1/25",
+        "7C2845CF/1/26"
+       ],
+       "units": [
+        1
+       ],
+       "generation": 5
+      },
+      {
+       "select": "7C2845CF/1/27",
+       "units": [
+        2,
+        2
+       ],
+       "generation": 5
+      }
+     ],
+     "_what": "the Walker event: HUD objective 32/0 at state 1 with an 8-minute countdown and 0 of 1, sequence 5/1, the Walker 1/19 with 1/25 and escorts 1/26, 1/27 (7 units)"
+    }
+   }
+  },
+  "pw_show": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "7C2845CF/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 0,
+        "0x34": 1,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 4800,
+         "0xC": 0,
+         "0x10": 4800,
+         "0x14": "$beat_time:pw_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "_what": "the event current: state 3"
+    }
+   }
+  },
+  "pw_done": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "7C2845CF/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1,
+        "0x30": 1,
+        "0x34": 1,
+        "0xC": 1,
+        "0x10": {
+         "0x0": 1,
+         "0x4": 0,
+         "0x8": 4800,
+         "0xC": 0,
+         "0x10": 4800,
+         "0x14": "$beat_time:pw_start",
+         "0x18": 1.0
+        }
+       }
+      }
+     ],
+     "_what": "the Walker down: 1 of 1"
+    }
+   }
+  },
+  "pw_end": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "7C2845CF/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0xC": 0
+       }
+      }
+     ],
+     "_what": "the event's objective off the HUD"
+    }
+   }
+  },
+  "pw_bossbar": {
+   "cosmo_patrols_1": {
+    "12": {
+     "rows": [
+      {
+       "slot": "7C2845CF/2/20",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1,
+        "hold": 0,
+        "mode": 0
+       }
+      },
+      {
+       "slot": "7C2845CF/37/131",
+       "auth": "80802213",
+       "value": {
+        "0x0": 1,
+        "0x4": "$slot:7C2845CF/2/20"
+       }
+      }
+     ],
+     "_what": "TEST: the strike's boss-bar pattern on block A (actor 2/20 and type-37 131)"
+    }
+   }
+  }
+ },
+ "scenarios": {
+  "act_cosmo_m0_highway": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "FC0E45A3/4/0",
+       "value": 1.0
+      },
+      {
+       "slot": "FC0E45A3/4/4",
+       "value": 1.0
+      }
+     ]
+    }
+   }
+  },
+  "cosmo_patrols_1": {
+   "strict_slots": true,
+   "on_leave": "clear",
+   "bubbles": {
+    "0": {
+     "squads": [
+      {
+       "select": [
+        "34E80EED/1/3",
+        "34E80EED/1/7",
+        "34E80EED/1/8",
+        "34E80EED/1/11",
+        "34E80EED/1/21",
+        "34E80EED/1/23",
+        "D2C22DCF/1/18",
+        "D2C22DCF/1/19",
+        "D2C22DCF/1/20",
+        "D2C22DCF/1/21",
+        "D2C22DCF/1/22",
+        "D2C22DCF/1/23",
+        "D2C22DCF/1/24",
+        "D2C22DCF/1/25",
+        "D2C22DCF/1/26",
+        "D2C22DCF/1/27",
+        "D2C22DCF/1/28",
+        "D2C22DCF/1/29",
+        "D2C22DCF/1/30",
+        "D2C22DCF/1/31"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 8
+      },
+      {
+       "select": [
+        "34E80EED/1/10",
+        "34E80EED/1/19",
+        "D2C22DCF/1/81",
+        "D2C22DCF/1/135"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "34E80EED/1/15",
+        "D2C22DCF/1/82",
+        "D2C22DCF/1/83",
+        "D2C22DCF/1/84",
+        "D2C22DCF/1/85",
+        "D2C22DCF/1/86",
+        "D2C22DCF/1/87",
+        "D2C22DCF/1/88",
+        "D2C22DCF/1/136",
+        "D2C22DCF/1/137",
+        "D2C22DCF/1/138",
+        "D2C22DCF/1/140",
+        "D2C22DCF/1/141",
+        "D2C22DCF/1/185"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 5
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 38 one unit per cell (23 placed per visit, drawn at random); left out: {'no unit read': 18, 'staged, stays underground (F636)': 2}; kinds: {'80CCA930': 1, '80CD0147': 4, '80CD02C6': 5, '80CD02E8': 8, '80CD0461': 1, '80CD030C': 1, '80CD0878': 1, '80CD045D': 1, '80CD0474': 3, '80CD00AB': 1, '80CD0485': 1, '80CD0595': 2, '80CD05AF': 2, '80CD05C1': 3, '80CD05C6': 1, '80CD00BA': 1, '80CD02E5': 1, '80CCB15E': 1}"
+    },
+    "2": {
+     "squads": [
+      {
+       "select": [
+        "51F665BA/1/9",
+        "51F665BA/1/16",
+        "51F665BA/1/18"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "51F665BA/1/7",
+        "51F665BA/1/13",
+        "51F665BA/1/15"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "51F665BA/1/5",
+        "51F665BA/1/11"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 8 one unit per cell (5 placed per visit, drawn at random); left out: {'80CCB8F5': 1, '80CCB857': 1}; kinds: {'80CD02C6': 3, '80CD0147': 2, '80CD05C1': 2, '80CD0595': 1}"
+    },
+    "3": {
+     "squads": [
+      {
+       "select": [
+        "5DFE907A/1/2",
+        "5DFE907A/1/5",
+        "5DFE907A/1/8"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "5DFE907A/1/6",
+        "5DFE907A/1/9"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "4E11EC55/3/1",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "1 squads in the live start form, 5 one unit per cell (3 placed per visit, drawn at random); left out: none; kinds: {'80CD0599': 1, '80CB9E8A': 1, '80CD02C6': 1, '80CD0147': 1, '80CD059F': 1, '80CD0595': 1}"
+    },
+    "4": {
+     "squads": [
+      {
+       "select": [
+        "2045EDED/1/1",
+        "2045EDED/1/7",
+        "2045EDED/1/8",
+        "2045EDED/1/9",
+        "2045EDED/1/10",
+        "2045EDED/1/11"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 4
+      },
+      {
+       "select": [
+        "2045EDED/1/2",
+        "2045EDED/1/3",
+        "2045EDED/1/5",
+        "2045EDED/1/6"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "2045EDED/1/4"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ]
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 11 one unit per cell (7 placed per visit, drawn at random); left out: none; kinds: {'80CD0147': 5, '80CD0485': 1, '80CD02C6': 3, '80CCAB4B': 1, '80CD047F': 1}"
+    },
+    "6": {
+     "squads": [
+      {
+       "select": "A2F66E1A/1/5",
+       "objective": "A2F66E1A/3/6",
+       "units": [
+        1,
+        2,
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/7",
+       "objective": "A2F66E1A/3/9",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/8",
+       "objective": "A2F66E1A/3/9",
+       "units": [
+        3
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/12",
+       "objective": "A2F66E1A/3/14",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/13",
+       "objective": "A2F66E1A/3/14",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/15",
+       "objective": "A2F66E1A/3/16",
+       "units": [
+        2,
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "A2F66E1A/1/17",
+       "objective": "A2F66E1A/3/18",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "A2F66E1A/1/19",
+       "objective": "A2F66E1A/3/20",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": [
+        "358EBAE1/1/19",
+        "A2F66E1A/1/21"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "358EBAE1/1/190",
+        "358EBAE1/1/244",
+        "A2F66E1A/1/10"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "358EBAE1/1/191",
+        "358EBAE1/1/192",
+        "358EBAE1/1/193",
+        "358EBAE1/1/194",
+        "358EBAE1/1/195",
+        "358EBAE1/1/196",
+        "358EBAE1/1/197",
+        "358EBAE1/1/245",
+        "358EBAE1/1/246",
+        "358EBAE1/1/247",
+        "358EBAE1/1/248",
+        "358EBAE1/1/249",
+        "358EBAE1/1/250",
+        "358EBAE1/1/251"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "358EBAE1/1/39",
+        "358EBAE1/1/50",
+        "358EBAE1/1/61",
+        "358EBAE1/1/100",
+        "358EBAE1/1/111",
+        "358EBAE1/1/122"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 0
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "A2F66E1A/3/14",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/16",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/18",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/20",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/6",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "A2F66E1A/3/9",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "8 squads in the live start form, 25 one unit per cell (16 placed per visit, drawn at random); left out: {'80CCB857': 3, 'no unit read': 5, 'airborne': 2}; kinds: {'80CD02C6': 6, '80CD0147': 11, '80CD00BA': 1, '80CD047F': 2, '80CD0599': 2, '80CCB8EC': 1, '80CD05BA': 3, '80CD05AF': 1, '80CD05CA': 1, '80CD05C6': 2, '80CD0595': 1, '80CCBA92': 1, '80CD0485': 1}"
+    },
+    "7": {
+     "squads": [
+      {
+       "select": "D7F68DA0/1/35",
+       "objective": "D7F68DA0/3/36",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "D7F68DA0/1/43",
+       "objective": "D7F68DA0/3/44",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": [
+        "D7F68DA0/1/29",
+        "D7F68DA0/1/31",
+        "D7F68DA0/1/37",
+        "D7F68DA0/1/45"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": "D7F68DA0/1/33",
+       "units": [
+        1,
+        1,
+        1
+       ]
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "D7F68DA0/3/36",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "D7F68DA0/3/44",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "H71 room: 35, 43 fixed, 2 of 4 [1,1], 33 [1,1,1] = 13 units on arrival; squad 17 by carrier (beats carrier_b7*, +9), squads 21 / 39 by ambush (beat ambush_b7, +8), the public event's waves (beats pe_*, +6 each)",
+     "rows": [
+      {
+       "slot": "ED3C5B0A/29/174",
+       "auth": "80800463",
+       "value": {
+        "0x0": 1,
+        "0x4": 0
+       }
+      },
+      {
+       "slot": "ED3C5B0A/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 0,
+        "0xC": 0
+       }
+      },
+      {
+       "slot": "2C634236/32/0",
+       "auth": "80802A1B",
+       "value": {
+        "0x0": 3,
+        "0x2C0": -1
+       }
+      },
+      {
+       "slot": "2C634236/4/2",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$slot:4786C0E0/12/5",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/3",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/4",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/5",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/6",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/7",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/8",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/9",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/10",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      },
+      {
+       "slot": "2C634236/4/11",
+       "auth": "808007D9",
+       "value": {
+        "0x0": "$time",
+        "0x4": 1,
+        "0x8": "$noslot",
+        "0x10": {
+         "0x0": 0
+        }
+       }
+      }
+     ]
+    },
+    "8": {
+     "squads": [
+      {
+       "select": [
+        "706F79F3/1/4",
+        "706F79F3/1/7",
+        "706F79F3/1/9",
+        "706F79F3/1/10",
+        "706F79F3/1/11",
+        "B4E46AE8/1/1",
+        "B4E46AE8/1/4",
+        "B4E46AE8/1/5"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 5
+      },
+      {
+       "select": [
+        "706F79F3/1/5",
+        "706F79F3/1/6",
+        "706F79F3/1/8",
+        "B4E46AE8/1/2"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 12 one unit per cell (7 placed per visit, drawn at random); left out: {'staged, stays underground (F636)': 2}; kinds: {'80CD02C6': 1, '80CD047F': 1, '80CD05C1': 1, '80CD02E8': 3, '80CD030C': 1, '80CD045D': 1, '80CD0485': 3, '80CD0147': 1}"
+    },
+    "9": {
+     "squads": [
+      {
+       "select": [
+        "07DE2805/1/6",
+        "07DE2805/1/7",
+        "07DE2805/1/8",
+        "07DE2805/1/9",
+        "07DE2805/1/10"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 3
+      },
+      {
+       "select": [
+        "07DE2805/1/3",
+        "07DE2805/1/4",
+        "07DE2805/1/5"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 8 one unit per cell (5 placed per visit, drawn at random); left out: {'80CCB857': 1, 'staged, stays underground (F636)': 4}; kinds: {'80CD05C1': 1, '80CD0147': 4, '80CD02C6': 1, '80CD059C': 2}"
+    },
+    "11": {
+     "squads": [
+      {
+       "select": "96268DC5/1/15",
+       "objective": "96268DC5/3/17",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/16",
+       "objective": "96268DC5/3/17",
+       "units": [
+        3
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/26",
+       "objective": "96268DC5/3/27",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "96268DC5/1/30",
+       "objective": "96268DC5/3/28",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/32",
+       "objective": "96268DC5/3/34",
+       "units": [
+        2,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/33",
+       "objective": "96268DC5/3/34",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "96268DC5/1/35",
+       "objective": "96268DC5/3/36",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/37",
+       "objective": "96268DC5/3/38",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/39",
+       "objective": "96268DC5/3/40",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 1
+      },
+      {
+       "select": "96268DC5/1/46",
+       "objective": "96268DC5/3/47",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": [
+        "0EAC8B67/1/195",
+        "0EAC8B67/1/217",
+        "0EAC8B67/1/220",
+        "96268DC5/1/18",
+        "96268DC5/1/41"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "0EAC8B67/1/168"
+       ],
+       "units": [
+        1,
+        1
+       ]
+      },
+      {
+       "select": [
+        "0EAC8B67/1/169",
+        "0EAC8B67/1/170",
+        "0EAC8B67/1/171",
+        "0EAC8B67/1/172",
+        "0EAC8B67/1/173",
+        "0EAC8B67/1/174",
+        "0EAC8B67/1/175"
+       ],
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "pick": 1
+      },
+      {
+       "select": [
+        "0EAC8B67/1/17",
+        "0EAC8B67/1/28",
+        "0EAC8B67/1/39",
+        "0EAC8B67/1/81",
+        "0EAC8B67/1/92",
+        "0EAC8B67/1/103"
+       ],
+       "units": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "pick": 0
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "96268DC5/3/17",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/27",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/28",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/34",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/36",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/38",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/40",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "96268DC5/3/47",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "10 squads in the live start form, 19 one unit per cell (12 placed per visit, drawn at random); left out: {'80CCB857': 5, 'staged, stays underground (F636)': 1}; kinds: {'80CD02C6': 4, '80CD0147': 9, '80CD05C1': 1, '80CD02E5': 1, '80CD0485': 1, '80CD047F': 3, '80CD0599': 2, '80CCBA92': 1, '80CD05CA': 2, '80CD0595': 1, '80CD00BA': 2, '80CCB5EF': 1, '80CD059C': 1}"
+    },
+    "12": {
+     "squads": [
+      {
+       "select": "EB6A66ED/1/13",
+       "objective": "EB6A66ED/3/14",
+       "units": [
+        1,
+        2
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "EB6A66ED/1/17",
+       "objective": "EB6A66ED/3/18",
+       "units": [
+        3
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "EB6A66ED/1/19",
+       "objective": "EB6A66ED/3/22",
+       "units": [
+        1,
+        3
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "EB6A66ED/1/23",
+       "objective": "EB6A66ED/3/24",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "EB6A66ED/1/25",
+       "objective": "EB6A66ED/3/26",
+       "units": [
+        3,
+        1
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": "EB6A66ED/1/31",
+       "objective": "EB6A66ED/3/32",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 2,
+       "task": 0
+      },
+      {
+       "select": [
+        "7C2845CF/1/26",
+        "7C2845CF/1/69",
+        "7C2845CF/1/112",
+        "EB6A66ED/1/15"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "7C2845CF/1/27",
+        "7C2845CF/1/70",
+        "7C2845CF/1/113"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "EB6A66ED/3/14",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/18",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/22",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/24",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/26",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/30",
+       "tasks": [
+        1
+       ],
+       "n": 1
+      },
+      {
+       "slot": "EB6A66ED/3/32",
+       "tasks": [
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "7 squads in the live start form, 7 one unit per cell (4 placed per visit, drawn at random); left out: {'80CCB8F5': 3, '80CCB857': 8, '80CCB82B': 3}; kinds: {'80CD02C6': 4, '80CD047F': 1, '80CD02E5': 1, '80CD059C': 1, '80CD0485': 2, '80CD0147': 5}"
+    },
+    "13": {
+     "squads": [
+      {
+       "select": "7556A7BB/1/5",
+       "objective": "7556A7BB/3/0",
+       "units": [
+        3,
+        2
+       ],
+       "generation": 1,
+       "i54": 5,
+       "task": 3
+      },
+      {
+       "select": "7556A7BB/1/6",
+       "objective": "7556A7BB/3/0",
+       "units": [
+        2,
+        2
+       ],
+       "generation": 1,
+       "i54": 7,
+       "task": 5
+      },
+      {
+       "select": [
+        "7556A7BB/1/1",
+        "7556A7BB/1/2",
+        "7556A7BB/1/3"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 2
+      },
+      {
+       "select": [
+        "7556A7BB/1/4",
+        "7556A7BB/1/7"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 1
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "objectives": [
+      {
+       "slot": "7556A7BB/3/0",
+       "tasks": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+       ],
+       "n": 1
+      }
+     ],
+     "_what": "2 squads in the live start form, 5 one unit per cell (3 placed per visit, drawn at random); left out: none; kinds: {'80CD0147': 3, '80CD02C6': 1, '80CD0485': 1, '80CD0595': 2}"
+    },
+    "19": {
+     "squads": [
+      {
+       "select": [
+        "BDF3E29C/1/0",
+        "BDF3E29C/1/1",
+        "BDF3E29C/1/3",
+        "BDF3E29C/1/6",
+        "BDF3E29C/1/9",
+        "BDF3E29C/1/10",
+        "BDF3E29C/1/11",
+        "BDF3E29C/1/13",
+        "BDF3E29C/1/14",
+        "BDF3E29C/1/16",
+        "BDF3E29C/1/19",
+        "FF6E402B/1/1",
+        "FF6E402B/1/2",
+        "FF6E402B/1/4",
+        "FF6E402B/1/5"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 9
+      },
+      {
+       "select": [
+        "BDF3E29C/1/4",
+        "BDF3E29C/1/7",
+        "BDF3E29C/1/17"
+       ],
+       "units": [
+        1,
+        1
+       ],
+       "pick": 2
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 18 one unit per cell (11 placed per visit, drawn at random); left out: none; kinds: {'80CD02E8': 5, '80CD030C': 2, '80CD045D': 2, '80CD0147': 4, '80CD02C6': 1, '80CD0485': 3, '80CD0477': 1}"
+    },
+    "20": {
+     "squads": [
+      {
+       "select": [
+        "3D2FA81A/1/19",
+        "3D2FA81A/1/41",
+        "3D2FA81A/1/62",
+        "3D2FA81A/1/63",
+        "3D2FA81A/1/64",
+        "3D2FA81A/1/65",
+        "3D2FA81A/1/66",
+        "3D2FA81A/1/67",
+        "3D2FA81A/1/68",
+        "3D2FA81A/1/69",
+        "3D2FA81A/1/70",
+        "3D2FA81A/1/71",
+        "3D2FA81A/1/72",
+        "3D2FA81A/1/73",
+        "3D2FA81A/1/74",
+        "3D2FA81A/1/75",
+        "F447F610/1/4",
+        "F447F610/1/5",
+        "F447F610/1/7",
+        "F447F610/1/8",
+        "F447F610/1/10",
+        "F447F610/1/11",
+        "F447F610/1/13",
+        "F447F610/1/14",
+        "F447F610/1/16",
+        "F447F610/1/17",
+        "F447F610/1/19",
+        "F447F610/1/20",
+        "F447F610/1/22",
+        "F447F610/1/23",
+        "F447F610/1/25"
+       ],
+       "units": [
+        1
+       ],
+       "pick": 19
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 90
+     },
+     "delay": 3.0,
+     "_what": "0 squads in the live start form, 31 one unit per cell (19 placed per visit, drawn at random); left out: none; kinds: {'80CD008E': 1, '80CD00BA': 2, '80CD030C': 1, '80CD02E8': 6, '80CD0474': 1, '80CD0477': 1, '80CD046A': 1, '80CD00AB': 1, '80CD047F': 1, '80CD02C6': 3, '80CD059C': 1, '80CD05BA': 2, '80CD05C1': 1, '80CD059F': 2, '80CD0147': 3, '80CD02E5': 1, '80CD045D': 3}",
+     "rows": [
+      {
+       "slot": "3D2FA81A/29/84",
+       "auth": "80800463",
+       "value": {
+        "0x0": 1,
+        "0x4": 0
+       }
+      }
+     ]
+    }
+   },
+   "beats": [
+    {
+     "name": "walker_b2",
+     "on": {
+      "event": "bubble",
+      "bubble": 2
+     },
+     "delay": 20.0,
+     "form": "walker",
+     "bubble": 2,
+     "once": false,
+     "note": "composition the live game never ran: 20 s after the player enters bubble 2, its Walker is placed (strike-like encounter in patrol)"
+    },
+    {
+     "name": "hive_b19",
+     "on": {
+      "event": "bubble",
+      "bubble": 19
+     },
+     "delay": 30.0,
+     "form": "hive",
+     "bubble": 19,
+     "once": false,
+     "repeat": 180.0,
+     "note": "30 s after the player enters bubble 19, its Hive squads (80CD030C = Thrall, F636) are placed again with two units per cell (an ambush), then again every 180 s while the player stays (R135 (3) repeat; a composition, no live timing known)"
+    },
+    {
+     "name": "carrier_b7",
+     "on": {
+      "event": "bubble",
+      "bubble": 7
+     },
+     "delay": 25.0,
+     "form": "carrier_b7",
+     "bubble": 7,
+     "once": false,
+     "note": "dropship in 7, step at +25.0 s after each arrival (F715, H71)"
+    },
+    {
+     "name": "carrier_b7_drop",
+     "on": {
+      "event": "bubble",
+      "bubble": 7
+     },
+     "delay": 35.0,
+     "form": "carrier_b7_drop",
+     "bubble": 7,
+     "once": false,
+     "note": "dropship in 7, step at +35.0 s after each arrival (F715, H71)"
+    },
+    {
+     "name": "carrier_b7_release",
+     "on": {
+      "event": "bubble",
+      "bubble": 7
+     },
+     "delay": 38.6,
+     "form": "carrier_b7_release",
+     "bubble": 7,
+     "once": false,
+     "note": "dropship in 7, step at +38.6 s after each arrival (F715, H71)"
+    },
+    {
+     "name": "carrier_b7_depart",
+     "on": {
+      "event": "bubble",
+      "bubble": 7
+     },
+     "delay": 47.0,
+     "form": "carrier_b7_depart",
+     "bubble": 7,
+     "once": false,
+     "note": "dropship in 7, step at +47.0 s after each arrival (F715, H71)"
+    },
+    {
+     "name": "ambush_b7",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "ED3C5B0A/29/174"
+     },
+     "delay": 2.0,
+     "form": "ambush_b7",
+     "bubble": 7,
+     "once": false,
+     "note": "area trigger ED3C5B0A/29/174 (volume 58/235, F711) places squads 21 and 39"
+    },
+    {
+     "name": "pe_start",
+     "on": {
+      "event": "bubble",
+      "bubble": 7
+     },
+     "delay": 60.0,
+     "form": "pe_start",
+     "bubble": 7,
+     "once": false,
+     "note": "the Steppes public event, 60 s after each arrival in 7"
+    },
+    {
+     "name": "pe_show",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pe_start"
+     },
+     "delay": 4.0,
+     "form": "pe_show",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "pe_wave2",
+     "on": [
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/17"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/78"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/142"
+      }
+     ],
+     "delay": 6.0,
+     "form": "pe_wave2",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "pe_wave3",
+     "on": [
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/28"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/89"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/153"
+      }
+     ],
+     "delay": 6.0,
+     "form": "pe_wave3",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "pe_done",
+     "on": [
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/39"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "ED3C5B0A/1/100"
+      }
+     ],
+     "delay": 2.0,
+     "form": "pe_done",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "pe_end",
+     "on": [
+      {
+       "event": "beat",
+       "name": "sandbox:cosmo_patrols_1:pe_done",
+       "delay": 8.0
+      },
+      {
+       "event": "beat",
+       "name": "sandbox:cosmo_patrols_1:pe_start",
+       "delay": 302.0
+      }
+     ],
+     "form": "pe_end",
+     "bubble": 7,
+     "once": false,
+     "note": "event over: done, or the timer ran out"
+    },
+    {
+     "name": "pm_pickup_cordon",
+     "on": {
+      "event": "incident",
+      "match": "interaction"
+     },
+     "delay": 1.0,
+     "form": "pm_cordon_start",
+     "bubble": 7,
+     "once": false,
+     "note": "[I] a beacon used (interaction) -> CORDON"
+    },
+    {
+     "name": "pm_after_cordon",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_cordon_end"
+     },
+     "delay": 10.0,
+     "form": "pm_south_start",
+     "bubble": 7,
+     "once": false,
+     "note": "SOUTHSIDE HOLDING after CORDON"
+    },
+    {
+     "name": "pm_after_event",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pe_end"
+     },
+     "delay": 20.0,
+     "form": "pm_cordon_start",
+     "bubble": 7,
+     "once": false,
+     "note": "a patrol mission after the public event"
+    },
+    {
+     "name": "pm_cordon_done",
+     "on": {
+      "event": "squad_wiped",
+      "slot": "D7F68DA0/1/25"
+     },
+     "delay": 2.0,
+     "form": "pm_cordon_done",
+     "bubble": 7,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_cordon_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_cordon_done"
+     },
+     "delay": 6.0,
+     "form": "pm_cordon_end",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "pm_south_done",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "ED3C5B0A/29/177"
+     },
+     "delay": 1.0,
+     "form": "pm_south_done",
+     "bubble": 7,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_south_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_south_done"
+     },
+     "delay": 6.0,
+     "form": "pm_south_end",
+     "bubble": 7,
+     "once": false
+    },
+    {
+     "name": "lair_entry",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "3D2FA81A/29/84"
+     },
+     "delay": 1.0,
+     "bubble": 20,
+     "once": false,
+     "chain": {
+      "activity": 234,
+      "seconds": 2
+     },
+     "note": "walking into the Rocketyard's trigger sends the player into The Devils' Lair (needs the 'chain' beat key, R203, and the client patch 'Chain: launch the activity the server marks done')"
+    },
+    {
+     "name": "pm_reset",
+     "on": [
+      {
+       "event": "bubble",
+       "bubble": 0
+      },
+      {
+       "event": "bubble",
+       "bubble": 2
+      },
+      {
+       "event": "bubble",
+       "bubble": 3
+      },
+      {
+       "event": "bubble",
+       "bubble": 4
+      },
+      {
+       "event": "bubble",
+       "bubble": 6
+      },
+      {
+       "event": "bubble",
+       "bubble": 7
+      },
+      {
+       "event": "bubble",
+       "bubble": 8
+      },
+      {
+       "event": "bubble",
+       "bubble": 9
+      },
+      {
+       "event": "bubble",
+       "bubble": 11
+      },
+      {
+       "event": "bubble",
+       "bubble": 12
+      },
+      {
+       "event": "bubble",
+       "bubble": 13
+      },
+      {
+       "event": "bubble",
+       "bubble": 19
+      },
+      {
+       "event": "bubble",
+       "bubble": 20
+      }
+     ],
+     "delay": 0.5,
+     "form": "pm_reset",
+     "bubble": 7,
+     "once": false,
+     "note": "a patrol mission belongs to its bubble"
+    },
+    {
+     "name": "pm_sweep_start",
+     "on": {
+      "event": "bubble",
+      "bubble": 12
+     },
+     "delay": 25.0,
+     "form": "pm_sweep_start",
+     "bubble": 12,
+     "once": false,
+     "note": "SWEEP AND CLEAR, kill"
+    },
+    {
+     "name": "pm_sweep_done",
+     "on": {
+      "event": "squad_wiped",
+      "slot": "EB6A66ED/1/27"
+     },
+     "delay": 2.0,
+     "form": "pm_sweep_done",
+     "bubble": 12,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_sweep_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_sweep_done"
+     },
+     "delay": 6.0,
+     "form": "pm_sweep_end",
+     "bubble": 12,
+     "once": false
+    },
+    {
+     "name": "pm_ants_start",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_sweep_end",
+      "delay": 10.0
+     },
+     "delay": 25.0,
+     "form": "pm_ants_start",
+     "bubble": 12,
+     "once": false,
+     "note": "LIKE A BUNCH OF ANTS, reach"
+    },
+    {
+     "name": "pm_ants_done",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "7C2845CF/29/129"
+     },
+     "delay": 2.0,
+     "form": "pm_ants_done",
+     "bubble": 12,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_ants_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_ants_done"
+     },
+     "delay": 6.0,
+     "form": "pm_ants_end",
+     "bubble": 12,
+     "once": false
+    },
+    {
+     "name": "pm_goodfight_start",
+     "on": {
+      "event": "bubble",
+      "bubble": 3
+     },
+     "delay": 25.0,
+     "form": "pm_goodfight_start",
+     "bubble": 3,
+     "once": false,
+     "note": "FIGHT THE GOOD FIGHT, kill"
+    },
+    {
+     "name": "pm_goodfight_done",
+     "on": {
+      "event": "squad_wiped",
+      "slot": "4E11EC55/1/2"
+     },
+     "delay": 2.0,
+     "form": "pm_goodfight_done",
+     "bubble": 3,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_goodfight_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_goodfight_done"
+     },
+     "delay": 6.0,
+     "form": "pm_goodfight_end",
+     "bubble": 3,
+     "once": false
+    },
+    {
+     "name": "pm_touchy_start",
+     "on": {
+      "event": "bubble",
+      "bubble": 13
+     },
+     "delay": 25.0,
+     "form": "pm_touchy_start",
+     "bubble": 13,
+     "once": false,
+     "note": "TOUCHY LITTLE THINGS, reach"
+    },
+    {
+     "name": "pm_touchy_done",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "7556A7BB/29/9"
+     },
+     "delay": 2.0,
+     "form": "pm_touchy_done",
+     "bubble": 13,
+     "once": false,
+     "loot": "kill_captain"
+    },
+    {
+     "name": "pm_touchy_end",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pm_touchy_done"
+     },
+     "delay": 6.0,
+     "form": "pm_touchy_end",
+     "bubble": 13,
+     "once": false
+    },
+    {
+     "name": "pw_start",
+     "on": {
+      "event": "bubble",
+      "bubble": 12
+     },
+     "delay": 45.0,
+     "form": "pw_start",
+     "bubble": 12,
+     "once": false,
+     "note": "the Divide's public event, the Fallen Walker, 45 s after each arrival in 12"
+    },
+    {
+     "name": "pw_show",
+     "on": {
+      "event": "beat",
+      "name": "sandbox:cosmo_patrols_1:pw_start"
+     },
+     "delay": 4.0,
+     "form": "pw_show",
+     "bubble": 12,
+     "once": false
+    },
+    {
+     "name": "pw_done",
+     "on": {
+      "event": "squad_wiped",
+      "slot": "7C2845CF/1/19"
+     },
+     "delay": 2.0,
+     "form": "pw_done",
+     "bubble": 12,
+     "once": false,
+     "loot": "kill_boss"
+    },
+    {
+     "name": "pw_end",
+     "on": [
+      {
+       "event": "beat",
+       "name": "sandbox:cosmo_patrols_1:pw_done",
+       "delay": 8.0
+      },
+      {
+       "event": "beat",
+       "name": "sandbox:cosmo_patrols_1:pw_start",
+       "delay": 482.0
+      }
+     ],
+     "form": "pw_end",
+     "bubble": 12,
+     "once": false,
+     "note": "event over: the Walker down, or the timer ran out"
+    }
+   ],
+   "unit_budget": 30
+  },
+  "city_tower_default1": {
+   "strict_slots": true,
+   "bubbles": {
+    "3": {
+     "squads": [
+      {
+       "select": "8CC31436/1/25",
+       "objective": "8CC31436/3/0",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "8CC31436/1/26",
+       "objective": "8CC31436/3/1",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "8CC31436/3/0",
+       "tasks": [
+        2,
+        2,
+        2
+       ],
+       "n": 2
+      },
+      {
+       "slot": "8CC31436/3/1",
+       "tasks": [
+        2,
+        2,
+        2
+       ],
+       "n": 2
+      }
+     ],
+     "rows": [
+      {
+       "slot": "8CC31436/2/3",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/5",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/7",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/9",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/10",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/12",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/13",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/14",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/17",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/19",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/20",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/23",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/24",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/28",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/29",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/31",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/33",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/35",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/37",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/39",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/41",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/2/49",
+       "builder": "actor",
+       "args": {
+        "spawn": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "8CC31436/40/52",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/53",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3551851998,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/54",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/55",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 808742800,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/56",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3843912701,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/57",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2686257873,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/58",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 340319110,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/59",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1657946483,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/60",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3457055882,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/61",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 808742800,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/62",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1138933509,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/63",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1083947847,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/64",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/65",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3597189385,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/66",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 1083947847,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/67",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/68",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/69",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 965235978,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/70",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3267424239,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/71",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 3267424239,
+         "0x4": 3583924631,
+         "0x8": 1
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/72",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/40/73",
+       "auth": "80800556",
+       "value": {
+        "0x0": {
+         "0x0": 2166136261,
+         "0x4": 2166136261,
+         "0x8": 0
+        },
+        "0xC": {
+         "0x0": 0,
+         "0x4": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/4/50",
+       "value": {
+        "0x0": 1,
+        "0x4": 1,
+        "0x8": {
+         "0x0": 2166136261,
+         "0x4": -1,
+         "0x6": -1
+        },
+        "0x10": {
+         "0x0": 0,
+         "0x10": []
+        }
+       }
+      },
+      {
+       "slot": "8CC31436/4/51",
+       "value": {
+        "0x0": 1,
+        "0x4": 1,
+        "0x8": {
+         "0x0": 2166136261,
+         "0x4": -1,
+         "0x6": -1
+        },
+        "0x10": {
+         "0x0": 0,
+         "0x10": []
+        }
+       }
+      }
+     ],
+     "delay": 1.0,
+     "_what": "22 actors spawned, 22 type-40 rows, 2 squads, objects 2; capture slots without a 1.00 partner: none"
+    },
+    "0": {
+     "actors": [
+      {
+       "select": "all"
+      }
+     ],
+     "delay": 1.0,
+     "_what": "H78 (mitm-watcher F747 / F751, R212): every actor slot of Tower bubble 0 (bundle 8D3F1166, 27 slots; the area under the hangar stairs toward Tower North, F749) - no capture entered this slice, so all are spawned"
+    },
+    "2": {
+     "actors": [
+      {
+       "select": "all"
+      }
+     ],
+     "delay": 1.0,
+     "_what": "H78: every actor slot of Tower bubble 2 (bundle 19D43443 = V230's slice 2, 27 slots); V230 spawned 21 of 26 there (F679), the World agent can narrow this with \"except\""
+    }
+   }
+  },
+  "cosmo_portal_1": {
+   "bubbles": {
+    "20": {
+     "squads": [
+      {
+       "select": [
+        "F447F610/1/4",
+        "F447F610/1/5",
+        "F447F610/1/7",
+        "F447F610/1/8",
+        "F447F610/1/10",
+        "F447F610/1/11",
+        "F447F610/1/13",
+        "F447F610/1/14",
+        "F447F610/1/16",
+        "F447F610/1/17",
+        "F447F610/1/19",
+        "F447F610/1/20",
+        "F447F610/1/22",
+        "F447F610/1/23",
+        "F447F610/1/25",
+        "3D2FA81A/1/19",
+        "3D2FA81A/1/41",
+        "3D2FA81A/1/62",
+        "3D2FA81A/1/63",
+        "3D2FA81A/1/64",
+        "3D2FA81A/1/65",
+        "3D2FA81A/1/66",
+        "3D2FA81A/1/67",
+        "3D2FA81A/1/68",
+        "3D2FA81A/1/69",
+        "3D2FA81A/1/70",
+        "3D2FA81A/1/71",
+        "3D2FA81A/1/72",
+        "3D2FA81A/1/73",
+        "3D2FA81A/1/74",
+        "3D2FA81A/1/75"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 60
+     },
+     "delay": 3.0
+    },
+    "2": {
+     "form": "lair",
+     "_what": "the resident Fallen around Sepiks Prime, in the Lair's snapshot"
+    }
+   },
+   "beats": [
+    {
+     "name": "refinery_entry_a",
+     "_what": "the live host's answer to trigger 3C3EC728/29/42 (squads 50-53)",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "3C3EC728/29/42"
+     },
+     "form": "refinery_a",
+     "bubble": 19
+    },
+    {
+     "name": "refinery_entry_b",
+     "_what": "the live host's answer to trigger 3C3EC728/29/43 (squads 57-60)",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "3C3EC728/29/43"
+     },
+     "form": "refinery_b",
+     "bubble": 19
+    },
+    {
+     "name": "boss_on_trigger",
+     "_what": "the live host's answer to trigger 3C3EC728/29/48 (entering the boss room): Sepiks Prime (actor 2/4), its squad, the sequence, then the reinforcements staged (hold 3, the actor naming them) and released (hold 2)",
+     "on": {
+      "event": "incident",
+      "match": "trigger",
+      "slot": "3C3EC728/29/48"
+     },
+     "form": "boss",
+     "bubble": 2,
+     "once": false
+    },
+    {
+     "name": "lair_wipe",
+     "_what": "the player's death in the Lair: the encounter is reset (Sepiks and the reinforcements gone, the residents placed afresh), so the boss-room trigger starts it again",
+     "on": {
+      "event": "incident",
+      "match": "player_death",
+      "bubble": 2
+     },
+     "delay": 1.0,
+     "once": false,
+     "rows": [
+      {
+       "slot": "634863C2/2/4",
+       "builder": "actor",
+       "args": {
+        "spawn": false,
+        "generation": 0,
+        "hold": 0,
+        "mode": 0
+       }
+      },
+      {
+       "slot": "634863C2/1/3",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         0
+        ],
+        "generation": 0,
+        "hold": 0
+       }
+      },
+      {
+       "slot": "634863C2/37/21",
+       "value": {
+        "0x0": 0,
+        "0x4": "$noslot"
+       }
+      },
+      {
+       "slot": "C65ADEEF/5/22",
+       "builder": "sequence",
+       "args": {
+        "start": -1,
+        "serial": 255
+       }
+      },
+      {
+       "slot": "634863C2/1/18",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         0
+        ],
+        "generation": "$time",
+        "hold": 0,
+        "location": [
+         "$slot:634863C2/3/2",
+         -1,
+         -1
+        ],
+        "x4c": 1
+       }
+      },
+      {
+       "slot": "634863C2/1/19",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         0
+        ],
+        "generation": "$time",
+        "hold": 0,
+        "location": [
+         "$slot:634863C2/3/2",
+         -1,
+         -1
+        ],
+        "x4c": 1
+       }
+      },
+      {
+       "slot": "634863C2/1/11",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         1,
+         2,
+         1
+        ],
+        "generation": "$time",
+        "hold": 2,
+        "location": [
+         "$slot:634863C2/3/1",
+         8,
+         6
+        ],
+        "x4c": 1,
+        "seed": "$time+717343"
+       }
+      },
+      {
+       "slot": "634863C2/1/12",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         2,
+         2
+        ],
+        "generation": "$time",
+        "hold": 2,
+        "location": [
+         "$slot:634863C2/3/1",
+         7,
+         5
+        ],
+        "x4c": 1,
+        "seed": "$time+782556"
+       }
+      },
+      {
+       "slot": "634863C2/1/13",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         1,
+         2
+        ],
+        "generation": "$time",
+        "hold": 2,
+        "location": [
+         "$slot:634863C2/3/1",
+         10,
+         7
+        ],
+        "x4c": 1,
+        "seed": "$time+847769"
+       }
+      },
+      {
+       "slot": "634863C2/1/14",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         1,
+         1
+        ],
+        "generation": "$time",
+        "hold": 2,
+        "location": [
+         "$slot:634863C2/3/1",
+         11,
+         8
+        ],
+        "x4c": 1,
+        "seed": "$time+912982"
+       }
+      },
+      {
+       "slot": "634863C2/1/15",
+       "builder": "squad",
+       "args": {
+        "counts": [
+         1
+        ],
+        "generation": "$time",
+        "hold": 2,
+        "location": [
+         "$slot:634863C2/3/1",
+         12,
+         9
+        ],
+        "x4c": 1,
+        "seed": "$time+978195"
+       }
+      }
+     ]
+    }
+   ],
+   "strict_slots": true
+  },
+  "venus_raid_1": {
+   "_about": "H95 (mitm-watcher; game-modding's R242 / F797) - the Spire's solo rules. Start: no Praetorians (no leader actors, 31 / 33 / 35 and the cloud squads out), escorts 4 / 5 / 14 guard A / B / C. Plates /60 A, /61 B, /59 C; one Praetorian at a time (C: leader 6, B: leader 8, A: squad 35, fallback leader 10), 45 s after a plate goes active and 120 s after the previous one is gone; solo capture after 75 s when the player is off the plate; no death loops; progress 360 / 240 / 120 s for 1 / 2 / 3 plates; 726E51DE/5/19 at each plate_on and the F5138A0A cycle. Test copy, not play.",
+   "arm_triggers": true,
+   "bubbles": {
+    "28": {
+     "squads": [
+      {
+       "select": "726E51DE/1/4",
+       "objective": "726E51DE/3/22",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard A (R242)"
+      },
+      {
+       "select": "726E51DE/1/5",
+       "objective": "726E51DE/3/24",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard B (R242)"
+      },
+      {
+       "select": "726E51DE/1/14",
+       "objective": "726E51DE/3/20",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard C (R242)"
+      },
+      {
+       "select": "726E51DE/1/37",
+       "objective": "726E51DE/3/38",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/39",
+       "objective": "726E51DE/3/40",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/41",
+       "objective": "726E51DE/3/42",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/6",
+       "objective": "726E51DE/3/20",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 6 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      },
+      {
+       "select": "726E51DE/1/8",
+       "objective": "726E51DE/3/24",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 8 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      },
+      {
+       "select": "726E51DE/1/10",
+       "objective": "726E51DE/3/22",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 10 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      }
+     ],
+     "rows": [
+      {
+       "slot": "43E66B43/32/14",
+       "builder": "player_objective",
+       "args": {
+        "state": 3,
+        "players": -1
+       }
+      }
+     ],
+     "respawn": "never",
+     "delay": 3.0,
+     "encounter": {
+      "type": "spire",
+      "plates": [
+       {
+        "monitor": "726E51DE/28/60",
+        "pillar": 0
+       },
+       {
+        "monitor": "726E51DE/28/61",
+        "pillar": 1
+       },
+       {
+        "monitor": "726E51DE/28/59",
+        "pillar": 2
+       }
+      ],
+      "_plates": "THE ONE PLACE FOR THE PLATES (R241 / F793, VERIFIED by volume boxes): /60 = A (115.0, -456.1, floor z ~23), /61 = B (76.6, -394.9, z ~27), /59 = C (-1.9, -471.7, z ~12). Every other monitor is dropped (/53, /54, 43E66B43/28/76 are areas; their changes still show as ah_sense_monitor lines).",
+      "pillars": [
+       {
+        "object": "726E51DE/4/23",
+        "objective": "726E51DE/3/22",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/35",
+         "cells": [
+          1
+         ],
+         "fallback": {
+          "squad": "726E51DE/1/10",
+          "actor": "726E51DE/2/11"
+         }
+        }
+       },
+       {
+        "object": "726E51DE/4/25",
+        "objective": "726E51DE/3/24",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/8",
+         "actor": "726E51DE/2/9"
+        }
+       },
+       {
+        "object": "726E51DE/4/21",
+        "objective": "726E51DE/3/20",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/6",
+         "actor": "726E51DE/2/7"
+        }
+       }
+      ],
+      "_pillars": "R242: A's Praetorian = squad 35 with one cell of 1 on 3/22 task 0 (leader 10's actor would appear on A without walking); its fallback leader 10 + actor 11 - if 35 has not left its post 60 s after placement (`--squads`), `sandbox_ctl praetorian 0 fallback`. B = leader 8 + actor 9 (post (151, -404)), C = leader 6 + actor 7 (post (-7, -423)). Plate A <-> 3/22, B <-> 3/24, C <-> 3/20 (F793).",
+      "escorts": {
+       "squads": [
+        "726E51DE/1/4",
+        "726E51DE/1/5",
+        "726E51DE/1/14"
+       ],
+       "every": null
+      },
+      "_escorts": "R242: the escorts 4 / 5 / 14 are the plates' guards from the start (above); no escort waves.",
+      "praetorian_cap": 1,
+      "praetorian_delay": 45,
+      "praetorian_every": 120,
+      "capture": "solo",
+      "capture_after": 75,
+      "capture_penalty": 10,
+      "player_death_radius": 20,
+      "_solo": "R242 solo rules: one Praetorian alive in the whole encounter; a plate's first 45 s after it goes active, the next 120 s after the previous one is gone; capture 'solo' = lost when its Praetorian has been alive 75 s and the player is not on that plate (the Praetorian is then removed); a player death within 20 m of a Praetorian (its last Sense distance) removes and reschedules it.",
+      "praetorian_ai_mode": null,
+      "_praetorian_ai_mode": "R242 item 9 (optional, untested): 0-3 = squad Auth +0x40 on the Praetorian rows; null = not sent.",
+      "praetorian_log_every": 10,
+      "progress": {
+       "seconds_by_active": [
+        360,
+        240,
+        120
+       ]
+      },
+      "messages": {
+       "sequences": [
+        "F5138A0A/5/0",
+        "F5138A0A/5/1",
+        "F5138A0A/5/2",
+        "F5138A0A/5/3",
+        "F5138A0A/5/4",
+        "F5138A0A/5/5",
+        "F5138A0A/5/6",
+        "F5138A0A/5/7"
+       ],
+       "every": 20
+      },
+      "on_plate_sequences": [
+       "726E51DE/5/19"
+      ],
+      "_messages": "726E51DE/5/19 at each plate_on and the F5138A0A/5/0..7 cycle every 20 s while a plate is active; 43E66B43/5/15 and 5/16 are dropped (no content, F797). `sandbox_ctl sequence B/5/I` sends one on demand.",
+      "spire_object": {
+       "object": "726E51DE/4/1",
+       "step": 10
+      },
+      "success": {
+       "sequence": null,
+       "off": [
+        "43E66B43/32/14"
+       ],
+       "on": [
+        "43E66B43/32/20"
+       ],
+       "devices": [
+        "726E51DE/4/0",
+        "726E51DE/4/2"
+       ]
+      }
+     },
+     "_left_out": "R242: squads 31 / 33 / 35 (two-Praetorian cell squads, kind 80FFA301), the cloud squads 12 / 15 / 17 with their pilots 13 / 16 / 18, and the leaders' actors 7 / 9 / 11 at the start; 43E66B43/5/15 (no content, F797)."
+    }
+   },
+   "beats": []
+  }
+ },
+ "index_map": {
+  "3C3EC728": [],
+  "C65ADEEF": [],
+  "4786C0E0": [],
+  "4C63792C": [],
+  "634863C2": [
+   [
+    21,
+    -1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "format": "xdr-patch/1",
+ "build": 41375,
+ "platform": "x360",
+ "pkg": "hitch_watchdog",
+ "about": "The game's main-loop hitch watchdog waits 4x as long before it halts the game (20 s -> 80 s). Its BLOCK_DETECT thread (0x8296E298) halts the game on purpose ('hitch detected: mainloop', a store to address 1 -> RELEASE_VHALT) when the main loop has not checked in for the entry's timeout; a first load of new content on a fresh PC stalled ~20 s on pipeline creation and tripped it (FINDINGS X598). The registration 0x8296FE58 stores the setting (settings + 0x27FC, 20000 ms, read at 0x8266907C) as the mainloop entry's timeout (0x835B8E48 + 2 * 0x38 + 4); the patch stores it shifted left by 2. A real hang still halts the game, after 80 s.",
+ "layer": null,
+ "default_on": true,
+ "patches": [
+  {
+   "name": "hitch_watchdog_mainloop_x4",
+   "group": "hitch_watchdog",
+   "trigger": "boot",
+   "kind": "code",
+   "sites": [
+    {
+     "addr": "0x8296FE5C",
+     "orig": "7c671b78",
+     "new": "5467103a",
+     "notes_site": "mainloop registration: mr r7,r3 (the timeout) -> slwi r7,r3,2 (4x); the enable flag is still taken from r3"
+    }
+   ],
+   "status": "VERIFIED",
+   "evidence": [
+    "FINDINGS X607 (static: the watchdog loop 0x8296E298, the table 0x835B8E48, the clock KeTimeStampBundle.TickCount in ms; live: the mainloop timeout 0x4E20 at 0x835B8EBC in run 20261014T215409Z-npe1-p3)",
+    "runs 20261014T225953Z-hitch-off (no patch: 20000 ms; a 35 s SIGSTOP of Xenia -> BLOCK_DETECT fires, CRASH DUMP thread 0xB PC 0x831294BC) and 20261014T230013Z-hitch-on (patch: 80000 ms; 35 s -> no crash, 1129 frames in the next 40 s, still in the world; 95 s -> the same CRASH DUMP); research/release/hitch/test_hitch_watchdog.py"
+   ],
+   "notes": "Live: 0x835B8EBC reads 0x00013880 (80000) with the patch, 0x00004E20 without. Only the mainloop entry (index 2) changes; networking (0, 250 ms, off), networking_async (1) and submit (3) are untouched. play_x360.sh adds the file unless XDR_HITCH_WATCHDOG=off."
+  }
+ ]
+}

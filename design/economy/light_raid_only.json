@@ -1,0 +1,8 @@
+{
+ "_what": "REL1-A (research/playtest/pt_20261023/NOTES_REL1W1.md; the user 2026-10-23: 'light should only come through the raid so we can keep the cap at level 25 for now'): deep-merged over economy_fr2.json by server/layers/econ.txt (bap-gateway.xdr_fr2_config_extra) for fr2_economy_x360's opt-in feature raid_light. An armour piece (equipment slots 1-4) carries Light only when its FR2 stage starts with one of keep_stage_prefixes (the Crota raid's stages crota_raid_a / crota_raid_b, and RAID2-L's older crota_raid_22 / _23) or its definition is one of keep_indices (the 12 'lens' armour pieces of Crota's End, raid-only: research/crota/NOTES_RAIDGEAR1.md). Every other piece - engram decrypts, vendors, world / instance / Crucible drops, exotics from those, the Vault of Glass's vog_* stages too (item level 26-30 would pass the cap) - has no Light. Off: remove the raid_light line of econ.txt.",
+ "light_source": {
+  "keep_stage_prefixes": ["crota_raid"],
+  "keep_indices": [2372, 2373, 2375, 2376, 2440, 2441, 2443, 2444, 2508, 2509, 2511, 2512],
+  "slots": [1, 2, 3, 4]
+ }
+}

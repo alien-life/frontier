@@ -1,0 +1,118 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "p10",
+  "about": "P10's own smoke and gate patches (markers in unused padding, a JIT probe, a patch the applier must refuse); not for play",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "p10_marker_boot",
+      "group": "selftest",
+      "trigger": "boot",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83702010",
+          "orig": "00000000",
+          "new": "424F4F54"
+        }
+      ],
+      "status": "VERIFIED",
+      "notes": "P10 smoke test: a marker word in the zero .data padding (BOOT)."
+    },
+    {
+      "name": "p10_marker_world",
+      "group": "selftest",
+      "trigger": "world",
+      "when": "in_patrol",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83702000",
+          "orig": "00000000",
+          "new": "58504348"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 gate: applied while the client is in the patrol bubble, restored when it leaves (XPCH)."
+    },
+    {
+      "name": "p10_marker_world_orbit",
+      "group": "selftest",
+      "trigger": "world",
+      "when": "in_orbit",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83702004",
+          "orig": "00000000",
+          "new": "4F524249"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 gate: the mirror image, applied in orbit (ORBI)."
+    },
+    {
+      "name": "p10_refused_mismatch",
+      "group": "selftest",
+      "trigger": "boot",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83702020",
+          "orig": "DEADBEEF",
+          "new": "00000001"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 negative test: the original word is wrong, so the applier must refuse (log 'REFUSED') and write nothing.",
+      "expect_refused": true
+    },
+    {
+      "name": "p10_off_probe",
+      "group": "selftest-off",
+      "trigger": "boot",
+      "kind": "data",
+      "sites": [
+        {
+          "addr": "0x83702030",
+          "orig": "00000000",
+          "new": "4F464621"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 gate: a boot patch whose group is named in XDR_PATCH_OFF must be reported `off` and must write nothing (OFF!)."
+    },
+    {
+      "name": "p10_jit_cave",
+      "group": "selftest",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x83325180",
+          "orig": "0000000000000000",
+          "new": "EC21102A4E800020"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 JIT probe: `fadds f1,f1,f2; blr` in the zero padding after the import thunks. Nothing in the game calls it."
+    },
+    {
+      "name": "p10_jit_probe",
+      "group": "selftest-jit",
+      "trigger": "manual",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x83325180",
+          "orig": "EC21102A",
+          "new": "EC211028"
+        }
+      ],
+      "status": "UNTESTED",
+      "notes": "P10 JIT probe: fadds -> fsubs in the cave. With XDR_PATCH_JIT=1, `xcall call 0x83325180 f1=1.5 f2=2.0` answers 3.5 before and -0.5 after applying this patch, 3.5 again after reverting it."
+    }
+  ]
+}

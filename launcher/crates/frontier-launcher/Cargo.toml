@@ -1,0 +1,53 @@
+[package]
+name = "frontier-launcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+# OVL-SHIP: the player's own default.xex is decrypted in memory for the overlay recipe's block decoder (src/overlay/xex.rs)
+aes = "0.9.3"
+anyhow = "1.0.104"
+base64 = "0.23.1"
+directories = "6.0.0"
+# "clipboard": copy and paste with the system (without it Ctrl+C / Ctrl+V and the Copy buttons stayed inside the window)
+eframe = { version = "0.37.0", default-features = false, features = ["glow", "default_fonts", "x11", "wayland", "clipboard"] }
+egui = "0.37.0"
+frontier-proto = { version = "0.1.0", path = "../frontier-proto", features = ["pin"] }
+hex = "0.4.3"
+keyring = "4.2.0"
+# ServerRE CX1: the crash report's screenshot thumbnail (already in Cargo.lock through eframe / qrcode's `image`)
+png = "0.18.1"
+qrcode = "0.14.1"
+quinn = { version = "0.11.12", default-features = false, features = ["runtime-tokio", "rustls-ring", "log"] }
+rfd = "0.17.2"
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "logging", "tls12"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha1 = "0.11.0"
+sha2 = "0.11.1"
+tokio = { version = "1.53.3", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros"] }
+ureq = { version = "3.4.2", features = ["json"] }
+zstd = "0.14.2"
+
+[dev-dependencies]
+# CR: the crash report upload is tested against the gateway in-process (crash_send.rs)
+ed25519-dalek = "3.0.0"
+frontier-gateway = { version = "0.1.0", path = "../frontier-gateway" }
+
+[build-dependencies]
+sha2 = "0.11.1"
+zstd = "0.14.2"
+
+[features]
+default = []
+# development builds only: FRONTIER_DEV_AUTOPLAY, FRONTIER_DEV_XENIA_ENV (scripted pad), FRONTIER_DEV_TIMEOUT. Never in a release.
+dev = []
+# the staging launcher (research/release/NOTES_STAGING.md): a release build (no `dev` hooks) for the staging gateway, with its own
+# data directory, credential-store entry, window id and a STAGING label; FRONTIER_STAGING_GATEWAY=host:port moves it at run time.
+# Never combined with `dev` (compile_error in config.rs). Built by tools/release_build.sh staging-linux | staging-windows.
+staging = []
+
+[target."cfg(windows)".build-dependencies]
+winresource = "0.1.34"

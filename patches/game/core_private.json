@@ -1,0 +1,49 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the private pokes of play_x360.sh (group private; the words are the same ones XDR_POKE applies)",
+  "default_on": true,
+  "patches": [
+    {
+      "name": "private_bubbles",
+      "group": "private",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x824266B4",
+          "orig": "38600001",
+          "new": "38600000"
+        },
+        {
+          "addr": "0x82690F74",
+          "orig": "38600001",
+          "new": "38600000"
+        },
+        {
+          "addr": "0x82691258",
+          "orig": "39600001",
+          "new": "39600000"
+        },
+        {
+          "addr": "0x82C142B0",
+          "orig": "89630000",
+          "new": "39600000"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/scripts/run_private_patch_x360.py 18/18; FINDINGS X92"
+      ],
+      "notes": "Every bubble reads as private (no public-instance transfer): the four readers of a bubble state's `instanced` byte.",
+      "from": {
+        "platform": "ps3",
+        "patch": "Every bubble private (no public instances)",
+        "addr": "0x30594C, 0x3059A4, 0x30AC74, 0x7AC23C",
+        "ref": "destiny_re F451"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+ "_about": "The level curve for ws_xp_curve_file (server/README.md 'The HUD's experience bar'). steps[k] is the experience from level k to level k + 1; the first step (0) makes a new character level 1. These are the 1.00 content's own numbers (progression 109, read live in run H28b): level 20 is reached at 305,900 in all. Edit the numbers to change how fast levels come; the server then sends progression 109 / 110 mapped onto the client's own curve, so the client's level-up notice comes at your thresholds. 'repeat': true keeps levelling on the last step (the client itself stops at 20). How much a kill gives is in loot_tables.json (squad_kill xp).",
+ "steps": [
+  0,
+  900,
+  4000,
+  7000,
+  9000,
+  10000,
+  11000,
+  12000,
+  13000,
+  14000,
+  15000,
+  15000,
+  15000,
+  15000,
+  15000,
+  30000,
+  30000,
+  30000,
+  30000,
+  30000
+ ],
+ "repeat": false
+}

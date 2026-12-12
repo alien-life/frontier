@@ -1,0 +1,22 @@
+# Build artifacts & downloaded/embedded launcher binaries
+/bin/
+/dist/
+/server-rs/target*/
+/launcher/target*/
+
+# Runtime state, persistent volumes, and user-generated disc data
+/data/
+*.pb
+*.iso
+*.xex
+*.elf
+*.bin
+*.key
+*.pem
+.env
+.env.*
+
+# Python / OS scratch
+__pycache__/
+*.pyc
+.DS_Store

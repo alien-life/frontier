@@ -1,0 +1,1346 @@
+{
+ "legacy_walk": {
+  "A": [
+   {
+    "step": "manager_reply"
+   },
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 1,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [
+     7,
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 7,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 8,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "13": 1,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     13,
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "generation": 9,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "count": 20,
+    "epoch": 1,
+    "step": "claim_abandoned"
+   },
+   {
+    "generation": 10,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "13": 2,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "generation": 11,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        5
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   }
+  ],
+  "F": [
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "authority_update"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "snapshot"
+   },
+   {
+    "generation": 7,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 8,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "13": 1,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     7
+    ],
+    "step": "authority_update"
+   },
+   {
+    "generation": 9,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 10,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ],
+     [
+      104,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "13": 2,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     7
+    ],
+    "step": "authority_update"
+   },
+   {
+    "generation": 11,
+    "order": 0,
+    "rows": [
+     [
+      104,
+      [
+       [
+        0,
+        5
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        4
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   }
+  ]
+ },
+ "order_per_member": {
+  "A": [
+   {
+    "step": "manager_reply"
+   },
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 1,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [
+     7,
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 7,
+    "order": 1,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 8,
+    "order": 3,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 9,
+    "order": 3,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 10,
+    "order": 3,
+    "rows": null,
+    "step": "membership"
+   }
+  ],
+  "F": [
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "authority_update"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "snapshot"
+   },
+   {
+    "generation": 7,
+    "order": 1,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 8,
+    "order": 1,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 9,
+    "order": 1,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 10,
+    "order": 3,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   }
+  ]
+ },
+ "staging_gone": {
+  "A": [
+   {
+    "step": "manager_reply"
+   },
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 1,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [
+     7,
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 7,
+    "order": 0,
+    "rows": [
+     [
+      48,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "count": 0,
+    "sequence": 2,
+    "step": "purge_lockstep"
+   },
+   {
+    "count": 20,
+    "epoch": 2,
+    "step": "claim_abandoned"
+   },
+   {
+    "generation": 8,
+    "order": 0,
+    "rows": [
+     [
+      48,
+      [
+       [
+        0,
+        3
+       ]
+      ]
+     ],
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "6": 1,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     6,
+     64
+    ],
+    "step": "snapshot"
+   },
+   {
+    "count": 20,
+    "sequence": 3,
+    "step": "purge_abandoned"
+   }
+  ],
+  "F": [
+   {
+    "epoch": 1,
+    "step": "join_result"
+   },
+   {
+    "step": "entity_slots"
+   },
+   {
+    "generation": 2,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        1
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "generation": 3,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "generation": 4,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "authority_update"
+   },
+   {
+    "generation": 5,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "generation": 6,
+    "order": 0,
+    "rows": [
+     [
+      56,
+      [
+       [
+        0,
+        2
+       ],
+       [
+        1,
+        2
+       ]
+      ]
+     ]
+    ],
+    "step": "membership"
+   },
+   {
+    "step": "activity_state"
+   },
+   {
+    "step": "world_globals"
+   },
+   {
+    "authority": {
+     "64": 1,
+     "7": 1
+    },
+    "promote": [],
+    "step": "snapshot"
+   },
+   {
+    "generation": 7,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "count": 20,
+    "sequence": 2,
+    "step": "purge_handoff"
+   },
+   {
+    "generation": 8,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "6": 1,
+     "64": 1,
+     "7": 2
+    },
+    "promote": [
+     7
+    ],
+    "step": "authority_update"
+   },
+   {
+    "count": 0,
+    "sequence": 3,
+    "step": "purge_lockstep"
+   },
+   {
+    "generation": 9,
+    "order": 0,
+    "rows": null,
+    "step": "membership"
+   },
+   {
+    "authority": {
+     "6": 2,
+     "64": 2,
+     "7": 2
+    },
+    "promote": [
+     7,
+     64
+    ],
+    "step": "authority_update"
+   },
+   {
+    "count": 480,
+    "epoch": 3,
+    "step": "claim_leaver"
+   },
+   {
+    "count": 500,
+    "sequence": 4,
+    "step": "purge_abandoned"
+   }
+  ]
+ }
+}

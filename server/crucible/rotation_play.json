@@ -1,0 +1,724 @@
+{
+ "_about": "XeniaDestiny M1 (research/map/NOTES_M1.md): playlist rows -> maps, with the per-launch rotation pool. Written by research/map/m1/make_rotation.py from server/scenarios_pvp/variants.json and research/pvp/out/pvp_lists.txt; do not edit by hand.",
+ "activities": {
+  "7": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_factory, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_factory",
+    "pvp_moonbase"
+   ],
+   "weights": {
+    "pvp_factory": 1.0,
+    "pvp_moonbase": 1.0
+   }
+  },
+  "8": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_factory, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_factory",
+    "pvp_moonbase"
+   ],
+   "weights": {
+    "pvp_factory": 1.0,
+    "pvp_moonbase": 1.0
+   }
+  },
+  "9": {
+   "scenario": "pvp_greenhouse",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_greenhouse, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_greenhouse",
+    "pvp_moonbase"
+   ],
+   "weights": {
+    "pvp_greenhouse": 1.0,
+    "pvp_moonbase": 1.0
+   }
+  },
+  "44": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (6 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "45": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (7 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "46": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_cabal_camp, pvp_city_defense, pvp_factory, pvp_greenhouse, pvp_rooftops; rotation: a map of the pool per launch (5 maps, make_rotation.py)",
+   "pool": [
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_rooftops"
+   ],
+   "weights": {
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_rooftops": 1.0
+   }
+  },
+  "47": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_rooftops; rotation: a map of the pool per launch (6 maps, make_rotation.py)",
+   "pool": [
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_rooftops"
+   ],
+   "weights": {
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_rooftops": 1.0
+   }
+  },
+  "48": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (6 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "49": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (7 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "50": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_cabal_camp, pvp_city_defense, pvp_factory, pvp_greenhouse, pvp_rooftops; rotation: a map of the pool per launch (5 maps, make_rotation.py)",
+   "pool": [
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_rooftops"
+   ],
+   "weights": {
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_rooftops": 1.0
+   }
+  },
+  "51": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_rooftops; rotation: a map of the pool per launch (6 maps, make_rotation.py)",
+   "pool": [
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_rooftops"
+   ],
+   "weights": {
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_rooftops": 1.0
+   }
+  },
+  "52": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_moonbase",
+    "pvp_marsbattle"
+   ],
+   "weights": {
+    "pvp_moonbase": 1.0,
+    "pvp_marsbattle": 1.0
+   }
+  },
+  "53": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_factory, pvp_greenhouse, pvp_moonbase, pvp_rooftops; rotation: a map of the pool per launch (4 maps, make_rotation.py)",
+   "pool": [
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_moonbase",
+    "pvp_rooftops"
+   ],
+   "weights": {
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0
+   }
+  },
+  "54": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (6 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_factory": 0.5,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "55": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (7 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 0.5,
+    "pvp_greenhouse": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "56": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "57": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "292": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "293": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "294": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "295": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "296": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_moonbase",
+    "pvp_marsbattle"
+   ],
+   "weights": {
+    "pvp_moonbase": 1.0,
+    "pvp_marsbattle": 1.0
+   }
+  },
+  "297": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "298": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "299": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "300": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "386": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "387": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "388": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "389": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "390": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase; rotation: a map of the pool per launch (2 maps, make_rotation.py)",
+   "pool": [
+    "pvp_moonbase",
+    "pvp_marsbattle"
+   ],
+   "weights": {
+    "pvp_moonbase": 1.0,
+    "pvp_marsbattle": 1.0
+   }
+  },
+  "391": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "392": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube; rotation: a map of the pool per launch (11 maps, make_rotation.py)",
+   "pool": [
+    "pvp_anomaly",
+    "pvp_cabal_camp",
+    "pvp_city_defense",
+    "pvp_colony_ship",
+    "pvp_factory",
+    "pvp_greenhouse",
+    "pvp_marsbattle",
+    "pvp_moonbase",
+    "pvp_rooftops",
+    "pvp_venus_hcc",
+    "pvp_vex_tube"
+   ],
+   "weights": {
+    "pvp_anomaly": 1.0,
+    "pvp_cabal_camp": 1.0,
+    "pvp_city_defense": 1.0,
+    "pvp_colony_ship": 1.0,
+    "pvp_factory": 1.0,
+    "pvp_greenhouse": 1.0,
+    "pvp_marsbattle": 1.0,
+    "pvp_moonbase": 1.0,
+    "pvp_rooftops": 1.0,
+    "pvp_venus_hcc": 1.0,
+    "pvp_vex_tube": 1.0
+   }
+  },
+  "393": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "394": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "465": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist None: offers pvp_factory"
+  },
+  "466": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist None: offers pvp_factory"
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the audio pokes of play_x360.sh (group audio; the words are the same ones XDR_POKE applies)",
+  "default_on": true,
+  "patches": [
+    {
+      "name": "wwise_stream_device",
+      "group": "audio",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8288B374",
+          "orig": "4BC61B0D",
+          "new": "38600003"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "FINDINGS X141-X144"
+      ],
+      "notes": "Wwise streams on Wwise's own device (slot 3): the 360 twin of PS3 0x54DCA8.",
+      "from": {
+        "platform": "ps3",
+        "patch": "Wwise streams use the stream device Wwise created",
+        "addr": "0x54DCA8"
+      }
+    },
+    {
+      "name": "xma_voice_fill_a",
+      "group": "audio",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x830134AC",
+          "orig": "40990038",
+          "new": "40990074"
+        },
+        {
+          "addr": "0x830134E4",
+          "orig": "817F0070",
+          "new": "7FABEB78"
+        },
+        {
+          "addr": "0x830134F0",
+          "orig": "40990030",
+          "new": "40990060"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "FINDINGS X145"
+      ],
+      "notes": "Leave Wwise's XMA voice fill loop (0x8301348C) when no samples are available instead of spinning (upstream Xenia's decoder never delivers at a stream's end)."
+    },
+    {
+      "name": "xma_voice_fill_b",
+      "group": "audio",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8301235C",
+          "orig": "40990038",
+          "new": "40990074"
+        },
+        {
+          "addr": "0x83012394",
+          "orig": "817F0048",
+          "new": "7FABEB78"
+        },
+        {
+          "addr": "0x830123A0",
+          "orig": "40990030",
+          "new": "40990060"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "FINDINGS X145"
+      ],
+      "notes": "The second XMA voice fill loop (0x8301233C), same fix as xma_voice_fill_a."
+    }
+  ]
+}

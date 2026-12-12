@@ -1,0 +1,60 @@
+---Loaded package---
+
+Name: packages\360_ui_core_000a_0.pkg
+
+Built by content farm: yes
+
+Package ID: 10
+
+Package Version: 3-0
+
+Build string: live tool_lib test pc_x64 41345.14.06.30.2046.live 14.06.30 2046
+
+---Loaded package---
+
+Name: packages\360_ui_menus_0018_0.pkg
+
+Built by content farm: yes
+
+Package ID: 24
+
+Package Version: 3-0
+
+Build string: live tool_lib test pc_x64 41345.14.06.30.2046.live 14.06.30 2046
+
+---Loaded package---
+
+Name: packages\360_ui_mock_001f_0.pkg
+
+Built by content farm: yes
+
+Package ID: 31
+
+Package Version: 3-0
+
+Build string: live tool_lib test pc_x64 41345.14.06.30.2046.live 14.06.30 2046
+
+---Loaded package---
+
+Name: packages\360_ui_social_003b_0.pkg
+
+Built by content farm: yes
+
+Package ID: 59
+
+Package Version: 3-0
+
+Build string: live tool_lib test pc_x64 41345.14.06.30.2046.live 14.06.30 2046
+
+---Loaded package---
+
+Name: packages\360_ui_cinematics_0050_0.pkg
+
+Built by content farm: yes
+
+Package ID: 80
+
+Package Version: 3-0
+
+Build string: live tool_lib test pc_x64 41345.14.06.30.2046.live 14.06.30 2046
+

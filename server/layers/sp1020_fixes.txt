@@ -1,0 +1,55 @@
+# The 2026-10-20 staging playtest round (research/playtest/pt_20261020/PLAN_SP.md SP1-SP7, research/mp360/PLAN_BT.md BT1-BT3): the
+# switches that turn the new behaviour on. Composed into the AWS world after pt1018_fixes.txt, loot_share.txt and omnigul_thralls.txt
+# when WORLD_ENV carries XDR_AWS_PF=1 (tools/aws/xdr_aws.sh). SP1 (vendor reputation rows) and SP7's actor-death rule are on in code.
+# The shared stranger patrol (the user, 2026-10-20 after BT1's bt2t2: ship): BT3's row-40 matchmaking poke is in the gateway manifest
+# (xdr_gateway.sh PATROL_MM_POKES); strangers who miss the link stay split (ah_stranger_share_rows=["pvp"]).
+
+# BT2 the bubble transfer protocol (research/mp360/BUBBLE_PROTOCOL.md): per-member transfer orders (the strike 0x4c), the leaver purge
+# (the fireteam-kick husk), abandon purge on every member + ever-held leaver purge (orphan replicas), member-scope order sync; with handoff,
+# heir_guard, lockstep, abdicate_unpromote filled in
+bap-gateway.ah_bubble_protocol="bt2"
+
+# SP5 the Steppes extraction-crews event (waves walk to the shack; DS: named DEFEND THE TRANSMISSION, a waypoint on the shack from cosmodrome.txt's "marker"), and the Refinery's closet squads walk out
+bap-gateway.xdr_cosmo_defend+={"enabled": true}
+bap-gateway.xdr_cosmo_area_tasks+={"enabled": true}
+
+# SP7 Omnigul's Will ends when her five doppelgangers have died (her own actor carries a shield no player damage breaks; the user's choice)
+bap-gateway.xdr_instance+={"boss_actor_end": {"74D68DD5/1/48": ["74D68DD5/2/51", "74D68DD5/2/53", "74D68DD5/2/55", "74D68DD5/2/57", "74D68DD5/2/59"]}}
+bap-gateway.xdr_cosmo+={"boss_actor_end": {"74D68DD5/1/48": ["74D68DD5/2/51", "74D68DD5/2/53", "74D68DD5/2/55", "74D68DD5/2/57", "74D68DD5/2/59"]}}
+
+# BT3 the patrol regroups like the Tower when the first (matchmaking host) console leaves (one reload, ~35-80 s; without it the others lose
+# their enemies, bt3b vs bt3b2); overrides pt1018_fixes' [0]
+bap-gateway.ah_mm_regroup_rows=[0, 40]
+# RG-1 (the user 2026-10-25: "you can add the regrouping visibility"; prod 01:05:59Z two players sent to orbit with nothing on screen): the
+# members a regroup sends out get THE PATROL IS REGROUPING with the countdown to their leave (handlers/regroup_notice_x360.py; the regroup unchanged)
+bap-gateway.xdr_handlers+=["regroup_notice_x360.py"]
+bap-gateway.xdr_regroup_notice={"enabled": true}
+
+# DC2 (research/playtest/pt_20261021/NOTES_DC2.md): what a leaver held. (1) The bubbles it was the last member in are taken back (R133 clear) and placed
+# afresh at the next member's entry (set dc2e1: a crashed last member left its bubble EMPTY for the next one; needs bt2). (2) When the same console is back (same machine id) while its old member is
+# still in the instance: the rows of the bubbles the new member is in stay with it (no second simulator of one bubble), the heir guard's
+# releases for that machine are kept for it
+bap-gateway.ah_gone_owner=true
+
+# DC1 (research/playtest/pt_20261021/NOTES_DC1.md): a gone console is removed promptly and completely. A member silent 20 s is gone (a live
+# member's console sends every ~2 s; the longest silence of a live member seen 6.7 s, prod 10-17..10-19), on its own link's timer too (a lone
+# frozen / crash-paused console); a join of an account still a member elsewhere makes the old member leave first; the lobby offers an
+# advertised session only while its player is a live member (a closed lobby link's sessions are forgotten in code: find_forget_dead)
+bap-gateway.ah_member_timeout=20
+bap-gateway.ah_member_timeout_self=true
+bap-gateway.ah_supersede_rejoin=true
+# OFF 2026-10-21 ~21:50Z: it hid the ORBIT Crucible queue (the queueing players are not activity-host members, so each console found only itself; the user, Rumble on two accounts)
+demonware-lobby.find_live_owner=false
+
+# FR23-J the JOIN WATCHDOG (research/playtest/pt_20261023/NOTES_JOIN.md; the user 2026-10-23: "worst case we should fallback to their own
+# instance ... or at least boot them back to orbit"): a console that joined others' instance and sent no Sense update (kind 6: its load done)
+# 90 s after its join, with no transfer report for 30 s, is booted to orbit (a membership to it alone, its entry's boot reason), dropped from
+# the instance 15 s later if it is still there, told JOIN FAILED, and its matchmaking skips that instance's players for 10 min (its relaunch
+# makes an instance of its own). Off: remove these two lines (or "enabled": false).
+bap-gateway.xdr_handlers+=["join_watchdog_x360.py"]
+bap-gateway.xdr_join_watchdog={"enabled": true, "timeout_s": 90, "quiet_s": 30, "leave_after_s": 15, "boot_reason": 5, "avoid_s": 600, "notice": true}
+
+# FR23-Q the lobby find's tie-break (research/playtest/pt_20261023/NOTES_QUEUE.md; staging 2026-10-23 03:56: two consoles searched in the
+# same second and each find returned the other's fresh session): a find returns only sessions created before the searcher's own, so of
+# consoles searching together the oldest hosts and the others are offered it (find_wait holds them until it advertises). Off: false.
+demonware-lobby.find_tiebreak=true

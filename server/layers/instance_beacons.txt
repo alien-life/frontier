@@ -1,0 +1,15 @@
+# PT5-E2 BEACON INSTANCES (research/playtest/PLAN_PT5.md section PT5-E; research/playtest/NOTES_PT5E2.md). OPT-IN: nothing here is in the default composition.
+# A console whose client has the "prompt" cap enters and leaves instances by a beacon (its marker in the patrol, a hold prompt when it stands at the beacon);
+# the walk-in gateways are retired for it. A console without the cap keeps the PT4 walk-in gateways (instance.txt), so nobody is stranded.
+# Compose AFTER the Cosmodrome, the instance and the fireteam layers (one RULE.KEY=JSON per line; `+=` merges):
+#   ... --layer server/layers/cosmodrome.txt --layer server/layers/instance.txt --layer server/layers/instance_fireteam.txt --layer server/layers/instance_beacons.txt
+# The spots (ground points, measured live) are in server/instances/beacons.json; the notice hub (instance.txt's xdr_notice) carries the messages.
+# The setting's keys: DEFAULTS in handlers/instance_beacon_x360.py. test_caps is for live tests with an older Xenia only (never in a play session).
+# Solo links need nothing from the shared-instance mode: a link with no instance (ah_shared_instance off, the default) is served by the beacon
+# itself (a chain for its own character; the instance layer's return). A co-op session that turns ah_shared_instance on gets the fireteam path (PT5E2-13).
+bap-gateway.xdr_handlers+=["instance_beacon_x360.py"]
+bap-gateway.xdr_instance_beacon={"radius_m": 3.0, "poll_s": 0.4, "marker_s": 2.0, "marker_ttl_s": 3.0, "prompt_ttl_s": 1.5, "hold_ms": 1000, "confirm_s": 4.0, "lock_s": 60.0, "grant_flags": true}
+# PT6-A2 (playtest PT6, 2026-10-15; research/playtest/NOTES_PT6A2.md): the Devils' Lair has its own beacon (beacons.json entries.lair, exits.lair: the
+# Rocketyard, bubble 20, row 234). The instance layer needs it as an area for the return (PT6-A1's `extra_areas` setting; a shallow merge: a key of this
+# line replaces the same key of instance.txt). guard false: the strike's own script ends it (no turn-back notice, no boss-slain countdown for it).
+# X648 (2026-10-16, the launch set): the Devils' Lair beacon is removed; its extra area is off. Was: bap-gateway.xdr_instance+={"extra_areas": {"lair": {"name": "THE DEVILS' LAIR", "scenario": "cosmo_portal_1", "row": 234, "start": 20, "land": 20, "gateway": 20, "guard": false}}}

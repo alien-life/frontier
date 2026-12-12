@@ -1,0 +1,108 @@
+{
+ "_about": "PT2-B (research/playtest/NOTES_PT2B.md): the Breach (bubble 3) control of every Cosmodrome whole-map section that holds the Breach. Each device row is the mission's own encoding (serial 1, value 1.0, exists 1, auth 808007D9) and switches on at the bubble-3 entry. Included only where 4E11EC55/4/0 resolves in that section's bubble-3 sensor file (checked by server/tests/test_cosmo_light.py). Keys starting with _ are notes.",
+ "sections": {
+  "cosmo_patrols_1": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "act_cosmo_m2_dome_c@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "act_cosmo_m4_dome_c@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "cosmo_portal_2@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "act_cosmo_m5_refinery@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "act_cosmo_m6_rasputin@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  },
+  "act_cosmo_m7_command@cosmo": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "4E11EC55/4/0",
+       "value": 1.0,
+       "serial": 1,
+       "generation": 1
+      }
+     ]
+    }
+   }
+  }
+ },
+ "_not_included": {
+  "act_cosmo_m0_5_hangar@cosmo": "EXCLUDED: the Restoration hangar (rows 128/129, tutorial_only in areas.json); the control resolves in its bubble 3 but it is not a free-roam variant of the cosmodrome layer",
+  "act_cosmo_m0_highway": "EXCLUDED: the first mission (row 126); its bubble 3 is FC0E45A3, the mission switches FC0E45A3/4/0 itself (lights_on beat)",
+  "cosmo_portal_1": "EXCLUDED: not a variant of the cosmodrome layer (no row in areas.json); the control resolves in its bubble-3 file (slot 170) but nothing launches it as free roam"
+ }
+}

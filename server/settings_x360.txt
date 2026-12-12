@@ -1,0 +1,13 @@
+# XeniaDestiny server overlay settings: RULE.KEY=JSON, applied by make_rules.py after rules_patch_x360.json.
+# Same form as destiny_re/play/server_settings.txt. Later stages add BAP / WorldServer lines here.
+# Stage 7: serve the 360 content manifest (built from the 360 disc's package headers by make_manifest_x360.py).
+content-manifest.manifest_file="/rpcs3/XeniaDestiny/server/manifest/manifest_en_x360.pb"
+# Stage 9: skip the three new-account screens (brightness, subtitles, ...): on 360 the subtitles screen held
+# with a spinner and took no A press in run 20261005T163035Z-H36-charcreate (FINDINGS X79). Same as destiny_re/play.
+bap-gateway.ws_new_account_done=true
+# Stage 10: the activity host gets the PS3 hand-over files of the first mission (same build; read-only).
+bap-gateway.ah_scenario_file="play/handover/transition.json"
+bap-gateway.ah_sensors_file="play/handover/sensors_b{bubble}.json"
+bap-gateway.ah_time_of_day=0.55
+# Keep the 360 account and character across runs (file: XeniaDestiny/server/state/accounts.json via run_xenia.sh's mount).
+bap-gateway.ws_persist=true

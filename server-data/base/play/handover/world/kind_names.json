@@ -1,0 +1,39 @@
+{
+ "_comment": [
+  "World agent 2026-10-04: unit kind (character definition tag handle, the squad dump's unit 'kind' before '+') -> what the",
+  "game shows for it, from live sessions only. 'verified' = seen on screen with the squad read that ties it to the kind;",
+  "'not_seen' = placed and read, never identified on screen. Package placement (FINDINGS F629) does not separate factions:",
+  "80CD030C sits in the same ambient package as the Fallen and is a Hive Thrall."
+ ],
+ "kinds": {
+  "80CD030C": {
+   "name": "Thrall", "faction": "Hive (kill banner: 'Hidden Swarm')", "status": "verified",
+   "how": "bubble 19, hive form: squad BDF3E29C/1/1 (client slot 337, 2 units of 80CD030C) was the only squad aware of the player (state 1, aware 1) and stood 2 m from the player when the player died; kill banner '8 Thrall, Hidden Swarm', death camera shows two Thralls. The other squads were about 30 m (80CD02E8, not aware) and 100+ m away.",
+   "evidence": "runs/20261004T045359Z-play-Guardian_SlotB: dumps/squads_b19shots.json, screenshots/01744.8_b19shots.jpg, 01779.6_b19resp.jpg"
+  },
+  "80CCB8F5": {
+   "name": "Devil Walker", "faction": "Fallen, House of Devils (boss skull on the name plate)", "status": "verified",
+   "how": "bubble 12, walker form after clear 12: only two units placed, slot 474 (7C2845CF/1/19, 80CCB8F5) and 480 (/1/25, 80CCB82B). Name plate 'Devil Walker' with skull over the Walker at 47 m; after the player fired, both went state 1 / aware 1 and the Walker killed the player (banner 'Devil Walker, House of Devils'). Same kind as the Lair's Walker (F577).",
+   "evidence": "runs/20261004T045359Z-play-Guardian_SlotB: dumps/squads_b12w3.json, squads_b12fire2.json, screenshots/02164.5_b12w3.jpg, 02189.0_b12fire1.jpg"
+  },
+  "80CCB82B": {
+   "name": null, "status": "not_seen",
+   "how": "placed with the Walker (7C2845CF/1/25), 4.6-9 m from it at height 8.6-8.8 (the Walker's unit at 5.0); became state 1 / aware 1 together with the Walker. Not told apart on screen from the Walker.",
+   "evidence": "runs/20261004T045359Z-play-Guardian_SlotB: dumps/squads_b12cleared.json, squads_b12fire2.json"
+  },
+  "80CD02E8": {
+   "name": null, "status": "not_seen",
+   "how": "Hive-candidate bubbles only (0, 8, 19, 20; F618). In bubble 19 squad BDF3E29C/1/0 (2 units) moved (state 1) while the Thralls attacked but was never in view.",
+   "evidence": "runs/20261004T045359Z-play-Guardian_SlotB: dumps/squads_b19shots.json"
+  },
+  "80CD045D": {
+   "name": null, "status": "not_seen",
+   "how": "Hive-candidate bubbles only (F618); placed in bubble 19 (FF6E402B/1/1, BDF3E29C/1/4), not approached.",
+   "evidence": "runs/20261004T045359Z-play-Guardian_SlotB: dumps/squads_b19hive.json"
+  }
+ },
+ "areas": {
+  "7": {"name": "The Steppes", "status": "verified", "how": "Ghost menu location line while standing in bubble 7 (F420 had it as inferred)",
+        "evidence": "runs/20261004T045359Z-play-Guardian_SlotB/screenshots/02554.9_dir1.jpg"}
+ }
+}

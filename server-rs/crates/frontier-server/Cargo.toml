@@ -1,0 +1,48 @@
+[package]
+name = "frontier-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+description = "The game server binary: wires frontier-shell with the services (owner of the wiring: V1, ARCHITECTURE.md section 9)."
+
+[lints]
+workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "frontier-server"
+path = "src/main.rs"
+
+[dependencies]
+frontier-shell = { path = "../frontier-shell" }
+frontier-actor = { path = "../frontier-actor" }
+frontier-instance = { path = "../frontier-instance" }
+# V4: the WorldServer (BAP 0x0A / 0x0C / 0x0E) and its account book (frontier_shell::AccountLookup)
+frontier-world = { path = "../frontier-world" }
+# V2: the activity host (BAP 0x06 / 0x08)
+frontier-host = { path = "../frontier-host" }
+# X4: the social services (admin control dir, chat, KBM input modes), mounted with social_facts.rs
+frontier-social = { path = "../frontier-social" }
+tokio = { workspace = true }
+# hooks.rs: the lobby's MatchSession / Avoid
+frontier-connect = { path = "../frontier-connect" }
+# SS1 site_status.rs: the clocks' rules (daycycle's curve, cosmo::weekly_reset, crucible's week number); already built for frontier-host
+frontier-features = { path = "../frontier-features" }
+# fireteams.rs reads the 702 profile JSON of frontier-world's accounts
+serde_json = { workspace = true }
+# broker.rs (fireteam_broker.py): invite etags / lines (sha1), invite_b64 / DRE1X lines (base64); both already in the lock
+sha1 = "0.11.0"
+base64 = "0.23.1"
+
+[dev-dependencies]
+flate2 = "1.1.10"   # tests/smoke.rs reads frontier-world's gzip reference vectors
+frontier-connect = { path = "../frontier-connect" }
+# tests/smoke.rs builds the console's join_request (activity launch after orbit)
+frontier-ah = { path = "../frontier-ah" }
+frontier-codec = { path = "../frontier-codec" }
+serde_json = { workspace = true }
+tokio = { workspace = true, features = ["test-util"] }

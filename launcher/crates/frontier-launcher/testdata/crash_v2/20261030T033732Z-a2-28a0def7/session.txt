@@ -1,0 +1,5 @@
+xenia ~\AppData\Local\TheFrontier\bin\8c2bbd9407c9cb44\xenia.exe
+args ["--gpu=vulkan", "--discord=false", "--mount_cache=true", "--mount_scratch=true", "--xdr_kbm=true", "--apu=sdl", "--hid=any", "--storage_root=~\\AppData\\Local\\TheFrontier\\storage", "--content_root=~\\AppData\\Local\\TheFrontier\\storage\\content", "--cache_root=~\\AppData\\Local\\TheFrontier\\storage\\cache", "--log_file=NUL", "--log_to_stdout=true", "--draw_resolution_scale_x=2", "--draw_resolution_scale_y=2", "--vsync=false", "--vulkan_pipeline_wait_ms=4", "--vulkan_async_shaders=true", "--vulkan_async_shader_budget_ms=2", "--vulkan_pipeline_hints=~\\AppData\\Local\\Temp\\the-frontier-20261030T015822Z\\pipeline_hints_win.xpso", "--xdr_shader_hook=830C9A30:ptr=r4,skip=[r3+0x368+[r3+0x380]],dw=[r3+0x368+[r3+0x380]+4],dwunit=bytes,maxskip=0x100000,type=vs,flag=[r3+0x368]&0x20;830C9118:ptr=r4,skip=[r3+0x28+[r3+0x40]],dw=[r3+0x28+[r3+0x40]+4],dwunit=bytes,maxskip=0x100000,type=ps", "D:\\Games\\disc.iso"]
+ports Ports { funnel_tcp: 63805, funnel_udp: 59460, notice: 63806, udp_base: 24000 }
+patch files 20
+gamertag Guardian1 xuid 0009F10000000002 vip 10.99.0.4

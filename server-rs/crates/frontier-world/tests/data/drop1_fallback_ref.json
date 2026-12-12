@@ -1,0 +1,1072 @@
+{
+"arsenal": "/home/cats/Documents/Development/Destiny/destiny_re/game/arsenal.json",
+"cases": [
+{
+"account_before": {
+"account_id": 72057594037928017,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075863972,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018958229505,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075863972,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825933.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000510000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"cfg": {},
+"cid": 144115188075863972,
+"name": "young_then_due",
+"runs": [
+{
+"account_after": {
+"account_id": 72057594037928017,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075863972,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018958229505,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075863972,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825933.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000510000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [],
+"now": 1793825963.25,
+"outs": 0,
+"pushed": [],
+"saved": 0
+},
+{
+"account_after": {
+"account_id": 72057594037928017,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075863972,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {
+"4611686018958229505": {}
+},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018958229506,
+"patterns": {},
+"pending_loot": {},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {
+"93": [
+1983,
+4611686018958229505,
+1
+]
+},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000510000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [
+{
+"after_s": 60.0,
+"character_id": 144115188075863972,
+"done": true,
+"hint": "the drop was not picked up (no request 601) within ws_loot_drop_fallback: it went into the inventory",
+"index": 1983,
+"instance_id": "0x400000001FA40001",
+"note": "ws_item",
+"request": "loot_drop_fallback",
+"slot": 93
+}
+],
+"now": 1793825994.25,
+"outs": 0,
+"pushed": [
+"loot drop not picked up: into the inventory (delta)",
+"loot drop not picked up: entry cleared"
+],
+"saved": 1
+}
+],
+"xuid": "0009F10000000051"
+},
+{
+"account_before": {
+"account_id": 72057594037928018,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864072,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018964783105,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864072,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825902.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+},
+"1": {
+"index": 1979,
+"key": 3,
+"name": "Decoherent engram (primary, second set)",
+"nonce_id": 144115188075864072,
+"nonce_serial": 727729660,
+"pattern": null,
+"quantity": 1,
+"t": 1793825843.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000520000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"cfg": {},
+"cid": 144115188075864072,
+"name": "two_due",
+"runs": [
+{
+"account_after": {
+"account_id": 72057594037928018,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864072,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {
+"4611686018964783105": {},
+"4611686018964783106": {}
+},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018964783107,
+"patterns": {},
+"pending_loot": {},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {
+"83": [
+1979,
+4611686018964783106,
+1
+],
+"93": [
+1983,
+4611686018964783105,
+1
+]
+},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000520000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [
+{
+"after_s": 60.0,
+"character_id": 144115188075864072,
+"done": true,
+"hint": "the drop was not picked up (no request 601) within ws_loot_drop_fallback: it went into the inventory",
+"index": 1983,
+"instance_id": "0x4000000020080001",
+"note": "ws_item",
+"request": "loot_drop_fallback",
+"slot": 93
+},
+{
+"after_s": 60.0,
+"character_id": 144115188075864072,
+"done": true,
+"hint": "the drop was not picked up (no request 601) within ws_loot_drop_fallback: it went into the inventory",
+"index": 1979,
+"instance_id": "0x4000000020080002",
+"note": "ws_item",
+"request": "loot_drop_fallback",
+"slot": 83
+}
+],
+"now": 1793825963.25,
+"outs": 0,
+"pushed": [
+"loot drop not picked up: into the inventory (delta)",
+"loot drop not picked up: entry cleared",
+"loot drop not picked up: into the inventory (delta)",
+"loot drop not picked up: entry cleared"
+],
+"saved": 2
+}
+],
+"xuid": "0009F10000000052"
+},
+{
+"account_before": {
+"account_id": 72057594037928019,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864172,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {
+"4611686018971336705": {},
+"4611686018971336706": {},
+"4611686018971336707": {},
+"4611686018971336708": {},
+"4611686018971336709": {},
+"4611686018971336710": {},
+"4611686018971336711": {},
+"4611686018971336712": {},
+"4611686018971336713": {},
+"4611686018971336714": {}
+},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018971336715,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864172,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825888.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {
+"100": [
+1983,
+4611686018971336712,
+1
+],
+"101": [
+1984,
+4611686018971336713,
+1
+],
+"102": [
+1985,
+4611686018971336714,
+1
+],
+"93": [
+1766,
+4611686018971336705,
+1
+],
+"94": [
+1767,
+4611686018971336706,
+1
+],
+"95": [
+1768,
+4611686018971336707,
+1
+],
+"96": [
+1769,
+4611686018971336708,
+1
+],
+"97": [
+1770,
+4611686018971336709,
+1
+],
+"98": [
+1981,
+4611686018971336710,
+1
+],
+"99": [
+1982,
+4611686018971336711,
+1
+]
+},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000530000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"cfg": {},
+"cid": 144115188075864172,
+"name": "full",
+"runs": [
+{
+"account_after": {
+"account_id": 72057594037928019,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864172,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {
+"4611686018971336705": {},
+"4611686018971336706": {},
+"4611686018971336707": {},
+"4611686018971336708": {},
+"4611686018971336709": {},
+"4611686018971336710": {},
+"4611686018971336711": {},
+"4611686018971336712": {},
+"4611686018971336713": {},
+"4611686018971336714": {}
+},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018971336715,
+"patterns": {},
+"pending_loot": {
+"0": {
+"fallback_failed": 1793825963.2,
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864172,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825888.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {
+"100": [
+1983,
+4611686018971336712,
+1
+],
+"101": [
+1984,
+4611686018971336713,
+1
+],
+"102": [
+1985,
+4611686018971336714,
+1
+],
+"93": [
+1766,
+4611686018971336705,
+1
+],
+"94": [
+1767,
+4611686018971336706,
+1
+],
+"95": [
+1768,
+4611686018971336707,
+1
+],
+"96": [
+1769,
+4611686018971336708,
+1
+],
+"97": [
+1770,
+4611686018971336709,
+1
+],
+"98": [
+1981,
+4611686018971336710,
+1
+],
+"99": [
+1982,
+4611686018971336711,
+1
+]
+},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000530000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [
+{
+"done": false,
+"entry": {
+"entry": 0,
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864172,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825888.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+},
+"kept_in_world": true,
+"note": "ws_item",
+"reason": "bucket 3 (special weapons, slots 93-102) is full: 10 of 10 slots used",
+"request": "loot_drop_fallback"
+}
+],
+"now": 1793825963.25,
+"outs": 0,
+"pushed": [],
+"saved": 1
+},
+{
+"account_after": {
+"account_id": 72057594037928019,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864172,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {
+"4611686018971336705": {},
+"4611686018971336706": {},
+"4611686018971336707": {},
+"4611686018971336708": {},
+"4611686018971336709": {},
+"4611686018971336710": {},
+"4611686018971336711": {},
+"4611686018971336712": {},
+"4611686018971336713": {},
+"4611686018971336714": {}
+},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018971336715,
+"patterns": {},
+"pending_loot": {
+"0": {
+"fallback_failed": 1793825963.2,
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864172,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825888.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {
+"100": [
+1983,
+4611686018971336712,
+1
+],
+"101": [
+1984,
+4611686018971336713,
+1
+],
+"102": [
+1985,
+4611686018971336714,
+1
+],
+"93": [
+1766,
+4611686018971336705,
+1
+],
+"94": [
+1767,
+4611686018971336706,
+1
+],
+"95": [
+1768,
+4611686018971336707,
+1
+],
+"96": [
+1769,
+4611686018971336708,
+1
+],
+"97": [
+1770,
+4611686018971336709,
+1
+],
+"98": [
+1981,
+4611686018971336710,
+1
+],
+"99": [
+1982,
+4611686018971336711,
+1
+]
+},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000530000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [],
+"now": 1793825968.25,
+"outs": 0,
+"pushed": [],
+"saved": 0
+}
+],
+"xuid": "0009F10000000053"
+},
+{
+"account_before": {
+"account_id": 72057594037928020,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864272,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018977890305,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 39999,
+"key": 3,
+"name": null,
+"nonce_id": 144115188075864272,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825873.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000540000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"cfg": {},
+"cid": 144115188075864272,
+"name": "unknown_item",
+"runs": [
+{
+"account_after": {
+"account_id": 72057594037928020,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864272,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018977890305,
+"patterns": {},
+"pending_loot": {},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000540000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [
+{
+"done": false,
+"entry": {
+"entry": 0,
+"index": 39999,
+"key": 3,
+"name": null,
+"nonce_id": 144115188075864272,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825873.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+},
+"kept_in_world": null,
+"note": "ws_item",
+"reason": "the bucket of item 39999 is not known: name \"bucket\" or \"slot\" in the entry, list the item under \"items\", or give ws_item_catalog_file",
+"request": "loot_drop_fallback"
+}
+],
+"now": 1793825963.25,
+"outs": 0,
+"pushed": [],
+"saved": 0
+}
+],
+"xuid": "0009F10000000054"
+},
+{
+"account_before": {
+"account_id": 72057594037928021,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864372,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018984443905,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864372,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825663.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000550000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"cfg": {
+"ws_loot_drop_fallback": null
+},
+"cid": 144115188075864372,
+"name": "off",
+"runs": [
+{
+"account_after": {
+"account_id": 72057594037928021,
+"characters": [
+{
+"class": 1,
+"gender": 0,
+"id": 144115188075864372,
+"items": {
+"equipped": {},
+"granted": 0,
+"item_info": {},
+"level": 1,
+"level_fraction": 0.0,
+"loadout": null,
+"next_iid": 4611686018984443905,
+"patterns": {},
+"pending_loot": {
+"0": {
+"index": 1983,
+"key": 3,
+"name": "Exotic engram (special, second set)",
+"nonce_id": 144115188075864372,
+"nonce_serial": 727729659,
+"pattern": null,
+"quantity": 1,
+"t": 1793825663.25,
+"table": "cosmo_boss_rasputin",
+"third": 0
+}
+},
+"progressions": [
+[
+109,
+0
+],
+[
+110,
+0
+]
+],
+"slots": {},
+"unequipped": [],
+"weapon_stats": {}
+},
+"race": 0
+}
+],
+"client_key": null,
+"created": 1793825963.25,
+"inventory": {},
+"loadout_unlock_seen": [],
+"loadout_unlocks": {},
+"logins": 0,
+"platform_id": "0009f100000000550000000000000000",
+"profile": null,
+"profile_updates": 0,
+"unlocks": {},
+"unlocks_b": {}
+},
+"logs": [],
+"now": 1793825963.25,
+"outs": 0,
+"pushed": [],
+"saved": 0
+}
+],
+"xuid": "0009F10000000055"
+}
+]
+}

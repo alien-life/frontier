@@ -1,0 +1,6 @@
+# STALL-1 (research/playtest/pt_20261026/NOTES_STALL.md; prod 2026-10-26 19:19-19:24Z: five consoles in one Cosmodrome instance, every
+# console reporting its peer streams stalled (kind 44), four of them held at one bubble boundary until the reports stopped): a read-only
+# diagnostic. handlers/peer_watch_x360.py logs `peer_watch` lines (state start / status / end) per shared instance: members with their
+# bubble, last kind-45 latency and boundary wait, who reports whom (kind 44), who is held at a boundary, the entries made during it.
+bap-gateway.xdr_handlers+=["peer_watch_x360.py"]
+bap-gateway.xdr_peer_watch={"enabled": true, "window_s": 20, "start_reports": 6, "start_members": 2, "quiet_s": 20, "status_s": 30, "border_s": 30}

@@ -1,0 +1,201 @@
+{
+ "overrides": {
+  "ws_loot_kinds": {
+   "fallen": {
+    "kill": "kind_table"
+   }
+  },
+  "ws_loot_squads": {
+   "11111111/1/1": {
+    "kill": "base"
+   },
+   "7AE7A451/1/4": {
+    "kill": "squad_kill"
+   }
+  }
+ },
+ "results": [],
+ "results_raw": [
+  "{\"serial\": \"s1\", \"cmd\": \"status\", \"ok\": true, \"t\": 1001.0, \"result\": {\"t\": 1001.0, \"host_links\": [], \"players\": [], \"respawn\": null, \"loot_overrides\": null, \"last_loot\": [], \"last_commands\": [{\"serial\": \"s1\", \"cmd\": \"status\", \"args\": []}], \"queued\": null}}",
+  "{\"serial\": \"s2\", \"cmd\": \"loot\", \"ok\": true, \"t\": 1001.0, \"result\": {\"squad\": \"7AE7A451/1/4\", \"kill_table\": \"squad_kill\", \"note\": \"rolled at this squad's next kill (the table must exist)\"}}",
+  "{\"serial\": \"s3\", \"cmd\": \"loot\", \"ok\": true, \"t\": 1001.0, \"result\": {\"kind\": \"fallen\", \"kill_table\": \"kind_table\", \"note\": \"rolled at the next kill of a squad of this kind\"}}",
+  "{\"serial\": \"s4\", \"cmd\": \"loot\", \"ok\": false, \"t\": 1001.0, \"error\": \"'zz/1/4' is not a slot (<bundle hex>/<type>/<index>)\"}",
+  "{\"serial\": \"s5\", \"cmd\": \"loot\", \"ok\": false, \"t\": 1001.0, \"error\": \"usage: loot <squad B/T/I | kind> <table>\"}",
+  "{\"serial\": \"s6\", \"cmd\": null, \"ok\": false, \"t\": 1001.0, \"error\": \"unknown command 'dance' (known: spawn, clear, respawn, time, transfer, devices, objects, sequence, praetorian, give, xp, level, abilities, kit, ammo, chain, inventory, equip, unequip, wxp, bounty, loot, status, catalog)\"}",
+  "{\"serial\": \"s7\", \"cmd\": null, \"ok\": false, \"t\": 1001.0, \"error\": \"args must be a list\"}",
+  "{\"serial\": null, \"cmd\": null, \"ok\": false, \"t\": 1001.0, \"error\": \"Expecting value: line 1 column 1 (char 0)\"}",
+  "{\"serial\": null, \"cmd\": null, \"ok\": false, \"t\": 1001.0, \"error\": \"unknown command [1, 2] (known: spawn, clear, respawn, time, transfer, devices, objects, sequence, praetorian, give, xp, level, abilities, kit, ammo, chain, inventory, equip, unequip, wxp, bounty, loot, status, catalog)\"}",
+  "{\"serial\": \"s10\", \"cmd\": \"status\", \"ok\": true, \"t\": 1001.0, \"result\": {\"t\": 1001.0, \"host_links\": [], \"players\": [], \"respawn\": null, \"loot_overrides\": {\"squads\": {\"7AE7A451/1/4\": {\"kill\": \"squad_kill\"}}, \"kinds\": {\"fallen\": {\"kill\": \"kind_table\"}}}, \"last_loot\": [], \"last_commands\": [{\"serial\": \"s1\", \"cmd\": \"status\", \"args\": []}, {\"serial\": \"s2\", \"cmd\": \"loot\", \"args\": [\"7ae7a451/1/4\", \"squad_kill\"]}, {\"serial\": \"s3\", \"cmd\": \"loot\", \"args\": [\"fallen\", \"kind_table\"]}, {\"serial\": \"s4\", \"cmd\": \"loot\", \"args\": [\"zz/1/4\", \"t\"]}, {\"serial\": \"s5\", \"cmd\": \"loot\", \"args\": [\"one\"]}, {\"serial\": \"s8\", \"cmd\": \"time\", \"args\": [\"0.5\"]}, {\"serial\": \"s9\", \"cmd\": \"level\", \"args\": [\"5\"]}, {\"serial\": \"s10\", \"cmd\": \"status\", \"args\": []}], \"queued\": {\"host\": 1, \"character\": 1}}}",
+  "{\"serial\": \"s8\", \"cmd\": \"time\", \"ok\": false, \"t\": 1033.0, \"error\": \"no host link connection took the command within 30 s (is the game in an activity / logged in?)\"}",
+  "{\"serial\": \"s9\", \"cmd\": \"level\", \"ok\": false, \"t\": 1033.0, \"error\": \"no character connection took the command within 30 s (is the game in an activity / logged in?)\"}"
+ ],
+ "status": [
+  {
+   "status": null,
+   "step": "first_look"
+  },
+  {
+   "status": {
+    "host_links": [],
+    "last_commands": [
+     {
+      "args": [],
+      "cmd": "status",
+      "serial": "s1"
+     },
+     {
+      "args": [
+       "7ae7a451/1/4",
+       "squad_kill"
+      ],
+      "cmd": "loot",
+      "serial": "s2"
+     },
+     {
+      "args": [
+       "fallen",
+       "kind_table"
+      ],
+      "cmd": "loot",
+      "serial": "s3"
+     },
+     {
+      "args": [
+       "zz/1/4",
+       "t"
+      ],
+      "cmd": "loot",
+      "serial": "s4"
+     },
+     {
+      "args": [
+       "one"
+      ],
+      "cmd": "loot",
+      "serial": "s5"
+     },
+     {
+      "args": [
+       "0.5"
+      ],
+      "cmd": "time",
+      "serial": "s8"
+     },
+     {
+      "args": [
+       "5"
+      ],
+      "cmd": "level",
+      "serial": "s9"
+     },
+     {
+      "args": [],
+      "cmd": "status",
+      "serial": "s10"
+     }
+    ],
+    "last_loot": [],
+    "loot_overrides": {
+     "kinds": {
+      "fallen": {
+       "kill": "kind_table"
+      }
+     },
+     "squads": {
+      "7AE7A451/1/4": {
+       "kill": "squad_kill"
+      }
+     }
+    },
+    "players": [],
+    "queued": {
+     "character": 1,
+     "host": 1
+    },
+    "respawn": null,
+    "t": 1001.0
+   },
+   "step": "lines"
+  },
+  {
+   "status": {
+    "host_links": [],
+    "last_commands": [
+     {
+      "args": [],
+      "cmd": "status",
+      "serial": "s1"
+     },
+     {
+      "args": [
+       "7ae7a451/1/4",
+       "squad_kill"
+      ],
+      "cmd": "loot",
+      "serial": "s2"
+     },
+     {
+      "args": [
+       "fallen",
+       "kind_table"
+      ],
+      "cmd": "loot",
+      "serial": "s3"
+     },
+     {
+      "args": [
+       "zz/1/4",
+       "t"
+      ],
+      "cmd": "loot",
+      "serial": "s4"
+     },
+     {
+      "args": [
+       "one"
+      ],
+      "cmd": "loot",
+      "serial": "s5"
+     },
+     {
+      "args": [
+       "0.5"
+      ],
+      "cmd": "time",
+      "serial": "s8"
+     },
+     {
+      "args": [
+       "5"
+      ],
+      "cmd": "level",
+      "serial": "s9"
+     },
+     {
+      "args": [],
+      "cmd": "status",
+      "serial": "s10"
+     }
+    ],
+    "last_loot": [],
+    "loot_overrides": {
+     "kinds": {
+      "fallen": {
+       "kill": "kind_table"
+      }
+     },
+     "squads": {
+      "7AE7A451/1/4": {
+       "kill": "squad_kill"
+      }
+     }
+    },
+    "players": [],
+    "queued": null,
+    "respawn": null,
+    "t": 1033.0
+   },
+   "step": "expire"
+  }
+ ]
+}

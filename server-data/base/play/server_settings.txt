@@ -1,0 +1,158 @@
+# Server settings of a play session, one per line: RULE.KEY=JSON (the harness's --server-rule-set form).
+# Lines starting with # and empty lines are ignored. play.sh passes every line to the server; a
+# --setting on the command line comes after these and wins.
+#
+# Paths are absolute container paths (/rpcs3/destiny_re/...) or relative to destiny_re/. The server
+# re-reads the hand-over files at each launch, so replacing a file in play/handover/ takes effect at
+# the next launch without a restart.
+
+# The three new-account screens (screen bounds, brightness, subtitles) are skipped, and Cross skips
+# the opening clip.
+bap-gateway.ws_new_account_done=true
+
+# Keep accounts and characters across sessions, in play/state/ (the launcher lets the server write
+# only there). Absolute path: the server's working directory is its own code directory.
+bap-gateway.ws_persist=true
+bap-gateway.ws_state_file="/rpcs3/destiny_re/play/state/accounts.json"
+
+# Armour for the class and a rifle that fires (pattern 22; FINDINGS F345, F346).
+bap-gateway.ws_loadout_file="play/handover/loadout_rifle_p22.json"
+
+# What the activity host needs to let the client into the world: the scenario's checksum and the
+# sensor slot list of the bubble the player is in ({bubble} = its index).
+bap-gateway.ah_scenario_file="play/handover/transition.json"
+bap-gateway.ah_sensors_file="play/handover/sensors_b{bubble}.json"
+
+# Daylight: pin the game's time of day (orchestrator, 2026-10-02; FINDINGS F424/F425, H31: 0.55 is
+# midday at the Wall, the clock otherwise runs into a red sunset within minutes). Interiors stay red
+# whatever the value (F426) - that is a separate, open problem.
+bap-gateway.ah_time_of_day=0.55
+
+# Sandbox configuration of the mitm-watcher (server/, round of 2026-10-02): not delivered yet. When it
+# exists, its settings go here or into play/sandbox_settings.txt (read after this file if present).
+
+# Merge the loadout file into existing characters at every login (orchestrator, 2026-10-03; REQUESTS R72):
+# empty equipment slots get the file's item - so an existing character also gets the Ghost shell (slot 11,
+# item 892 "Generalist Shell"; FINDINGS F446: without a shell the Ghost probably cannot light dark areas) -
+# while slots the player changed or that wear loot are left alone and nothing owned is removed.
+bap-gateway.ws_loadout_apply="merge"
+
+# Subclass and abilities (orchestrator, 2026-10-03; FINDINGS F496-F561, H42 rerun TRUE for the Titan): the loadout file
+# equips each class's starting subclass in slot 0 and gives the five ability entries; "all" also unlocks the grenade, jump
+# and super nodes of the subclass's grid (menus), so a sandbox character has every ability from the start.
+bap-gateway.ws_subclass_unlock="all"
+
+# Second subclasses (orchestrator 2026-10-07; XeniaDestiny research/gear/NOTES_G4.md, FINDINGS X476): at every login a character
+# also owns its class's other subclass (Hunter Bladedancer, Titan Defender, Warlock Sunsinger); unlock node 1616 lifts
+# "Requires Level 15", so the character screen's Subclass slot switches between them. The subclass items carry the top
+# grid XP, so every node (Blink, grenades, ...) can be picked.
+bap-gateway.ws_subclass_grant="all"
+bap-gateway.ws_subclass_xp="max"
+
+# Ammo syntheses (mitm-watcher, 2026-10-04; R124: special and heavy weapons had no ammo): at every login each
+# synthesis stack (special 784, heavy 780, primary 782) is topped up to 10, to use from the inventory. Their bucket
+# is inferred (ws_consumables_bucket = 1); whether using one refills the weapon is being tested.
+bap-gateway.ws_ammo_stock=10
+
+# Full special and heavy ammo at the first spawn of every activity (game-modding R128.1 / F613): the ammo triple of the
+# character profile the server sends (primary, special, heavy fractions); the client otherwise keeps what its last 702
+# said, which is heavy 0 for a character that never held heavy ammo.
+bap-gateway.ws_ammo_fractions=[1.0, 1.0, 1.0]
+
+# The character's activity record (mitm-watcher, 2026-10-04; game-modding F616 / F653-F656): set to the activity the
+# player launched, not done, once the activity host sees the launch. It sets unlock node 1001 "Combat Zone", which the
+# ammo syntheses need to be usable. Off since R136, when a stale record from the state file crashed the client at
+# character select. Now only a launch with a live host link in this server process is pushed, and progression 110,
+# which the record's reward tracker looks up, is in every character. Untested in a run: tester-2 checks R155.
+# Enabled by the orchestrator 2026-10-04 after tester-2's R165 recheck (F678: no crash with progression 119, Combat Zone satisfied).
+bap-gateway.ws_activity_record_auto=true
+
+# Entity claim / purge handshake (mitm-watcher R147-R159; enabled for play by the orchestrator 2026-10-04 after the World
+# agent's 41-transfer populated walk, F684: no halt, bubble 7 refilled on re-entry, no 'bird'). Lifts the ~25-transfer limit.
+bap-gateway.ah_claim_abandoned=true
+bap-gateway.ah_claim_abdicated=true
+
+# XP loop (mitm-watcher F704; tester-2 H64: grants moved the bar 20/40/60/80 % and LEVEL UP played in game, and a recorded
+# real kill replayed through the server gave the same, F721). Kills fill the XP bar and raise the level on the curve file.
+# server/xp_curve.json is 1.00's own level table (about 41 kills per level early on); server/xp_curve_quick.json levels
+# up every five kills. Enabled for play by the orchestrator 2026-10-04 with the promotion of b8d16f286.
+bap-gateway.ws_peer_progress_self="xp"
+bap-gateway.ws_xp_curve_file="server/xp_curve.json"
+
+# Emblem name plates (XeniaDestiny EMB2, 2026-10-12, FINDINGS X567; the user's "the emblem displays as pure black"). The same struct
+# carries the worn emblem's item index in its s16 (and the character summaries carry it at +0x7D8): the orbit plate, the character
+# menu header, the roster / fireteam entries and the select card draw the emblem's own plate art from the disc. Seen live on the 360
+# (runs 20261012T175826Z-emb2-s2 and -s3); the PS3 client has the same code (sub_6BD7A8, sub_732FE4), not run there.
+bap-gateway.ws_emblem_plates=true
+
+# Vendors (tester-2 F719, 2026-10-04: the Cryptarch sells engrams for Glimmer and decodes encrypted engrams into gear;
+# Special Orders and the Gunsmith open but list nothing until their unlock nodes are set, mitm-watcher H65 step 2). The
+# server answers buy / decode requests from a live dump of the vendors' tables (tools/vendor_table.py: vendors 13, 19, 26).
+bap-gateway.ws_vendor_file="play/handover/vendors_live.json"
+
+# Shaders (mitm-watcher F709; tester-2 H67 TRUE, F719): an equipped shader colours the worn armour; in 1.00 the three
+# shaders are OBLIVION ASH I-III (1804-1806, level 20 to equip). The arsenal presets carry them in the bag (flag 454).
+# Custom colours: bap-gateway.ws_dye_override={"*": {"0": <dye>, "1": <dye>, "2": <dye>}} (any of the 7,251 dyes).
+# 2026-10-07 (XeniaDestiny NOTES_G2.md, FINDINGS X473): with this on, ws_shader_unlock also opens the shader slot (flag 454)
+# and sends nodes 1680 / 1473 / 1474 (any level can equip; the character screen shows the shader); 60 shaders have dyes.
+# Unshaded armour then shows its own colours instead of the olive look. bap-gateway.ws_shader_unlock=false reverts that.
+bap-gateway.ws_shader_dyes=true
+
+# Vendor unlocks (mitm-watcher F723, checked on the client's own condition code over every offer of the live dump):
+# Special Orders 46 of 58 offers (emblems, two Ghost shells, Sparrow S-10V), the Gunsmith's four starter weapons. Takes
+# effect for a character at its next login. Enabled for play by the orchestrator 2026-10-04 with the promotion of afd7e5dff.
+bap-gateway.ws_vendor_unlocks="all"
+
+# Room in the world (World agent H71 / F724; mitm-watcher F714): a bubble holds at most 40 live units, so the play
+# population (play/sandbox_patrol.json, from play/handover/world/sandbox_patrol_staging.json, rollback copy
+# sandbox_patrol_pre_h71.json) arrives at 30 or fewer, which leaves room for the bubble-7 dropship (25 s after arrival),
+# respawns and trigger ambushes. These two stop the server oversupplying a bubble (a beat's draw sent twice; clear rows
+# for bubbles never entered). Enabled by the orchestrator 2026-10-04 after H71 (4 transfers, no halt, carrier drop TRUE).
+bap-gateway.ah_beat_rows_as_sent=true
+bap-gateway.ah_on_leave_held_only=true
+
+# Inventory and ammo (orchestrator 2026-10-05; H73 / H75 TRUE, F752). Discard engrams and materials, dismantle
+# weapons and armour for materials (tables dismantle:<kind>:<tier> in server/loot_tables.json); ammo syntheses
+# refill through the peer gear block's timed boost (780 heavy -> slot 2; 782 / 784 slots 3 / 4 are a guess).
+# The Throwing Knife fix (ws_node_modifier_words) is on by the server's default and needs no line here.
+bap-gateway.ws_item_discard=true
+bap-gateway.ws_synthesis_boosts={"780":{"slot":2,"seconds":10},"782":{"slot":3,"seconds":10},"784":{"slot":4,"seconds":10}}
+
+# Legendary perks, vault, Tower NPCs (orchestrator 2026-10-05; H76 grid and perk list TRUE, H77 TRUE, H78 TRUE, F761).
+# Weapons carry their 1.00 talent grid and default perks (grid rows from game/weapon_grids.json; Firefly on a
+# precision kill not yet seen in a test); the Tower vault moves items (weapons 24 / armour 22 / general 23, read live).
+# The Tower's North and Hangar areas are populated through play/sandbox_patrol.json (bubbles 0 and 2).
+bap-gateway.ws_item_grids="default"
+bap-gateway.ws_perk_index_file="server/perk_index.json"
+bap-gateway.ws_item_transfer=true
+
+# Weapon upgrade trees (orchestrator 2026-10-07; XeniaDestiny NOTES_G3.md, FINDINGS X474-X475): weapons carry their XP and
+# progression, kills give the worn weapons XP (the kill's XP x ws_weapon_xp_scale, default 10: a sandbox guess), nodes unlock
+# at their grid level (free, as the client's data says) and the choices persist. `xctl.sh sandbox wxp max` fully upgrades.
+bap-gateway.ws_weapon_progress="earn"
+
+# Armour upgrade trees and maxed gear (orchestrator 2026-10-07, after the user's playtest XeniaDestiny/runs/20261007T213039Z-play-patrol;
+# runner server/research/run_g5_gear_code.py 8/8). Armour carries its XP and grid like the weapons (kills give the worn armour XP, node
+# choices persist, the active nodes' perks are the character's perks). ws_gear_max="equipped": every worn weapon and armour piece is fully
+# upgraded at each login and when it is equipped (top XP, one node per column, multi-step upgrades full; a lock node is never set by it).
+# The padlock node of the subclass trees (and a weapon's Upgrade Damage) now unlocks with one more click (ws_grid_locks, default "toggle").
+bap-gateway.ws_armour_progress="earn"
+bap-gateway.ws_gear_max="equipped"
+
+# Character stats (orchestrator 2026-10-07, the user's report "defense isn't calculating properly, same with strength, discipline,
+# intellect"; XeniaDestiny FINDINGS X496-X499, runner server/research/run_g6_stats_code.py 7/7). DEFENSE, Intellect / Discipline /
+# Strength and the subclass's Armor / Agility / Recovery are the sum of what the game itself computes for each worn item (they were
+# 0: the armour definitions carry Defense 0). Armour gets the character's level as its item level (the stat curves' input), and each
+# maxed armour piece keeps its own Int / Dis / Str roll. The admin cloak's 1000s still override all of it while it is worn.
+bap-gateway.ws_stat_totals="client"
+bap-gateway.ws_item_level="character"
+
+# Orbit nameplate and roster level (orchestrator 2026-10-07; XeniaDestiny NOTES_G1.md G1-6, FINDINGS X472): the console's own
+# family-2 object with the character screen's level (without it the plate and roster read 0).
+bap-gateway.ws_family2_self={}
+
+# Custom items (orchestrator 2026-10-05; H98 TRUE for the character screen, grenade recharge and perks, F816; stat roles and
+# the armour-total fix F820). `give custom:admin_cloak equip` (or the admin GUI's Raid kit) gives the admin cloak: level 30
+# and Light 120 (the character screen's LIGHT; the same level by the client's curve), Defense and the six character stats at 1000, damage perks on every worn weapon, a 10-year XP boost; taking it off restores
+# the baseline. The file is the promoted server's own copy, so agents' working-tree edits do not reach a play session.
+bap-gateway.ws_custom_items_file="play/stable/server/custom_items.json"

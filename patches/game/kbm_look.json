@@ -1,0 +1,76 @@
+{
+ "format": "xdr-patch/1",
+ "build": 41375,
+ "platform": "x360",
+ "pkg": "kbm",
+ "about": "KBM-0 R1b: look override for the per-player look update 0x8298A2A8 - data words at 0x837027C0 replace the frame's yaw / pitch delta (out +0x14 / +0x18) and can skip the aim-assist follow additions; all gates 0 = stock behaviour. kbm_menu_cursor: the menu cursor's update publishes its object at 0x837027E0 (read only by the host; no behaviour change).",
+ "default_on": false,
+ "patches": [
+  {
+   "name": "kbm_look_override",
+   "group": "kbm",
+   "trigger": "boot",
+   "kind": "code",
+   "sites": [
+    {
+     "addr": "0x8298A8C0",
+     "orig": "EDAC07F2",
+     "new": "489A2C40",
+     "notes_site": "0x8298A2A8 look update: fmuls f13,f12,f31 (pitch rate * dt) -> b caveA"
+    },
+    {
+     "addr": "0x8298AA2C",
+     "orig": "C15F0000",
+     "new": "489A2B74",
+     "notes_site": "0x8298A2A8 follow tail: lfs f10,0(r31) -> b caveB"
+    },
+    {
+     "addr": "0x8332D500",
+     "orig": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "new": "3d608370818b27d4398c0001918b27d4800b27c02f000000419a0070c00b27c8c1ab27cc818b27ccd1bd0018d01d0014800b27c42f000000419a001038000000900b27c8900b27ccc19402d4801402d45400007e2b000000409a00205580007e2b000000419a00145580000064003c00901d002c48000008d19d002c3bfd00143bdd00184b65d380edac07f24b65d338",
+     "notes_site": "caveA (override / count)"
+    },
+    {
+     "addr": "0x8332D5A0",
+     "orig": "00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+     "new": "3d608370800b27d02f000000409a000cc15f00004b65d47c818b27d8398c0001918b27d84b65d480",
+     "notes_site": "caveB (follow skip / count)"
+    }
+   ],
+   "status": "VERIFIED",
+   "evidence": [
+    "research/kbm/test_kbm_look_uc.py 23/23 PASS",
+    "run 20261028T031738Z-kbm-r1e: cave A once per frame (29.3/s); DYAW 0.01 x ~60 frames = +34.95 deg (0.01 rad per frame, + = left); DPITCH 0.005 x ~30 frames = -8.59 deg (+ = down); the override blocks the stick (-0.67 vs -40.5 deg); CONSUME: three 0.2 writes = three 11.46 deg turns; stock again with the gates at 0 (NOTES_KBM_R KR-R1e)",
+    "KR-11 (out +0x2C = the mouse's pitch sign while the stick rests, so 0x82986DA0 cancels the recoil recovery for mouse aim as for stick aim): test_kbm_look_uc.py 38/38; run 20261028T164341Z-kbm-drift4: fire + mouse up 8 deg -> -0.17 deg after release (before: -16.35, the aim undone), aim + fire + pull down -> -0.16 (before: +1.09 pushed up), fire alone -> back to the start as stock"
+   ],
+   "notes": "data: +0 LOOK_GATE, +4 CONSUME, +8 DYAW f32, +C DPITCH f32, +10 FOLLOW_OFF, +14 A_COUNT, +18 B_SKIPS (base 0x837027C0); the override path also does the stock out +0x2C copy (KR-11) and returns to 0x8298A904"
+  },
+  {
+   "name": "kbm_menu_cursor",
+   "group": "kbm",
+   "trigger": "boot",
+   "kind": "code",
+   "sites": [
+    {
+     "addr": "0x829CDF7C",
+     "orig": "3860004F",
+     "new": "4895F684",
+     "notes_site": "0x829CDE98 menu cursor update: li r3,79 (after the early-out, r31 = this) -> b caveC"
+    },
+    {
+     "addr": "0x8332D600",
+     "orig": "00000000000000000000000000000000000000000000000000000000",
+     "new": "3860004f3d60837093eb27e0818b27e4398c0001918b27e44b6a0968",
+     "notes_site": "caveC (publish the cursor object / count)"
+    }
+   ],
+   "status": "VERIFIED",
+   "evidence": [
+    "research/kbm/test_kbm_look_uc.py 29/29 PASS (6 cave C checks)",
+    "runs 20261028T062001Z-kbm-k1l / -k1m (character menu) and 20261028T062901Z-kbm-k8a (orbit, the system map, the Earth map): the published object + 0x230 is the cursor; script mouse +200 / -100 moved it by exactly +200 / -100 px and the hover followed (NOTES_KBM_R KR-10)",
+    "run 20261028T060523Z-kbm-k1k: the cursor position 0x42A088A0 is written each frame by 0x829CE038 (stvx128 to r31 + 0x230 in 0x829CDE98) and 0x82B77818; the word at the position - 0x230 is the vtable 0x82047DD0 (NOTES_KBM_R KR-10)"
+   ],
+   "notes": "data: +20 CURSOR_OBJ (this; the position at +0x230, the vtable 0x82047DD0 at +0), +24 CURSOR_COUNT (base 0x837027C0)"
+  }
+ ]
+}

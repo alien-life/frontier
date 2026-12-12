@@ -1,0 +1,97 @@
+{
+ "_comment": "Transcript of server/research/run_bap_code.py: bytes the 1.00 client's own BAP code produced and accepted in a CPU emulator, with fixed made-up keys, token and nonces. No constant of the game image is in here.",
+ "signon_message": [
+  {
+   "field": 1,
+   "type": "varint",
+   "value": 0
+  },
+  {
+   "field": 2,
+   "type": "message",
+   "value": [
+    {
+     "field": 1,
+     "type": "bytes",
+     "zeros": 16
+    },
+    {
+     "field": 2,
+     "type": "bytes",
+     "hex": "030a11181f262d343b424950575e656c"
+    },
+    {
+     "field": 3,
+     "type": "bytes",
+     "hex": "05101b26313c47525d68737e89949faa"
+    },
+    {
+     "field": 4,
+     "type": "bytes",
+     "hex": "010e1b2835424f5c697683909daab7c4d1deebf805121f2c394653606d7a8794"
+    },
+    {
+     "field": 5,
+     "type": "varint",
+     "value": "now+86400"
+    },
+    {
+     "field": 6,
+     "type": "varint",
+     "ipv4": "198.19.0.1",
+     "ip_order": "le"
+    },
+    {
+     "field": 7,
+     "type": "varint",
+     "value": 7500
+    }
+   ]
+  }
+ ],
+ "settings": {
+  "gcm_key_hex": "090e13181d22272c31363b40454a4f54",
+  "gcm_nonce_hex": "404346494c4f5255585b5efe",
+  "envelope_iv_hex": "02132435465768798a9bacbdcedff001"
+ },
+ "exchange": [
+  [
+   "c2s",
+   "01020000002a0019000000000a20010e1b2835424f5c697683909daab7c4d1deebf805121f2c394653606d7a87941001"
+  ],
+  [
+   "s2c",
+   "01020000005c001a0000000000c80000005002132435465768798a9bacbdcedff0010d6425259cffe854acf9da05cbc9963fecbba8e6e83cb1fbaf0d4f9a42fc8ace22e68cc146c3b4a276e66b9090dd75381f109dce3d8455f0763da42b5ea89573"
+  ],
+  [
+   "c2s",
+   "010100000016f924883a64e3748cbcf10cb91f7326f2d40b41b5d651"
+  ],
+  [
+   "s2c",
+   "010100000018b44a6a047ddc1c438e89dc56b4751034127f3a7a8276a9d6"
+  ],
+  [
+   "c2s",
+   "01010000003e46ce0d65f7023d68c070927ab8ee383d4d96c1f5c15b0b5b04582314d92832b6418b1b0e13b46f771b4f901c438af90ea196a9fb175a4038c1b322049021"
+  ],
+  [
+   "s2c",
+   "0101000000185733a7e846e80bb26dd8f2f3ed8d3095e1b45a517d78b80a"
+  ],
+  [
+   "c2s",
+   "01010000001677358ae7548f6e3598cdbb5e7e9abc7dab4e5224d14f"
+  ],
+  [
+   "s2c",
+   "010100000018679370e4adb93f6a028dc57e57eb7491e19d0afbbc3ab8f6"
+  ],
+  [
+   "c2s",
+   "010100000019b02af6a4ac627d3da4420b09de1c16196bdb2fdc8b1446f143"
+  ]
+ ],
+ "ws_payload": "05dd00",
+ "address_record": "a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3"
+}

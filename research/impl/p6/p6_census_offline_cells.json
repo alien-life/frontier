@@ -1,0 +1,1981 @@
+{
+"772B19F9/1/1": {
+"bubble": 0,
+"name": "sq_vip_kill_serv0_arc._squad[0]",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_servitor"
+]
+},
+"772B19F9/1/2": {
+"bubble": 0,
+"name": "sq_vip_kill_serv0_arc._squad[1]",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"A8A59533",
+"fallen_dreg"
+]
+},
+"772B19F9/1/4": {
+"bubble": 0,
+"name": "sq_vip_kill_shank0_arc._squad[0]",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_shank"
+]
+},
+"772B19F9/1/5": {
+"bubble": 0,
+"name": "sq_vip_kill_shank0_arc._squad[1]",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"9297A442/1/1": {
+"bubble": 0,
+"name": "sq_front",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"9297A442/1/2": {
+"bubble": 0,
+"name": "sq_mid",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"9297A442/1/3": {
+"bubble": 0,
+"name": "sq_back",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_captain",
+"fallen_dreg"
+]
+},
+"9297A442/1/4": {
+"bubble": 0,
+"name": "sq_sniper_top",
+"cell_key": "DEA676B5",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"5E4D227E/1/111": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_initial_vex",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/119": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_goblin_double",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/120": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_goblin_triple",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/121": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_hobgoblin_goblin_double",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"5E4D227E/1/122": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_minotaur_single",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"5E4D227E/1/123": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_minotaur_goblin_double",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/124": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_big_wave_1st",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"5E4D227E/1/125": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_big_wave_2nd",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/126": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_big_wave_3rd",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/127": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_harpies",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"5E4D227E/1/128": {
+"bubble": 4,
+"name": "pf_event_vex_block[2].sq_hydra",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/25": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_initial_vex",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/33": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_goblin_double",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/34": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_goblin_triple",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/35": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_hobgoblin_goblin_double",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"5E4D227E/1/36": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_minotaur_single",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"5E4D227E/1/37": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_minotaur_goblin_double",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/38": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_big_wave_1st",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"5E4D227E/1/39": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_big_wave_2nd",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/40": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_big_wave_3rd",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/41": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_harpies",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"5E4D227E/1/42": {
+"bubble": 4,
+"name": "pf_event_vex_block[0].sq_hydra",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/68": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_initial_vex",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/76": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_goblin_double",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/77": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_goblin_triple",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin"
+]
+},
+"5E4D227E/1/78": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_hobgoblin_goblin_double",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"5E4D227E/1/79": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_minotaur_single",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"5E4D227E/1/80": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_minotaur_goblin_double",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/81": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_big_wave_1st",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"5E4D227E/1/82": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_big_wave_2nd",
+"cell_key": "8865F2D7",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/83": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_big_wave_3rd",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"5E4D227E/1/84": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_harpies",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"5E4D227E/1/85": {
+"bubble": 4,
+"name": "pf_event_vex_block[1].sq_hydra",
+"cell_key": "18D033AE",
+"level": 14.0,
+"labels": [
+"vex_minotaur_major"
+]
+},
+"E7880C24/1/17": {
+"bubble": 4,
+"name": "simple_south_goblins._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"E7880C24/1/19": {
+"bubble": 4,
+"name": "simple_south_minotaurs._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"E7880C24/1/21": {
+"bubble": 4,
+"name": "simple_bridge_front._squad[0]",
+"cell_key": "7F10DA56",
+"level": 13.0,
+"labels": [
+"vex_goblin",
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"E7880C24/1/23": {
+"bubble": 4,
+"name": "vexcloud_bridge_ambient._squad[0]",
+"cell_key": "7F10DA56",
+"level": 13.0,
+"labels": [
+"ED1508E5",
+"vex_goblin",
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"E7880C24/1/27": {
+"bubble": 4,
+"name": "simple_north_snipers._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"E7880C24/1/29": {
+"bubble": 4,
+"name": "simple_north_hobs_and_gobs._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"E7880C24/1/31": {
+"bubble": 4,
+"name": "simple_north_back_squad._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_harpy",
+"vex_hobgoblin"
+]
+},
+"E7880C24/1/33": {
+"bubble": 4,
+"name": "vexcloud_hydra_bridge._squad[0]",
+"cell_key": "0F68B457",
+"level": 12.0,
+"labels": [
+"vex_minotaur_major"
+]
+},
+"E7880C24/1/39": {
+"bubble": 4,
+"name": "vexcloud_bridge_guardians._squad[0]",
+"cell_key": "69D0A325",
+"level": 20.0,
+"labels": [
+"vex_minotaur_major"
+]
+},
+"38EC3EA6/1/1": {
+"bubble": 5,
+"name": "dig_site_ambush_encounter01._squad[1]",
+"cell_key": "2B0497A7",
+"level": 14.0,
+"labels": [
+"vex_goblin"
+]
+},
+"38EC3EA6/1/3": {
+"bubble": 5,
+"name": "dig_site_ambush_encounter01._squad[0]",
+"cell_key": "2B0497A7",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_harpy",
+"vex_minotaur"
+]
+},
+"38EC3EA6/1/4": {
+"bubble": 5,
+"name": "dig_site_ambush_encounter02._squad[0]",
+"cell_key": "2B0497A7",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"38EC3EA6/1/5": {
+"bubble": 5,
+"name": "dig_site_ambush_encounter02._squad[1]",
+"cell_key": "2B0497A7",
+"level": 14.0,
+"labels": [
+"vex_harpy"
+]
+},
+"38EC3EA6/1/8": {
+"bubble": 5,
+"name": "dig_site_simple_encounter01._squad[0]",
+"cell_key": "2B0497A7",
+"level": 14.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"36756164/1/1": {
+"bubble": 6,
+"name": "sq_den_entrance",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"36756164/1/2": {
+"bubble": 6,
+"name": "sq_bottom01",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"36756164/1/3": {
+"bubble": 6,
+"name": "sq_bottom02",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_captain",
+"fallen_dreg"
+]
+},
+"36756164/1/4": {
+"bubble": 6,
+"name": "sq_bridge_sniper01",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"36756164/1/5": {
+"bubble": 6,
+"name": "sq_bridge_sniper02",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"36756164/1/6": {
+"bubble": 6,
+"name": "sq_bay",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"36756164/1/7": {
+"bubble": 6,
+"name": "sq_bay_sniper01",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"36756164/1/8": {
+"bubble": 6,
+"name": "sq_bay_sniper02",
+"cell_key": "73EDB4E0",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"022112BB/1/2": {
+"bubble": 7,
+"name": "sq_front",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_harpy"
+]
+},
+"022112BB/1/3": {
+"bubble": 7,
+"name": "sq_mid01",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"022112BB/1/4": {
+"bubble": 7,
+"name": "sq_mid02",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"022112BB/1/5": {
+"bubble": 7,
+"name": "sq_back",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"022112BB/1/6": {
+"bubble": 7,
+"name": "sq_top_sniper",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"022112BB/1/7": {
+"bubble": 7,
+"name": "sq_top_room",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"3A8EDD00/1/1": {
+"bubble": 7,
+"name": "sq_patrol_vip_minotaur_eng._squad[0]",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"3A8EDD00/1/2": {
+"bubble": 7,
+"name": "sq_patrol_vip_minotaur_eng._squad[1]",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_goblin"
+]
+},
+"3A8EDD00/1/4": {
+"bubble": 7,
+"name": "sq_patrol_vip_hobgob_eng._squad[0]",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"3A8EDD00/1/5": {
+"bubble": 7,
+"name": "sq_patrol_vip_hobgob_eng._squad[1]",
+"cell_key": "F9934702",
+"level": 14.0,
+"labels": [
+"vex_harpy"
+]
+},
+"8F5446B1/1/1": {
+"bubble": 8,
+"name": "sq_vip_kill_serv0_ent._squad[0]",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"fallen_servitor"
+]
+},
+"8F5446B1/1/2": {
+"bubble": 8,
+"name": "sq_vip_kill_serv0_ent._squad[1]",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"fallen_shank"
+]
+},
+"8F5446B1/1/4": {
+"bubble": 8,
+"name": "sq_vip_kill_mino0_ent._squad[0]",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"8F5446B1/1/5": {
+"bubble": 8,
+"name": "sq_vip_kill_mino0_ent._squad[1]",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"vex_harpy"
+]
+},
+"B257C7AA/1/1": {
+"bubble": 8,
+"name": "sq_center_goblins",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"B257C7AA/1/2": {
+"bubble": 8,
+"name": "sq_center_minotaur",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"B257C7AA/1/3": {
+"bubble": 8,
+"name": "sq_vex_bottom",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"B257C7AA/1/4": {
+"bubble": 8,
+"name": "sq_fallen_bottom",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"B257C7AA/1/5": {
+"bubble": 8,
+"name": "sq_fallen_left_ledge",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"B257C7AA/1/6": {
+"bubble": 8,
+"name": "sq_fallen_right_ledge",
+"cell_key": "9E5CD0CF",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"5617FD19/1/104": {
+"bubble": 9,
+"name": "pf_event_pike_gang[0].sq_event_pike[0]",
+"cell_key": "FA6D5564",
+"level": 11.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"5617FD19/1/25": {
+"bubble": 9,
+"name": "pf_event_tank_drop[0].sq_tank_minions",
+"cell_key": "5AEB75F8",
+"level": 12.0,
+"labels": [
+"A8A59533"
+]
+},
+"5617FD19/1/26": {
+"bubble": 9,
+"name": "pf_event_tank_drop[0].sq_tank_fodder",
+"cell_key": "5AEB75F8",
+"level": 12.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"5617FD19/1/27": {
+"bubble": 9,
+"name": "pf_event_tank_drop[0].sq_tank_fodder_hard",
+"cell_key": "5AEB75F8",
+"level": 12.0,
+"labels": [
+"fallen_captain",
+"fallen_dreg",
+"fallen_servitor",
+"fallen_vandal"
+]
+},
+"5617FD19/1/60": {
+"bubble": 9,
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[0].sq_event_dropship_troops",
+"cell_key": "66D09E6E",
+"level": 12.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"5617FD19/1/71": {
+"bubble": 9,
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[1].sq_event_dropship_troops",
+"cell_key": "66D09E6F",
+"level": 13.0,
+"labels": [
+"fallen_captain_major",
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"5617FD19/1/82": {
+"bubble": 9,
+"name": "pf_event_dropship_multipoint_fallen[0].pf_point[2].sq_event_dropship_troops",
+"cell_key": "66D09E68",
+"level": 14.0,
+"labels": [
+"fallen_captain_major",
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/12": {
+"bubble": 9,
+"name": "simple_thieves._squad[0]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/13": {
+"bubble": 9,
+"name": "simple_thieves._squad[1]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_captain_major"
+]
+},
+"B63AFDA3/1/15": {
+"bubble": 9,
+"name": "simple_thieves_hold._squad[0]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/16": {
+"bubble": 9,
+"name": "simple_thieves_hold._squad[1]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"B63AFDA3/1/18": {
+"bubble": 9,
+"name": "simple_btm_ramp._squad[0]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/20": {
+"bubble": 9,
+"name": "simple_pocket._squad[0]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/22": {
+"bubble": 9,
+"name": "simple_tank_inf._squad[0]",
+"cell_key": "7E6C4219",
+"level": 13.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"B63AFDA3/1/24": {
+"bubble": 9,
+"name": "simple_entrance._squad[0]",
+"cell_key": "2642B9DC",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"900B8F02/1/111": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_initial_vex",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/119": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_goblin_double",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/120": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_goblin_triple",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/121": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_hobgoblin_goblin_double",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"900B8F02/1/122": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_minotaur_single",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"900B8F02/1/123": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_minotaur_goblin_double",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/124": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_big_wave_1st",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"900B8F02/1/125": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_big_wave_2nd",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/126": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_big_wave_3rd",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/127": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_harpies",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"900B8F02/1/128": {
+"bubble": 10,
+"name": "pf_event_vex_block[2].sq_hydra",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"ED1508E5",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/25": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_initial_vex",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/33": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_goblin_double",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/34": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_goblin_triple",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/35": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_hobgoblin_goblin_double",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"900B8F02/1/36": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_minotaur_single",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"900B8F02/1/37": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_minotaur_goblin_double",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/38": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_big_wave_1st",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"900B8F02/1/39": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_big_wave_2nd",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/40": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_big_wave_3rd",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/41": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_harpies",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"900B8F02/1/42": {
+"bubble": 10,
+"name": "pf_event_vex_block[0].sq_hydra",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"ED1508E5",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/68": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_initial_vex",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/76": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_goblin_double",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/77": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_goblin_triple",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin"
+]
+},
+"900B8F02/1/78": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_hobgoblin_goblin_double",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"900B8F02/1/79": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_minotaur_single",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"900B8F02/1/80": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_minotaur_goblin_double",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/81": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_big_wave_1st",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"900B8F02/1/82": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_big_wave_2nd",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/83": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_big_wave_3rd",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"900B8F02/1/84": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_harpies",
+"cell_key": "D0D37FAF",
+"level": 10.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"900B8F02/1/85": {
+"bubble": 10,
+"name": "pf_event_vex_block[1].sq_hydra",
+"cell_key": "13FA6956",
+"level": 12.0,
+"labels": [
+"ED1508E5",
+"vex_minotaur_major"
+]
+},
+"B9D50318/1/13": {
+"bubble": 10,
+"name": "vex_dropship_middle_support._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_harpy",
+"vex_harpy_major"
+]
+},
+"B9D50318/1/17": {
+"bubble": 10,
+"name": "vex_dropship_cliff_support._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_harpy",
+"vex_harpy_major",
+"vex_hobgoblin"
+]
+},
+"B9D50318/1/21": {
+"bubble": 10,
+"name": "vex_dropship_gate_steps._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur_major"
+]
+},
+"B9D50318/1/26": {
+"bubble": 10,
+"name": "simple_vex_pillars_cave._squad[0]",
+"cell_key": "365FBB52",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_harpy",
+"vex_harpy_major",
+"vex_minotaur",
+"vex_minotaur_major"
+]
+},
+"B9D50318/1/28": {
+"bubble": 10,
+"name": "simple_fallen_overhang_island._squad[0]",
+"cell_key": "66D09E68",
+"level": 14.0,
+"labels": [
+"fallen_dreg",
+"fallen_servitor",
+"fallen_shank",
+"fallen_shank_major",
+"fallen_vandal"
+]
+},
+"B9D50318/1/29": {
+"bubble": 10,
+"name": "simple_fallen_overhang_hill._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"B9D50318/1/31": {
+"bubble": 10,
+"name": "dropship_fallen_cliff_ruins._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"fallen_captain",
+"fallen_dreg",
+"fallen_vandal",
+"fallen_vandal_major"
+]
+},
+"B9D50318/1/35": {
+"bubble": 10,
+"name": "dropship_fallen_center_hill._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"fallen_captain",
+"fallen_captain_major",
+"fallen_dreg",
+"fallen_vandal",
+"fallen_vandal_major"
+]
+},
+"B9D50318/1/39": {
+"bubble": 10,
+"name": "vex_dropship_m2_cyclops._squad[0]",
+"cell_key": "DE8CDE2F",
+"level": 11.0,
+"labels": [
+"CF060C30"
+]
+},
+"B9D50318/1/43": {
+"bubble": 10,
+"name": "vex_dropship_m2_second_wave._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"B9D50318/1/47": {
+"bubble": 10,
+"name": "vex_dropship_m2_third_wave._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"B9D50318/1/51": {
+"bubble": 10,
+"name": "vex_dropship_m2_fourth_wave._squad[0]",
+"cell_key": "C23547E1",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_harpy"
+]
+},
+"6231D8AA/1/1": {
+"bubble": 12,
+"name": "sq_vex_btm01",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_goblin",
+"vex_harpy"
+]
+},
+"6231D8AA/1/2": {
+"bubble": 12,
+"name": "sq_vex_btm02",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_goblin"
+]
+},
+"6231D8AA/1/3": {
+"bubble": 12,
+"name": "sq_vex_btm03",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_goblin"
+]
+},
+"6231D8AA/1/4": {
+"bubble": 12,
+"name": "sq_vex_btm04",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"99A6C120/1/1": {
+"bubble": 12,
+"name": "sq_vip_kill_mino0_low._squad[0]",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"99A6C120/1/2": {
+"bubble": 12,
+"name": "sq_vip_kill_mino0_low._squad[1]",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_harpy"
+]
+},
+"99A6C120/1/4": {
+"bubble": 12,
+"name": "sq_vip_kill_hobgob0_low._squad[0]",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"99A6C120/1/5": {
+"bubble": 12,
+"name": "sq_vip_kill_hobgob0_low._squad[1]",
+"cell_key": "6796A864",
+"level": 22.0,
+"labels": [
+"vex_goblin",
+"vex_harpy"
+]
+},
+"0FDA9035/1/1": {
+"bubble": 13,
+"name": "sq_river_bed",
+"cell_key": "3D06F231",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"0FDA9035/1/2": {
+"bubble": 13,
+"name": "sq_river_bed_snipers",
+"cell_key": "3D06F231",
+"level": 12.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"0FDA9035/1/3": {
+"bubble": 13,
+"name": "sq_mid_hill",
+"cell_key": "3D06F231",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"0FDA9035/1/4": {
+"bubble": 13,
+"name": "sq_top_hill",
+"cell_key": "3D06F231",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"6B779E60/1/18": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_intro_wave[0]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_harpy"
+]
+},
+"6B779E60/1/19": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_mid_wave[0]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"vex_goblin",
+"vex_hobgoblin"
+]
+},
+"6B779E60/1/20": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_mid_wave[1]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"vex_harpy",
+"vex_minotaur"
+]
+},
+"6B779E60/1/21": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_end_wave[0]",
+"cell_key": "0F20DB28",
+"level": 12.0,
+"labels": [
+"vex_goblin",
+"vex_harpy_major",
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"6B779E60/1/22": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_intro_anchor",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"vex_hobgoblin",
+"vex_minotaur"
+]
+},
+"6B779E60/1/23": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_mid_anchor",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"vex_hobgoblin",
+"vex_minotaur_major"
+]
+},
+"6B779E60/1/24": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_a_end_anchor",
+"cell_key": "0F20DB28",
+"level": 12.0,
+"labels": [
+"vex_hobgoblin_elite",
+"vex_minotaur_major"
+]
+},
+"6B779E60/1/25": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_intro_wave[0]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank"
+]
+},
+"6B779E60/1/26": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_mid_wave[0]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank",
+"fallen_vandal"
+]
+},
+"6B779E60/1/27": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_mid_wave[1]",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"fallen_servitor",
+"fallen_vandal"
+]
+},
+"6B779E60/1/28": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_end_wave[0]",
+"cell_key": "0F20DB28",
+"level": 12.0,
+"labels": [
+"fallen_shank_major",
+"fallen_vandal",
+"fallen_vandal_major"
+]
+},
+"6B779E60/1/29": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_intro_anchor",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"fallen_captain",
+"fallen_servitor"
+]
+},
+"6B779E60/1/30": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_mid_anchor",
+"cell_key": "E2FA37F1",
+"level": 11.0,
+"labels": [
+"fallen_captain_major",
+"fallen_servitor_major"
+]
+},
+"6B779E60/1/31": {
+"bubble": 15,
+"name": "pf_event_skirmish[0].sq_b_end_anchor",
+"cell_key": "0F20DB28",
+"level": 12.0,
+"labels": [
+"fallen_captain_elite",
+"fallen_servitor_major"
+]
+},
+"8CC31436/1/17": {
+"bubble": 15,
+"name": "vex_simple_encounter01._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"8CC31436/1/19": {
+"bubble": 15,
+"name": "vex_simple_encounter02._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"8CC31436/1/21": {
+"bubble": 15,
+"name": "vex_simple_encounter03._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"8CC31436/1/23": {
+"bubble": 15,
+"name": "fallen_simple_encounter01._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"8CC31436/1/25": {
+"bubble": 15,
+"name": "fallen_simple_encounter02._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"8CC31436/1/26": {
+"bubble": 15,
+"name": "fallen_simple_encounter02._squad[1]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"fallen_captain"
+]
+},
+"8CC31436/1/28": {
+"bubble": 15,
+"name": "fallen_simple_encounter03._squad[0]",
+"cell_key": "1AD5E415",
+"level": 10.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"22859CF8/1/11": {
+"bubble": 20,
+"name": "dropship_outpost._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/15": {
+"bubble": 20,
+"name": "simple_headlands._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/16": {
+"bubble": 20,
+"name": "simple_headlands._squad[1]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_servitor"
+]
+},
+"22859CF8/1/18": {
+"bubble": 20,
+"name": "simple_entrance._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/20": {
+"bubble": 20,
+"name": "simple_street01._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/22": {
+"bubble": 20,
+"name": "simple_street02._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_shank"
+]
+},
+"22859CF8/1/24": {
+"bubble": 20,
+"name": "simple_outpost._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/26": {
+"bubble": 20,
+"name": "dropship_entrance._squad[0]",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"22859CF8/1/6": {
+"bubble": 20,
+"name": "sq_street",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank"
+]
+},
+"22859CF8/1/7": {
+"bubble": 20,
+"name": "sq_baby_shat",
+"cell_key": "C3EBD61C",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"29585157/1/1": {
+"bubble": 21,
+"name": "sq_hco_goblins",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"29585157/1/2": {
+"bubble": 21,
+"name": "sq_pocket01",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"29585157/1/3": {
+"bubble": 21,
+"name": "sq_pocket01_snipers",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_hobgoblin"
+]
+},
+"29585157/1/4": {
+"bubble": 21,
+"name": "sq_pocket02",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_goblin",
+"vex_minotaur"
+]
+},
+"29585157/1/5": {
+"bubble": 21,
+"name": "sq_pocket03",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_goblin"
+]
+},
+"29585157/1/6": {
+"bubble": 21,
+"name": "sq_pocket03_anchors",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"vex_minotaur"
+]
+},
+"E03E92BD/1/1": {
+"bubble": 21,
+"name": "sq_vip_kill_capt_sou._squad[0]",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"fallen_captain"
+]
+},
+"E03E92BD/1/2": {
+"bubble": 21,
+"name": "sq_vip_kill_capt_sou._squad[1]",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"fallen_shank"
+]
+},
+"E03E92BD/1/4": {
+"bubble": 21,
+"name": "sq_vip_kill_vand_sou._squad[0]",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"fallen_vandal"
+]
+},
+"E03E92BD/1/5": {
+"bubble": 21,
+"name": "sq_vip_kill_vand_sou._squad[1]",
+"cell_key": "EE38FD63",
+"level": 10.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank"
+]
+},
+"D91BD9B8/1/1": {
+"bubble": 23,
+"name": "sq_entrance",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_shank"
+]
+},
+"D91BD9B8/1/2": {
+"bubble": 23,
+"name": "sq_bottom01",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_shank"
+]
+},
+"D91BD9B8/1/3": {
+"bubble": 23,
+"name": "sq_bottom02",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"D91BD9B8/1/4": {
+"bubble": 23,
+"name": "sq_ledge",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_dreg"
+]
+},
+"D91BD9B8/1/5": {
+"bubble": 23,
+"name": "sq_ledge_sniper",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+},
+"D91BD9B8/1/6": {
+"bubble": 23,
+"name": "sq_top",
+"cell_key": "3905A673",
+"level": 11.0,
+"labels": [
+"fallen_dreg",
+"fallen_vandal"
+]
+}
+}

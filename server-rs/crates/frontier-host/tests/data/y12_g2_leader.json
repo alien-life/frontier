@@ -1,0 +1,35 @@
+{
+"module": "instance_fireteam_x360.py",
+"cases": [
+{
+"case": "together",
+"link": "m",
+"leader_present": true
+},
+{
+"case": "left",
+"link": "m",
+"leader_present": false
+},
+{
+"case": "patrol",
+"link": "m",
+"leader_present": false
+},
+{
+"case": "pending",
+"link": "m",
+"leader_present": true
+},
+{
+"case": "solo",
+"link": "m",
+"leader_present": true
+},
+{
+"case": "leader",
+"link": "lead",
+"leader_present": true
+}
+]
+}

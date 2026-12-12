@@ -1,0 +1,26 @@
+{
+ "_about": "XPC-A proposal (research/admin/NOTES_XPC.md): xp_curve_fast.json with a shorter start - level 2 at 150 (about 10 Dregs), 3 at +300, 4 at +450, 5 at +650, then the fast curve's steps from level 6 on (1400 ... 4900); total 48800 (fast: 50350). Use with ws_xp_curve_file; the client maps 109 / 110 onto its own curve (items.client_xp_value).",
+ "steps": [
+  0,
+  150,
+  300,
+  450,
+  650,
+  1400,
+  1650,
+  1900,
+  2150,
+  2400,
+  2650,
+  2900,
+  3150,
+  3400,
+  3650,
+  3900,
+  4150,
+  4400,
+  4650,
+  4900
+ ],
+ "repeat": false
+}

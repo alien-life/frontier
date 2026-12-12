@@ -1,0 +1,755 @@
+{
+ "_what": [
+  "CROTA-E2 (research/crota/NOTES_INFIL1.md): INFILTRATE THE COMPOUND in Patrol the Moon's HELLMOUTH (bubble 2), written by research/crota/infil/infil_data.py from the disc decode (objectives_b2.json, spawns_b2.json, pop_moon_census.json). A waypoint is an AI objective + a task (its firing areas; c = the task's +0xC, the +0x54 the live host sends with that task, NOTES_INFIL1 INFIL1-3); a squad walks its route's waypoints in a cycle, one server task change per dwell."
+ ],
+ "scenario": "moon_patrols_1",
+ "bubble": 2,
+ "target": [
+  -168.27,
+  -135.8,
+  12.94
+ ],
+ "compound": {
+  "min": [
+   -181.6,
+   -236.9
+  ],
+  "max": [
+   -96.0,
+   -131.8
+  ],
+  "_what": "the village's firing areas (deck_a, anchor_a, dropship_village, sniper_rear) and the target, padded 4 m"
+ },
+ "waypoints": {
+  "deck_in": {
+   "objective": "BB01BFEA/3/37",
+   "task": 0,
+   "c": 2,
+   "objective_name": "pf_simple_village_deck_a._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/78",
+     "name": "fa_deck_inside",
+     "centre": [
+      -164.6,
+      -159.1,
+      13.5
+     ],
+     "min": [
+      -177.6,
+      -172.6,
+      12.0
+     ],
+     "max": [
+      -151.5,
+      -145.7,
+      15.0
+     ],
+     "to_target_m": 23.6
+    },
+    {
+     "slot": "BB01BFEA/41/79",
+     "name": "fa_deck",
+     "centre": [
+      -154.1,
+      -168.9,
+      13.0
+     ],
+     "min": [
+      -173.5,
+      -186.8,
+      11.0
+     ],
+     "max": [
+      -134.7,
+      -151.0,
+      15.0
+     ],
+     "to_target_m": 36.0
+    }
+   ]
+  },
+  "deck": {
+   "objective": "BB01BFEA/3/37",
+   "task": 1,
+   "c": 1,
+   "objective_name": "pf_simple_village_deck_a._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/79",
+     "name": "fa_deck",
+     "centre": [
+      -154.1,
+      -168.9,
+      13.0
+     ],
+     "min": [
+      -173.5,
+      -186.8,
+      11.0
+     ],
+     "max": [
+      -134.7,
+      -151.0,
+      15.0
+     ],
+     "to_target_m": 36.0
+    }
+   ]
+  },
+  "village": {
+   "objective": "BB01BFEA/3/39",
+   "task": 0,
+   "c": 2,
+   "objective_name": "pf_simple_village_anchor_a._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/88",
+     "name": "fa_village_mid",
+     "centre": [
+      -143.4,
+      -185.2,
+      7.5
+     ],
+     "min": [
+      -159.4,
+      -199.0,
+      5.0
+     ],
+     "max": [
+      -127.3,
+      -171.4,
+      10.0
+     ],
+     "to_target_m": 55.3
+    },
+    {
+     "slot": "BB01BFEA/41/89",
+     "name": "fa_village_front",
+     "centre": [
+      -124.9,
+      -168.6,
+      8.3
+     ],
+     "min": [
+      -139.2,
+      -183.9,
+      5.3
+     ],
+     "max": [
+      -110.6,
+      -153.2,
+      11.3
+     ],
+     "to_target_m": 54.4
+    },
+    {
+     "slot": "BB01BFEA/41/91",
+     "name": "fa_flat_under",
+     "centre": [
+      -120.6,
+      -187.5,
+      9.1
+     ],
+     "min": [
+      -133.2,
+      -200.0,
+      7.6
+     ],
+     "max": [
+      -108.0,
+      -175.1,
+      10.6
+     ],
+     "to_target_m": 70.3
+    },
+    {
+     "slot": "BB01BFEA/41/90",
+     "name": "fa_flat_out",
+     "centre": [
+      -111.3,
+      -193.9,
+      8.8
+     ],
+     "min": [
+      -122.6,
+      -204.8,
+      5.8
+     ],
+     "max": [
+      -100.0,
+      -183.0,
+      11.8
+     ],
+     "to_target_m": 81.4
+    }
+   ]
+  },
+  "front": {
+   "objective": "BB01BFEA/3/39",
+   "task": 1,
+   "c": 1,
+   "objective_name": "pf_simple_village_anchor_a._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/89",
+     "name": "fa_village_front",
+     "centre": [
+      -124.9,
+      -168.6,
+      8.3
+     ],
+     "min": [
+      -139.2,
+      -183.9,
+      5.3
+     ],
+     "max": [
+      -110.6,
+      -153.2,
+      11.3
+     ],
+     "to_target_m": 54.4
+    },
+    {
+     "slot": "BB01BFEA/41/90",
+     "name": "fa_flat_out",
+     "centre": [
+      -111.3,
+      -193.9,
+      8.8
+     ],
+     "min": [
+      -122.6,
+      -204.8,
+      5.8
+     ],
+     "max": [
+      -100.0,
+      -183.0,
+      11.8
+     ],
+     "to_target_m": 81.4
+    }
+   ]
+  },
+  "roof": {
+   "objective": "BB01BFEA/3/43",
+   "task": 0,
+   "c": 1,
+   "objective_name": "pf_dropship_village._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/101",
+     "name": "fa_flat_roof",
+     "centre": [
+      -120.7,
+      -187.5,
+      13.2
+     ],
+     "min": [
+      -136.9,
+      -200.0,
+      11.7
+     ],
+     "max": [
+      -104.5,
+      -175.1,
+      14.7
+     ],
+     "to_target_m": 70.3
+    }
+   ]
+  },
+  "rear": {
+   "objective": "BB01BFEA/3/35",
+   "task": 0,
+   "c": 1,
+   "objective_name": "pf_simple_village_sniper_rear._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/180",
+     "name": "fa_sniper_rear",
+     "centre": [
+      -142.8,
+      -223.8,
+      17.7
+     ],
+     "min": [
+      -151.9,
+      -232.9,
+      16.2
+     ],
+     "max": [
+      -133.7,
+      -214.7,
+      19.2
+     ],
+     "to_target_m": 91.6
+    }
+   ]
+  },
+  "bridge": {
+   "objective": "BB01BFEA/3/19",
+   "task": 0,
+   "c": 2,
+   "objective_name": "pf_simple_bridge._objective",
+   "areas": [
+    {
+     "slot": "BB01BFEA/41/161",
+     "name": "fa_under_bridge",
+     "centre": [
+      -115.5,
+      -90.1,
+      3.8
+     ],
+     "min": [
+      -129.5,
+      -108.7,
+      0.8
+     ],
+     "max": [
+      -101.6,
+      -71.4,
+      6.8
+     ],
+     "to_target_m": 69.8
+    },
+    {
+     "slot": "BB01BFEA/41/159",
+     "name": "fa_bridge_right",
+     "centre": [
+      -96.4,
+      -112.8,
+      8.1
+     ],
+     "min": [
+      -107.9,
+      -125.1,
+      4.1
+     ],
+     "max": [
+      -84.9,
+      -100.6,
+      12.1
+     ],
+     "to_target_m": 75.5
+    },
+    {
+     "slot": "BB01BFEA/41/160",
+     "name": "fa_bridge_left",
+     "centre": [
+      -114.8,
+      -50.3,
+      5.2
+     ],
+     "min": [
+      -127.9,
+      -63.4,
+      1.2
+     ],
+     "max": [
+      -101.7,
+      -37.1,
+      9.2
+     ],
+     "to_target_m": 100.8
+    }
+   ]
+  },
+  "hill": {
+   "objective": "E95E66C4/3/65",
+   "task": 0,
+   "c": 1,
+   "objective_name": "pf_event_patrol[2].obj_boss_path",
+   "areas": [
+    {
+     "slot": "E95E66C4/41/219",
+     "name": "fa_event_patrol_hill",
+     "centre": [
+      -122.7,
+      -189.4,
+      14.9
+     ],
+     "min": [
+      -129.9,
+      -196.7,
+      11.9
+     ],
+     "max": [
+      -115.6,
+      -182.1,
+      17.9
+     ],
+     "to_target_m": 70.4
+    },
+    {
+     "slot": "E95E66C4/41/221",
+     "name": "fa_event_patrol_hill",
+     "centre": [
+      -62.5,
+      -172.9,
+      13.0
+     ],
+     "min": [
+      -66.6,
+      -178.0,
+      8.0
+     ],
+     "max": [
+      -58.5,
+      -167.7,
+      18.0
+     ],
+     "to_target_m": 112.1
+    }
+   ]
+  }
+ },
+ "objectives": {
+  "BB01BFEA/3/37": {
+   "name": "pf_simple_village_deck_a._objective",
+   "tasks": 2,
+   "c": [
+    2,
+    1
+   ]
+  },
+  "BB01BFEA/3/39": {
+   "name": "pf_simple_village_anchor_a._objective",
+   "tasks": 2,
+   "c": [
+    2,
+    1
+   ]
+  },
+  "BB01BFEA/3/43": {
+   "name": "pf_dropship_village._objective",
+   "tasks": 1,
+   "c": [
+    1
+   ]
+  },
+  "BB01BFEA/3/35": {
+   "name": "pf_simple_village_sniper_rear._objective",
+   "tasks": 1,
+   "c": [
+    1
+   ]
+  },
+  "BB01BFEA/3/19": {
+   "name": "pf_simple_bridge._objective",
+   "tasks": 2,
+   "c": [
+    2,
+    1
+   ]
+  },
+  "E95E66C4/3/65": {
+   "name": "pf_event_patrol[2].obj_boss_path",
+   "tasks": 4,
+   "c": [
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ },
+ "squads": [
+  {
+   "squad": "BB01BFEA/1/36",
+   "name": "pf_simple_village_deck_a._squad[0]",
+   "group": "post",
+   "cells": [
+    1,
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_vandal",
+    "fallen_shank",
+    "fallen_vandal"
+   ],
+   "hp": [
+    200.0,
+    50.0,
+    200.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -164.98,
+    -142.42,
+    11.95
+   ],
+   "spawn_to_target_m": 7.4,
+   "route": [
+    "deck_in",
+    "deck",
+    "deck_in",
+    "village"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/38",
+   "name": "pf_simple_village_anchor_a._squad[0]",
+   "group": "post",
+   "cells": [
+    1,
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_vandal",
+    "fallen_dreg",
+    "fallen_dreg"
+   ],
+   "hp": [
+    200.0,
+    100.0,
+    100.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -154.96,
+    -201.73,
+    4.77
+   ],
+   "spawn_to_target_m": 67.3,
+   "route": [
+    "village",
+    "deck_in",
+    "front",
+    "deck"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/34",
+   "name": "pf_simple_village_sniper_rear._squad[0]",
+   "group": "post",
+   "cells": [
+    1
+   ],
+   "kinds": [
+    "fallen_vandal"
+   ],
+   "hp": [
+    200.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -141.28,
+    -222.26,
+    15.88
+   ],
+   "spawn_to_target_m": 90.6,
+   "route": [
+    "rear",
+    "roof"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/40",
+   "name": "pf_dropship_village._squad[0]",
+   "group": "dropship",
+   "cells": [
+    1,
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_captain_major",
+    "fallen_dreg",
+    "fallen_dreg"
+   ],
+   "hp": [
+    800.0,
+    100.0,
+    100.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -124.47,
+    -190.92,
+    11.85
+   ],
+   "spawn_to_target_m": 70.4,
+   "route": [
+    "roof",
+    "village",
+    "deck_in",
+    "front"
+   ]
+  },
+  {
+   "squad": "E95E66C4/1/138",
+   "name": "pf_event_dropship_multipoint_fallen[0].pf_point[0].sq_event_dropship_troops",
+   "group": "event",
+   "cells": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_dreg",
+    "fallen_dreg",
+    "fallen_dreg",
+    "fallen_vandal",
+    "fallen_vandal",
+    "fallen_captain"
+   ],
+   "hp": [
+    100.0,
+    100.0,
+    100.0,
+    200.0,
+    200.0,
+    250.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -157.48,
+    -206.38,
+    18.13
+   ],
+   "spawn_to_target_m": 71.4,
+   "route": [
+    "front",
+    "village",
+    "deck",
+    "rear"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/17",
+   "name": "pf_simple_bridge._squad[0]",
+   "group": "post",
+   "cells": [
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_dreg",
+    "fallen_shank"
+   ],
+   "hp": [
+    100.0,
+    50.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -145.76,
+    -81.54,
+    -1.98
+   ],
+   "spawn_to_target_m": 58.7,
+   "route": [
+    "bridge",
+    "deck_in",
+    "village",
+    "deck"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/18",
+   "name": "pf_simple_bridge._squad[1]",
+   "group": "post",
+   "cells": [
+    1
+   ],
+   "kinds": [
+    "fallen_vandal"
+   ],
+   "hp": [
+    200.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -145.76,
+    -81.54,
+    -1.98
+   ],
+   "spawn_to_target_m": 58.7,
+   "route": [
+    "bridge",
+    "deck",
+    "deck_in"
+   ]
+  },
+  {
+   "squad": "BB01BFEA/1/26",
+   "name": "pf_dropship_ledge._squad[0]",
+   "group": "dropship",
+   "cells": [
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_vandal",
+    "fallen_shank"
+   ],
+   "hp": [
+    500.0,
+    50.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -50.18,
+    -116.0,
+    13.93
+   ],
+   "spawn_to_target_m": 119.7,
+   "route": [
+    "hill",
+    "front",
+    "roof",
+    "village"
+   ]
+  },
+  {
+   "squad": "E95E66C4/1/160",
+   "name": "pf_event_dropship_multipoint_fallen[0].pf_point[2].sq_event_dropship_troops",
+   "group": "event",
+   "cells": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "kinds": [
+    "fallen_vandal",
+    "fallen_vandal",
+    "fallen_vandal_major",
+    "fallen_vandal_major"
+   ],
+   "hp": [
+    200.0,
+    200.0,
+    500.0,
+    500.0
+   ],
+   "faction": "fallen",
+   "spawn": [
+    -25.53,
+    -156.56,
+    24.03
+   ],
+   "spawn_to_target_m": 144.2,
+   "route": [
+    "hill",
+    "village",
+    "deck_in",
+    "front"
+   ]
+  }
+ ],
+ "numbers": {
+  "squads": 9,
+  "units": 25,
+  "client_budget": 40,
+  "_what": "one unit per cell; the bubble's population (27 units) is taken back while the event runs, so the event's units plus corpses share the client's ~40 (F714 / CF1-6: a corpse is reclaimed when a spawn needs its room)"
+ }
+}

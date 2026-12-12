@@ -1,0 +1,9 @@
+# ST-8 (research/playtest/pt_20261024/NOTES_ST8.md; prod 2026-10-24 22:15:02Z player A in an empty Tower, 22:23:16Z player B in player A's
+# patrol): no console is placed by the PM-1 split (ah_stranger_share_rows) into a live instance on a stale fireteam claim, and a console the split
+# placed that a member refuses (kind 13 release_unknown) is relaunched once and kept out of that instance (handlers/instance_fireteam_x360.py).
+#   stale_family7: a FIRETEAM_LEADERS (family 7) entry counts only while the console's own 702s agree (they carry the leader's session);
+#                  also fixes is_leader / the beacon and PF2-4's "followers" for such a console.
+#   ghost_rescue:  chain <row> on the refused console's own link (Lifetime 8 on that link only), the instance closed to it for 600 s.
+# Compose after the layers that set xdr_fireteam_instance (instance_fireteam.txt; the AWS world's pt1018_fixes / sp1020_fixes). Opt-in:
+# research/release/staging_deploy.conf XDR_AWS_EXTRA_LAYERS (staging first).
+bap-gateway.xdr_fireteam_instance+={"stale_family7": true, "stale_family7_grace_s": 20.0, "ghost_rescue": true, "ghost_window_s": 60.0, "ghost_chain_s": 3.0, "ghost_avoid_s": 600.0}

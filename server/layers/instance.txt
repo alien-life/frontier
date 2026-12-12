@@ -1,0 +1,48 @@
+# PT-B INSTANCE layer (research/playtest/PLAN_PT1.md, note 1; research/playtest/NOTES_PTB.md): the instance signal on the HUD. Compose with the
+# Cosmodrome layer (server/layers/cosmodrome.txt, which names the free-roam areas and their portals) and the chain pokes:
+#   play_x360.sh ... --frontier on --crucible on --chain-pokes --layer server/layers/cosmodrome.txt --layer server/layers/instance.txt
+# One RULE.KEY=JSON per line; `+=` merges. Without this layer nothing here runs (instance_x360.install returns at once).
+#
+# The moments: armed (a gateway bubble 8 / 9 / 19 of the patrol, the level the portal needs), in (the area's land bubble, settled after the arrival),
+# leave (the launch bubble after the area, the 6 s stay of cosmo_leave), back (the patrol's launch bubble after an area). The words on the lines are the
+# disc's own objective titles (the slot's title string; the server cannot write it: NOTES_PTB). Slots: the patrol's 2C634236/32/66 (armed) and /32/0
+# (back); in / leave use the area's first player-objective slot of the bubble (null).
+# PT2-A (research/playtest/PLAN_PT2.md, NOTES_PT2A.md): the notice hub (handlers/notice_x360.py) on 127.0.0.1:18090, the same network
+# namespace as Xenia (run_xenia.sh passes XDR_NOTICE=127.0.0.1:18090). With the hub on, the HUD title lines (armed / back) are off by
+# default (hud_lines "auto"); the notices carry the moments: ENTERING <AREA> with a 12 s countdown, ENTRY CANCELLED, INSTANCE: <AREA>,
+# LEAVING <AREA> counting down what is left of the arrival spot's 6 s stay (about 4 s on screen), THE COSMODROME. Without XDR_NOTICE in Xenia the hub runs and sends to nobody (no client).
+bap-gateway.xdr_notice={"host": "127.0.0.1", "port": 18090}
+# NT (playtest 2026-10-21, research/playtest/pt_20261021/NOTES_NT.md): the notice policy - only world notices (instance status, beacons, events,
+# boss state, the Crucible match, fireteam moves, the admin) are banners; refusals / losses / rewards are brief; status chatter and rule
+# explanations are not shown. `bap-gateway.xdr_notice_policy=false` (in a later layer) = every notice a banner, as before.
+bap-gateway.xdr_notice_policy={"on": true}
+bap-gateway.xdr_handlers_early+=["instance_x360.py"]
+# PT3-C (playtest 2026-10-13, note 3; research/playtest/NOTES_PT3C.md): leaving an instance. `inside` = the bubbles that are an area's instance
+# proper (the land bubble and the mission's own bubbles, from scenarios_roam/sandbox_roam.json's sections): leaving them starts LEAVING <AREA>
+# TURN BACK TO STAY (turn_back_s); going back in cancels it (BACK IN). The arrival spot (start bubble, outside the set) keeps PT2's 6 s leave.
+# boss_slain: the area's boss squad wiped -> <BOSS> SLAIN / RETURNING TO THE COSMODROME (boss_s) for every link in the area; then the return.
+# boss_notice_delay_s: the notice waits this long after the kill (the game's LEVEL UP banner sits where the notice band is).
+#   dome_a 8 (the Hive dome; start 7; Mothyards 6 and 11 are outside: the PT3 walk-out)   dome_c 9 (start 7)   array 8, 9 (start 6)
+#   crota 9, 10 (start 11)   refinery 13, 19 (start 7)   rasputin 17 (start 17: the vault, PT7-B part 2)   command 4, 15, 19 (start 7)
+# boss_names: the disc's enemy names of each area's boss squad (012f/933: Hive Knight, Fallen Captain, Hive Wizard, Fallen Servitor); INFERRED
+# from the squad's unit type (areas.json boss.units). turn_back / boss_slain / respawn_inside: off = the PT2 behaviour for that feature.
+# PT4-C (playtest 2026-10-15, note 4; research/playtest/NOTES_PT4C.md): position gateways (C1): a gateway is its bubble's spot and
+# gateway_radius_m (6 m, 3-D). While the player stands in it (with the notice client), `where` every poll_s (0.4 s); outside = cancel at once;
+# the portal fires only with a read no older than fresh_s (0.5 s) inside the radius. gateway_spots (bubble -> [x, y, z]) fixes a spot; none =
+# the first read at the armed settle. C3: the exact return steps in return_step_m (15 m) when a direct teleport does not hold.
+# PT6-A1 (research/playtest/NOTES_PT6A1.md, step 5): every ENTRY spot's bubble is inside its area, so the turn-back guard never fires at a beacon
+# (the entry is the exit now, PT6-A2): dome C 9 (entry 9), the Last Array 8, 9 (entry 9), Crota 9, 10 (entry 9; its start 11 stays OUTSIDE: the arrival
+# countdown needs it, test_leave), the Refinery 13, 19 (entry 19), Rasputin 17, 19 (entry 19: new), the command level 4, 15, 19 (entry 19).
+# The arrival places a beacon console at its ENTRY spot (instance_x360 place_player; arrive_at_entry, default on).
+# Lunar Complex (dome_a, gateway 8) is removed (PT4-B B1): areas.json no longer names it, so the layer does not either.
+# PT7-A (research/playtest/NOTES_PT7A.md): a console with the beacon layer's prompt cap leaves an area with a measured exit by that beacon ONLY:
+# turn_back, the arrival-spot countdown and respawn_inside stand down for it, and the scenarios' cosmo_leave / cosmo_exit_on_boss are gated. They
+# stay for a console without beacons.
+# X648 (the user, 2026-10-16): the launch set is the Last Array, Omnigul's Will (area id crota: the later portion of The Will of Crota, the Hive dome
+# bubble 10 and Omnigul's arena) and Rasputin's Bunker; dome C, the Refinery and the command level are out of `areas`. Crota's inside set is bubble 10, its
+# boss is Omnigul (74D68DD5/1/48).
+# PT8-B (the user, 2026-10-16: "we should have an auto leave after an instance is complete"; 30 s chosen): a beacon console leaves the instance
+# 30 s after its boss really died (X649), the SLAIN notice counting down; drops not picked up still reach the inventory (ws_loot_drop_fallback).
+# RAS-2 (the user, 2026-10-24: "rasputins bunker should start here"; research/playtest/pt_20261024/NOTES_RAS2.md): Rasputin's launch starts in bubble 18
+# (the bunker's corridor, a spawn zone of the scenario), so 18 is inside the area with the vault 17 and the old entry 19: no LEAVING at the start.
+bap-gateway.xdr_instance={"patrol": "cosmo_patrols_1", "instance_lines": false, "areas": ["array", "crota", "rasputin"], "settle_s": 3.0, "armed_settle_s": 0.0, "patrol_start_bubble": 7, "areas_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/areas.json", "turn_back": true, "turn_back_s": 10.0, "boss_slain": true, "boss_s": 20.0, "boss_notice_delay_s": 4.0, "respawn_inside": true, "inside": {"dome_c": [9], "array": [8, 9], "crota": [10], "refinery": [13, 19], "rasputin": [17, 18, 19], "command": [4, 15, 19]}, "lines": {"armed": {"slot": "2C634236/32/66", "seconds": 13.0}, "in": {"slot": null, "seconds": 12.0}, "leave": {"slot": null, "seconds": 8.0}, "back": {"slot": "2C634236/32/84", "seconds": 40.0}}, "armed_slots": {"dome_c": "2C634236/32/70", "array": "2C634236/32/72", "crota": "2C634236/32/74", "refinery": "2C634236/32/76", "rasputin": "2C634236/32/80", "command": "2C634236/32/82"}, "boss_names": {"dome_c": "FALLEN CAPTAIN", "array": "FALLEN CAPTAIN", "crota": "OMNIGUL", "refinery": "HIVE KNIGHT", "rasputin": "ULTRA OGRE", "command": "FALLEN SERVITOR"}, "position_gate": true, "gateway_radius_m": 6.0, "poll_s": 0.4, "fresh_s": 0.5, "return_stepwise": true, "return_step_m": 15.0, "auto_leave_s": 30.0}

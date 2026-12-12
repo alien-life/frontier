@@ -1,0 +1,55 @@
+# XeniaDestiny M1 (2026-10-07, research/map/NOTES_M1.md): THE CRUCIBLE on the normal play map. play_x360.sh composes this file after the
+# patrol layers and before the account lines for your own patrol session (`--crucible auto|on|off`; auto = --accounts user, --layers play,
+# no --content). Agent runs, tower, mission and raid compose without it. test-pvp.sh exports XDR_CRUCIBLE=off and keeps its own layer.
+#
+# Same form as settings_x360.txt: make_rules.py applies the lines in order and a line REPLACES the whole value of its key (the dictionaries
+# below restate the full set). Nothing here sets ws_all_activities or ws_universe_flags: the playlists show through the account flags and
+# five universe nodes, and no other row changes (NOTES_M1 section 2, the director evaluation).
+
+# The overlay: the Crucible scenario root (scenarios_pvp), the spawn faction on PvP rows (P5), the gametype engine v0 (clock, score, end
+# of the match, P7) and the per-launch map (handlers/pvp_rotation_x360.py: one map of a playlist's pool, drawn at each launch).
+# The engine's queue (2026-10-16, the user's ask): a match needs 2 players; with 2 in it a 45 s countdown runs and every player who joins
+# restarts it (handlers/pvp_match_x360.py `Lobby`). A solo launch waits on the map (WAITING FOR GUARDIANS) and never starts; to play solo
+# again, add --setting 'bap-gateway.xdr_pvp_engine=true'. test-pvp.sh keeps its own layer (no queue).
+bap-gateway.xdr_pvp_overlay=["scenarios", "match", "rotation"]
+bap-gateway.xdr_pvp_match=true
+# CQ2 (2026-10-17, the user's playtest: "I dont like waiting 45 seconds in the lobby"; research/pvp/NOTES_CQ2.md): the count is 10 s, the time
+# a fireteam's second console needs to load after the first spawns (prod 2026-10-17: the follower joined 4.6 s after the leader's 0x06). The
+# gathering itself belongs in orbit (the slots below). Change it here: countdown_s (seconds), min_players.
+# REL1-D (the user 2026-10-23: "the circle timer in the center of the screen on the crucible can go away, we have the timer in the bottom
+# right"; research/playtest/pt_20261023/NOTES_REL1W3.md): "timer_ring": false clears the match clock row's HUD flag (+0x1C), so the ring with
+# the percent of the time limit gone (screen centre, below the crosshair) is not drawn; the clock in the bottom-right scoreboard block still
+# counts. "timer_ring": true (or leaving the key out) brings the ring back. The 10 s MATCH STARTS IN count is the notice hub's band, not this.
+bap-gateway.xdr_pvp_engine={"lobby": {"min_players": 2, "countdown_s": 10}, "timer_ring": false}
+
+# CQ2: the queue in ORBIT for The Grand Arena (Rumble rows 45 / 44 and the expansion copies 292 / 386): the sign-on reply's Engine
+# Configuration slots (handlers/signon_x360.py) set their matchmaking quorum to 2, so a Rumble launch waits in the client's own
+# "Searching for Guardians" screen (state 0x1C, B Cancel) until the fireteam holds 2 players. Inert on consoles that carry the compare
+# poke 827DD18C (quorum forced to 1, today's pvp_pokes.sh output); it works with the orbit pokes (XDR_PVP_ORBIT=quorum when the session /
+# the release manifest is composed: pvp_pokes.sh then gives the quorum GETTER poke 82725988 instead). [row, quorum, time-out s]; a
+# time-out > 0 is an orbit timer after the quorum and needs XDR_PVP_ORBIT=timer (no 827DD244). At most five rows.
+# ST-7 (research/mp360/NOTES_ST.md): the fifth row [0, 0, 15] is the Tower (row 0, social block 80A585A9: quorum 1, time-out 15). With
+# XDR_PVP_ORBIT=timer the time-out getter poke reads 0 for every row without a slot, so this row gives the Tower its own 15 s search back
+# (the lobby find, the QoS probe of the stranger's candidate, the session join): strangers meet in the Tower. Inert with the compare poke
+# 827DD244 (XDR_PVP_ORBIT=quorum or off: the compare forces 0 whatever the config says) and on consoles with no poke (the tag's own 15).
+# FR23-Q R1 (research/playtest/pt_20261023/NOTES_QUEUE.md QUEUE-8; the user 2026-10-23 chose "Queue in orbit like Rumble"): Control (51) and Clash (47)
+# get a 2-player orbit slot like Rumble, so two strangers who launch them wait in orbit and meet in ONE session (without a slot the client loaded
+# 0.4-0.9 s after one find and never used the answer: two game sessions in one shared instance, staging 03:56 / prod 10-18 21:08). The Grand
+# Arena duplicates 292 / 386 (never launched in any pull) give up their rows (at most five); they launch without the queue now.
+signon.xdr_mm_slots=[[45, 2, 0], [51, 2, 0], [47, 2, 0], [44, 2, 0], [0, 0, 15]]
+
+# The playlist rows -> their maps, and for each row the pool a launch draws from (research/map/m1/make_rotation.py writes the file).
+bap-gateway.ah_activity_variants="/rpcs3/XeniaDestiny/server/crucible/rotation_play.json"
+
+# The unlocks: account flag A 50 (the Crucible rows need it, NOTES_P1 section 6); B 12 for the playlists; B 4 and B 5 are set so that the
+# strike and raid rows stay hidden (the disc negates them there, NOTES_M1 section 2); B 165-167 are the server default, restated here.
+bap-gateway.ws_account_unlocks={"50": 2}
+bap-gateway.ws_account_unlocks_b={"4": 2, "5": 2, "12": 2, "165": 2, "166": 2, "167": 2}
+
+# Five universe nodes for the playlists' visibility (NOTES_M1 section 2: 1685 Grand Arena 44/45, 1683 Eternal War 46/47, 1670 Executor's
+# Challenge 48/49, 1672 Ancient Relics 54/55, 1687 Machines of War 52; the server adds the vendor, subclass and shader nodes, 20 at most).
+bap-gateway.ws_universe_nodes={"1670": 2, "1672": 2, "1683": 2, "1685": 2, "1687": 2}
+
+# The reward tracker's progressions: the server puts every listed progression into every character, so this is the union {119, 120}
+# (120 = the Clash list, P3-10). The other modes' lists are not read yet (NOTES_M1 section 8, risk 3): a crash at 0x8278D7CC names one.
+bap-gateway.ws_record_progressions={"40": [119], "46": [120]}

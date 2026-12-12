@@ -1,0 +1,109 @@
+{
+ "_comment": [
+  "Sandbox configuration of the local Destiny server (sre_server/sandbox.py; server/README.md 'Sandbox file').",
+  "Not in effect unless a rule names it: --server-rule-set 'bap-gateway.ah_sandbox_file=\"server/sandbox.json\"'.",
+  "Re-read whenever it changes. EVERYTHING HERE IS UNVERIFIED: no run has used a sandbox file yet. What a section",
+  "places goes out as a beat of the mission-script engine when the client enters the bubble (ah_beat with the name",
+  "sandbox:<scenario>:<bubble>); respawns and sandbox_ctl.py commands are beats too.",
+  "This example: Patrol Cosmodrome (activity 40; scenario name cosmo_patrols_1 is game-modding's inference, R64) with",
+  "every squad of every bubble that has a slot list (sensors_b<N>.json in the scenario directory) placed when the",
+  "player enters the bubble, one unit per cell unless 'content' / 'content_file' know the squad's count (the 1.00",
+  "content count is not readable before a placement), respawn 60 s after a squad is wiped, triggers armed so that the",
+  "log maps them, the time of day pinned at 0.5 (a first guess; the daylight value is H31's open question).",
+  "Loot: the shipped loot tables (server/loot_tables.json) by unit kind; which kind a squad holds is not known until a",
+  "tester names it ('loot.squads': slot -> {\"kind\": ...}) - until then every kill rolls 'squad_kill'.",
+  "'_examples' is not read by the server: copy a section from it into 'scenarios' to use it.",
+  "Bubble 7 of the patrol uses the named form \"start\" (the live host's start form, R75; sre_server/sandbox.py BUILTIN_FORMS)."
+ ],
+ "global": {
+  "all_activities": true,
+  "level": "auto",
+  "loadout": "starter",
+  "loot_file": "server/loot_tables.json",
+  "respawn": true
+ },
+ "default_units": [
+  1
+ ],
+ "loot": {
+  "squads": {},
+  "kinds": {
+   "dreg": "kill_dreg",
+   "vandal": "kill_vandal",
+   "shank": "kill_shank",
+   "captain": "kill_captain",
+   "boss": "kill_boss"
+  }
+ },
+ "scenarios": {
+  "cosmo_patrols_1": {
+   "time_of_day": 0.5,
+   "arm_triggers": true,
+   "bubbles": {
+    "*": {
+     "squads": [
+      {
+       "select": "all",
+       "units": "content"
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 60
+     },
+     "delay": 2.0
+    },
+    "7": {
+     "form": "start",
+     "squads": [],
+     "_note": "bubble 7: the live host's start form (R75) instead of every squad"
+    }
+   }
+  }
+ },
+ "_examples": {
+  "the first mission's Wall without its script (bubble 3: every squad with the live host's counts, the lights and the gate switched)": {
+   "act_cosmo_m0_highway": {
+    "time_of_day": 0.5,
+    "bubbles": {
+     "3": {
+      "squads": [
+       {
+        "select": "all",
+        "units": "content"
+       }
+      ],
+      "respawn": {
+       "after": "wipe",
+       "seconds": 60
+      },
+      "devices": [
+       {
+        "slot": "FC0E45A3/4/0",
+        "value": 1.0
+       },
+       {
+        "slot": "FC0E45A3/4/4",
+        "value": 1.0
+       }
+      ]
+     }
+    }
+   },
+   "content_file": "research/refs/first_mission/squad_rows_20260528-235922.json"
+  },
+  "one squad with a task of its bubble's AI objective (the first mission's squad 21, as the live host placed it)": {
+   "squads": [
+    {
+     "select": "FC0E45A3/1/21",
+     "units": [
+      1
+     ],
+     "task": 9,
+     "i54": 12,
+     "objective": "FC0E45A3/3/20"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,219 @@
+{
+"overrides": {
+"act_cosmo_m0_5_hangar": {},
+"act_cosmo_m0_5_hangar@cosmo": {},
+"act_cosmo_m0_highway": {},
+"act_cosmo_m0_highway@cosmo": {},
+"act_cosmo_m0_highway@wall": {},
+"act_cosmo_m1_dome_a": {},
+"act_cosmo_m1_dome_a@cosmo": {},
+"act_cosmo_m2_dome_c": {},
+"act_cosmo_m2_dome_c@cosmo": {},
+"act_cosmo_m4_dome_c": {},
+"act_cosmo_m4_dome_c@cosmo": {},
+"act_cosmo_m5_refinery": {},
+"act_cosmo_m5_refinery@cosmo": {},
+"act_cosmo_m6_rasputin": {},
+"act_cosmo_m6_rasputin@cosmo": {},
+"act_cosmo_m7_command": {},
+"act_cosmo_m7_command@cosmo": {},
+"act_moon_m4_uppercitadel": {},
+"act_moon_m4_uppercitadel@cosmo": {},
+"act_moon_m6_reactor": {},
+"act_moon_m6_reactor@cosmo": {},
+"city_tower_default1": {},
+"city_tower_default1@cosmo": {},
+"cosmo_patrols_1": {},
+"cosmo_patrols_1#cosmo": {},
+"cosmo_patrols_1#cosmo@cosmo": {},
+"cosmo_patrols_1@40": {},
+"cosmo_patrols_1@cosmo": {},
+"cosmo_portal_1": {
+"ah_arm_triggers": {
+"19": true,
+"2": true,
+"20": true,
+"21": true,
+"default": false
+}
+},
+"cosmo_portal_1@10": {
+"ah_arm_triggers": {
+"19": true,
+"2": true,
+"20": true,
+"21": true,
+"default": false
+}
+},
+"cosmo_portal_1@229": {
+"ah_arm_triggers": {
+"19": true,
+"2": true,
+"20": true,
+"21": true,
+"default": false
+}
+},
+"cosmo_portal_1@230": {
+"ah_arm_triggers": {
+"19": true,
+"2": true,
+"20": true,
+"21": true,
+"default": false
+}
+},
+"cosmo_portal_1@cosmo": {
+"ah_arm_triggers": {
+"19": true,
+"2": true,
+"20": true,
+"21": true,
+"default": false
+}
+},
+"cosmo_portal_2": {
+"ah_arm_triggers": {
+"10": true,
+"11": false,
+"9": true,
+"default": false
+}
+},
+"cosmo_portal_2@346": {
+"ah_arm_triggers": {
+"10": true,
+"11": false,
+"9": true,
+"default": false
+}
+},
+"cosmo_portal_2@cosmo": {
+"ah_arm_triggers": {
+"9": true,
+"default": false
+}
+},
+"moon_patrols_1": {},
+"moon_patrols_1@cosmo": {},
+"moon_portal_2": {},
+"moon_portal_2@cosmo": {},
+"venus_patrols_1": {},
+"venus_patrols_1@cosmo": {},
+"venus_raid_1": {
+"ah_arm_triggers": true
+},
+"venus_raid_1@cosmo": {
+"ah_arm_triggers": true
+}
+},
+"settings": {
+"ah_sandbox_file": "play/sandbox_patrol.json",
+"xdr_cosmo": {
+"boss_actor_end": {
+"74D68DD5/1/48": [
+"74D68DD5/2/51",
+"74D68DD5/2/53",
+"74D68DD5/2/55",
+"74D68DD5/2/57",
+"74D68DD5/2/59"
+]
+},
+"exit_on_boss": false,
+"features": [
+"variants",
+"extras",
+"squad_respawn",
+"boss_events",
+"guaranteed",
+"boss_legend",
+"own_tables",
+"overflow",
+"portal_guard",
+"catalog",
+"cave",
+"gold_chests",
+"day_cycle"
+]
+},
+"xdr_cosmo_area_tasks": {
+"areas": {
+"act_cosmo_m4_dome_c": {
+"8": {
+"41D61611/1/5": {
+"objective": "41D61611/3/1",
+"task": 4
+}
+}
+},
+"act_cosmo_m5_refinery": {
+"19": {
+"9E5185DB/1/12": {
+"objective": "9E5185DB/3/0",
+"task": 1
+},
+"9E5185DB/1/13": {
+"objective": "9E5185DB/3/0",
+"task": 1
+},
+"9E5185DB/1/14": {
+"objective": "9E5185DB/3/0",
+"task": 2
+},
+"9E5185DB/1/15": {
+"objective": "9E5185DB/3/0",
+"task": 4
+},
+"9E5185DB/1/16": {
+"objective": "9E5185DB/3/0",
+"task": 4
+}
+}
+}
+},
+"enabled": true
+},
+"xdr_cosmo_light": {
+"data": "/rpcs3/XeniaDestiny/server/scenarios_roam/cosmo_light.json",
+"features": [
+"breach_lights"
+]
+},
+"xdr_cosmo_objects": {
+"data": "/rpcs3/XeniaDestiny/server/scenarios_roam/roam_objects.json",
+"features": [
+"patrol_bubbles",
+"sandbox_rows",
+"instance_fill"
+],
+"patrol_dir": "/rpcs3/XeniaDestiny/server/scenarios_roam/patrol_bubbles"
+},
+"xdr_earth_overlay": [
+"scenarios",
+"sandbox",
+"variants",
+"progress",
+"sandbox",
+"scenarios",
+"sandbox",
+"scenarios",
+"sandbox",
+"progress",
+"sandbox",
+"scenarios",
+"sandbox",
+"scenarios",
+"sandbox"
+],
+"xdr_earth_sandbox_extra": [
+"/rpcs3/XeniaDestiny/server/sandbox_tower_x360.json",
+"/rpcs3/XeniaDestiny/server/scenarios_dest/sandbox_venus.json",
+"/rpcs3/XeniaDestiny/server/scenarios_roam/sandbox_roam.json",
+"/rpcs3/XeniaDestiny/server/vault/sandbox_vault.json",
+"/rpcs3/XeniaDestiny/server/scenarios_moon/sandbox_moon.json",
+"/rpcs3/XeniaDestiny/server/scenarios_raid/sandbox_raid.json",
+"/rpcs3/XeniaDestiny/server/scenarios_roam/wall/sandbox_wall.json"
+]
+}
+}

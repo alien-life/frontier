@@ -1,0 +1,7 @@
+# MOON-MM (the user 2026-10-24: "[two staging consoles] keep getting put in different instances" on Patrol the Moon): strangers share
+# Patrol the Moon (row 41) like the Cosmodrome patrol (BT3, research/mp360/NOTES_BT3.md). The client half is the gateway's STAGING manifest poke
+# (tools/aws/xdr_gateway.sh PATROL_MM_POKES_STG: rows 40 AND 41 read the Tower's matchmaking block and sign-on slot, so a Moon launch
+# searches / joins a running Moon session); the lobby's find_match="activity" keeps Moon and Cosmodrome sessions apart. This layer is the server
+# half: the regroup when the matchmaking host leaves covers row 41 too (BT3-7/8: without it the others lose their enemies; with it one reload).
+# Compose AFTER sp1020_fixes.txt (it replaces ah_mm_regroup_rows [0, 40]). Staging only (research/release/staging_deploy.conf XDR_AWS_EXTRA_LAYERS).
+bap-gateway.ah_mm_regroup_rows=[0, 40, 41]

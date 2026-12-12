@@ -1,0 +1,4400 @@
+{
+ "_about": "research/nightfall/make_activity_settings.py (NF5) from nf_rows.json: per activity row, the named settings of its modifier tags, sent by handlers/activity_settings_x360.py in global_activity_state's world list. Do not edit: regenerate.",
+ "modifiers": {
+  "80A585AC": "Heroic",
+  "80A585B0": "Epic",
+  "80A585B1": "Relentless",
+  "80A585B2": "Lightswitch",
+  "80A585B3": "Arc Burn",
+  "80A585B4": "Nightfall",
+  "80A585B5": "Juggler",
+  "80A585B6": "Void Burn",
+  "80A585B7": "Solar Burn",
+  "80A585B9": "?",
+  "80A585C6": "Anger Issues",
+  "80A585C7": "?",
+  "80A585CD": "Heroic (flag)"
+ },
+ "rows": {
+  "10": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "11": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "12": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "13": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "14": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "15": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "16": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "17": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "18": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "19": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "20": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "21": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "22": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "23": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "24": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "9D0D49DD",
+    "modifier": "80A585B7 Solar Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "25": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "26": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "262": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "263": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "264": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "265": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "266": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "267": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "268": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "269": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "27": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "270": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "271": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "272": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "273": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "274": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "275": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "276": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "277": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "278": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "279": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "28": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "280": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "281": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "282": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "283": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "284": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "285": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "286": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "287": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "288": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "289": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 24.0
+   }
+  ],
+  "29": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "290": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "291": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "30": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "31": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "32": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "33": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "34": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "35": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "356": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "357": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "358": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "359": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "36": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ],
+  "360": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "361": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "362": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "363": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "364": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "365": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "366": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "367": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "368": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "369": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "37": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 22.0
+   }
+  ],
+  "370": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "371": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "372": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "373": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "374": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "375": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "376": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "377": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "378": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "379": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "38": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "380": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "381": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "382": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "383": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 26.0
+   }
+  ],
+  "384": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 30.0
+   }
+  ],
+  "385": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "174DB5DF",
+    "modifier": "80A585C6 Anger Issues",
+    "type": "u32",
+    "value": 2501767944
+   },
+   {
+    "hash": "47943DC0",
+    "modifier": "80A585B1 Relentless",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "0396EBBC",
+    "modifier": "80A585B6 Void Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 32.0
+   }
+  ],
+  "39": [
+   {
+    "hash": "F3BC4081",
+    "modifier": "80A585B0 Epic",
+    "type": "s32",
+    "value": 2
+   },
+   {
+    "hash": "4A894792",
+    "modifier": "80A585B5 Juggler",
+    "type": "real32",
+    "value": 0.0
+   },
+   {
+    "hash": "029FF84F",
+    "modifier": "80A585B2 Lightswitch",
+    "type": "real32",
+    "value": 20.0
+   },
+   {
+    "hash": "0BC5A35C",
+    "modifier": "80A585B3 Arc Burn",
+    "type": "real32",
+    "value": 3.0
+   },
+   {
+    "hash": "613F102F",
+    "modifier": "80A585B4 Nightfall",
+    "type": "bool",
+    "value": 1
+   },
+   {
+    "hash": "11FEC628",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "7C28580C",
+    "modifier": "80A585B4 Nightfall",
+    "type": "real32",
+    "value": -1.0
+   },
+   {
+    "hash": "A626256E",
+    "modifier": "xdr_activity_level row level (PT9-D)",
+    "type": "real32",
+    "value": 28.0
+   }
+  ]
+ }
+}

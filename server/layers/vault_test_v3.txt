@@ -1,0 +1,3 @@
+# V3 TEST overlay (never a play default): compose AFTER layers/vault_gorgons_atheon.txt and vault_solo_v3.txt. puzzle "roam": the Labyrinth's exit orders the team to the jumping puzzle's START
+# (zone E2207C3B), far from the Throne room's monitor, so the Labyrinth tests of a session do not start Atheon's fight (and its timestream transfers) by arriving next to the Throne.
+bap-gateway.xdr_vault_v3+={"puzzle": "roam"}

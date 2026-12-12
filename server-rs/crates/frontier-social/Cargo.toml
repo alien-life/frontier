@@ -1,0 +1,24 @@
+[package]
+name = "frontier-social"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+description = "Social and admin services: admin control dir, chat, chat commands, notices, words, ghost-light push, peer watch, KBM input_mode (owner X4, ARCHITECTURE.md section 11)."
+
+[lints]
+workspace = true
+
+[dependencies]
+frontier-shell = { path = "../frontier-shell" }
+frontier-actor = { path = "../frontier-actor" }
+frontier-instance = { path = "../frontier-instance" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+# chat_x360.clean: unicodedata.normalize("NFC", text) (small, no deps of its own beyond tinyvec)
+unicode-normalization = "0.1.24"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }

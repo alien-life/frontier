@@ -1,0 +1,15 @@
+# Build the stack's image from this source tree instead of downloading the released one:
+#   docker compose -f docker-compose.yml -f docker-compose.build.yml up -d --build
+# (play.sh / play.bat do this when FRONTIER_BUILD=1, or when the released image cannot be downloaded.)
+
+x-frontier-build: &frontier-build
+  build:
+    context: .
+    dockerfile: Dockerfile
+  image: frontier-server:local
+
+services:
+  init: *frontier-build
+  server: *frontier-build
+  gateway: *frontier-build
+  control: *frontier-build

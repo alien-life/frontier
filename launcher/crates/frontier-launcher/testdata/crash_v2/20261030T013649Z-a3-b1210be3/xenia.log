@@ -1,0 +1,615 @@
+i> F80000F0 VdSwap(BFB5B42C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT1 texture with 5 packed mip levels, base at 0x00000000 (pitch 1024, size 0x00000000), mips at 0x0A1A9000 (size 0x0002C000)
+i> F80000F8 VdSwap(BFBB59CC, 705AF950, FFCA3008, 705AF9A0, BEEF0001, 705AF93C(B36CE000), 705AF940(00000006), 705AF938(00000000), 705AF930(00000500), 705AF934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT5A texture with 10 packed mip levels, base at 0x0A1E3000 (pitch 512, size 0x00020000), mips at 0x07A3B000 (size 0x00010000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Loaded tiled 128x78x1 2D k_16_16_16_16 texture with 1 unpacked mip level, base at 0x1310B000 (pitch 128, size 0x00018000), mips at 0x00000000 (size 0x00000000)
+i> F80000F4 VdSwap(BFC0F48C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B3A66000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Created tiled 512x1024x1 2D k_DXT1 texture with 11 packed mip levels, base at 0x0A22B000 (pitch 512, size 0x00040000), mips at 0x079B6000 (size 0x0001A000)
+G> F8000004 Created tiled 256x256x1 2D k_DXN texture with 9 packed mip levels, base at 0x0A21B000 (pitch 256, size 0x00010000), mips at 0x079A9000 (size 0x00010000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0A26B000 (pitch 256, size 0x00020000), mips at 0x05FBE000 (size 0x00014000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+i> F80000F0 VdSwap(BFC6936C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 256x256x1 2D k_DXT5A texture with 9 packed mip levels, base at 0x0A2EB000 (pitch 256, size 0x00008000), mips at 0x05F88000 (size 0x00008000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0A28B000 (pitch 512, size 0x00040000), mips at 0x05F8F000 (size 0x00020000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0A2CB000 (pitch 256, size 0x00020000), mips at 0x05FAC000 (size 0x00014000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+A> F800000C Processing context 28 (offset 63215, buffer 0, ptr 0x2113f4000)
+i> F80000F0 VdSwap(BF93EF8C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0A2F3000 (pitch 512, size 0x00040000), mips at 0x0706C000 (size 0x00020000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+i> F80000F0 VdSwap(BF99956C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A398000 (size 0x0000A000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 128, size 0x00000000), mips at 0x0A390000 (size 0x00008000)
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT4_5 texture with 11 packed mip levels, base at 0x0ACBC000 (pitch 1024, size 0x00100000), mips at 0x0A333000 (size 0x00060000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A3D2000 (size 0x0000A000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A3E0000 (size 0x0000C000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A3F4000 (size 0x0000A000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A3DC000 (size 0x00004000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 128, size 0x00000000), mips at 0x0A3EC000 (size 0x00008000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A3FE000 (size 0x00004000)
+i> F80000F0 VdSwap(BF9F3AEC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+i> F80000F4 VdSwap(BFA4DF8C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+i> F80000F0 VdSwap(BFAA7BAC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+i> F80000F0 VdSwap(BFB020CC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 36x36x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A515000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 91x51x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A553000 (pitch 96, size 0x00006000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 91x51x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A583000 (pitch 96, size 0x00006000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 91x51x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A55F000 (pitch 96, size 0x00006000), mips at 0x00000000 (size 0x00000000)
+i> F80000F0 VdSwap(BFB5C86C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 112x112x1 2D k_DXT4_5 texture with 1 unpacked mip level, base at 0x0A5AB000 (pitch 128, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created linear 44x8x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A5A5000 (pitch 64, size 0x000007B0), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 8x12x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A5A7000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 112x112x1 2D k_DXT4_5 texture with 1 unpacked mip level, base at 0x0A5AF000 (pitch 128, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 72x72x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A595000 (pitch 96, size 0x00009000), mips at 0x00000000 (size 0x00000000)
+i> F80000F0 VdSwap(BFBB6CCC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Loaded tiled 256x156x1 2D k_8 texture with 1 unpacked mip level, base at 0x13697000 (pitch 256, size 0x0000A000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 36x36x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A60B000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+i> F8000160 Added handle:F8004A64 for class xe::kernel::XObject
+i> F80000F0 VdSwap(BFC1156C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+A> F800000C Processing context 13 (offset 106819, buffer 0, ptr 0x2113b8000)
+i> F80000F4 VdSwap(BFC6B2AC, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 24x24x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A74E000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+i> F80000F0 VdSwap(BF94004C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 26x26x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A7D6000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+i> F80000F4 VdSwap(BF99A02C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+i> F80000F0 VdSwap(BF9F422C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A875000 (size 0x0000A000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A87F000 (size 0x00004000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 12x6x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A80C000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+w> F8000140 XMA: Write to unknown register (0601): 00000003
+i> F80000F4 VdSwap(BFA4E52C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A883000 (size 0x0000C000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A897000 (size 0x0000A000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 128, size 0x00000000), mips at 0x0A88F000 (size 0x00008000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A8A1000 (size 0x00004000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A8A5000 (size 0x0000A000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A8B3000 (size 0x0000C000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0A8C7000 (size 0x0000A000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A8AF000 (size 0x00004000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 3 packed mip levels, base at 0x00000000 (pitch 128, size 0x00000000), mips at 0x0A8BF000 (size 0x00008000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 3 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x0A8D1000 (size 0x00004000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 10 packed mip levels, base at 0x0A8D5000 (pitch 512, size 0x00020000), mips at 0x064EB000 (size 0x00010000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+i> F80000F0 VdSwap(BFAA850C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0A915000 (pitch 512, size 0x00040000), mips at 0x0621D000 (size 0x00020000)
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT1 texture with 11 packed mip levels, base at 0x00000000 (pitch 1024, size 0x00000000), mips at 0x06249000 (size 0x00030000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT5A texture with 10 packed mip levels, base at 0x00000000 (pitch 512, size 0x00000000), mips at 0x0623A000 (size 0x00010000)
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT5A texture with 11 packed mip levels, base at 0x00000000 (pitch 1024, size 0x00000000), mips at 0x06278000 (size 0x00030000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 10 packed mip levels, base at 0x0A955000 (pitch 512, size 0x00020000), mips at 0x06561000 (size 0x00010000)
+G> F8000004 Created tiled 1024x256x1 2D k_DXT1 texture with 11 packed mip levels, base at 0x0A8F5000 (pitch 1024, size 0x00020000), mips at 0x06178000 (size 0x00010000)
+i> F80000F4 VdSwap(BFB02F2C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0CDCA000 (pitch 512, size 0x00040000), mips at 0x08145000 (size 0x00020000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 9 packed mip levels, base at 0x0CE0A000 (pitch 128, size 0x00008000), mips at 0x08162000 (size 0x0000C000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT5A texture with 9 packed mip levels, base at 0x0CE12000 (pitch 256, size 0x00008000), mips at 0x0C4CF000 (size 0x00008000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT5A texture with 9 packed mip levels, base at 0x0CE1A000 (pitch 256, size 0x00008000), mips at 0x0816C000 (size 0x00008000)
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT4_5 texture with 11 packed mip levels, base at 0x0CBEA000 (pitch 1024, size 0x00100000), mips at 0x0599C000 (size 0x00060000)
+G> F8000004 Created tiled 512x1024x1 2D k_DXN texture with 11 packed mip levels, base at 0x0CCEA000 (pitch 512, size 0x00080000), mips at 0x059FB000 (size 0x00034000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0CD8A000 (pitch 512, size 0x00040000), mips at 0x05CFA000 (size 0x00020000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT5A texture with 10 packed mip levels, base at 0x0CD6A000 (pitch 512, size 0x00020000), mips at 0x05C4F000 (size 0x00010000)
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT4_5 texture with 11 packed mip levels, base at 0x0B8B8000 (pitch 1024, size 0x00100000), mips at 0x0A333000 (size 0x00060000)
+G> F8000004 Created tiled 32x32x6 cube k_DXT1 texture with 6 packed mip levels, base at 0x0A979000 (pitch 128, size 0x0000C000), mips at 0x0646D000 (size 0x0000C000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0A9CD000 (pitch 256, size 0x00020000), mips at 0x07CD5000 (size 0x00014000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT5A texture with 9 packed mip levels, base at 0x0A985000 (pitch 256, size 0x00008000), mips at 0x06724000 (size 0x00008000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 10 packed mip levels, base at 0x0A9AD000 (pitch 512, size 0x00020000), mips at 0x07BE4000 (size 0x00010000)
+G> F8000004 Created tiled 256x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0A98D000 (pitch 256, size 0x00020000), mips at 0x0658B000 (size 0x00014000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT4_5 texture with 9 packed mip levels, base at 0x0CE22000 (pitch 256, size 0x00010000), mips at 0x07F6E000 (size 0x00010000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT4_5 texture with 9 packed mip levels, base at 0x0CE32000 (pitch 256, size 0x00010000), mips at 0x0C436000 (size 0x00010000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 128x128x1 2D k_DXT4_5 texture with 8 packed mip levels, base at 0x0A975000 (pitch 128, size 0x00004000), mips at 0x06558000 (size 0x0000C000)
+G> F8000004 Created tiled 128x32x1 2D k_DXT1 texture with 8 packed mip levels, base at 0x0B730000 (pitch 128, size 0x00002000), mips at 0x055FE000 (size 0x00002000)
+F> F80001BC DiscImageDevice::ResolvePath(\packages)
+i> F80001BC Added handle:F8004A68 for class xe::kernel::XObject
+i> F80000F4 VdSwap(BFB5E88C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B3A66000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Loaded tiled 256x156x1 2D k_16_16_16_16_FLOAT texture with 1 unpacked mip level, base at 0x1303B000 (pitch 256, size 0x00050000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 315x19x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x13683000 (pitch 320, size 0x0000A000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created linear 16x16x1 2D k_DXT4_5 texture with 1 unpacked mip level, base at 0x05026000 (pitch 128, size 0x00000640), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0AFAB000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0AF72000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+i> F80000F8 VdSwap(BFBBB30C, 705AF950, FFCA3008, 705AF9A0, BEEF0001, 705AF93C(B36CE000), 705AF940(00000006), 705AF938(00000000), 705AF930(00000500), 705AF934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Created tiled 401x23x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x13683000 (pitch 416, size 0x0000D000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 32x32x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A74C000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 16x16x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A74D000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+A> F800000C Processing context 11 (offset 31121, buffer 0, ptr 0x2113db000)
+i> F8000160 Added handle:F8004A6C for class xe::kernel::XObject
+i> F80000F0 VdSwap(BFC15B4C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Created tiled 96x96x1 2D k_DXT1 texture with 1 unpacked mip level, base at 0x0A9FD000 (pitch 128, size 0x00002000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A9ED000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A9F9000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A9F1000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A9F5000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+i> F80000F0 VdSwap(BFC70D6C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+i> F80000F0 VdSwap(BF9410AC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0AB37000 (pitch 512, size 0x00040000), mips at 0x062CF000 (size 0x00020000)
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 9 packed mip levels, base at 0x0AB77000 (pitch 128, size 0x00008000), mips at 0x062EC000 (size 0x0000C000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Created linear 500x2x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0AB87000 (pitch 512, size 0x00000FD0), mips at 0x00000000 (size 0x00000000)
+i> F80000F0 VdSwap(BF99D5AC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Created tiled 128x128x1 2D k_DXT1 texture with 8 packed mip levels, base at 0x0AC31000 (pitch 128, size 0x00002000), mips at 0x04B09000 (size 0x00006000)
+G> F8000004 Created tiled 26x26x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0ABB9000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 26x26x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0ABF2000 (pitch 32, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0ABEE000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 64x64x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0ABB5000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT5A texture with 9 packed mip levels, base at 0x00000000 (pitch 256, size 0x00000000), mips at 0x05095000 (size 0x00008000)
+i> F80000F4 VdSwap(BF9F8C0C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B3A66000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0AC43000 (pitch 512, size 0x00040000), mips at 0x05D29000 (size 0x00020000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Created tiled 128x128x1 2D k_DXT1 texture with 8 packed mip levels, base at 0x0ABA1000 (pitch 128, size 0x00002000), mips at 0x04B80000 (size 0x00006000)
+G> F8000004 Created tiled 128x32x1 2D k_DXT1 texture with 8 packed mip levels, base at 0x0ABA3000 (pitch 128, size 0x00002000), mips at 0x056B2000 (size 0x00002000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 9 packed mip levels, base at 0x0AB91000 (pitch 256, size 0x00008000), mips at 0x04C08000 (size 0x00008000)
+G> F8000004 Created tiled 256x256x1 2D k_DXT1 texture with 9 packed mip levels, base at 0x0B6EE000 (pitch 256, size 0x00008000), mips at 0x04BFA000 (size 0x00008000)
+G> F8000004 Created tiled 128x128x1 2D k_DXT1 texture with 8 packed mip levels, base at 0x0CBE6000 (pitch 128, size 0x00002000), mips at 0x04C01000 (size 0x00006000)
+G> F8000004 Created linear 128x8x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x062A8000 (pitch 128, size 0x00001000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 40x33x1 2D k_8_8_8_8 texture with 1 unpacked mip level, base at 0x0A800000 (pitch 64, size 0x00004000), mips at 0x00000000 (size 0x00000000)
+i> F80000F4 VdSwap(BFA5490C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Created tiled 128x128x1 2D k_DXT4_5 texture with 8 packed mip levels, base at 0x0ACC3000 (pitch 128, size 0x00004000), mips at 0x057A9000 (size 0x0000C000)
+i> F80000F0 VdSwap(BFAA59AC, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 256x512x1 2D k_DXT1 texture with 10 packed mip levels, base at 0x0ACCF000 (pitch 256, size 0x00010000), mips at 0x05E69000 (size 0x0000A000)
+G> F8000004 Created tiled 64x128x1 2D k_8_8_8_8 texture with 8 packed mip levels, base at 0x0ACC7000 (pitch 64, size 0x00008000), mips at 0x057B2000 (size 0x00003000)
+G> F8000004 Created tiled 512x1024x1 2D k_DXT1 texture with 11 packed mip levels, base at 0x0AC83000 (pitch 512, size 0x00040000), mips at 0x05D46000 (size 0x0001A000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 06
+i> F80000F8 VdSwap(BFA66FAC, 705AF950, FFCA3008, 705AF9A0, BEEF0001, 705AF93C(B3A66000), 705AF940(00000006), 705AF938(00000000), 705AF930(00000500), 705AF934(000002D0))
+G> F8000004 Created tiled 128x256x1 2D k_DXN texture with 9 packed mip levels, base at 0x068A8000 (pitch 128, size 0x00008000), mips at 0x07FAA000 (size 0x0000C000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x07FB4000 (pitch 512, size 0x00040000), mips at 0x05B1A000 (size 0x00020000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+!> F80000F0 ==== CRASH DUMP ====
+!> F80000F0 Thread ID (Host: 0x00008834 / Guest: 0x0000000E)
+!> F80000F0 Thread Handle: 0xF80000F0
+!> F80000F0 PC: 0x82CD5984
+!> F80000F0 XDR: fault host 0x0000000110100000 op write host pc 0x00000000A00279F1
+!> F80000F0 XDR: fault guest VA 0x10100000, heap type 0 base 0x00000000
+!> F80000F0 Registers:
+!> F80000F0  r0   = 00000000828CBE5C
+!> F80000F0  r1   = 000000007046F8C0
+!> F80000F0  r2   = 0000000000000000
+!> F80000F0  r3   = 0000000010100000
+!> F80000F0  r4   = 0000000000000000
+!> F80000F0  r5   = 00000000FFFFFE24
+!> F80000F0  r6   = 0000000000000010
+!> F80000F0  r7   = 00000000FFFFFE24
+!> F80000F0  r8   = 0000000000000000
+!> F80000F0  r9   = 0000000000000000
+!> F80000F0  r10  = 0000000010100000
+!> F80000F0  r11  = 0000000001FFFFFC
+!> F80000F0  r12  = 0000000082477EEC
+!> F80000F0  r13  = 00000000000C1000
+!> F80000F0  r14  = 0000000000000000
+!> F80000F0  r15  = 0000000000000000
+!> F80000F0  r16  = 0000000000000000
+!> F80000F0  r17  = 0000000040CE38D4
+!> F80000F0  r18  = 0000000040CE38C0
+!> F80000F0  r19  = 000000000000FFFF
+!> F80000F0  r20  = 0000000000000002
+!> F80000F0  r21  = 0000000000000005
+!> F80000F0  r22  = FFFFFFFF83470000
+!> F80000F0  r23  = 0000000000000001
+!> F80000F0  r24  = 0000000000000001
+!> F80000F0  r25  = 000000007046FA90
+!> F80000F0  r26  = 0000000000000001
+!> F80000F0  r27  = 0000000000000001
+!> F80000F0  r28  = 0000000000000000
+!> F80000F0  r29  = 0000000040A8B790
+!> F80000F0  r30  = 0000000040A9D7AC
+!> F80000F0  r31  = 0000000040A9D798
+!> F80000F0  f0   = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f1   = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f2   = 3FBC800800000000 = (double)0.1113286018371582 = (float)0.0
+!> F80000F0  f3   = 4072D0F140000000 = (double)301.05889892578125 = (float)2.0
+!> F80000F0  f4   = C0036B2E00000000 = (double)-2.4273338317871094 = (float)0.0
+!> F80000F0  f5   = 404F6C6A00000000 = (double)62.84698486328125 = (float)0.0
+!> F80000F0  f6   = BFED9FF000000000 = (double)-0.9257736206054688 = (float)0.0
+!> F80000F0  f7   = C041123F00000000 = (double)-34.142547607421875 = (float)0.0
+!> F80000F0  f8   = 411BA9FA20000000 = (double)453246.53125 = (float)1.0842022e-19
+!> F80000F0  f9   = 40DD821BE0000000 = (double)30216.435546875 = (float)-3.689349e+19
+!> F80000F0  f10  = C0DD81DBE0000000 = (double)-30215.435546875 = (float)-3.689349e+19
+!> F80000F0  f11  = 40AB27E4E0000000 = (double)3475.947021484375 = (float)-3.689349e+19
+!> F80000F0  f12  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f13  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f14  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f15  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f16  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f17  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f18  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f19  = 0000000000000000 = (double)0.0 = (float)0.0
+!> F80000F0  f20  = 0000000000000000 = (double)0.0 = (float)0.0
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0 -2085101487407529361145856.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::gpu::vulkan::VulkanCommandProcessor::IssueSwap
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      -nanms, 
+i> 000086A0 -2443854569754447762086608104325120.00ms, 
+i> 000086A0 xe::gpu::CommandProcessor::ExecutePacketType3_INTERRUPT
+i> 000086A0 cpu
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::Processor::Execute
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::ppc::PPCTranslator::Translate
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::ppc::PPCHIRBuilder::Emit
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::backend::x64::X64Assembler::Assemble
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::backend::x64::X64Emitter::Emit
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::cpu::Processor::ExecuteInterrupt
+i> 000086A0 hid
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::hid::InputSystem::GetState
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::hid::InputSystem::SetState
+i> 000086A0 apu
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::apu::AudioSystem->client_callback
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::apu::sdl::SDLAudioDriver::SDLCallback
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 -7505355431640825856.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::apu::XmaDecoder::WriteRegister
+i> 000086A0      0.00ms, 
+i> 000086A0 507150598144.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 -7505913433791922176.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0 59068121088.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 xe::apu::AudioSystem::SubmitFrame
+i> 000086A0      0.00ms, 
+i> 000086A0 -7515097104662921216.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 -7504604465199054848.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0         0, 
+i> 000086A0 -4943597015138304.00ms, 
+i> 000086A0      0.00ms, 
+i> 000086A0 -7505913433791922176.00ms, 
+i> 000086A0 xe::apu::XmaContext::Decode
+i> 000086A0 Cheap-skate exit!

@@ -1,0 +1,111 @@
+{
+ "_about": "R245 / F803 (game/CUSTOM_ITEMS.md): custom items, tier 1 - a server rule per item: while an instance carrying the custom name is worn, its effects are merged into the wearer's family-0 gear block (the only thing combat reads). Used with bap-gateway.ws_custom_items_file=\"server/custom_items.json\"; granted with `sandbox_ctl give custom:<name> [equip]` or a loadout entry {\"custom\": \"<name>\"}. Off unless the setting is given.",
+ "roles": {
+  "light": 0,
+  "defense": 1,
+  "character": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "weapon_level": 10
+ },
+ "_roles": "Stat role -> stat index in 1.00's stat table, read live with `tools/item_table.py --stats` in H98 (F816, runs/20261005T210948Z-H98-admin-cloak/dumps/stats_table.json): 0 Light, 1 Defense, 2 Armor, 3 Agility, 4 Recovery, 5 Intellect, 6 Discipline, 7 Strength (globals +0x58 / +0x5D / +0x59-0x5B, +0x74-0x76), 10 Attack = the weapon level (+0x64). Others: 8 Durability, 9 Speed, 11 Rate of Fire, 12 Impact, 13 Range, 14 Charge Rate, 15 Velocity, 16 Blast Radius, 17 Stability, 18 Precision Damage, 19 Magazine, 20 Inventory Size, 21 Equip Speed, 22 Reload, 23 ADS Speed, 24 Move speed, 25 Aim assistance, 26 Recoil direction, 27 Optics. bap-gateway.ws_stat_roles overrides.",
+ "items": {
+  "admin_cloak": {
+   "_about": "Admin cloak v2 (CUSTOM_ITEMS.md sections 6 and 8): effective level 30 (level_min 30, and Light 120 = level 30 by the client's own curve, FR2-13, so the character screen shows LIGHT 120; XeniaDestiny 2026-10-12, the user's \"the admin cloak needs to give light levels\"), the six character stats and Defense at 1000 (Defense is UI only - it never enters the damage path, F824 - kept for the character screen), nine character perks, five damage / utility perks and the weapon level on every worn weapon, XP Boost for 10 years. No ability words.",
+   "base": {
+    "hunter": 938,
+    "titan": 1100,
+    "warlock": 1262
+   },
+   "level_min": 30,
+   "stats_set": {
+    "light": 120,
+    "character": 1000,
+    "defense": 1000
+   },
+   "char_perks": [
+    10,
+    12,
+    216,
+    208,
+    19,
+    27,
+    40,
+    71,
+    187
+   ],
+   "_char_perks": "10 Infusion, 12 Invigoration, 216 Private Reserves, 208 Quite a Handful, 19 Heavy Weapon Mags, 27 Special Weapon Mags, 40 Special Weapon Loader; v2 (R258, F824): 71 Unstoppable, 187 the supers' perk (both conditional [I]). H98: 9 tags for the first 10 indices - one of 10 / 12 / 19 / 27 / 40 / 208 / 216 has no resident tag (not yet known which)",
+   "weapon": {
+    "perks_add": [
+     276,
+     294,
+     298,
+     288,
+     250
+    ],
+    "_perks_add": "276 Crowd Control, 294 Final Round, 298 Luck in the Chamber, 288 Glass Half Full, 250 Invective",
+    "stats_set": {
+     "weapon_level": 1000
+    }
+   },
+   "boosts": [
+    {
+     "slot": 5,
+     "seconds": 315360000
+    }
+   ],
+   "_boosts": "boost-table row 5 = XP Boost (perk 115), expiry 10 years after the cloak is first worn"
+  },
+  "admin_cloak_l40": {
+   "_about": "ADDS NOTHING (H104, F834): the level tables give the full benefit at 4 levels above the enemy, so level 40 is the same as admin_cloak's level 30 - use admin_cloak; kept only so that existing `give custom:admin_cloak_l40` commands keep working. (R258 1: admin_cloak with level_min 40; the level difference only counts up to the AI -> player block's clamp [p0, p1], sub_3FCCA0, F824.)",
+   "base": {
+    "hunter": 938,
+    "titan": 1100,
+    "warlock": 1262
+   },
+   "level_min": 40,
+   "stats_set": {
+    "character": 1000,
+    "defense": 1000
+   },
+   "char_perks": [
+    10,
+    12,
+    216,
+    208,
+    19,
+    27,
+    40,
+    71,
+    187
+   ],
+   "_char_perks": "10 Infusion, 12 Invigoration, 216 Private Reserves, 208 Quite a Handful, 19 Heavy Weapon Mags, 27 Special Weapon Mags, 40 Special Weapon Loader; v2 (R258, F824): 71 Unstoppable, 187 the supers' perk (both conditional [I]). H98: 9 tags for the first 10 indices - one of 10 / 12 / 19 / 27 / 40 / 208 / 216 has no resident tag (not yet known which)",
+   "weapon": {
+    "perks_add": [
+     276,
+     294,
+     298,
+     288,
+     250
+    ],
+    "_perks_add": "276 Crowd Control, 294 Final Round, 298 Luck in the Chamber, 288 Glass Half Full, 250 Invective",
+    "stats_set": {
+     "weapon_level": 1000
+    }
+   },
+   "boosts": [
+    {
+     "slot": 5,
+     "seconds": 315360000
+    }
+   ],
+   "_boosts": "boost-table row 5 = XP Boost (perk 115), expiry 10 years after the cloak is first worn",
+   "_redundant": true
+  }
+ }
+}

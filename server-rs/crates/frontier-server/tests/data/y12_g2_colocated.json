@@ -1,0 +1,328 @@
+{
+"module": "fireteam_x360.py",
+"claim_window_s": 900.0,
+"cases": [
+{
+"case": "reserved",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": 3.0,
+"result": "reserved",
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "join_open",
+"step": null,
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "leave_seen",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "reserved",
+"why": null
+}
+]
+},
+{
+"case": "not_kind14",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "timeout",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": null,
+"result": null,
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "join_open",
+"step": null,
+"why": null
+}
+]
+},
+{
+"case": "already_in_fireteam",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {
+"12": 11
+},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": null,
+"result": null,
+"lines": [
+{
+"what": "join_open",
+"step": null,
+"why": null
+}
+]
+},
+{
+"case": "leader_gone",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": true,
+"rejoin": false,
+"guard": true,
+"timer_s": 3.0,
+"result": "leader_gone",
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "join_open",
+"step": null,
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "leave_seen",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "skipped",
+"why": "the leader left the instance"
+}
+]
+},
+{
+"case": "rejoined",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": true,
+"guard": true,
+"timer_s": 3.0,
+"result": "member",
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "join_open",
+"step": null,
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "leave_seen",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "skipped",
+"why": "already a member"
+}
+]
+},
+{
+"case": "colocated_off",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": false,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": null,
+"result": null,
+"lines": [
+{
+"what": "join_open",
+"step": null,
+"why": null
+}
+]
+},
+{
+"case": "invite_no_invite",
+"cfg": {
+"size": 8,
+"join": "invite",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": false,
+"timer_s": 3.0,
+"result": "reserved",
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "leave_seen",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "reserved",
+"why": null
+}
+]
+},
+{
+"case": "invite_invited",
+"cfg": {
+"size": 8,
+"join": "invite",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": true,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": 3.0,
+"result": "reserved",
+"lines": [
+{
+"what": "colocated_reserve",
+"step": "claim_noted",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "leave_seen",
+"why": null
+},
+{
+"what": "colocated_reserve",
+"step": "reserved",
+"why": null
+}
+]
+},
+{
+"case": "open_full",
+"cfg": {
+"size": 1,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": false,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": false,
+"timer_s": null,
+"result": null,
+"lines": [
+{
+"what": "join_refused",
+"step": null,
+"why": "fireteam_full"
+}
+]
+},
+{
+"case": "not_colocated",
+"cfg": {
+"size": 8,
+"join": "open",
+"colocated_reserve": true,
+"colocated_reserve_wait_s": 3.0
+},
+"invited": false,
+"leaders": {},
+"joiner_elsewhere": true,
+"why": "peer_leave_request (kind 14)",
+"leader_leaves": false,
+"rejoin": false,
+"guard": true,
+"timer_s": null,
+"result": null,
+"lines": [
+{
+"what": "join_open",
+"step": null,
+"why": null
+}
+]
+}
+]
+}

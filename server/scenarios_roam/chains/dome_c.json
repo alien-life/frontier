@@ -1,0 +1,1280 @@
+{
+ "_comment": [
+  "dome_c chain (act_cosmo_m2_dome_c, row 140), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/dome_c.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "85639451/1/11",
+  "85639451/1/12",
+  "85639451/1/13",
+  "85639451/1/15",
+  "85639451/1/16",
+  "85639451/1/20",
+  "85639451/1/22",
+  "85639451/1/24",
+  "85639451/1/26",
+  "85639451/1/28",
+  "85639451/1/30",
+  "85639451/1/31",
+  "85639451/1/32",
+  "85639451/1/33",
+  "85639451/1/35",
+  "85639451/1/37",
+  "85639451/1/38",
+  "85639451/1/39",
+  "85639451/1/40",
+  "85639451/1/42"
+ ],
+ "boss_squad": "85639451/1/16",
+ "start_bubble": 9,
+ "beats": [
+  {
+   "name": "dome_c_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 9
+   },
+   "delay": 2.0,
+   "note": "s1: Infiltrate the Skywatch (79D97FDD/32/9), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 9
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 9
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 29,
+      "index": 52
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 29,
+      "index": 53
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+717343",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 1
+       },
+       4,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+782556",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 1
+       },
+       5,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_s1_p1",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639451/28/49",
+     "member": "count",
+     "at_least": 1,
+     "delay": 1.6
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_s1_shown",
+     "delay": 120.0
+    }
+   ],
+   "note": "85639451/1/13 from story beat w_pipe2 when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+847769",
+      "hashes": [
+       "151F0189"
+      ],
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 1
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_s1_shown"
+  },
+  {
+   "name": "dome_c_s1_p2",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639451/28/49",
+     "member": "count",
+     "at_least": 1,
+     "delay": 1.6
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_s1_shown",
+     "delay": 120.0
+    }
+   ],
+   "note": "85639451/1/15 from story beat w_pipe2 when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 15
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+978195",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 1
+       },
+       2,
+       2
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_s1_shown"
+  },
+  {
+   "name": "dome_c_s1_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": [
+      "85639451/29/52",
+      "85639451/29/53"
+     ],
+     "delay": 0.7
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_s1_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s1 ends: trigger; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 9
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "dome_c_s1_shown"
+  },
+  {
+   "name": "dome_c_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: Destroy Fallen Tap (79D97FDD/32/15), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 4,
+      "index": 48
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 2,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 1,
+          "0x4": 1,
+          "0x8": 1.0,
+          "0xC": 1,
+          "0x10": 1,
+          "0x14": 0.0,
+          "0x18": 3,
+          "0x1C": 1,
+          "0x20": 1.0
+         }
+        },
+        {
+         "definition": 2155877604,
+         "body": {
+          "0x0": 1,
+          "0x4": 2
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 20
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1304260",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 22
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1434686",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 23
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 24
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1565112",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 25
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 26
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1695538",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 27
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 28
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1825964",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 29
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_s2_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639451/4/48",
+     "member": 4,
+     "at_most": 0,
+     "delay": 0.2
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_s2_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s2 ends: sense; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 15
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "dome_c_s2_shown"
+  },
+  {
+   "name": "dome_c_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_s2_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Resist the Fallen (79D97FDD/32/12), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 16
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1043408",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 1
+       },
+       6,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_boss_p1",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_boss_shown"
+   },
+   "delay": 0.5,
+   "note": "85639451/1/30 from story beat w_wave1a",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 30
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4,
+       0
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       8,
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_boss_p2",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_boss_shown"
+   },
+   "delay": 1.3,
+   "note": "85639451/1/31 from story beat w_wave1b",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 31
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       0
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       9,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_boss_p3",
+   "on": {
+    "event": "beat",
+    "name": "dome_c_boss_shown"
+   },
+   "delay": 3.5,
+   "note": "85639451/1/32 from story beat w_o4a_pre",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 32
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       0,
+       1
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       10,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "dome_c_boss_p4",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/30"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/31"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/32"
+      }
+     ],
+     "delay": 0.8
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/33 from story beat w_wave2a when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 33
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4,
+       1
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       13,
+       9
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p5",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/30"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/31"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/32"
+      }
+     ],
+     "delay": 3.9
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/35 from story beat w_wave2b when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 35
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4,
+       1
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       11,
+       11
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p6",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/30"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/31"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/32"
+      }
+     ],
+     "delay": 6.9
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/37 from story beat w_wave2c when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 37
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       5,
+       3
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p7",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/30"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/31"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/32"
+      }
+     ],
+     "delay": 9.7
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/38 from story beat w_wave2d when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       5,
+       3
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p8",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/30"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/31"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/32"
+      }
+     ],
+     "delay": 12.9
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/39 from story beat w_wave2e when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 39
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       5,
+       3
+      ]
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p9",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/33"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/35"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/37"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/38"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/39"
+      }
+     ],
+     "delay": 0.4
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/40 from story beat w_wave3a when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 40
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0,
+       3
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       18,
+       15
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 41
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_p10",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/33"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/35"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/37"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/38"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "85639451/1/39"
+      }
+     ],
+     "delay": 2.8
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 225.0
+    }
+   ],
+   "note": "85639451/1/42 from story beat w_wave3b when wiped",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 1,
+      "index": 42
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0,
+       3
+      ],
+      "generation": null,
+      "hold": 2,
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895761,
+        "0x4": 3,
+        "0x6": 2
+       },
+       19,
+       16
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639451",
+      "type": 2,
+      "index": 43
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  },
+  {
+   "name": "dome_c_boss_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639451/1/16",
+     "member": "0x18.4",
+     "at_least": 4,
+     "delay": 1.0
+    },
+    {
+     "event": "beat",
+     "name": "dome_c_boss_shown",
+     "delay": 450
+    }
+   ],
+   "note": "boss ends: wiped; fall-back 450 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "79D97FDD",
+      "type": 32,
+      "index": 12
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "dome_c_boss_shown"
+  }
+ ]
+}

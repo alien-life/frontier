@@ -1,0 +1,26 @@
+# SINCE CROTA-R5 (2026-10-22; research/crota/NOTES_RAID5.md): the Hellmouth's THE ABYSS / THE LENS beacons are GONE from
+# server/instances/moon_beacons.json - the Hellmouth now has one beacon, CHAMBER OF FLIES, that launches the raid (server/layers/moon_raid.txt,
+# composed after this layer; without moon_raid.txt the Hellmouth has NO beacon). This layer still loads the world-beacon file, the
+# world_consoles gate and the stranded safety nets the raid uses. The history below describes the 2026-10-21 version.
+#
+# CROTA-B1 MOON BEACONS layer (2026-10-21; research/crota/NOTES_BEACONS1.md): two hold-X beacons at the Hellmouth entrance of Patrol the Moon
+# (row 41, moon_patrols_1, bubble 2 HELLMOUTH, 4 m either side of the user's mark hellmouth_instance_entrance) - THE ABYSS (host transfer to
+# bubble 7, zone 411AE8CC) and THE LENS (bubble 8, zone DC84314B) - and an exit beacon at each arrival spot that brings the fireteam back to the
+# Hellmouth (transfer to bubble 2, zone 767553F6, then the notice link's teleport onto the mark). Spots: server/instances/moon_beacons.json.
+# OPT-IN. Compose AFTER moon.txt and AFTER the beacon layers (instance.txt, instance_fireteam.txt, instance_beacons.txt: they come with the
+# frontier; instance_beacons.txt sets xdr_instance_beacon with `=`, which would drop this key if it came later):
+#   play_x360.sh ... --frontier on --layer server/layers/moon.txt --layer server/layers/moon_beacons.txt
+#   staging: XDR_AWS_EXTRA_LAYERS=moon.txt,moon_beacons.txt
+# Without this layer handlers/instance_beacon_x360.py loads no world beacons and behaves as before (the Cosmodrome beacons are unchanged).
+# The leader's hold moves every fireteam member in the same Moon instance (a member's prompt says ONLY THE FIRETEAM LEADER).
+# Bubbles 7 / 8 are the abyss / the lens only on a client booted with the overlay content/build/crota_abyss/overlay; on a stock client they are
+# TRAITOR'S KETCH / DUSK WARREN, which have no zone 411AE8CC / DC84314B: a stock console sent there gets no body and waits forever (run
+# 20261021T174609Z-b1-probe). So THE ABYSS / THE LENS ("gate": true) are shown and usable only for consoles on world_consoles (XUIDs whose
+# client holds the overlay; empty = nobody), and a use is refused while ANY member of the instance is not on it (a host transfer can move the
+# whole instance). The exits are not gated. Safety net: a console that still arrives with no body for warp_body_s (12 s) is sent back onto the mark.
+# world_consoles: 0009F10000000009 = the staging console (staging_deploy.conf XDR_AWS_ADMINS). Another console: add its XUID
+# in a later line, e.g. bap-gateway.xdr_instance_beacon+={"world_consoles": ["0009F10000000009", "<XUID16>"]} (a shallow merge replaces the list).
+# stranded_in_place (CROTA-B2, live b2-lens 2026-10-21: a fall in the lens -> transfer 8 / DC84314B -> body in 2.6 s; since CROTA-SP1
+# (2026-10-22) zone DC84314B's points ARE the lens entrance in the abyss overlay, so no teleport follows): a console stranded in the abyss / lens (no body 10 s, or a death without respawn 20 s) gets a transfer to the SAME map's own
+# spawn first, and only if that gives no body either goes back to the Hellmouth mark (the user: "I cant seem to respawn in the 'lens' area")
+bap-gateway.xdr_instance_beacon+={"world_beacons_file": "/rpcs3/XeniaDestiny/server/instances/moon_beacons.json", "world_consoles": ["0009F10000000009"], "stranded_in_place": true}

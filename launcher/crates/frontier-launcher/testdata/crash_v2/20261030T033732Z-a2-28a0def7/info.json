@@ -1,0 +1,40 @@
+{
+  "duration_s": 5948,
+  "exit": {
+    "code": -2147483645,
+    "signal": null
+  },
+  "info": {
+    "ended": "20261030T033730Z",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti",
+    "kind": "exception",
+    "launcher": "0.1.0-alpha.8 prod",
+    "note": "",
+    "os": "Microsoft Windows [Version 10.0.26200.9711]",
+    "reason": "exception 0x80000003 (breakpoint)",
+    "session": "20261030T015822Z",
+    "xenia": "8c2bbd9407c9"
+  },
+  "schema": "frontier-crash/1",
+  "settings": {
+    "audio": true,
+    "draw_scale": 2,
+    "extra_args": "",
+    "fov": 105,
+    "fullscreen": false,
+    "gpu_index": -1,
+    "resolution": "1440p",
+    "scale_cap": null,
+    "smooth_shaders": true,
+    "upscale": "Native",
+    "vsync": false
+  },
+  "system": {
+    "arch": "x86_64",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "gpu": "NVIDIA GeForce RTX 4070 Ti",
+    "os": "Microsoft Windows [Version 10.0.26200.9711]",
+    "ram_mb": null,
+    "threads": 24
+  }
+}

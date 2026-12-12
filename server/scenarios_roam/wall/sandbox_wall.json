@@ -1,0 +1,58 @@
+{
+ "_comment": [
+  "WALL-B (research/npe/PLAN_WALL.md, research/npe/NOTES_WALL_B.md): the sandbox section of the Wall instance's roam variant (row 126's scenario act_cosmo_m0_highway, launched only from the patrol beacon `wall`: handlers/wall_x360.py). Laid over the Earth sandbox by xdr_earth_sandbox_extra (server/layers/wall.txt). Hand-written; checked by server/tests/test_wall_instance.py.",
+  "The objective chain (server/scenarios_roam/chains/wall.json, research/playtest/pt6_c/specs/wall.json) places the route's story squads at their own triggers and the garage's finale wave. This section's fill places, on the bubble-3 entry, the four bubble-3 squads the story never places (WALL-4: placed live by `spawn 3 <slot>`, units [1] per cell as the spawn command does): the rifle room's dreg 1/28, the bridge 1/62 (2 dregs + a vandal), the sniper 1/63, the nest 1/77. No respawn (an instance, not a patrol). The garage starts empty; the car graveyard (bubble 14) has no enemy squad slot in any scenario (WALL-1).",
+  "The fill: 1/28 sq_fallen_floor_a (the rifle room's dreg, behind the gate); 1/62 sq_fallen_bridge (south of the bridge, 533, -800); 1/63 sq_fallen_sniper (north of the bridge, 533, -738); 1/77 sq_fallen_nest1 (the nest's first actor, 450, -777)."
+ ],
+ "scenarios": {
+  "act_cosmo_m0_highway@wall": {
+   "_what": "WALL-B: the Wall instance (row 126 as a variant); arrival in bubble 14 at the wake-up spawn; the hall (bubble 3) is the instance proper",
+   "bubbles": {
+    "3": {
+     "squads": [
+      {
+       "select": "FC0E45A3/1/28",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "FC0E45A3/1/62",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "FC0E45A3/1/63",
+       "units": [
+        1
+       ],
+       "generation": 1
+      },
+      {
+       "select": "FC0E45A3/1/77",
+       "units": [
+        1
+       ],
+       "generation": 1
+      }
+     ],
+     "delay": 3.0
+    }
+   },
+   "beats": [],
+   "bosses": {},
+   "squad_respawn": {},
+   "area": {
+    "id": "wall",
+    "land": 14,
+    "start": 14
+   }
+  }
+ },
+ "forms": {}
+}

@@ -1,0 +1,11 @@
+# P9 FIRETEAM layer (research/impl/PLAN_IMPL.md section 3, P9; research/impl/p9/NOTES_P9.md): the server half of a fireteam of 8 and the invite broker.
+# One RULE.KEY=JSON per line; `+=` merges so other layers can add to the same tables. Compose with: play_x360.sh ... --layer server/layers/fireteam.txt
+# The CLIENT half is a poke file, not a setting: patches/game/fireteam_size.pokes (two getters, 19 words; `tools/mp360/fireteam_pokes.py`).
+# The orchestrator wires both together; a session with this layer and without the pokes still works (fireteam of 3 in a patrol), the broker and the
+# open-slot bytes just describe a bigger room than the client allows.
+bap-gateway.xdr_handlers+=["fireteam_x360.py"]
+# size: the fireteam the client patches allow. open_slots: family-2 open-slot bytes follow the instance's member count (FR4-I7).
+# broker: the invite broker (FR4-I6) on TCP 18360 of every loopback / private / tailnet address of the server's namespace (never a public one);
+#   secret_file: the HMAC key of the friends' tokens (created on first use, mode 0600); host_xuid null = the creator of the live instance;
+#   settle_s: seconds after a friend's character select before an invite is offered (the console has to be in orbit).
+bap-gateway.xdr_fireteam={"size": 8, "open_slots": true, "broker": {"bind": "auto", "port": 18360, "secret_file": "/rpcs3/destiny_re/server/state/broker_secret", "host_xuid": null, "settle_s": 20, "deny": []}}

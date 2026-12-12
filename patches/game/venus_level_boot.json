@@ -1,0 +1,221 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "venus_level",
+  "about": "Patch Venus enemy levels in the AI unit creation: floats 8-14 -> +12, 20-22 -> +6 for units whose template lies in a Venus package (handle >> 17 == 0x407F); Earth and the raid's own levels untouched",
+  "layer": "server/layers/venus_level.txt",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "venus_level_boot",
+      "group": "venus_level",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8270AB10",
+          "orig": "4BF940E9",
+          "new": "48C1B4F1"
+        },
+        {
+          "addr": "0x83326000",
+          "orig": "00000000",
+          "new": "817F02CC"
+        },
+        {
+          "addr": "0x83326004",
+          "orig": "00000000",
+          "new": "556B7C7E"
+        },
+        {
+          "addr": "0x83326008",
+          "orig": "00000000",
+          "new": "2B0B407F"
+        },
+        {
+          "addr": "0x8332600C",
+          "orig": "00000000",
+          "new": "409A0068"
+        },
+        {
+          "addr": "0x83326010",
+          "orig": "00000000",
+          "new": "3D808332"
+        },
+        {
+          "addr": "0x83326014",
+          "orig": "00000000",
+          "new": "618C6078"
+        },
+        {
+          "addr": "0x83326018",
+          "orig": "00000000",
+          "new": "C14C0000"
+        },
+        {
+          "addr": "0x8332601C",
+          "orig": "00000000",
+          "new": "C16C0004"
+        },
+        {
+          "addr": "0x83326020",
+          "orig": "00000000",
+          "new": "C18C0008"
+        },
+        {
+          "addr": "0x83326024",
+          "orig": "00000000",
+          "new": "C1AC000C"
+        },
+        {
+          "addr": "0x83326028",
+          "orig": "00000000",
+          "new": "C12C0010"
+        },
+        {
+          "addr": "0x8332602C",
+          "orig": "00000000",
+          "new": "C10C0014"
+        },
+        {
+          "addr": "0x83326030",
+          "orig": "00000000",
+          "new": "38000004"
+        },
+        {
+          "addr": "0x83326034",
+          "orig": "00000000",
+          "new": "7C0903A6"
+        },
+        {
+          "addr": "0x83326038",
+          "orig": "00000000",
+          "new": "3944FFFC"
+        },
+        {
+          "addr": "0x8332603C",
+          "orig": "00000000",
+          "new": "C40A0004"
+        },
+        {
+          "addr": "0x83326040",
+          "orig": "00000000",
+          "new": "FF005000"
+        },
+        {
+          "addr": "0x83326044",
+          "orig": "00000000",
+          "new": "4198002C"
+        },
+        {
+          "addr": "0x83326048",
+          "orig": "00000000",
+          "new": "FF005800"
+        },
+        {
+          "addr": "0x8332604C",
+          "orig": "00000000",
+          "new": "4199000C"
+        },
+        {
+          "addr": "0x83326050",
+          "orig": "00000000",
+          "new": "EC00602A"
+        },
+        {
+          "addr": "0x83326054",
+          "orig": "00000000",
+          "new": "48000018"
+        },
+        {
+          "addr": "0x83326058",
+          "orig": "00000000",
+          "new": "FF006800"
+        },
+        {
+          "addr": "0x8332605C",
+          "orig": "00000000",
+          "new": "41980014"
+        },
+        {
+          "addr": "0x83326060",
+          "orig": "00000000",
+          "new": "FF004800"
+        },
+        {
+          "addr": "0x83326064",
+          "orig": "00000000",
+          "new": "4199000C"
+        },
+        {
+          "addr": "0x83326068",
+          "orig": "00000000",
+          "new": "EC00402A"
+        },
+        {
+          "addr": "0x8332606C",
+          "orig": "00000000",
+          "new": "D00A0000"
+        },
+        {
+          "addr": "0x83326070",
+          "orig": "00000000",
+          "new": "4200FFCC"
+        },
+        {
+          "addr": "0x83326074",
+          "orig": "00000000",
+          "new": "4B378B84"
+        },
+        {
+          "addr": "0x83326078",
+          "orig": "00000000",
+          "new": "41000000"
+        },
+        {
+          "addr": "0x8332607C",
+          "orig": "00000000",
+          "new": "41600000"
+        },
+        {
+          "addr": "0x83326080",
+          "orig": "00000000",
+          "new": "41400000"
+        },
+        {
+          "addr": "0x83326084",
+          "orig": "00000000",
+          "new": "41A00000"
+        },
+        {
+          "addr": "0x83326088",
+          "orig": "00000000",
+          "new": "41B00000"
+        },
+        {
+          "addr": "0x8332608C",
+          "orig": "00000000",
+          "new": "40C00000"
+        }
+      ],
+      "from": {
+        "platform": "ps3",
+        "patch": null,
+        "addr": "0x361F24",
+        "ref": "PS3 sub_361E54 calls sub_3EF850 (-> sub_3F0E74, the level record writer) with request + 0x2D4"
+      },
+      "translated": {
+        "method": "call-graph",
+        "confidence": 1.0,
+        "evidence": "xref: 0x8269EBF8 has exactly two callers (0x82672300 the player spawn, 0x8270AB10 the AI spawn); the cave's float quartet is the record the plates read (P6-3)"
+      },
+      "status": "UNTESTED",
+      "evidence": [
+        "research/impl/p6/NOTES_P6.md P6-1 .. P6-6, P6-8",
+        "tools/venus_level_cave.py selftest"
+      ],
+      "notes": "LIVE RESULT (run 20261011T011235Z-p6-l4, P6-8): all 37 words applied and read back from the running guest, yet the Cliffs units still read 10 / 12 / 14: this patch is INERT for the squads' units (the path that sets their level record does not go through the call site, or the record is rewritten afterwards). Do not enable it as the lever; use the content route (tools/venus_level_tool.py package, research/impl/p6/p6_overlay_build.py). The template handle is request + 0x2CC (the template's body + 0x650 is its component list); the map is server/venus_level/level_map.json (10..14 -> 22..26, 20 -> 26, 22 -> 28)"
+    }
+  ]
+}

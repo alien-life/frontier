@@ -1,0 +1,550 @@
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1D
+G> F8000004 End viz query ID 1D
+!> F80000F0 Unimplemented XLIVEBASE message app=000000FC, msg=0005800E, arg1=7046F910, arg2=7046F980
+!> F80000F0 Unimplemented XLIVEBASE message app=000000FC, msg=0005800E, arg1=7046F910, arg2=7046F980
+A> F800000C Processing context 5 (offset 106465, buffer 1, ptr 0x21147b800)
+G> F8000004 Created tiled 512x512x1 2D k_DXT4_5 texture with 10 packed mip levels, base at 0x0DD31000 (pitch 512, size 0x00040000), mips at 0x10B92000 (size 0x00020000)
+G> F8000004 Created tiled 512x512x1 2D k_DXT5A texture with 10 packed mip levels, base at 0x0DD11000 (pitch 512, size 0x00020000), mips at 0x0BE5F000 (size 0x00010000)
+i> F80000F4 VdSwap(BF9E4A6C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B36CE000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 19
+G> F8000004 End viz query ID 19
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1B
+G> F8000004 End viz query ID 1B
+G> F8000004 Begin viz query ID 1C
+G> F8000004 End viz query ID 1C
+G> F8000004 Begin viz query ID 1E
+G> F8000004 End viz query ID 1E
+G> F8000004 Begin viz query ID 21
+G> F8000004 End viz query ID 21
+i> F80000F0 VdSwap(BFA1FE6C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B3A66000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 512x512x1 2D k_DXN texture with 10 packed mip levels, base at 0x0D356000 (pitch 512, size 0x00040000), mips at 0x0DDB9000 (size 0x00020000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 19
+G> F8000004 End viz query ID 19
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1B
+G> F8000004 End viz query ID 1B
+G> F8000004 Begin viz query ID 1C
+G> F8000004 End viz query ID 1C
+G> F8000004 Begin viz query ID 1E
+G> F8000004 End viz query ID 1E
+G> F8000004 Begin viz query ID 21
+G> F8000004 End viz query ID 21
+i> F80000F0 VdSwap(BFA5B64C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 64x64x6 cube k_DXT4_5 texture with 7 packed mip levels, base at 0x112E4000 (pitch 128, size 0x00018000), mips at 0x0DDD6000 (size 0x00030000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 19
+G> F8000004 End viz query ID 19
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1B
+G> F8000004 End viz query ID 1B
+G> F8000004 Begin viz query ID 1D
+G> F8000004 End viz query ID 1D
+G> F8000004 Begin viz query ID 20
+G> F8000004 End viz query ID 20
+i> F80000F4 VdSwap(BFA96D4C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B3A66000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 19
+G> F8000004 End viz query ID 19
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1B
+G> F8000004 End viz query ID 1B
+G> F8000004 Begin viz query ID 1C
+G> F8000004 End viz query ID 1C
+G> F8000004 Begin viz query ID 1E
+G> F8000004 End viz query ID 1E
+G> F8000004 Begin viz query ID 21
+G> F8000004 End viz query ID 21
+G> F8000004 Created tiled 512x512x1 2D k_DXT1 texture with 10 packed mip levels, base at 0x0DE92000 (pitch 512, size 0x00020000), mips at 0x0AE9C000 (size 0x00010000)
+!> F80000F8 Unimplemented XLIVEBASE message app=000000FC, msg=0005800E, arg1=705AF910, arg2=705AF980
+!> F80000F8 Unimplemented XLIVEBASE message app=000000FC, msg=0005800E, arg1=705AF910, arg2=705AF980
+i> F80000F0 VdSwap(BFAD1F6C, 7046F950, FFCA3008, 7046F9A0, BEEF0001, 7046F93C(B36CE000), 7046F940(00000006), 7046F938(00000000), 7046F930(00000500), 7046F934(000002D0))
+G> F8000004 Created tiled 1024x1024x1 2D k_DXT4_5 texture with 1 unpacked mip level, base at 0x0DEB2000 (pitch 1024, size 0x00100000), mips at 0x00000000 (size 0x00000000)
+G> F8000004 Created tiled 128x128x1 2D k_DXT4_5 texture with 8 packed mip levels, base at 0x0D812000 (pitch 128, size 0x00004000), mips at 0x0C197000 (size 0x0000C000)
+G> F8000004 Created tiled 64x128x1 2D k_DXN texture with 8 packed mip levels, base at 0x0D816000 (pitch 128, size 0x00004000), mips at 0x07328000 (size 0x00008000)
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+G> F8000004 Begin viz query ID 14
+G> F8000004 End viz query ID 14
+G> F8000004 Begin viz query ID 15
+G> F8000004 End viz query ID 15
+G> F8000004 Begin viz query ID 16
+G> F8000004 End viz query ID 16
+G> F8000004 Begin viz query ID 17
+G> F8000004 End viz query ID 17
+G> F8000004 Begin viz query ID 18
+G> F8000004 End viz query ID 18
+G> F8000004 Begin viz query ID 19
+G> F8000004 End viz query ID 19
+G> F8000004 Begin viz query ID 1A
+G> F8000004 End viz query ID 1A
+G> F8000004 Begin viz query ID 1B
+G> F8000004 End viz query ID 1B
+G> F8000004 Begin viz query ID 1C
+G> F8000004 End viz query ID 1C
+G> F8000004 Begin viz query ID 1E
+G> F8000004 End viz query ID 1E
+G> F8000004 Begin viz query ID 21
+G> F8000004 End viz query ID 21
+G> F8000004 Loaded tiled scaled 64x39x1 2D k_16_16_16_16_FLOAT texture with 1 unpacked mip level, base at 0x1368D000 (pitch 64, size 0x00008000), mips at 0x00000000 (size 0x00000000)
+i> F80000F4 VdSwap(BFB0D92C, 7050F950, FFCA3008, 7050F9A0, BEEF0001, 7050F93C(B3A66000), 7050F940(00000006), 7050F938(00000000), 7050F930(00000500), 7050F934(000002D0))
+G> F8000004 Begin viz query ID 00
+G> F8000004 End viz query ID 00
+G> F8000004 Begin viz query ID 01
+G> F8000004 End viz query ID 01
+G> F8000004 Begin viz query ID 02
+G> F8000004 End viz query ID 02
+G> F8000004 Begin viz query ID 03
+G> F8000004 End viz query ID 03
+G> F8000004 Begin viz query ID 04
+G> F8000004 End viz query ID 04
+G> F8000004 Begin viz query ID 05
+G> F8000004 End viz query ID 05
+G> F8000004 Begin viz query ID 06
+G> F8000004 End viz query ID 06
+G> F8000004 Begin viz query ID 07
+G> F8000004 End viz query ID 07
+G> F8000004 Begin viz query ID 08
+G> F8000004 End viz query ID 08
+G> F8000004 Begin viz query ID 09
+G> F8000004 End viz query ID 09
+G> F8000004 Begin viz query ID 0A
+G> F8000004 End viz query ID 0A
+G> F8000004 Begin viz query ID 0B
+G> F8000004 End viz query ID 0B
+G> F8000004 Begin viz query ID 0C
+G> F8000004 End viz query ID 0C
+G> F8000004 Begin viz query ID 0D
+G> F8000004 End viz query ID 0D
+G> F8000004 Begin viz query ID 0E
+G> F8000004 End viz query ID 0E
+G> F8000004 Begin viz query ID 0F
+G> F8000004 End viz query ID 0F
+G> F8000004 Begin viz query ID 10
+G> F8000004 End viz query ID 10
+G> F8000004 Begin viz query ID 11
+G> F8000004 End viz query ID 11
+G> F8000004 Begin viz query ID 12
+G> F8000004 End viz query ID 12
+G> F8000004 Begin viz query ID 13
+G> F8000004 End viz query ID 13
+i> F80000F4 Removed handle:F800005C for class xe::kernel::XFile
+F> F8000034 NullDevice::ResolvePath()
+i> F8000034 Added handle:F800005C for class xe::kernel::XObject
+i> F8000034 Removed handle:F800005C for class xe::kernel::XFile
+F> F8000034 NullDevice::ResolvePath()
+i> F8000034 Added handle:F800005C for class xe::kernel::XObject
+i> F8000034 Removed handle:F800005C for class xe::kernel::XFile
+i> F8000034 Removed handle:F8000040 for class xe::kernel::XFile
+i> F8000034 Removed handle:F800004C for class xe::kernel::XFile
+i> F8000034 Removed handle:F800003C for class xe::kernel::XThread
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+F> F80000F4 NullDevice::ResolvePath()
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 Removed handle:F800003C for class xe::kernel::XFile
+i> F80000F4 Added handle:F800003C for class xe::kernel::XObject
+i> F80000F4 XThreadF800003C (40) Stack: 70210000-70220000
+K> F800003C XThread::Execute thid 64 (handle=F800003C, 'XThread3734 (F800003C)', native=00003734)
+i> F800003C Added handle:F8000040 for class xe::kernel::XObject
+i> F800003C XThreadF8000040 (41) Stack: 70A10000-70A20000
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F800004C for class xe::kernel::XObject
+i> F800003C Added handle:F800005C for class xe::kernel::XObject
+i> F800003C Added handle:F8000060 for class xe::kernel::XObject
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000064 for class xe::kernel::XObject
+i> F800003C Added handle:F8000068 for class xe::kernel::XObject
+i> F800003C Added handle:F800006C for class xe::kernel::XObject
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+K> F8000040 XThread::Execute thid 65 (handle=F8000040, 'XThread6EF0 (F8000040)', native=00006EF0)
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath()
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath()
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath()
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath()
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F800003C NullDevice::ResolvePath()
+i> F800003C Added handle:F8000070 for class xe::kernel::XObject
+i> F800003C Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath()
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725\extra_files)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F8000070 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 Added handle:F8000070 for class xe::kernel::XObject
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 Added handle:F80036C8 for class xe::kernel::XObject
+i> F8000040 Added handle:F8004100 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F80036C8 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+i> F80000F4 Added handle:F80036C8 for class xe::kernel::XObject
+i> F80000F4 xeRtlNtStatusToDosError 80000006 => 12
+i> F80000F4 Removed handle:F80036C8 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+F> F80000F4 HostPathDevice::ResolvePath()
+F> F80000F4 HostPathDevice::ResolvePath(\temp)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder)
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 Added handle:F80036C8 for class xe::kernel::XObject
+i> F80000F4 Removed handle:F80036C8 for class xe::kernel::XFile
+F> F80000F4 HostPathDevice::ResolvePath(\temp\crash_folder\crash_folder_20261030_033725)
+i> F80000F4 xeRtlNtStatusToDosError C000000F => 2
+i> F80000F4 RtlRaiseException(704F4CE0(A04D5357))
+!> F80000F4 XDR: guest RtlRaiseException code A04D5357 flags 00000000 address 82CD7E98 params [] thread '' lr 82CD7F08
+A> F800000C Processing context 15 (offset 92665, buffer 0, ptr 0x211698800)
+w> F8000144 XMA: Write to unknown register (0601): 00000003

@@ -1,0 +1,9 @@
+# REL1-B (the user 2026-10-23: Eververse "should also be like 5k with the legendary ones taking 10 spinmetal and 5 helium filaments + 5k";
+# research/playtest/pt_20261023/NOTES_REL1W2.md): Special Orders (row 13) charges design/economy/vendor_prices.json's costs (5,000 Glimmer;
+# Legendary / Exotic + 10 Spinmetal + 5 Helium Filaments) instead of the disc's (handlers/econ_vendor_x360.py rule `prices`).
+# The client SHOWS those costs only with the boot patch patches/game/vendor_prices.json, which a session adds with XDR_VENDOR_PRICES=on
+# (tools/play_x360.sh; the launcher's manifest carries it). This layer and that knob ship TOGETHER, never one alone: a server with this
+# line and a client without the patch shows emblems at 0 Glimmer and charges 5,000.
+# Composed on STAGING only (research/release/staging_deploy.conf XDR_AWS_EXTRA_LAYERS + GATEWAY_COMPOSE XDR_VENDOR_PRICES=on); prod needs
+# both in the same deploy (PLAN_REL1.md).
+bap-gateway.xdr_vendor_prices=true

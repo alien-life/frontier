@@ -1,0 +1,5108 @@
+{
+ "about": "chat_cmd_x360.py reference run (frontier-social tools/chat_cmd_ref.py)",
+ "account_ids": {
+  "0009000000F00001": 72198869619079241,
+  "0009000000F00002": 72171600908828604,
+  "0009000000F00003": 72064437643384759,
+  "0009F10000000002": 72115765276858598
+ },
+ "accounts": [
+  {
+   "char": 28672,
+   "class": 1,
+   "level": 20,
+   "name": "Alphaname",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": null,
+   "xuid": "0009000000F00001"
+  },
+  {
+   "char": 28673,
+   "class": 2,
+   "level": 7,
+   "name": "Betaname",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": null,
+   "xuid": "0009000000F00002"
+  },
+  {
+   "char": 28674,
+   "class": 0,
+   "level": 5,
+   "name": "Gammaname",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": null,
+   "xuid": "0009000000F00003"
+  },
+  {
+   "char": 28675,
+   "class": 0,
+   "level": 25,
+   "name": "Testplayer",
+   "profile_ago": 30,
+   "selected_ago": 600,
+   "session": null,
+   "xuid": "0009F10000000002"
+  }
+ ],
+ "outputs": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  {
+   "chat_tick": {
+    "history": 3,
+    "state": 3,
+    "watch": 1
+   },
+   "logs": [
+    [
+     "chat_title",
+     {
+      "equipped": "crota_breaker",
+      "op": "grant",
+      "title": "crota_breaker",
+      "why": "raid_first:CHAMBER OF FLIES",
+      "xuid": "0009000000F00003"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "granted": [
+       "0009000000F00003"
+      ],
+      "op": "crota_sync",
+      "players": [
+       "0009000000F00003"
+      ],
+      "raid": "CHAMBER OF FLIES",
+      "record": "<tmp>/raid_first.json"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "dev",
+      "op": "grant",
+      "title": "dev",
+      "why": "seed",
+      "xuid": "0009000000F00002"
+     }
+    ],
+    [
+     "chat_cmd_error",
+     {
+      "error": "unknown title or not a list: 'nope'",
+      "where": "title_seed"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "granted": 1,
+      "op": "seed"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "alpha",
+      "op": "grant",
+      "title": "alpha",
+      "why": "alpha_seed",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "dev",
+      "op": "grant",
+      "title": "alpha",
+      "why": "alpha_seed",
+      "xuid": "0009000000F00002"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "crota_breaker",
+      "op": "grant",
+      "title": "alpha",
+      "why": "alpha_seed",
+      "xuid": "0009000000F00003"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "alpha",
+      "op": "grant",
+      "title": "alpha",
+      "why": "alpha_seed",
+      "xuid": "0009F10000000002"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "accounts": 4,
+      "op": "alpha_seed"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "alpha",
+      "op": "grant",
+      "title": "dev",
+      "why": "dev_list",
+      "xuid": "0009F10000000002"
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00001",
+     "fireteam",
+     {
+      "on": true,
+      "op": "watch"
+     }
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 1,
+      "t": 1761000000,
+      "text": "You earned the title DEV (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 2,
+      "t": 1761000000,
+      "text": "You earned the title ALPHA (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 3,
+      "t": 1761000000,
+      "text": "You earned the title ALPHA (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 4,
+      "t": 1761000000,
+      "text": "You earned the title ALPHA (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 5,
+      "t": 1761000000,
+      "text": "You earned the title DEV (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "name": "Testplayer",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "lines": [],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 3
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "jobs": 0,
+    "pushed": 2,
+    "resets": 0,
+    "signins": 3
+   }
+  },
+  null,
+  {
+   "chat_tick": {
+    "history": 0,
+    "state": 0,
+    "watch": 0
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": [],
+   "tick": {
+    "jobs": 0,
+    "pushed": 0,
+    "resets": 0,
+    "signins": 0
+   }
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 6,
+      "t": 1761000001,
+      "text": "Commands (/help <command> for details):",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 7,
+      "t": 1761000001,
+      "text": "/who - who is online and where",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 8,
+      "t": 1761000001,
+      "text": "/where - your activity, instance and bubble",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 9,
+      "t": 1761000001,
+      "text": "/roll [n] - a number from 1 to n (default 100), shown in this chat",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 10,
+      "t": 1761000001,
+      "text": "/bug <text> - report a bug; where you are is added",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 11,
+      "t": 1761000001,
+      "text": "/report <player> <text> - report a player",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 12,
+      "t": 1761000001,
+      "text": "/title <name | off> - wear one of your titles, or none (/titles lists them)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 13,
+      "t": 1761000001,
+      "text": "/playtime [player] - time played on this world",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 14,
+      "t": 1761000001,
+      "text": "/reset-instance - restart your instance if it is stuck (fireteam leader; not after its boss is dead; /cancel stops it)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 15,
+      "t": 1761000001,
+      "text": "/g /i /f <text> - chat on global / instance / fireteam",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "roll"
+      ],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 16,
+      "t": 1761000001,
+      "text": "/roll [n] - a number from 1 to n (default 100), shown in this chat",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "/reset"
+      ],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 17,
+      "t": 1761000001,
+      "text": "/reset-instance - restart your instance if it is stuck (fireteam leader; not after its boss is dead; /cancel stops it) (also /reset)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "mute"
+      ],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "unknown"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 18,
+      "t": 1761000001,
+      "text": "No such command. /help",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "admin"
+      ],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "unknown"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 19,
+      "t": 1761000001,
+      "text": "No such command. /help",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "admin"
+      ],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 20,
+      "t": 1761000001,
+      "text": "Admin commands:",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 21,
+      "t": 1761000001,
+      "text": "/give <player> <item | index> [n] - items onto a player's character",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 22,
+      "t": 1761000001,
+      "text": "/mute <player> [minutes | perm] - mute a player's chat",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 23,
+      "t": 1761000001,
+      "text": "/unmute <player> - unmute",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 24,
+      "t": 1761000001,
+      "text": "/say <text> - a server line to everyone",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 25,
+      "t": 1761000001,
+      "text": "/goto <player> [force] - go to a player",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 26,
+      "t": 1761000001,
+      "text": "/join <player> [force] - join a player's fireteam",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 27,
+      "t": 1761000001,
+      "text": "/pull <player> [force] - pull a player into your fireteam",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 28,
+      "t": 1761000001,
+      "text": "/lead - become your fireteam's leader",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 29,
+      "t": 1761000001,
+      "text": "Commands (/help <command> for details):",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 30,
+      "t": 1761000001,
+      "text": "/who - who is online and where",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 31,
+      "t": 1761000001,
+      "text": "/where - your activity, instance and bubble",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 32,
+      "t": 1761000001,
+      "text": "/roll [n] - a number from 1 to n (default 100), shown in this chat",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 33,
+      "t": 1761000001,
+      "text": "/bug <text> - report a bug; where you are is added",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 34,
+      "t": 1761000001,
+      "text": "/report <player> <text> - report a player",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 35,
+      "t": 1761000001,
+      "text": "/title <name | off> - wear one of your titles, or none (/titles lists them)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 36,
+      "t": 1761000001,
+      "text": "/playtime [player] - time played on this world",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 37,
+      "t": 1761000001,
+      "text": "/reset-instance - restart your instance if it is stuck (fireteam leader; not after its boss is dead; /cancel stops it)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 38,
+      "t": 1761000001,
+      "text": "/g /i /f <text> - chat on global / instance / fireteam",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 39,
+      "t": 1761000001,
+      "text": "/help admin - the admin commands",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 40,
+      "t": 1761000001,
+      "text": "3 online: Alphaname (orbit), Betaname (orbit), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "where",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00001",
+     "where",
+     {}
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 41,
+      "t": 1761000001,
+      "text": "You are in orbit. Position 10.2, -20.5, 3.1.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "where",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00002",
+     "where",
+     {}
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 42,
+      "t": 1761000001,
+      "text": "You are in orbit.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": null,
+      "id": 43,
+      "label": null,
+      "n": 3,
+      "name": null,
+      "reached": 3,
+      "source": null,
+      "text": "Alphaname rolls N (1-100)"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "roll",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "result": {
+       "of": 100,
+       "roll": 0
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "global",
+      "from": "",
+      "from_x": "",
+      "id": 43,
+      "t": 1761000001,
+      "text": "Alphaname rolls N (1-100)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "global",
+      "from": "",
+      "from_x": "",
+      "id": 43,
+      "t": 1761000001,
+      "text": "Alphaname rolls N (1-100)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "global",
+      "from": "",
+      "from_x": "",
+      "id": 43,
+      "t": 1761000001,
+      "text": "Alphaname rolls N (1-100)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": null,
+      "id": 44,
+      "label": null,
+      "n": 1,
+      "name": null,
+      "reached": 1,
+      "source": "self",
+      "text": "Alphaname rolls N (1-6)"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "6"
+      ],
+      "ch": "fireteam",
+      "cmd": "roll",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "result": {
+       "of": 6,
+       "roll": 0
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "fireteam",
+      "from": "",
+      "from_x": "",
+      "id": 44,
+      "t": 1761000001,
+      "text": "Alphaname rolls N (1-6)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "1"
+      ],
+      "ch": "global",
+      "cmd": "roll",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "usage"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 45,
+      "t": 1761000001,
+      "text": "Usage: /roll [n] (2 to 1000000).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "x"
+      ],
+      "ch": "global",
+      "cmd": "roll",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "usage"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 46,
+      "t": 1761000017,
+      "text": "Usage: /roll [n] (2 to 1000000).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "titles",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 47,
+      "t": 1761000017,
+      "text": "Your titles: ALPHA (worn). /title <name> to wear one, /title off for none.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "chars": 7,
+      "cid": 1,
+      "from_x": "0009000000F00003",
+      "text": "/titles",
+      "why": "no_cap"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": []
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "title",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 48,
+      "t": 1761000017,
+      "text": "Your titles: ALPHA (worn). /title <name> to wear one, /title off for none.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_title",
+     {
+      "op": "equip",
+      "title": null,
+      "why": "command",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "off"
+      ],
+      "ch": "global",
+      "cmd": "title",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": null,
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 49,
+      "t": 1761000033,
+      "text": "Title removed.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_title",
+     {
+      "op": "equip",
+      "title": "alpha",
+      "why": "command",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "alp"
+      ],
+      "ch": "global",
+      "cmd": "title",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "result": {
+       "title": "alpha"
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 50,
+      "t": 1761000033,
+      "text": "You now wear ALPHA.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "crota"
+      ],
+      "ch": "global",
+      "cmd": "title",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "no_title"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 51,
+      "t": 1761000033,
+      "text": "You do not have a title called crota. /titles",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "op": "equip",
+      "title": "dev",
+      "why": "command",
+      "xuid": "0009F10000000002"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "dev"
+      ],
+      "ch": "global",
+      "cmd": "title",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "result": {
+       "title": "dev"
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "dev",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "name": "Testplayer",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 52,
+      "t": 1761000033,
+      "text": "You now wear DEV.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "playtime",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 53,
+      "t": 1761000050,
+      "text": "You: 0.0 h on this world (counted since 2025-10-20).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "betaname"
+      ],
+      "ch": "global",
+      "cmd": "playtime",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 54,
+      "t": 1761000050,
+      "text": "Betaname: 0.0 h on this world (counted since 2025-10-20).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "player_report",
+     {
+      "file": "<tmp>/reports/2025-10-20.jsonl",
+      "from_x": "0009000000F00001",
+      "id": "B-224050-1",
+      "name": "Alphaname",
+      "pos": [
+       10.25,
+       -20.5,
+       3.12
+      ],
+      "pos_source": "where",
+      "report_kind": "bug",
+      "state": "orbit",
+      "t": 1761000050.0,
+      "text": "the door does not open",
+      "utc": "2025-10-20T22:40:50Z"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "the",
+       "door",
+       "does",
+       "not",
+       "open"
+      ],
+      "ch": "global",
+      "cmd": "bug",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "result": {
+       "id": "B-224050-1"
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00001",
+     "where",
+     {}
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 55,
+      "t": 1761000050,
+      "text": "Thanks, your bug report is saved (B-224050-1).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "player_report",
+     {
+      "file": "<tmp>/reports/2025-10-20.jsonl",
+      "from_x": "0009000000F00002",
+      "id": "R-224050-2",
+      "name": "Betaname",
+      "pos": null,
+      "pos_source": null,
+      "report_kind": "report",
+      "state": "orbit",
+      "t": 1761000050.0,
+      "target_instance": null,
+      "target_name": "Alphaname",
+      "target_state": "orbit",
+      "target_x": "0009000000F00001",
+      "text": "spamming the chat",
+      "utc": "2025-10-20T22:40:50Z"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "alphaname",
+       "spamming",
+       "the",
+       "chat"
+      ],
+      "ch": "global",
+      "cmd": "report",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "result": {
+       "id": "R-224050-2",
+       "target": "0009000000F00001"
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00002",
+     "where",
+     {}
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 56,
+      "t": 1761000050,
+      "text": "Thanks, your report is saved (R-224050-2).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "report",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "usage"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 57,
+      "t": 1761000050,
+      "text": "Usage: /report <player> <what happened>.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "now"
+      ],
+      "ch": "global",
+      "cmd": "frobnicate",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "unknown"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 58,
+      "t": 1761000050,
+      "text": "No such command. /help",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "alphaname",
+       "5"
+      ],
+      "ch": "global",
+      "cmd": "mute",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "not_admin"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 59,
+      "t": 1761000050,
+      "text": "No such command. /help",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "args": [
+       "betaname",
+       "5"
+      ],
+      "cmd": "mute",
+      "serial": "chat:3",
+      "what": "command"
+     }
+    ],
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "minutes": 5.0,
+      "op": "mute",
+      "perm": false,
+      "target": "0009000000F00002"
+     }
+    ],
+    [
+     "admin",
+     {
+      "cmd": "mute",
+      "detail": null,
+      "error": null,
+      "ok": true,
+      "result": {
+       "minutes": 5.0,
+       "name": "Betaname",
+       "perm": false,
+       "saved": true,
+       "told": 1,
+       "until": 1761000350.0,
+       "xuid": "0009000000F00002"
+      },
+      "serial": "chat:3",
+      "what": "result"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "betaname",
+       "5"
+      ],
+      "ch": "global",
+      "cmd": "mute",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "result": {
+       "result": {
+        "minutes": 5.0,
+        "perm": false,
+        "xuid": "0009000000F00002"
+       }
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 60,
+      "t": 1761000050,
+      "text": "You are muted for 5 more minutes.",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 61,
+      "t": 1761000050,
+      "text": "Muted Betaname for 5 min.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 4,
+      "cid": 1,
+      "from_x": "0009000000F00002",
+      "text": "/who",
+      "why": "muted"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "muted"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "cid": 1,
+      "msg": "You are muted for 5 more minutes.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "muted"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "help",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 62,
+      "t": 1761000050,
+      "text": "Commands (/help <command> for details):",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 63,
+      "t": 1761000050,
+      "text": "/who - who is online and where",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 64,
+      "t": 1761000050,
+      "text": "/where - your activity, instance and bubble",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 65,
+      "t": 1761000050,
+      "text": "/roll [n] - a number from 1 to n (default 100), shown in this chat",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 66,
+      "t": 1761000050,
+      "text": "/bug <text> - report a bug; where you are is added",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 67,
+      "t": 1761000050,
+      "text": "/report <player> <text> - report a player",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 68,
+      "t": 1761000050,
+      "text": "/title <name | off> - wear one of your titles, or none (/titles lists them)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 69,
+      "t": 1761000050,
+      "text": "/playtime [player] - time played on this world",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 70,
+      "t": 1761000050,
+      "text": "/reset-instance - restart your instance if it is stuck (fireteam leader; not after its boss is dead; /cancel stops it)",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 71,
+      "t": 1761000050,
+      "text": "/g /i /f <text> - chat on global / instance / fireteam",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "args": [
+       "betaname"
+      ],
+      "cmd": "unmute",
+      "serial": "chat:4",
+      "what": "command"
+     }
+    ],
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "op": "unmute",
+      "target": "0009000000F00002",
+      "was_muted": true
+     }
+    ],
+    [
+     "admin",
+     {
+      "cmd": "unmute",
+      "detail": null,
+      "error": null,
+      "ok": true,
+      "result": {
+       "name": "Betaname",
+       "saved": true,
+       "told": 1,
+       "was_muted": true,
+       "xuid": "0009000000F00002"
+      },
+      "serial": "chat:4",
+      "what": "result"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "betaname"
+      ],
+      "ch": "global",
+      "cmd": "unmute",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "result": {
+       "result": {
+        "xuid": "0009000000F00002"
+       }
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 72,
+      "t": 1761000050,
+      "text": "You can chat again.",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 73,
+      "t": 1761000050,
+      "text": "Unmuted Betaname.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "args": [
+       "hello everyone"
+      ],
+      "cmd": "chatsay",
+      "serial": "chat:5",
+      "what": "command"
+     }
+    ],
+    [
+     "chat_admin",
+     {
+      "by": "0009F10000000002",
+      "op": "say",
+      "target": null,
+      "text": "hello everyone"
+     }
+    ],
+    [
+     "chat",
+     {
+      "ch": "server",
+      "from_x": null,
+      "id": 74,
+      "label": null,
+      "n": 3,
+      "name": null,
+      "reached": 3,
+      "source": "admin",
+      "text": "hello everyone"
+     }
+    ],
+    [
+     "admin",
+     {
+      "cmd": "chatsay",
+      "detail": null,
+      "error": null,
+      "ok": true,
+      "result": {
+       "id": 74,
+       "n": 3,
+       "ok": true,
+       "reached": 3,
+       "text": "hello everyone"
+      },
+      "serial": "chat:5",
+      "what": "result"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "hello",
+       "everyone"
+      ],
+      "ch": "global",
+      "cmd": "say",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": true,
+      "result": {
+       "result": {
+        "n": 3,
+        "reached": 3
+       }
+      },
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 74,
+      "t": 1761000050,
+      "text": "hello everyone",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 74,
+      "t": 1761000050,
+      "text": "hello everyone",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 74,
+      "t": 1761000050,
+      "text": "hello everyone",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 75,
+      "t": 1761000050,
+      "text": "Said to 3 console(s).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "args": [],
+      "cmd": "lead",
+      "serial": "chat:6",
+      "what": "command"
+     }
+    ],
+    [
+     "admin",
+     {
+      "admin": "0009F10000000002",
+      "hint": "no gateway identity on this world: the admin console is taken from the plain hello / account",
+      "what": "unverified"
+     }
+    ],
+    [
+     "admin",
+     {
+      "cmd": "lead",
+      "detail": "the admin console is in no fireteam (join first); its client has no 'fireteam' cap to ask",
+      "error": "no_fireteam",
+      "ok": false,
+      "result": null,
+      "serial": "chat:6",
+      "what": "result"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "lead",
+      "from_x": "0009F10000000002",
+      "name": "Testplayer",
+      "ok": false,
+      "why": "no_fireteam"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 76,
+      "t": 1761000050,
+      "text": "lead: no_fireteam - the admin console is in no fireteam (join first); its client has no 'fireteam' cap to ask",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000F00001",
+      "id": 77,
+      "label": null,
+      "n": 3,
+      "name": "Alphaname",
+      "reached": 3,
+      "source": null,
+      "text": "hi all"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "g",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 77,
+      "t": 1761000066,
+      "text": "hi all",
+      "title": "ALPHA",
+      "title_rgb": [
+       235,
+       95,
+       125
+      ],
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "global",
+      "from": "[Alpha] Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 77,
+      "t": 1761000066,
+      "text": "hi all",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 77,
+      "t": 1761000066,
+      "text": "hi all",
+      "title": "ALPHA",
+      "title_rgb": [
+       235,
+       95,
+       125
+      ],
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "instance",
+      "chars": 6,
+      "cid": 9,
+      "from_x": "0009000000F00001",
+      "text": "nobody",
+      "why": "no_channel"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "i",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "cid": 9,
+      "msg": "You are not in an instance.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "no_channel"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "fireteam",
+      "from_x": "0009000000F00001",
+      "id": 78,
+      "label": null,
+      "n": 1,
+      "name": "Alphaname",
+      "reached": 1,
+      "source": "self",
+      "text": "just me"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "f",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "fireteam",
+      "from": "Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 78,
+      "t": 1761000066,
+      "text": "just me",
+      "title": "ALPHA",
+      "title_rgb": [
+       235,
+       95,
+       125
+      ],
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "reset-instance",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "orbit"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 79,
+      "t": 1761000082,
+      "text": "You are in orbit: there is no instance to reset.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "cancel",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "none"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 80,
+      "t": 1761000082,
+      "text": "No reset is counting down.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "someone"
+      ],
+      "ch": "global",
+      "cmd": "reset-instance",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "not_admin"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 81,
+      "t": 1761000082,
+      "text": "Usage: /reset-instance (no player name).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "reset-instance",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "crucible"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 82,
+      "t": 1761000082,
+      "text": "A Crucible match cannot be reset.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "reset-instance",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "stranger"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 83,
+      "t": 1761000082,
+      "text": "Someone outside your fireteam is in this instance: it cannot be reset.",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "where",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [
+    [
+     "0009000000F00002",
+     "where",
+     {}
+    ]
+   ],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 84,
+      "t": 1761000082,
+      "text": "You are in PATROL: COSMODROME (instance activity/40@4995.000, bubble 1).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "betaname",
+       "1"
+      ],
+      "ch": "global",
+      "cmd": "give",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "not_admin"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 85,
+      "t": 1761000098,
+      "text": "No such command. /help",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "dev"
+      ],
+      "ch": "picker",
+      "cmd": "title_set",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": false,
+      "why": "not_earned"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_title",
+     {
+      "op": "equip",
+      "title": null,
+      "why": "picker",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "None"
+      ],
+      "ch": "picker",
+      "cmd": "title_set",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": null,
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_title",
+     {
+      "op": "equip",
+      "title": "alpha",
+      "why": "picker",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [
+       "alpha"
+      ],
+      "ch": "picker",
+      "cmd": "title_set",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ]
+   ]
+  },
+  {
+   "granted": [
+    "0009000000F00001",
+    "0009000000F00002",
+    "0009F10000000002"
+   ],
+   "logs": [
+    [
+     "chat_title",
+     {
+      "equipped": "alpha",
+      "op": "grant",
+      "title": "crota_breaker",
+      "why": "raid_complete:CHAMBER OF FLIES",
+      "xuid": "0009000000F00001"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "dev",
+      "op": "grant",
+      "title": "crota_breaker",
+      "why": "raid_complete:CHAMBER OF FLIES",
+      "xuid": "0009000000F00002"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "equipped": "dev",
+      "op": "grant",
+      "title": "crota_breaker",
+      "why": "raid_complete:CHAMBER OF FLIES",
+      "xuid": "0009F10000000002"
+     }
+    ],
+    [
+     "chat_title",
+     {
+      "granted": [
+       "0009000000F00001",
+       "0009000000F00002",
+       "0009F10000000002"
+      ],
+      "op": "crota_clear",
+      "phase": "crota",
+      "players": [
+       "0009000000F00001",
+       "0009000000F00002",
+       "0009F10000000002"
+      ],
+      "raid": "CHAMBER OF FLIES"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 86,
+      "t": 1761000098,
+      "text": "You earned the title CROTA BREAKER (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "alpha",
+      "have": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Alphaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 87,
+      "t": 1761000098,
+      "text": "You earned the title CROTA BREAKER (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 88,
+      "t": 1761000098,
+      "text": "You earned the title CROTA BREAKER (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "dev",
+      "have": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "name": "Testplayer",
+      "type": "titles"
+     }
+    ]
+   ]
+  },
+  {
+   "granted": [],
+   "logs": [],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009000000F00001",
+      "id": 89,
+      "label": null,
+      "n": 3,
+      "name": "Alphaname",
+      "reached": 3,
+      "source": null,
+      "text": "with a title"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 89,
+      "t": 1761000114,
+      "text": "with a title",
+      "title": "ALPHA",
+      "title_rgb": [
+       235,
+       95,
+       125
+      ],
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "global",
+      "from": "[Alpha] Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 89,
+      "t": 1761000114,
+      "text": "with a title",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "global",
+      "from": "Alphaname",
+      "from_x": "0009000000F00001",
+      "id": 89,
+      "t": 1761000114,
+      "text": "with a title",
+      "title": "ALPHA",
+      "title_rgb": [
+       235,
+       95,
+       125
+      ],
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat",
+     {
+      "ch": "global",
+      "from_x": "0009F10000000002",
+      "id": 90,
+      "label": null,
+      "n": 3,
+      "name": "Testplayer",
+      "reached": 3,
+      "source": null,
+      "text": "admin line"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "global",
+      "from": "Testplayer",
+      "from_x": "0009F10000000002",
+      "id": 90,
+      "t": 1761000114,
+      "text": "admin line",
+      "title": "DEV",
+      "title_rgb": [
+       175,
+       120,
+       255
+      ],
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": "global",
+      "from": "[Dev] Testplayer",
+      "from_x": "0009F10000000002",
+      "id": 90,
+      "t": 1761000114,
+      "text": "admin line",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": "global",
+      "from": "Testplayer",
+      "from_x": "0009F10000000002",
+      "id": 90,
+      "t": 1761000114,
+      "text": "admin line",
+      "title": "DEV",
+      "title_rgb": [
+       175,
+       120,
+       255
+      ],
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "chars": 7,
+      "cid": 1,
+      "from_x": "0009000000F00003",
+      "text": "/titles",
+      "why": "no_cap"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": []
+  },
+  null,
+  {
+   "chat_tick": {
+    "history": 1,
+    "state": 4,
+    "watch": 0
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00003",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 91,
+      "t": 1761000114,
+      "text": "You earned the title CROTA BREAKER (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00003",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 92,
+      "t": 1761000114,
+      "text": "You earned the title ALPHA (/title to change).",
+      "type": "chat"
+     }
+    ],
+    [
+     "0009000000F00003",
+     {
+      "all": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       },
+       {
+        "id": "dev",
+        "name": "DEV",
+        "rgb": [
+         175,
+         120,
+         255
+        ]
+       }
+      ],
+      "equipped": "crota_breaker",
+      "have": [
+       {
+        "id": "crota_breaker",
+        "name": "CROTA BREAKER",
+        "rgb": [
+         150,
+         255,
+         60
+        ]
+       },
+       {
+        "id": "alpha",
+        "name": "ALPHA",
+        "rgb": [
+         235,
+         95,
+         125
+        ]
+       }
+      ],
+      "name": "Gammaname",
+      "type": "titles"
+     }
+    ],
+    [
+     "0009000000F00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000F00003",
+     {
+      "lines": [
+       {
+        "ch": "global",
+        "from": "",
+        "from_x": "",
+        "id": 43,
+        "t": 1761000001,
+        "text": "Alphaname rolls N (1-100)",
+        "type": "chat"
+       },
+       {
+        "ch": "server",
+        "from": "",
+        "from_x": "",
+        "id": 74,
+        "t": 1761000050,
+        "text": "hello everyone",
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000F00001",
+        "id": 77,
+        "t": 1761000066,
+        "text": "hi all",
+        "title": "ALPHA",
+        "title_rgb": [
+         235,
+         95,
+         125
+        ],
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Alphaname",
+        "from_x": "0009000000F00001",
+        "id": 89,
+        "t": 1761000114,
+        "text": "with a title",
+        "title": "ALPHA",
+        "title_rgb": [
+         235,
+         95,
+         125
+        ],
+        "type": "chat"
+       },
+       {
+        "ch": "global",
+        "from": "Testplayer",
+        "from_x": "0009F10000000002",
+        "id": 90,
+        "t": 1761000114,
+        "text": "admin line",
+        "title": "DEV",
+        "title_rgb": [
+         175,
+         120,
+         255
+        ],
+        "type": "chat"
+       }
+      ],
+      "type": "chat_history"
+     }
+    ],
+    [
+     "0009000000F00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "jobs": 0,
+    "pushed": 1,
+    "resets": 0,
+    "signins": 1
+   }
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 93,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 94,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 95,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 96,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 97,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 98,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 99,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 100,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 101,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 102,
+      "t": 1761000114,
+      "text": "4 online: Alphaname (CRUCIBLE), Betaname (PATROL: COSMODROME), Gammaname (PATROL: COSMODROME), Testplayer (orbit)",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 4,
+      "cid": 1,
+      "from_x": "0009000000F00002",
+      "text": "/who",
+      "why": "rate"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "rate"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "cid": 1,
+      "msg": "Slow down: wait a moment before sending more.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "rate"
+     }
+    ]
+   ]
+  },
+  {
+   "logs": [
+    [
+     "chat_refused",
+     {
+      "ch": "global",
+      "chars": 4,
+      "cid": 1,
+      "from_x": "0009000000F00002",
+      "text": "/who",
+      "why": "rate"
+     }
+    ],
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "who",
+      "from_x": "0009000000F00002",
+      "name": "Betaname",
+      "ok": false,
+      "why": "rate"
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00002",
+     {
+      "cid": 1,
+      "msg": "Slow down: wait a moment before sending more.",
+      "ok": false,
+      "type": "chat_ack",
+      "why": "rate"
+     }
+    ]
+   ]
+  },
+  null,
+  {
+   "chat_tick": {
+    "history": 0,
+    "state": 4,
+    "watch": 0
+   },
+   "logs": [],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "CRUCIBLE",
+        "n": 1
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000F00002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009000000F00003",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "PATROL: COSMODROME",
+        "n": 2
+       }
+      },
+      "type": "chat_state"
+     }
+    ],
+    [
+     "0009F10000000002",
+     {
+      "ch": {
+       "fireteam": {
+        "n": 1
+       },
+       "global": {
+        "n": 4
+       },
+       "instance": {
+        "label": "",
+        "n": 0
+       }
+      },
+      "type": "chat_state"
+     }
+    ]
+   ],
+   "tick": {
+    "jobs": 0,
+    "pushed": 0,
+    "resets": 0,
+    "signins": 0
+   }
+  },
+  {
+   "logs": [
+    [
+     "chat_cmd",
+     {
+      "args": [],
+      "ch": "global",
+      "cmd": "playtime",
+      "from_x": "0009000000F00001",
+      "name": "Alphaname",
+      "ok": true,
+      "why": null
+     }
+    ]
+   ],
+   "reqs": [],
+   "sent": [
+    [
+     "0009000000F00001",
+     {
+      "ch": "server",
+      "from": "",
+      "from_x": "",
+      "id": 103,
+      "t": 1761000175,
+      "text": "You: 0.0 h on this world (counted since 2025-10-20).",
+      "type": "chat"
+     }
+    ]
+   ]
+  },
+  {
+   "files": {
+    "playtime.json": {
+     "_comment": "CMD-1 (chat_cmd_x360.py): seconds each XUID had a notice link on this world, counted since `since`",
+     "seconds": {
+      "0009000000F00001": 11.0,
+      "0009000000F00002": 11.0,
+      "0009000000F00003": 10.0,
+      "0009F10000000002": 11.0
+     },
+     "since": "2025-10-20T22:40:00Z"
+    },
+    "titles.json": {
+     "_comment": "CMD-1 (XeniaDestiny/server/handlers/chat_cmd_x360.py): the chat titles of this world (XUID -> earned titles, the equipped one); granted only by the server, never edited by hand",
+     "accounts": {
+      "0009000000F00001": {
+       "chose": true,
+       "equipped": "alpha",
+       "have": {
+        "alpha": "2025-10-20T22:40:00Z",
+        "crota_breaker": "2025-10-20T22:41:38Z"
+       },
+       "untold": []
+      },
+      "0009000000F00002": {
+       "chose": false,
+       "equipped": "dev",
+       "have": {
+        "alpha": "2025-10-20T22:40:00Z",
+        "crota_breaker": "2025-10-20T22:41:38Z",
+        "dev": "2025-10-20T22:40:00Z"
+       },
+       "untold": []
+      },
+      "0009000000F00003": {
+       "chose": false,
+       "equipped": "crota_breaker",
+       "have": {
+        "alpha": "2025-10-20T22:40:00Z",
+        "crota_breaker": "2025-10-20T22:40:00Z"
+       },
+       "untold": []
+      },
+      "0009F10000000002": {
+       "chose": true,
+       "equipped": "dev",
+       "have": {
+        "alpha": "2025-10-20T22:40:00Z",
+        "crota_breaker": "2025-10-20T22:41:38Z",
+        "dev": "2025-10-20T22:40:00Z"
+       },
+       "untold": []
+      }
+     },
+     "alpha_seeded": "2025-10-20T22:40:00Z"
+    }
+   },
+   "logs": [],
+   "reports": [
+    {
+     "from_x": "0009000000F00001",
+     "id": "B-224050-1",
+     "kind": "bug",
+     "name": "Alphaname",
+     "pos": [
+      10.25,
+      -20.5,
+      3.12
+     ],
+     "pos_source": "where",
+     "state": "orbit",
+     "t": 1761000050.0,
+     "text": "the door does not open",
+     "utc": "2025-10-20T22:40:50Z"
+    },
+    {
+     "from_x": "0009000000F00002",
+     "id": "R-224050-2",
+     "kind": "report",
+     "name": "Betaname",
+     "pos": null,
+     "pos_source": null,
+     "state": "orbit",
+     "t": 1761000050.0,
+     "target_instance": null,
+     "target_name": "Alphaname",
+     "target_state": "orbit",
+     "target_x": "0009000000F00001",
+     "text": "spamming the chat",
+     "utc": "2025-10-20T22:40:50Z"
+    }
+   ],
+   "reqs": [],
+   "sent": []
+  }
+ ],
+ "settings_paths": true,
+ "steps": [
+  {
+   "op": "settings"
+  },
+  {
+   "doc": {
+    "raids": {
+     "CHAMBER OF FLIES": {
+      "character_ids": [],
+      "players": [
+       "0009000000F00003"
+      ]
+     }
+    }
+   },
+   "op": "raid_first"
+  },
+  {
+   "caps": [
+    "chat",
+    "titles",
+    "fireteam"
+   ],
+   "op": "connect",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "caps": [
+    "chat"
+   ],
+   "op": "connect",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "caps": [
+    "chat",
+    "titles"
+   ],
+   "op": "connect",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "pos",
+   "pos": [
+    10.25,
+    -20.5,
+    3.125
+   ],
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "op": "advance",
+   "s": 1
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help roll",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help /reset",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help mute",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help admin",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help admin",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/?",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/where",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/where",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/roll",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "fireteam",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/roll 6",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/roll 1",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/roll x",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/titles",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/titles",
+   "xuid": "0009000000F00003"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/title",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/title off",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/title alp",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/title crota",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/title dev",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "advance",
+   "s": 1
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/playtime",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/playtime betaname",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 5,
+   "op": "cmd",
+   "text": "/bug the door does not open",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 6,
+   "op": "cmd",
+   "text": "/report alphaname   spamming the chat",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/report",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/frobnicate now",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/mute alphaname 5",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/mute betaname 5",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/help",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/unmute betaname",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/say hello  everyone",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/lead",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/g hi all",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 9,
+   "op": "cmd",
+   "text": "/i nobody",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/f just me",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/reset-instance",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/cancel",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/reset someone",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "age": 10,
+   "host_id": 144,
+   "key": [
+    "activity",
+    46
+   ],
+   "members": [
+    [
+     "0009000000F00001",
+     1
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/reset-instance",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "age": 5,
+   "host_id": 145,
+   "key": [
+    "activity",
+    40
+   ],
+   "members": [
+    [
+     "0009000000F00002",
+     1
+    ],
+    [
+     "0009000000F00003",
+     2
+    ]
+   ],
+   "op": "instance"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/reset",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/where",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/give betaname 1",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "id": "dev",
+   "op": "title_set",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "id": null,
+   "op": "title_set",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "id": "alpha",
+   "op": "title_set",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "ev": {
+    "character_ids": [
+     28675
+    ],
+    "phase": "crota",
+    "players": [
+     "0009000000F00001",
+     "0009000000F00002"
+    ],
+    "raid": "Chamber of Flies"
+   },
+   "op": "raid_complete"
+  },
+  {
+   "ev": {
+    "players": [
+     "0009000000F00001"
+    ],
+    "raid": "VAULT OF GLASS"
+   },
+   "op": "raid_complete"
+  },
+  {
+   "op": "advance",
+   "s": 16
+  },
+  {
+   "op": "chat",
+   "text": "with a title",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "chat",
+   "text": "admin line",
+   "xuid": "0009F10000000002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/titles",
+   "xuid": "0009000000F00003"
+  },
+  {
+   "caps": [
+    "chat",
+    "titles"
+   ],
+   "op": "connect",
+   "xuid": "0009000000F00003"
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/who",
+   "xuid": "0009000000F00002"
+  },
+  {
+   "op": "advance",
+   "s": 61
+  },
+  {
+   "op": "tick"
+  },
+  {
+   "ch": "global",
+   "cid": 1,
+   "op": "cmd",
+   "text": "/playtime",
+   "xuid": "0009000000F00001"
+  },
+  {
+   "op": "files"
+  }
+ ],
+ "t0": 1761000000.0
+}

@@ -1,0 +1,38 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "entity_guard",
+  "about": "WF-8 (prod 20261026T124127Z): the outgoing priority pass 0x82BF1DC0 calls 0x82BF4640, which reads the slot's authoritative-data object through a datum handle freed at a bubble transfer (resolve -> NULL, fault 0x82BF46E4). The guard re-does the game's resolve in a cave before the call and skips that slot for the pass when the datum is freed. research/playtest/pt_20261027/NOTES_WF8.md, NOTES_GUARDPKG.md. Only with XDR_WF8_GUARD=on.",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "wf8_skip_guard",
+      "group": "entity_guard",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82BF20D0",
+          "orig": "48002571",
+          "new": "48736730",
+          "notes_site": "bl 0x82BF4640 -> b 0x83328800 (the cave makes the call itself and comes back to 0x82BF20D4)"
+        },
+        {
+          "addr": "0x83328800",
+          "orig": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "81630050814b00082c8affff418600587d496e70390003ff5527043e512874aa3d608348816bc8607d08383855083032816b00007d685a14554a04fe812b0030810b00107d2a49d680eb00347d694214814b00087cea50387d6a5851408200084b8c98e04b8cbddd4b8c986c",
+          "notes_site": "cave, 27 words (window 0x83328800-0x83328FFF, zero in the image, no function there): lwz r11, 80(r3) / lwz r10, 8(r11) / cmpwi cr1, r10, -1 / beq cr1, 0x83328864 / srawi r9, r10, 13 / li r8, 1023 / clrlwi r7, r9, 16 / rlwimi r8, r9, 14, 18, 21 / lis r11, 0x8348 / lwz r11, -14240(r11) / and r8, r8, r7 / slwi r8, r8, 6 / lwz r11, 0(r11) / add r11, r8, r11 / clrlwi r10, r10, 19 / lwz r9, 48(r11) / lwz r8, 16(r11) / mullw r9, r10, r9 / lwz r7, 52(r11) / add r11, r9, r8 / lwz r10, 8(r11) / and r10, r7, r10 / subf. r11, r10, r11 / bne 0x83328864 / b 0x82BF2140 / bl 0x82BF4640 / b 0x82BF20D4"
+        }
+      ],
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt_20261027/NOTES_WF8.md WF8-1..WF8-6",
+        "research/playtest/pt_20261027/wf8/test_wf8_guard.py (Unicorn: the caller 0x82BF1DC0 itself)",
+        "research/playtest/pt_20261027/wf8/verify/verify_wf8.py",
+        "research/playtest/pt_20261027/NOTES_GUARDPKG.md"
+      ],
+      "notes": "Cave 0x83328800 (27 words); 1 word at the call site. Scratch r7-r11, cr0, cr1 only; r3-r6 reach 0x82BF4640 unchanged. The cave returns into the caller's loop body (0x82BF20D4 after the call, 0x82BF2140 the next-slot path), like hitreg_grace (0x82BFC758 / 0x82BFBA2C) and map_lock_hide_nodes; brick_cap returns to an epilogue. Never together with wf8_priority_guard (WF8 P1, not shipped)."
+    }
+  ]
+}

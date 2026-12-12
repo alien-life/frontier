@@ -1,0 +1,476 @@
+{
+ "_source": "server/research/apply_live_reads.py: play/handover/arsenal_perks.json + runs/20261005T032252Z-R209-live-reads/dumps/perks_weapons.json + runs/20261006T003124Z-H104b-raid-dmg-x0.1/dumps/perks_arsenal.json (R264: 11 arsenal hashes)",
+ "perks": {
+  "count": 442,
+  "found": {
+   "2152652275": {
+    "index": 6,
+    "unlock_node": -1
+   },
+   "2152652274": {
+    "index": 7,
+    "unlock_node": -1
+   },
+   "632126377": {
+    "index": 8,
+    "unlock_node": -1
+   },
+   "632126376": {
+    "index": 9,
+    "unlock_node": -1
+   },
+   "448609668": {
+    "index": 10,
+    "unlock_node": -1
+   },
+   "448609670": {
+    "index": 12,
+    "unlock_node": -1
+   },
+   "2661061678": {
+    "index": 13,
+    "unlock_node": -1
+   },
+   "2661061679": {
+    "index": 14,
+    "unlock_node": -1
+   },
+   "139437266": {
+    "index": 18,
+    "unlock_node": -1
+   },
+   "2426858846": {
+    "index": 19,
+    "unlock_node": -1
+   },
+   "2586594178": {
+    "index": 27,
+    "unlock_node": -1
+   },
+   "765056859": {
+    "index": 40,
+    "unlock_node": -1
+   },
+   "3013100384": {
+    "index": 196,
+    "unlock_node": -1
+   },
+   "3694049353": {
+    "index": 199,
+    "unlock_node": -1
+   },
+   "2416620568": {
+    "index": 200,
+    "unlock_node": -1
+   },
+   "3410490572": {
+    "index": 206,
+    "unlock_node": -1
+   },
+   "2978872641": {
+    "index": 208,
+    "unlock_node": -1
+   },
+   "138051548": {
+    "index": 210,
+    "unlock_node": -1
+   },
+   "791068979": {
+    "index": 212,
+    "unlock_node": -1
+   },
+   "2671461052": {
+    "index": 214,
+    "unlock_node": -1
+   },
+   "4207691867": {
+    "index": 216,
+    "unlock_node": -1
+   },
+   "3300391898": {
+    "index": 237,
+    "unlock_node": -1
+   },
+   "3300391899": {
+    "index": 238,
+    "unlock_node": -1
+   },
+   "164606820": {
+    "index": 239,
+    "unlock_node": -1
+   },
+   "164606821": {
+    "index": 240,
+    "unlock_node": -1
+   },
+   "2538571519": {
+    "index": 241,
+    "unlock_node": -1
+   },
+   "1792287543": {
+    "index": 242,
+    "unlock_node": -1
+   },
+   "1453994006": {
+    "index": 243,
+    "unlock_node": -1
+   },
+   "72740311": {
+    "index": 244,
+    "unlock_node": -1
+   },
+   "284093622": {
+    "index": 245,
+    "unlock_node": -1
+   },
+   "284093623": {
+    "index": 246,
+    "unlock_node": -1
+   },
+   "3896456312": {
+    "index": 247,
+    "unlock_node": -1
+   },
+   "1334082361": {
+    "index": 248,
+    "unlock_node": -1
+   },
+   "1334082360": {
+    "index": 249,
+    "unlock_node": -1
+   },
+   "3609996527": {
+    "index": 250,
+    "unlock_node": -1
+   },
+   "824209275": {
+    "index": 251,
+    "unlock_node": -1
+   },
+   "772459603": {
+    "index": 252,
+    "unlock_node": -1
+   },
+   "2852658353": {
+    "index": 253,
+    "unlock_node": -1
+   },
+   "2852658352": {
+    "index": 254,
+    "unlock_node": -1
+   },
+   "3697933879": {
+    "index": 255,
+    "unlock_node": -1
+   },
+   "3697933878": {
+    "index": 256,
+    "unlock_node": -1
+   },
+   "3695773985": {
+    "index": 257,
+    "unlock_node": -1
+   },
+   "3435618587": {
+    "index": 258,
+    "unlock_node": -1
+   },
+   "319042915": {
+    "index": 259,
+    "unlock_node": -1
+   },
+   "319042914": {
+    "index": 260,
+    "unlock_node": -1
+   },
+   "2417835318": {
+    "index": 261,
+    "unlock_node": -1
+   },
+   "2417835319": {
+    "index": 262,
+    "unlock_node": -1
+   },
+   "3465602758": {
+    "index": 263,
+    "unlock_node": -1
+   },
+   "3888728992": {
+    "index": 264,
+    "unlock_node": -1
+   },
+   "1183516219": {
+    "index": 265,
+    "unlock_node": -1
+   },
+   "4205188814": {
+    "index": 266,
+    "unlock_node": -1
+   },
+   "127926301": {
+    "index": 267,
+    "unlock_node": -1
+   },
+   "127926300": {
+    "index": 268,
+    "unlock_node": -1
+   },
+   "1528860941": {
+    "index": 269,
+    "unlock_node": -1
+   },
+   "1528860940": {
+    "index": 270,
+    "unlock_node": -1
+   },
+   "545530572": {
+    "index": 271,
+    "unlock_node": -1
+   },
+   "2450150110": {
+    "index": 276,
+    "unlock_node": -1
+   },
+   "1632665602": {
+    "index": 286,
+    "unlock_node": -1
+   },
+   "2814215427": {
+    "index": 287,
+    "unlock_node": -1
+   },
+   "3119194123": {
+    "index": 288,
+    "unlock_node": -1
+   },
+   "3752206822": {
+    "index": 294,
+    "unlock_node": -1
+   },
+   "731752060": {
+    "index": 296,
+    "unlock_node": -1
+   },
+   "1568304667": {
+    "index": 298,
+    "unlock_node": -1
+   },
+   "824061322": {
+    "index": 300,
+    "unlock_node": -1
+   },
+   "1543923140": {
+    "index": 310,
+    "unlock_node": -1
+   },
+   "1563623317": {
+    "index": 311,
+    "unlock_node": -1
+   },
+   "3317503477": {
+    "index": 313,
+    "unlock_node": -1
+   },
+   "1863078623": {
+    "index": 319,
+    "unlock_node": -1
+   },
+   "839929915": {
+    "index": 321,
+    "unlock_node": -1
+   },
+   "3020342826": {
+    "index": 322,
+    "unlock_node": -1
+   },
+   "2425591494": {
+    "index": 331,
+    "unlock_node": -1
+   },
+   "1354958282": {
+    "index": 334,
+    "unlock_node": -1
+   },
+   "2626112550": {
+    "index": 335,
+    "unlock_node": -1
+   },
+   "2576303608": {
+    "index": 336,
+    "unlock_node": -1
+   },
+   "233596484": {
+    "index": 354,
+    "unlock_node": -1
+   },
+   "770631416": {
+    "index": 355,
+    "unlock_node": -1
+   },
+   "2179933840": {
+    "index": 357,
+    "unlock_node": -1
+   },
+   "3614988247": {
+    "index": 358,
+    "unlock_node": -1
+   },
+   "1029160485": {
+    "index": 273,
+    "unlock_node": -1
+   },
+   "1928591453": {
+    "index": 274,
+    "unlock_node": -1
+   },
+   "3297782632": {
+    "index": 275,
+    "unlock_node": -1
+   },
+   "661681055": {
+    "index": 277,
+    "unlock_node": -1
+   },
+   "1173182893": {
+    "index": 279,
+    "unlock_node": -1
+   },
+   "1706415961": {
+    "index": 280,
+    "unlock_node": -1
+   },
+   "3283108368": {
+    "index": 289,
+    "unlock_node": -1
+   },
+   "878342759": {
+    "index": 297,
+    "unlock_node": -1
+   },
+   "597127202": {
+    "index": 303,
+    "unlock_node": -1
+   },
+   "2028552052": {
+    "index": 305,
+    "unlock_node": -1
+   },
+   "192233393": {
+    "index": 307,
+    "unlock_node": -1
+   },
+   "1600125496": {
+    "index": 308,
+    "unlock_node": -1
+   },
+   "3133914358": {
+    "index": 314,
+    "unlock_node": -1
+   },
+   "1490285904": {
+    "index": 318,
+    "unlock_node": -1
+   },
+   "3052118152": {
+    "index": 323,
+    "unlock_node": -1
+   },
+   "1688301903": {
+    "index": 324,
+    "unlock_node": -1
+   },
+   "420219728": {
+    "index": 326,
+    "unlock_node": -1
+   },
+   "3911170550": {
+    "index": 327,
+    "unlock_node": -1
+   },
+   "3245550306": {
+    "index": 328,
+    "unlock_node": -1
+   },
+   "1566222180": {
+    "index": 329,
+    "unlock_node": -1
+   },
+   "4198986151": {
+    "index": 332,
+    "unlock_node": -1
+   },
+   "620583097": {
+    "index": 340,
+    "unlock_node": -1
+   },
+   "2201881340": {
+    "index": 347,
+    "unlock_node": -1
+   },
+   "1275958706": {
+    "index": 351,
+    "unlock_node": -1
+   },
+   "1734842522": {
+    "index": 352,
+    "unlock_node": -1
+   },
+   "808857588": {
+    "index": 353,
+    "unlock_node": -1
+   },
+   "2784842908": {
+    "index": 356,
+    "unlock_node": -1
+   },
+   "3076531258": {
+    "index": 360,
+    "unlock_node": -1
+   },
+   "2921300479": {
+    "index": 16,
+    "unlock_node": -1
+   },
+   "1047916330": {
+    "index": 17,
+    "unlock_node": -1
+   },
+   "3821972036": {
+    "index": 197,
+    "unlock_node": -1
+   },
+   "2289894117": {
+    "index": 198,
+    "unlock_node": -1
+   },
+   "1316249427": {
+    "index": 201,
+    "unlock_node": -1
+   },
+   "2682002320": {
+    "index": 207,
+    "unlock_node": -1
+   },
+   "2070475581": {
+    "index": 209,
+    "unlock_node": -1
+   },
+   "2908652391": {
+    "index": 211,
+    "unlock_node": -1
+   },
+   "267340957": {
+    "index": 213,
+    "unlock_node": -1
+   },
+   "1379106954": {
+    "index": 215,
+    "unlock_node": -1
+   },
+   "40760096": {
+    "index": 217,
+    "unlock_node": -1
+   }
+  }
+ }
+}

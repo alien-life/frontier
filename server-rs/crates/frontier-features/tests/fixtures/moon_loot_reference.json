@@ -1,0 +1,490 @@
+{
+ "config": {
+  "scenario": "moon_patrols_1",
+  "nodes": {
+   "enabled": true,
+   "table": "moon_spinmetal_node",
+   "per_day": 3,
+   "respawn_s": 240
+  },
+  "chests": {
+   "enabled": true,
+   "table": "moon_chest",
+   "table_mc": "moon_chest_mc",
+   "per_bubble": 2,
+   "mc_per_bubble": 1,
+   "per_day": 2
+  },
+  "golden": {
+   "enabled": true,
+   "incident": 661,
+   "tables": [
+    "moon_gold_chest",
+    "moon_gold_chest_spin"
+   ]
+  },
+  "elite": {
+   "enabled": true,
+   "chance": 0.05,
+   "table": "moon_elite_spinmetal",
+   "scenarios": [
+    "moon_",
+    "act_moon_"
+   ]
+  },
+  "reset_hour_utc": 17,
+  "enabled": true
+ },
+ "positions": [
+  {
+   "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c3a9274cc39f9efa40d3be7700000",
+   "pos": [
+    -338.3070068359375,
+    -319.24200439453125,
+    6.617000102996826
+   ],
+   "slot": [
+    1,
+    "75F178C1/4/0",
+    "node"
+   ]
+  },
+  {
+   "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c3a87efac3a0a7f040d224dd00000",
+   "pos": [
+    -336.99200439453125,
+    -321.31201171875,
+    6.566999912261963
+   ],
+   "slot": [
+    1,
+    "75F178C1/4/0",
+    "node"
+   ]
+  },
+  {
+   "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c37fed0ec3e811ec41ba3d7100000",
+   "pos": [
+    -255.92599487304688,
+    -464.1400146484375,
+    23.280000686645508
+   ],
+   "slot": [
+    1,
+    "E914AED7/4/3",
+    "chest"
+   ]
+  },
+  {
+   "hex": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000041440000c22200004070000000000",
+   "pos": [
+    12.25,
+    -40.5,
+    3.75
+   ],
+   "slot": null
+  },
+  {
+   "hex": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007fc00000000000000000000000000",
+   "pos": null,
+   "slot": null
+  },
+  {
+   "hex": "0000000000000000000000000000000000000000",
+   "pos": null,
+   "slot": null
+  }
+ ],
+ "yellow": [
+  [
+   "fallen_vandal_major",
+   "25211ADD/1/100",
+   true,
+   "label suffix"
+  ],
+  [
+   "fallen_vandal_major",
+   "25211ADD/1/101",
+   true,
+   "label suffix"
+  ],
+  [
+   "fallen_vandal_major",
+   "FFFFFFFF/1/1",
+   true,
+   "label suffix"
+  ],
+  [
+   "fallen_vandal_major",
+   null,
+   true,
+   "label suffix"
+  ],
+  [
+   "fallen_vandal",
+   "25211ADD/1/100",
+   false,
+   "squad census: mixed"
+  ],
+  [
+   "fallen_vandal",
+   "25211ADD/1/101",
+   false,
+   "squad census: red"
+  ],
+  [
+   "fallen_vandal",
+   "FFFFFFFF/1/1",
+   false,
+   "base label, a squad the census does not list"
+  ],
+  [
+   "fallen_vandal",
+   null,
+   false,
+   "base label, no squad claimed the kill"
+  ],
+  [
+   "fallen_dreg",
+   "25211ADD/1/100",
+   false,
+   "squad census: red"
+  ],
+  [
+   "fallen_dreg",
+   "25211ADD/1/101",
+   false,
+   "squad census: red"
+  ],
+  [
+   "fallen_dreg",
+   "FFFFFFFF/1/1",
+   false,
+   "base label, a squad the census does not list"
+  ],
+  [
+   "fallen_dreg",
+   null,
+   false,
+   "base label, no squad claimed the kill"
+  ],
+  [
+   null,
+   "25211ADD/1/100",
+   false,
+   "squad census: mixed, unknown unit label"
+  ],
+  [
+   null,
+   "25211ADD/1/101",
+   false,
+   "squad census: mixed, unknown unit label"
+  ],
+  [
+   null,
+   "FFFFFFFF/1/1",
+   false,
+   "no known unit label"
+  ],
+  [
+   null,
+   null,
+   false,
+   "no known unit label"
+  ],
+  [
+   "hive_knight",
+   "25211ADD/1/100",
+   false,
+   "the claimed squad holds no hive_knight (the kill paired with another squad's fall)"
+  ],
+  [
+   "hive_knight",
+   "25211ADD/1/101",
+   false,
+   "the claimed squad holds no hive_knight (the kill paired with another squad's fall)"
+  ],
+  [
+   "hive_knight",
+   "FFFFFFFF/1/1",
+   false,
+   "base label, a squad the census does not list"
+  ],
+  [
+   "hive_knight",
+   null,
+   false,
+   "base label, no squad claimed the kill"
+  ]
+ ],
+ "weekly": [
+  [
+   1761670000.0,
+   1761066000
+  ],
+  [
+   1761955120.0,
+   1761670800
+  ],
+  [
+   1700000000.5,
+   1699981200
+  ],
+  [
+   1761670800.0,
+   1761670800
+  ]
+ ],
+ "pays": [
+  [
+   "node",
+   "75F178C1/4/0",
+   true,
+   [
+    "moon_spinmetal_node"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 1,
+    "chests": 0,
+    "opened": {},
+    "gold": {}
+   }
+  ],
+  [
+   "node",
+   "75F178C1/4/0",
+   true,
+   [
+    "moon_spinmetal_node"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 2,
+    "chests": 0,
+    "opened": {},
+    "gold": {}
+   }
+  ],
+  [
+   "node",
+   "75F178C1/4/0",
+   true,
+   [
+    "moon_spinmetal_node"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 0,
+    "opened": {},
+    "gold": {}
+   }
+  ],
+  [
+   "node",
+   "75F178C1/4/0",
+   false,
+   [],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 0,
+    "opened": {},
+    "gold": {}
+   }
+  ],
+  [
+   "chest",
+   "E914AED7/4/3",
+   true,
+   [
+    "moon_chest"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 1,
+    "opened": {
+     "E914AED7/4/3": 1761584400
+    },
+    "gold": {}
+   }
+  ],
+  [
+   "chest",
+   "E914AED7/4/3",
+   false,
+   [],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 1,
+    "opened": {
+     "E914AED7/4/3": 1761584400
+    },
+    "gold": {}
+   }
+  ],
+  [
+   "chest_mc",
+   "E914AED7/4/0",
+   true,
+   [
+    "moon_chest_mc"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 2,
+    "opened": {
+     "E914AED7/4/3": 1761584400,
+     "E914AED7/4/0": 1761584400
+    },
+    "gold": {}
+   }
+  ],
+  [
+   "chest",
+   null,
+   false,
+   [],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 2,
+    "opened": {
+     "E914AED7/4/3": 1761584400,
+     "E914AED7/4/0": 1761584400
+    },
+    "gold": {}
+   }
+  ],
+  [
+   "golden",
+   null,
+   true,
+   [
+    "moon_gold_chest",
+    "moon_gold_chest_spin"
+   ],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 2,
+    "opened": {
+     "E914AED7/4/3": 1761584400,
+     "E914AED7/4/0": 1761584400
+    },
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1761066000
+    }
+   }
+  ],
+  [
+   "golden",
+   null,
+   false,
+   [],
+   {
+    "day": 1761584400,
+    "nodes": 3,
+    "chests": 2,
+    "opened": {
+     "E914AED7/4/3": 1761584400,
+     "E914AED7/4/0": 1761584400
+    },
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1761066000
+    }
+   }
+  ],
+  [
+   "day",
+   null,
+   null,
+   null
+  ],
+  [
+   "node",
+   "75F178C1/4/0",
+   true,
+   [
+    "moon_spinmetal_node"
+   ],
+   {
+    "day": 1761670800,
+    "nodes": 1,
+    "chests": 0,
+    "opened": {},
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1761066000
+    }
+   }
+  ],
+  [
+   "chest",
+   "E914AED7/4/3",
+   true,
+   [
+    "moon_chest"
+   ],
+   {
+    "day": 1761670800,
+    "nodes": 1,
+    "chests": 1,
+    "opened": {
+     "E914AED7/4/3": 1761670800
+    },
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1761066000
+    }
+   }
+  ],
+  [
+   "golden",
+   null,
+   true,
+   [
+    "moon_gold_chest",
+    "moon_gold_chest_spin"
+   ],
+   {
+    "day": 1761670800,
+    "nodes": 1,
+    "chests": 1,
+    "opened": {
+     "E914AED7/4/3": 1761670800
+    },
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1761670800
+    }
+   }
+  ],
+  [
+   "week",
+   null,
+   null,
+   null
+  ],
+  [
+   "golden",
+   null,
+   true,
+   [
+    "moon_gold_chest",
+    "moon_gold_chest_spin"
+   ],
+   {
+    "day": 1762275600,
+    "nodes": 0,
+    "chests": 0,
+    "opened": {},
+    "gold": {
+     "moon_patrols_1:pos:12,-40,4": 1762275600
+    }
+   }
+  ]
+ ],
+ "clock0": 1761670000.0
+}

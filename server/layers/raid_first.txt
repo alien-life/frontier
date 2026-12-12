@@ -1,0 +1,9 @@
+# RF-1 RAID WORLD FIRST (the user, 2026-10-25: "let's give everyone in the instance - the first people to complete the raid - a special emblem"
+# / "Let's give them Alchemist Cast"). handlers/raid_first_x360.py: the first clear of the Chamber of Flies on this world (Crota's death,
+# instance_beacon_x360's raid_complete) gives every member of the instance Alchemist Cast (1626, Rare emblem): owed in raid_first_<world>.json
+# next to the world's account file, handed over on each member's own world link (the emblem bucket, or LOST ITEMS when it is full; an offline
+# member at the next login). Once per world. The shader vendor's offer of it is refused (econ_vendor_x360 `reserved`, econ.txt loads it).
+# Tests: server/tests/test_raid_first.py.
+bap-gateway.xdr_handlers+=["raid_first_x360.py"]
+bap-gateway.xdr_raid_first={"enabled": true, "item": 1626, "raids": ["CHAMBER OF FLIES"]}
+bap-gateway.xdr_vendor_reserved={"items": [1626]}

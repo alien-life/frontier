@@ -1,0 +1,56 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the play pokes of play_x360.sh (group play; the words are the same ones XDR_POKE applies)",
+  "default_on": true,
+  "patches": [
+    {
+      "name": "preview_every_worn_item",
+      "group": "play",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x831C5B94",
+          "orig": "419A0060",
+          "new": "60000000"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/scripts/run_preview_patch_x360.py 12/12"
+      ],
+      "notes": "The character screen shows every worn item (a conditional skip becomes a nop).",
+      "from": {
+        "platform": "ps3",
+        "patch": "Preview: every worn item (play default #27)",
+        "addr": "0xB66274"
+      }
+    },
+    {
+      "name": "weapons_full_ammo",
+      "group": "play",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x83206D68",
+          "orig": "FC2B602E",
+          "new": "FC200090"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "research/scripts/run_ammo_patch_x360.py 16/16"
+      ],
+      "notes": "Weapons start with full magazines (the second fsel of the clamp becomes fmr f1,f0).",
+      "from": {
+        "platform": "ps3",
+        "patch": "Weapons start with full ammunition (play default #21)",
+        "addr": "0xBE6998"
+      }
+    }
+  ]
+}

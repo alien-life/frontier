@@ -1,0 +1,10 @@
+# SP4 per-player loot (research/playtest/pt_20261020/PLAN_SP.md SP4, NOTES_SP4.md; the user's staging playtest 2026-10-20: "only fireteam
+# leaders get rewards ... everyone needs their own loot rolls"). Every member of a shared instance rolls its OWN loot:
+#   fodder kill   the killer's roll + one roll for every other member in the squad's bubble (no experience: kill XP stays the killer's)
+#   boss squad    (its own table is a boss table: "legendary" / "boss") one full roll for every member of the instance, wherever they are
+#   beat tables   without "loot_to" (Walker, patrol missions, the Devils' Lair Walker / Sepiks / end, the Earth mission ends): every member
+#   income        the Cosmodrome's public event / patrol mission / boss income rows: every member (cosmo_roam_x360 share_cids)
+# Chests stay the opener's (the gold chests post to the opener; the Vault's chest beats say loot_to "self"). Caps stay per character.
+# Ship value: true (= activityhost.LOOT_SHARE_SHIP). Off: drop this layer (default in code: false = the killer / the beat's link alone).
+bap-gateway.ah_loot_share=true
+bap-gateway.xdr_handlers+=["loot_share_x360.py"]

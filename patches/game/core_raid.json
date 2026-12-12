@@ -1,0 +1,38 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "core",
+  "about": "client patches converted from the raid pokes of play_x360.sh (group raid; the words are the same ones XDR_POKE applies)",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "orbit_no_min_fireteam",
+      "group": "raid",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82724DA0",
+          "orig": "81630000",
+          "new": "38600000"
+        },
+        {
+          "addr": "0x82724DA4",
+          "orig": "806B0004",
+          "new": "4E800020"
+        }
+      ],
+      "status": "VERIFIED",
+      "evidence": [
+        "tools/vog360/run_orbit_minplayers_x360.py 7/7"
+      ],
+      "notes": "The minimum-fireteam-size getter returns 0, so the Venus launch screen does not say 'not enough players'.",
+      "from": {
+        "platform": "ps3",
+        "patch": "Orbit launch: no minimum fireteam size (#17)",
+        "addr": "0x40B928"
+      }
+    }
+  ]
+}

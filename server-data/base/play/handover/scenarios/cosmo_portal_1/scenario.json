@@ -1,0 +1,5 @@
+{"_about": "The Devils' Lair strike, merged 2026-10-03 by tester-1 from runs/_handover_B/scenarios/cosmo_portal_1/ (tester-2, F552: launch of index 234, start bubble 14) and runs/_handover_A/scenarios/a5/ (tester-1, F554: start bubble 20 under index 40). Same scenario checksum 60BF1A22 in both dumps; transition.json is tester-2's (taken during a launch of 234). Start bubble 20 (handle 160) = the Rocketyard, the strike's own start (research F420); it is public as shipped, so the private-bubble patch is needed solo. Handle 112 (bubble 14, private, also verified) is the alternative. The director shows the strike with character flag 106 and account flag-b 12 (F552), and its LAUNCH sends index 234.",
+ "name": "cosmo_portal_1",
+ "activities": [5, 6, 234],
+ "start_bubble": 160,
+ "time_of_day": 0.55}

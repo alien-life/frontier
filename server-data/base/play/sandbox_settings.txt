@@ -1,0 +1,3 @@
+# Sandbox settings of play sessions, read after server_settings.txt (orchestrator, 2026-10-03).
+# Lights on and gate open in the first hall inside the Wall (see play/sandbox_play.json).
+bap-gateway.ah_sandbox_file="play/sandbox_play.json"

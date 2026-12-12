@@ -1,0 +1,439 @@
+{
+ "_comment": [
+  "Live rule table: edit and save, the server reloads it on the next request. Format: README.md. First matching rule wins.",
+  "Rules marked UNVERIFIED encode protocol knowledge from neighbouring builds (research/ARCHITECTURE.md), not from bytes of our client."
+ ],
+ "defaults": {
+  "http": {
+   "respond": {
+    "status": 404,
+    "headers": {
+     "Content-Type": "text/plain"
+    },
+    "body": ""
+   }
+  },
+  "tcp": "silence",
+  "udp": "silence",
+  "bap": "silence",
+  "connect": "silence",
+  "dns": {
+   "respond": {
+    "ip": null
+   }
+  }
+ },
+ "rules": [
+  {
+   "name": "signon",
+   "match": {
+    "proto": "http",
+    "path_regex": "(?i)/SignOn"
+   },
+   "handler": "handlers/signon.py:handle",
+   "_note": "Sign-on reply = handlers/signon.json (fields 1, 2) plus top-level field 4 built from these settings: {1: config_id, 2: config_version, 3: Engine Configuration {1: {2: manifest URL, 3: GUID}, 5: {7, 8, 9: time-outs ms}}} (client side: game/CONNECT_STATES.md 4.1). manifest_url auto = http://<Host header of the SignOn request><manifest_path>; manifest_guid auto = field 5 of the manifest file. engine_config false = send no field 4 (the client then stops with 0x7C after the lobby unless patched). No field 10 is sent.",
+   "settings": {
+    "engine_config": true,
+    "manifest_url": "auto",
+    "manifest_path": "/content_manifest/manifest_en.pb",
+    "manifest_guid": "auto",
+    "manifest_file": null,
+    "timeouts_ms": [10000, 30000, 60000],
+    "config_id": 1,
+    "config_version": 1
+   }
+  },
+  {
+   "name": "content-manifest",
+   "_note": "The client's GET of the manifest URL from the sign-on reply (path match, any query string). Serves game/manifest/manifest_en.pb (game-modding's tools/make_manifest.py: 160 list-3 entries for the disc's neutral + English packages, 8565 bytes) with no signature header: the run needs the client's signature check off (patch 'Content manifest: no signature check' or PINE w8 0x179D5F4 0). The GUID served is the one of the newest sign-on reply (field 5 is replaced if the file's differs). content_id null = as in the file (0xA0000001); set e.g. \"0xD00000BB\" to rewrite list-3 field 1 of every entry. A missing or undecodable file is logged as manifest_error and answered 503.",
+   "match": {
+    "proto": "http",
+    "method": "GET",
+    "path": "/content_manifest/*"
+   },
+   "handler": "handlers/manifest.py:handle",
+   "settings": {
+    "manifest_file": null,
+    "guid": "signon",
+    "content_id": null,
+    "content_type": "text/plain"
+   }
+  },
+  {
+   "name": "demonware-auth",
+   "_note": "Demonware cross-auth POST .../auth/ (bdAuthPS3). Reply format from the client's own code (research/demonware_auth.md, corrected by the H9b run): auth_task must be 19 and code 700 (0x2bc), both compared literally by handleReply; the ticket magic is read from game/EBOOT.elf at runtime. Settings vary code/sizes/ticket bytes.",
+   "match": {
+    "proto": "http",
+    "path_regex": "(?i)/auth/"
+   },
+   "handler": "handlers/auth.py:handle",
+   "settings": {
+    "code": 700,
+    "server_ticket_size": 128,
+    "client_ticket_size": 145,
+    "iv_seed": "echo",
+    "auth_task": 19
+   }
+  },
+  {
+   "name": "demonware-lobby",
+   "_note": "Demonware lobby (LSG) connection on raw TCP 3074 (panther-ps3-lobby.<env>.demonware.net): 28-byte hello -> server_header_ack -> client_auth -> server_auth_done -> AES-CBC + HMAC-SHA1 records. Handshake, key derivation and record layout were checked by running the client's own code on this handler (research/run_lobby_code.py, research/demonware_lobby.md). The handler only takes connections whose first bytes are the hello (c8 00 00 00); anything else on 3074 falls through. stop_after: null = full handshake and replies; \"header_ack\" = answer the hello only (H10); \"auth_done\" = handshake only, records decoded but not answered. default_reply answers every service call with 'success, no results' - UNVERIFIED per service; add entries to replies ({service, task, mode: empty_success|results|error|raw|silence, ...}) as calls are identified.",
+   "match": {
+    "transport": "tcp",
+    "proto": "raw",
+    "port": 3074
+   },
+   "handler": "handlers/lobby.py:handle",
+   "settings": {
+    "protocol": 210,
+    "connection_id": 1,
+    "server_nonce_hex": null,
+    "session_key_hex": null,
+    "stop_after": null,
+    "auth_result": "done",
+    "default_reply": {
+     "mode": "empty_success"
+    },
+    "session_id_reply": true,
+    "session_id_hex": null,
+    "replies": []
+   }
+  },
+  {
+   "name": "bap-gateway",
+   "_note": "BAP gateway (the address handed out in the sign-on reply, 198.19.0.1:7500 by default; any stream that starts with a BAP frame is routed here by the server core). handlers/bap.py answers the client's sign-in: 0x19 hello -> 0x1A with the CBC+HMAC envelope carrying the AES-128-GCM key and base nonce, then 0x79 -> 0x7A, 0x12E -> 0x12F and the 0xFA -> 0xFB keep-alive; every client frame is decrypted and logged (bap_message). The envelope keys are the sign-on reply's fields 2.2/2.3: handlers/signon.py registers them under the token (field 2.4) and this handler looks them up by the token in the hello, so changing handlers/signon.json needs no change here; envelope_aes_key_hex / envelope_hmac_key_hex pin them instead. WorldServer (0x0A requests, 0x0C subscribes) is answered by sre_server/worldserver.py behind this handler: every request is decoded with tools/ws_codec.py into the log (ws_request) and 503 login, the family-4 subscribe (0x0D + 0x7B account snapshot), 206, 701, 501 (character creation), 504, 702, 104, 505 and 105 are answered, pushes before replies (ws_push, ws_reply; inferred shapes carry inferred: true). The ws_* settings below steer it (ws_replies: per message number a mode or 'silence'; ws_stop_after: '503' | 'subscribe' | '206' | '701' | a message number). Accounts live in sre_server/gamestate.py for the server process; ws_persist keeps them in ws_state_file (default server/state/accounts.json) across runs. Orbit requests answered here: 0x17 -> 0x18 (account id per platform id), 0x12 -> 0x13 (client config), 0x10 -> 0x11 (where the activity host is: ah_address / ah_port), a family-2 subscribe -> 0x0D + empty snapshot. ACTIVITY HOST: a connection whose hello has kind 2 is the host link (role auto) and is served by sre_server/activityhost.py: 0x06 -> 0x07 (host id), join_request -> join_result, entity_slots_allocated, replicate_membership, global_activity_state (ah_scenario, ah_bubble_count / ah_bubble_state(s): guesses for 1.00), world_globals_state; request_state_refresh -> membership delta, activity state, world globals and, when ah_sensors_file names a tools/sensor_dump.py output of the scenario, the sensor snapshot (authority over the bubble the client named + rows for its slots + Lifetime state ah_lifetime_state), followed ah_spawn_delay s later by a Lifetime delta with ah_spawn_state; an idle sensor_auth_update whenever the server has sent nothing for ah_tick_interval s; ah_authority=grant sends a table-only authority grant instead; ah_stop_after / ah_skip name steps (hello, manager_reply, join_result, entity_slots, membership, activity_state, world_globals, authority, refresh, snapshot, spawn, tick). DEFAULTS FOR A NEW CHARACTER (round 11, from runs H19-H20b): ws_character_unlocks {489: 2} makes the opening / first-mission story entry pending (the client launches activity 126 by itself), ws_account_unlocks_b {165-167: 2} are the licence nodes without which the launch ends in hub reason 22; the family-0 subscribe gets a peer snapshot (ws_family0); the character stays logged in across 505 (ws_logout_keeps_character); hooks, off by default: ws_all_activities, ws_story_flags, ws_mission_end, ah_scenario_file. REPLY ORDER: the client takes a response only for its oldest open request, so after a request that gets no response (bap_request_unanswered) replies to later requests are held (bap_reply_held); ordered_replies=false restores the old behaviour. Requests the engines have no answer for get default_reply = no answer. replies: [{msg, ws_message, mode: ok|silence, response_msg, status, payload_hex, encrypt}]. Checked against the client's own code (research/run_bap_code.py, research/bap_signin.md; WorldServer: research/run_ws_code.py, research/worldserver.md; activity host: research/run_ah_code.py, research/activity_host.md); sign-in, login and character creation were done by the running game in runs H14 and H16. This rule replaces the two UNVERIFIED-bap-* rules, which encoded other builds (1.00 has no 30/31 pair, and its echo reply is a header-only 0xFB).",
+   "match": {
+    "proto": "bap"
+   },
+   "handler": "handlers/bap.py:handle",
+   "settings": {
+    "envelope_aes_key_hex": null,
+    "envelope_hmac_key_hex": null,
+    "unknown_token": "latest",
+    "gcm_key_hex": null,
+    "gcm_nonce_hex": null,
+    "encrypt_replies": true,
+    "stop_after": null,
+    "replies": [],
+    "default_reply": {
+     "mode": "silence"
+    },
+    "ws_enabled": true,
+    "ws_login_code": 0,
+    "ws_account_id": "auto",
+    "ws_send_account_snapshot": true,
+    "ws_keep_profile": true,
+    "ws_character_unlocks": {
+     "489": 2
+    },
+    "ws_story_flags": {},
+    "ws_account_unlocks": {},
+    "ws_account_unlocks_b": {
+     "165": 2,
+     "166": 2,
+     "167": 2
+    },
+    "ws_all_activities": false,
+    "ws_new_account_done": false,
+    "ws_activity_record": null,
+    "ws_family0": "peer",
+    "ws_logout_keeps_character": true,
+    "ws_mission_end": null,
+    "ws_206_body": "code",
+    "ws_status_value": "version",
+    "ws_account_settings_seed": null,
+    "ws_subclass_unlock": "fresh",
+    "ws_subclass_grid_rows": {},
+    "ws_family2_others": true,
+    "ws_arsenal_file": "game/arsenal.json",
+    "ws_customization_file": null,
+    "ws_perk_index_file": "play/handover/arsenal_perks.json",
+    "ws_consumables_bucket": 1,
+    "ws_item_consume": true,
+    "ws_item_discard": false,
+    "ws_dismantle_tables": "dismantle",
+    "ws_materials_bucket": 5,
+    "ws_item_transfer": false,
+    "ws_vault_buckets": null,
+    "ws_transfer_item_object": true,
+    "ws_one_exotic_armour": false,
+    "ws_one_exotic_weapon": true,
+    "ws_vendor_file": null,
+    "ws_vendor_seed": "dump",
+    "ws_decrypt_rewards": "arsenal",
+    "ws_sell_glimmer": 0,
+    "ws_universe_nodes": {},
+    "ws_vendor_unlocks": null,
+    "ws_talent_grids_file": null,
+    "ws_node_modifier_words": true,
+    "ws_build_nodes": "none",
+    "ws_item_grids": "exotic",
+    "ws_weapon_grids_file": "game/weapon_grids.json",
+    "ws_weapon_perks": true,
+    "ws_weapon_def_stats": true,
+    "ws_xp_mirror_progressions": [110],
+    "ws_min_level": null,
+    "ws_activity_record_auto": false,
+    "ws_ammo_fractions": null,
+    "ws_shader_dyes": false,
+    "ws_shader_dyes_file": "server/shader_dyes.json",
+    "ws_dye_override": null,
+    "ws_dye_slots": [1, 2, 3, 4, 5],
+    "ws_peer_progress_self": null,
+    "ws_synthesis_grant": null,
+    "ws_synthesis_grant_bucket": 1,
+    "ws_synthesis_cooldown": null,
+    "ws_synthesis_boosts": null,
+    "ws_universe_flags": null,
+    "ws_level_stat_override": null,
+    "ws_peer_level_min": null,
+    "ws_item_stats_file": null,
+    "ws_custom_items_file": null,
+    "ws_stat_roles": null,
+    "ws_family2_self": null,
+    "ws_progression_override": null,
+    "ws_record_progressions": {"40": [119]},
+    "ws_character_first": false,
+    "ws_ammo_stock": null,
+    "ws_family2_activity": "none",
+    "ws_family7": true,
+    "ws_character_location": null,
+    "ws_summary_gear": "level",
+    "ws_status_shape": "pair",
+    "ws_replies": {},
+    "ws_table_file": "game/ws_table.json",
+    "ws_unknown_reply": "zero",
+    "ws_level_progression": "auto",
+    "ws_start_xp": 0,
+    "ws_xp_curve_file": null,
+    "ws_level_steps": null,
+    "ws_character_stats": null,
+    "ws_item_refuse_code": 4,
+    "ws_stop_after": null,
+    "ws_persist": false,
+    "ws_state_file": null,
+    "ws_empty_snapshot_families": [
+     2
+    ],
+    "ordered_replies": true,
+    "acct_id_reply": true,
+    "acct_id_unknown": "derive",
+    "client_config_reply": true,
+    "client_config_version": 1,
+    "client_config_hex": null,
+    "role": "auto",
+    "ws_loadout": null,
+    "ws_loadout_apply": "new",
+    "ws_loadout_file": null,
+    "ws_item_catalog_file": null,
+    "ws_peer_equipped_file": null,
+    "ws_poll_interval": 1.0,
+    "ws_loot_file": null,
+    "ws_loot_tables": null,
+    "ws_loot_triggers": null,
+    "ws_loot_trigger_file": "runs/_handover_{slot}/loot_trigger.json",
+    "ws_loot_squads": null,
+    "ws_loot_kinds": null,
+    "ws_loot_seed": null,
+    "ah_enabled": true,
+    "ah_address": "198.19.0.2",
+    "ah_port": 7600,
+    "ah_host_id": "auto",
+    "ah_host_name": "destiny_re_local_host",
+    "ah_scenario": null,
+    "ah_bubble_count": null,
+    "ah_bubble_state": 0,
+    "ah_bubble_states": null,
+    "ah_shared_instance": false,
+    "ah_member_timeout": 75.0,
+    "ah_shared_poll": 0.25,
+    "ah_entity_slots_per_member": 4096,
+    "ah_follow_instance_activity": true,
+    "ah_shared_claims": "solo_bubble",
+    "ah_reservations": false,
+    "ah_reservation_ttl": 90.0,
+    "ah_reservation_masks": "present",
+    "ah_shared_promote": "holder",
+    "ah_kill_credit": "killer",
+    "ah_scenarios_dir": "runs/_handover_{slot}/scenarios",
+    "ah_unknown_start_bubble": 0,
+    "ah_scenario_by_activity": {"40": "cosmo_patrols_1", "126": "act_cosmo_m0_highway"},
+    "ah_activity_variants": null,
+    "ah_scenario_file": "runs/_handover_{slot}/transition.json",
+    "ah_activity_checksum": null,
+    "ah_family_checksum": 0,
+    "ah_start_bubble": 112,
+    "ah_bubble_ack": true,
+    "ah_membership_rows": null,
+    "ah_activity_index": "request",
+    "ah_epoch": 1,
+    "ah_entity_slots": "all",
+    "ah_entity_index_grants": true,
+    "ah_claim_abandoned": false,
+    "ah_index_reuse_delay": 60.0,
+    "ah_abdicate_regrant": true,
+    "ah_claim_abdicated": false,
+    "ah_join_result": 0,
+    "ah_keepalive_ms": 2000,
+    "ah_world_tick_ms": 100.0,
+    "ah_authority": "auto",
+    "ah_sensors_file": "runs/_handover_{slot}/sensors_b{bubble}.json",
+    "ah_lifetime_state": 4,
+    "ah_spawn_delay": 10,
+    "ah_spawn_state": 3,
+    "ah_snapshot_without_bubble": false,
+    "ah_on_leave": "keep",
+    "ah_placement_cap": null,
+    "ah_beat_rows_as_sent": false,
+    "ah_lifetime_joinable": false,
+    "ah_on_leave_held_only": false,
+    "ah_unit_budget": 0,
+    "ah_client_unit_cap": 40,
+    "ah_spawn_make_room": false,
+    "ah_snapshot_wait": 3.0,
+    "ah_sense_log": "auto",
+    "ah_spire_actor_death": false,
+    "ah_player_sensor": true,
+    "ah_rows": [],
+    "ah_rows_file": null,
+    "ah_relay_client_data": "transfer",
+    "ah_script_file": null,
+    "ah_script": null,
+    "ah_beat_delay": 0.5,
+    "ah_incidents_file": null,
+    "ah_death_window": 1.0,
+    "ah_late_claim_window": 10.0,
+    "ah_host_change_window": 10.0,
+    "ah_loot_needs_incident": true,
+    "ah_arm_triggers": false,
+    "ah_sandbox_file": null,
+    "sandbox_control_dir": "{run}/server/control",
+    "sandbox_poll_interval": 0.5,
+    "sandbox_command_timeout": 30.0,
+    "ah_time_of_day": null,
+    "ah_server_time": null,
+    "ah_transfer": null,
+    "ah_transfer_file": null,
+    "ah_poll_interval": 1.0,
+    "ah_tick_interval": 3.0,
+    "ah_stop_after": null,
+    "ah_skip": []
+   }
+  },
+  {
+   "name": "demonware-discovery",
+   "_note": "Demonware IP discovery (1e vv vv) and NAT-type discovery (14 vv vv rr), to any address: test 3 goes to settings.secondary_ip. Formats from the client's own code (server/research/decomp); not yet shown to the running game. Settings are documented at the top of handlers/stun.py.",
+   "match": {
+    "transport": "udp",
+    "proto": "raw",
+    "regex": "^(\\x1e..|\\x14...)\\Z"
+   },
+   "handler": "handlers/stun.py:handle",
+   "settings": {
+    "nat_type": "open",
+    "public_ip": "auto",
+    "public_port": "source",
+    "secondary_ip": "198.19.0.2",
+    "secondary_port": 3074,
+    "open_reply_port": 3075,
+    "answer_ip_discovery": true,
+    "ip_reply_version": "echo"
+   }
+  },
+  {
+   "name": "demonware-nat-keepalive",
+   "_note": "bdNATTravClient keep-alive to the introducer every 15s (type 0x0e, 29 bytes); the client expects no reply (FINDINGS F78). Matched here only so it is not logged as nat_discovery_unknown_format.",
+   "match": {
+    "transport": "udp",
+    "proto": "raw",
+    "prefix_hex": "0e02"
+   },
+   "action": "silence"
+  },
+  {
+   "name": "ssdp-msearch-no-igd",
+   "_note": "UPnP gateway search (M-SEARCH for WANIPConnection/WANPPPConnection). Left unanswered on purpose: 'no UPnP gateway on this network'. The client then goes on to IP/NAT discovery (observed, F39). Emulating a gateway is not implemented.",
+   "match": {
+    "transport": "udp",
+    "port": 1900,
+    "prefix": "M-SEARCH"
+   },
+   "action": "silence"
+  },
+  {
+   "name": "nat-discovery-by-hostname",
+   "match": {
+    "transport": "udp",
+    "proto": "raw",
+    "host": "*stun*"
+   },
+   "handler": "handlers/stun.py:handle",
+   "_note": "Anything else sent to a *stun* host: logged as nat_discovery_unknown_format, not answered."
+  },
+  {
+   "name": "nat-discovery-stun-ports",
+   "match": {
+    "transport": "udp",
+    "proto": "raw",
+    "port": [
+     3478,
+     3479
+    ]
+   },
+   "handler": "handlers/stun.py:handle"
+  },
+  {
+   "name": "example-http-canned",
+   "enabled": false,
+   "match": {
+    "proto": "http",
+    "host": "*.example.invalid",
+    "method": "GET",
+    "path": "/hello*"
+   },
+   "respond": {
+    "status": 200,
+    "headers": {
+     "Content-Type": "application/json"
+    },
+    "json": {
+     "hello": "guardian"
+    }
+   }
+  },
+  {
+   "name": "example-handler",
+   "enabled": false,
+   "match": {
+    "proto": "http",
+    "path": "/handler/*"
+   },
+   "handler": "handlers/example.py:handle"
+  },
+  {
+   "name": "example-raw-prefix",
+   "enabled": false,
+   "match": {
+    "transport": "tcp",
+    "proto": "raw",
+    "port": 7777,
+    "prefix_hex": "0001"
+   },
+   "respond": {
+    "hex": "00 01 ff ff"
+   }
+  },
+  {
+   "name": "example-udp",
+   "enabled": false,
+   "match": {
+    "transport": "udp",
+    "port": 3074,
+    "prefix": "PING"
+   },
+   "respond": {
+    "text": "PONG"
+   }
+  }
+ ]
+}

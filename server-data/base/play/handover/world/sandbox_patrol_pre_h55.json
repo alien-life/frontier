@@ -1,0 +1,74 @@
+{
+ "_comment": [
+  "Sandbox file of `play.sh --activity patrol` (tester-2, 2026-10-03; format: server/README.md 'Sandbox file').",
+  "Patrol Cosmodrome (cosmo_patrols_1): the ground squads of bubble 7 - the landing zone the patrol starts in - are placed when",
+  "the player enters it, one unit per cell, and a wiped squad is placed again 60 s later. Only bubble 7 has a slot list so far",
+  "(play/handover/scenarios/a40/sensors_b7.json, run H33b): the other bubbles stay empty until their lists are taken.",
+  "LEFT OUT (2026-10-03, after the user's playtest 'ships spawning into the ground'): the six one-cell squads of unit kind",
+  "80CCB857 = the Fallen carriers / skiffs (body 80AABD98): D7F68DA0/1/18, /22, /26 (research F454 / F455: the carriers that",
+  "deliver squads 17 / 21 / 25; their flight rows cannot be sent yet, placed plainly they sit in the ground) and ED3C5B0A/1/59,",
+  "/120, /140 (the public event's three carriers, high up in the west); and D7F68DA0/1/47, /49, /50, which placed without",
+  "their hold-2 release stay in their staging cells under the ground (F449, F455). Map: runs/20261003T015445Z-H33b-rsx2-patrol/",
+  "dumps/patrol_map_b7.txt. The first mission's section of play/sandbox_play.json is kept unchanged."
+ ],
+ "default_units": [
+  1
+ ],
+ "scenarios": {
+  "act_cosmo_m0_highway": {
+   "bubbles": {
+    "3": {
+     "devices": [
+      {
+       "slot": "FC0E45A3/4/0",
+       "value": 1.0
+      },
+      {
+       "slot": "FC0E45A3/4/4",
+       "value": 1.0
+      }
+     ]
+    }
+   }
+  },
+  "cosmo_patrols_1": {
+   "bubbles": {
+    "7": {
+     "squads": [
+      {
+       "select": [
+        "D7F68DA0/1/17",
+        "D7F68DA0/1/21",
+        "D7F68DA0/1/25",
+        "D7F68DA0/1/29",
+        "D7F68DA0/1/31",
+        "D7F68DA0/1/33",
+        "D7F68DA0/1/35",
+        "D7F68DA0/1/37",
+        "D7F68DA0/1/39",
+        "D7F68DA0/1/43",
+        "D7F68DA0/1/45",
+        "ED3C5B0A/1/17",
+        "ED3C5B0A/1/28",
+        "ED3C5B0A/1/39",
+        "ED3C5B0A/1/78",
+        "ED3C5B0A/1/89",
+        "ED3C5B0A/1/100",
+        "ED3C5B0A/1/142",
+        "ED3C5B0A/1/153"
+       ],
+       "units": [
+        1
+       ]
+      }
+     ],
+     "respawn": {
+      "after": "wipe",
+      "seconds": 60
+     },
+     "delay": 3.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,5 @@
+{"_about": "tester-2, H33: Patrol Cosmodrome (activity index 40, REQUESTS R64); name from the disc's package list (inferred), start bubble 7 (handle 56, The Steppes; R64 update)",
+ "name": "cosmo_patrols_1",
+ "activities": [40],
+ "start_bubble": 56,
+ "time_of_day": 0.55}

@@ -1,0 +1,281 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "activity_levels",
+  "about": "PT9-D: the Weekly Nightfall's enemy level. At the level writer's entry (0x82739188): when the activity setting xdr_activity_level (A626256E, sent by the host for the Nightfall rows only) exists and the record is an AI record (kind byte obj+0x6E == 2), the four level floats are raised to it where lower, in the request and in the record (obj+0x5C..0x68, whatever obj+0x7C is); without the setting nothing changes",
+  "layer": "server/layers/nightfall.txt",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "activity_levels_writer",
+      "group": "activity_levels",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x82739188",
+          "orig": "7D8802A6",
+          "new": "48BED438"
+        },
+        {
+          "addr": "0x833265C0",
+          "orig": "00000000",
+          "new": "9421FFC0"
+        },
+        {
+          "addr": "0x833265C4",
+          "orig": "00000000",
+          "new": "7C0802A6"
+        },
+        {
+          "addr": "0x833265C8",
+          "orig": "00000000",
+          "new": "90010044"
+        },
+        {
+          "addr": "0x833265CC",
+          "orig": "00000000",
+          "new": "90610008"
+        },
+        {
+          "addr": "0x833265D0",
+          "orig": "00000000",
+          "new": "9081000C"
+        },
+        {
+          "addr": "0x833265D4",
+          "orig": "00000000",
+          "new": "3C608332"
+        },
+        {
+          "addr": "0x833265D8",
+          "orig": "00000000",
+          "new": "60636320"
+        },
+        {
+          "addr": "0x833265DC",
+          "orig": "00000000",
+          "new": "38810010"
+        },
+        {
+          "addr": "0x833265E0",
+          "orig": "00000000",
+          "new": "4B0E9B09"
+        },
+        {
+          "addr": "0x833265E4",
+          "orig": "00000000",
+          "new": "5463063F"
+        },
+        {
+          "addr": "0x833265E8",
+          "orig": "00000000",
+          "new": "4182007C"
+        },
+        {
+          "addr": "0x833265EC",
+          "orig": "00000000",
+          "new": "C1A10010"
+        },
+        {
+          "addr": "0x833265F0",
+          "orig": "00000000",
+          "new": "81210008"
+        },
+        {
+          "addr": "0x833265F4",
+          "orig": "00000000",
+          "new": "8969006E"
+        },
+        {
+          "addr": "0x833265F8",
+          "orig": "00000000",
+          "new": "2B0B0002"
+        },
+        {
+          "addr": "0x833265FC",
+          "orig": "00000000",
+          "new": "409A0068"
+        },
+        {
+          "addr": "0x83326600",
+          "orig": "00000000",
+          "new": "8141000C"
+        },
+        {
+          "addr": "0x83326604",
+          "orig": "00000000",
+          "new": "C00A0000"
+        },
+        {
+          "addr": "0x83326608",
+          "orig": "00000000",
+          "new": "FF006800"
+        },
+        {
+          "addr": "0x8332660C",
+          "orig": "00000000",
+          "new": "4098000C"
+        },
+        {
+          "addr": "0x83326610",
+          "orig": "00000000",
+          "new": "FC006890"
+        },
+        {
+          "addr": "0x83326614",
+          "orig": "00000000",
+          "new": "D00A0000"
+        },
+        {
+          "addr": "0x83326618",
+          "orig": "00000000",
+          "new": "D009005C"
+        },
+        {
+          "addr": "0x8332661C",
+          "orig": "00000000",
+          "new": "C00A0004"
+        },
+        {
+          "addr": "0x83326620",
+          "orig": "00000000",
+          "new": "FF006800"
+        },
+        {
+          "addr": "0x83326624",
+          "orig": "00000000",
+          "new": "4098000C"
+        },
+        {
+          "addr": "0x83326628",
+          "orig": "00000000",
+          "new": "FC006890"
+        },
+        {
+          "addr": "0x8332662C",
+          "orig": "00000000",
+          "new": "D00A0004"
+        },
+        {
+          "addr": "0x83326630",
+          "orig": "00000000",
+          "new": "D0090060"
+        },
+        {
+          "addr": "0x83326634",
+          "orig": "00000000",
+          "new": "C00A0008"
+        },
+        {
+          "addr": "0x83326638",
+          "orig": "00000000",
+          "new": "FF006800"
+        },
+        {
+          "addr": "0x8332663C",
+          "orig": "00000000",
+          "new": "4098000C"
+        },
+        {
+          "addr": "0x83326640",
+          "orig": "00000000",
+          "new": "FC006890"
+        },
+        {
+          "addr": "0x83326644",
+          "orig": "00000000",
+          "new": "D00A0008"
+        },
+        {
+          "addr": "0x83326648",
+          "orig": "00000000",
+          "new": "D0090064"
+        },
+        {
+          "addr": "0x8332664C",
+          "orig": "00000000",
+          "new": "C00A000C"
+        },
+        {
+          "addr": "0x83326650",
+          "orig": "00000000",
+          "new": "FF006800"
+        },
+        {
+          "addr": "0x83326654",
+          "orig": "00000000",
+          "new": "4098000C"
+        },
+        {
+          "addr": "0x83326658",
+          "orig": "00000000",
+          "new": "FC006890"
+        },
+        {
+          "addr": "0x8332665C",
+          "orig": "00000000",
+          "new": "D00A000C"
+        },
+        {
+          "addr": "0x83326660",
+          "orig": "00000000",
+          "new": "D0090068"
+        },
+        {
+          "addr": "0x83326664",
+          "orig": "00000000",
+          "new": "80610008"
+        },
+        {
+          "addr": "0x83326668",
+          "orig": "00000000",
+          "new": "8081000C"
+        },
+        {
+          "addr": "0x8332666C",
+          "orig": "00000000",
+          "new": "80010044"
+        },
+        {
+          "addr": "0x83326670",
+          "orig": "00000000",
+          "new": "7C0803A6"
+        },
+        {
+          "addr": "0x83326674",
+          "orig": "00000000",
+          "new": "38210040"
+        },
+        {
+          "addr": "0x83326678",
+          "orig": "00000000",
+          "new": "7D8802A6"
+        },
+        {
+          "addr": "0x8332667C",
+          "orig": "00000000",
+          "new": "4B412B10"
+        }
+      ],
+      "from": {
+        "platform": "ps3",
+        "patch": null,
+        "addr": "0x3F0E74",
+        "ref": "PS3 sub_3F0E74 (the level record writer; its 360 twin 0x82739188)"
+      },
+      "translated": {
+        "method": "disassembly + Unicorn",
+        "confidence": 1.0,
+        "evidence": "0x82739188: lbz r11,124(r3); cmplwi 1; bne (the copy is skipped unless obj+0x7C == 1)"
+      },
+      "status": "UNTESTED",
+      "evidence": [
+        "research/playtest/pt9_d/test_activity_levels.py",
+        "research/playtest/NOTES_PT9D.md PT9D-10"
+      ],
+      "notes": "Gate = the setting's presence and the AI kind byte. The no-setting path changes no memory (the getter call only). Replaces the method-entry cave (activity_levels_ai, PT9D-4..6: it raised the request, but the copy into the record is conditional on obj+0x7C)."
+    }
+  ]
+}

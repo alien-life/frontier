@@ -1,0 +1,8 @@
+# SHADER-0 (2026-10-25, research/playtest/pt_20261025/NOTES_SHADER0.md; the user: "shaders cannot be unequipped, presumably because there's no
+# 'no shader' option"): the game's way back to no shader is to equip Default Shader 3007 ("Restore Defaults", the only shader without dyes), which
+# every character of the real game held and ours never got. handlers/default_shader_x360.py gives each character one at its next character push
+# (login / character select; a new character at its first) in a free slot of the shader bucket (27), worn while the shader slot is empty, and keeps
+# it: not into the vault, not sold, the last copy not deleted. A full shader bucket gets nothing (logged; the next login tries again).
+# Composes anywhere (it wraps sre_server.items at call time). Off: remove these two lines, or "enabled": false.
+bap-gateway.xdr_handlers+=["default_shader_x360.py"]
+bap-gateway.xdr_default_shader={"enabled": true, "equip_if_empty": true, "keep": true}

@@ -1,0 +1,116 @@
+{
+ "_comment": [
+  "Stand-ins for the strike-family rows that account flag B 5 unset (the Devils' Lair node, M4) makes visible. 'fallback': a row",
+  "no scenario directory and no rule file serves is launched into this scenario instead of the lime error. A real entry of another",
+  "layer (the strike package, a content pack) wins: handlers/m4_earth_x360.py lays this table UNDER the session's own.",
+  "HIDE-1 (2026-10-25): no stand-in for the strike playlists above level 22 (research/playtest/pt_20261025/hide1/vanguard_hide.py",
+  "hidden_rows(): 228, 232, 256-261, 344, 345, 348-355, 440, 441, 443-449): the director does not draw them and the server does not serve them."
+ ],
+ "activities": {
+  "6": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 6 (The Devils' Lair STRIKE, scenario cosmo_portal_1) is visible with B 5 unset"
+  },
+  "229": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 229 (Vanguard Eagle STRIKE_PLAYLIST, scenario -) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "230": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 230 (Vanguard Viper STRIKE_PLAYLIST, scenario -) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "231": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 231 (Vanguard Wolf STRIKE_PLAYLIST, scenario -) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "241": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 241 (The Devils' Lair STRIKE_PLAYLIST, scenario cosmo_portal_1) is visible with B 5 unset"
+  },
+  "242": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 242 (Cerberus Vae III STRIKE_PLAYLIST, scenario mars_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "243": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 243 (The Summoning Pits STRIKE_PLAYLIST, scenario moon_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "244": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 244 (The Nexus STRIKE_PLAYLIST, scenario venus_portal_1) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "245": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 245 (Winter's Run STRIKE_PLAYLIST, scenario venus_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "246": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 246 (The Devils' Lair STRIKE_PLAYLIST, scenario cosmo_portal_1) is visible with B 5 unset"
+  },
+  "247": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 247 (Cerberus Vae III STRIKE_PLAYLIST, scenario mars_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "248": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 248 (The Summoning Pits STRIKE_PLAYLIST, scenario moon_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "249": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 249 (The Nexus STRIKE_PLAYLIST, scenario venus_portal_1) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "250": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 250 (Winter's Run STRIKE_PLAYLIST, scenario venus_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "251": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 251 (The Devils' Lair STRIKE_PLAYLIST, scenario cosmo_portal_1) is visible with B 5 unset"
+  },
+  "252": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 252 (Cerberus Vae III STRIKE_PLAYLIST, scenario mars_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "253": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 253 (The Summoning Pits STRIKE_PLAYLIST, scenario moon_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "254": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 254 (The Nexus STRIKE_PLAYLIST, scenario venus_portal_1) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "255": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 255 (Winter's Run STRIKE_PLAYLIST, scenario venus_portal_2) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "347": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 347 (The Undying Mind STRIKE, scenario mars_portal_3) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  },
+  "442": {
+   "scenario": "cosmo_portal_1",
+   "fallback": true,
+   "why": "M4: row 442 (- , scenario moon_portal_1) is visible with B 5 unset; no strike package serves it yet: the Devils' Lair stands in"
+  }
+ }
+}

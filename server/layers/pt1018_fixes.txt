@@ -1,0 +1,61 @@
+# The 2026-10-18 playtest fix round (research/playtest/pt_20261018/PLAN_FIX.md, PF1-PF8): the switches that turn the new
+# behaviour on. Every key's default in code is the old behaviour; plain bug fixes are on in code and are not listed here.
+# Composed into the AWS world after the social world's own lines when WORLD_ENV carries XDR_AWS_PF=1 (tools/aws/xdr_aws.sh);
+# the fireteam "join" / broker "orbit_invites" switches live in xdr_aws.sh's world override (a shallow merge cannot reach the broker).
+
+# PF1 peer characters: the roster's Inspect answered (message 305 + family 1), family 0 follows a peer's gear / character changes
+bap-gateway.ws_family1="inspect"
+bap-gateway.ws_peer_follow=true
+
+# PF2 regroup only in the Tower (no stranger pulled out of a patrol mid-fight); a fireteam gets its own beacon copy
+bap-gateway.ah_mm_regroup_rows=[0]
+bap-gateway.xdr_beacon_own_copy=true
+
+# PF3 entity epochs kept level across bubble changes (replication between consoles survives a bubble entry). STAGING TEST: on
+# everywhere incl. the strike; in 2 of 2 lane strike sets the guest raised 0x4c ~120 s after a forced transfer (NOTES_PF3).
+# Fallback if players drop in strikes: bap-gateway.ah_epoch_lockstep={"except": ["cosmo_portal_1"]}
+bap-gateway.ah_epoch_lockstep=true
+
+# PF4 one 12288-index entity pool per instance (500 per join, reuse after a quarantine); member indices reused below 19
+bap-gateway.ah_entity_index_scheme="pool"
+bap-gateway.ah_member_index_reuse="above"
+# PF4 Crucible rewards scale with participation (>= 0.5 everything, 0.2-0.5 no gear table, < 0.2 marks + reputation)
+bap-gateway.xdr_fr5_rewards+={"participation": true}
+
+# PF5 the first perk column unlocked on a drop (and on items already owned); subclass node perks sent (Force Barrier & co.)
+bap-gateway.xdr_progression+={"drop_unlock": {"columns": 1, "existing": true}, "subclass_perks": true}
+
+# PF6 gear bands (level + rarity offset below 20) and the purchase / gear-level notices; uncommon upgrades priced in Glimmer
+bap-gateway.xdr_fr2_overlay+=["gear_bands", "gear_notices"]
+# FR22-3 (research/playtest/pt_20261022/NOTES_ECON.md ECON-3; the user 2026-10-22: "uncommon gear seems to have the same power scaling as rare gear"):
+# design/economy/gear_bands_fr22.json over gear_bands.json - common / uncommon world gear follows 75 % / 85 % of the player's level (at 20: 15 / 17, a rare 20).
+# Off (the PF6 offsets alone): remove gear_bands_fr22.json from the list (or the line).
+bap-gateway.xdr_fr2_gear_bands=["/rpcs3/XeniaDestiny/design/economy/gear_bands.json", "/rpcs3/XeniaDestiny/design/economy/gear_bands_fr22.json"]
+bap-gateway.xdr_progression+={"tier_costs": {"uncommon": {"weapon": {"pick": {"899": 30}}, "armour": {"pick": {"899": 30}}}}}
+# FR22-1 (research/playtest/pt_20261022/NOTES_ECON.md ECON-1; the user 2026-10-22: "Upgrading weapons doesnt seem to take the material from a players
+# inventory. specifically noticed this on spinmetal"): the item screen's node tooltip lists the disc's price of each step (Ice Breaker node 11: 950 Glimmer +
+# 15 Weapon Parts + 20 Spinmetal; plain nodes 250-500 Glimmer) while the server took 1 Weapon Parts. "disc" charges what the tooltip lists (less Glass /
+# Radiant Shards, Radiant Energy: no source here), refused when short; costs / tier_costs / capstone then do not apply. Off: remove this line (progression.txt's prices).
+bap-gateway.xdr_progression+={"costs_source": "disc"}
+
+# PF7 bounty kill detail for every kind (precision, super, grenade, slots) and replacement objectives for the 31 dead bounties
+bap-gateway.ws_bounty_kill_detail="all"
+bap-gateway.ws_bounty_extra_objectives_file="/rpcs3/XeniaDestiny/server/tower/pf7_replacements.json"
+
+# PF8 the loot cave as a constant Hive stream
+bap-gateway.xdr_cosmo_cave_stream+={"enabled": true}
+
+# PFX-A (research/weapons/pfx/NOTES_PFX.md): the worn armour's / weapons' node modifier words in the gear block's global words - the exotic and
+# legendary armour perks (Starless Night, Quite a Handful, Improved Axion Bolt, Paramuscle Armature ...) and Kneepads act only through them
+bap-gateway.xdr_progression+={"gear_words": true}
+
+# PFX-B (research/weapons/pfx/NOTES_PFX.md PFX-B1; the user 2026-10-22: "Add Firefly"): Ice Breaker (2081) with its combust node 0 active also carries
+# Firefly (perk 327: precision kills set off a solar detonation) in its gear-block perk list, after its own perks. Off: remove this line.
+bap-gateway.xdr_progression+={"bonus_perks": {"2081": {"0": [327]}}}
+
+# FR22-8 (research/playtest/pt_20261022/NOTES_DYE.md; the user 2026-10-22: "the weapons aren't being shaded properly. the vex mythoclast is supposed
+# to be yellow. this extends to all weapons."): the gear entries of the weapons (6-8), ship (9), sparrow (10) and ghost shell (11) carry their
+# definitions' own default dyes (destiny_re/server/shader_dyes.json "gear", read from the disc: Vex Mythoclast 2067 = (5, 4031) (6, 4032)); before,
+# only the armour slots 1-5 got pairs and every weapon was drawn in its bare model colours. A worn shader still colours the armour only
+# (ws_dye_shader_slots, default 1-5). Off: remove this line (the armour's pairs are the same either way).
+bap-gateway.ws_dye_slots=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]

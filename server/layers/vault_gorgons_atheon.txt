@@ -1,0 +1,20 @@
+# V3 GORGONS AND ATHEON (research/loop/PLAN_LOOP.md package V3; research/loop/v3/NOTES_V3.md): the Gorgons' Labyrinth finished, the way to the Throne, Atheon.
+# Compose AFTER server/layers/vault.txt (V1) and vault_well.txt (V2):  play_x360.sh --activity raid --layer server/layers/vault.txt --layer server/layers/vault_gorgons_atheon.txt
+# The sandbox sections of bubbles 17 (the Labyrinth), 18 (the jumping puzzle, the Throne, the pockets) come from the fragments server/vault/frag_v3_*.json that V1's generator
+# (tools/vog360/make_vault_sandbox.py) merges into sandbox_vault.json; this layer only installs what runs them:
+#  * handlers/vault_atheon_x360.py registers the encounter types `labyrinth` (the Gorgon's Gaze with the team rules + the exit) and `atheon` (the Throne fight: waves, the timestream
+#    into the time portals, the Oracles inside, Time's Vengeance as a rule, the enrage, the death) from its install() (PLAN_LOOP C9) and wraps two Engine methods (member choice for the
+#    portals, the `ah_activity_complete` line); without this layer those blocks are ignored by the engine;
+#  * the checkpoints (V1's ledger, handlers/vault_spine_x360.py): crossing the Labyrinth puts a relaunch at the jumping puzzle, passing the Gatekeeper at the Throne, Atheon's death clears the run.
+# Team rules by default; vault_solo_v3.txt is the one-player test overlay. Off by default: a session that does not compose this file is unchanged.
+bap-gateway.xdr_handlers_early+=["vault_atheon_x360.py"]
+# puzzle: "skip" = the Labyrinth's exit orders the team to the jumping puzzle's lower end (zone D40694CE, 56 m from the Throne room) - the Gatekeeper is not built either, so the way
+# from the maze to the Throne is two transfers; "roam" = the team arrives at the puzzle's start (E2207C3B) and walks the platforms (the host switches them on; set it when
+# tools/tests/e2e/test_vault_gorgons_puzzle.py has shown the platforms can be crossed).
+bap-gateway.xdr_vault_v3={"features": ["labyrinth", "atheon"], "solo": false, "puzzle": "skip"}
+# The Labyrinth's EXIT volume is a candidate (the raid-bundle monitor 43E66B43/28/85; /83 covers the maze's north half and fired 22 s after the landing in a live run, V3-9). If the team
+# reaches the west end and nothing happens, name another monitor:  bap-gateway.xdr_vault_v3+={"labyrinth_exit_monitor": "DAFF45EA/28/111"}  (candidates: /85, DAFF45EA/28/111, /112);
+# the manual way on is `xctl.sh sandbox transfer 18 E2207C3B` (the puzzle's start) or `... 18 D40694CE` (its end).
+# Optional: a team wiped by the Gorgon's Gaze goes back to the ledge A3BE311F (the real raid's checkpoint: the way down is a 280 m drop that a double jump survives). To send it to the maze
+# floor (the landing F8658987) instead, add the line  bap-gateway.xdr_vault_v3+={"labyrinth_wipe_zone": "F8658987"}
+bap-gateway.xdr_vault_checkpoints+=[{"id": "labyrinth", "after_beat": "labyrinth:exit", "bubble": 18, "zone": "E2207C3B", "label": "the Labyrinth is crossed: the jumping puzzle"}, {"id": "throne", "after_beat": "atheon:spawn", "bubble": 18, "zone": "3D67A168", "label": "the team is in the Throne room and Atheon is up (the Gatekeeper is passed, not built)"}, {"id": "complete", "after_beat": "atheon:complete", "clear": true, "label": "Atheon is dead: the run is over"}]

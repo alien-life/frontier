@@ -1,0 +1,820 @@
+{
+ "_comment": [
+  "crota chain (cosmo_portal_2, row 346), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/crota.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "74D68DD5/1/48",
+  "74D68DD5/1/40",
+  "74D68DD5/1/41",
+  "74D68DD5/1/50",
+  "74D68DD5/1/42",
+  "74D68DD5/1/43",
+  "74D68DD5/1/52",
+  "74D68DD5/1/36",
+  "74D68DD5/1/45",
+  "74D68DD5/1/46",
+  "74D68DD5/1/54",
+  "74D68DD5/1/37",
+  "74D68DD5/1/56",
+  "74D68DD5/1/47",
+  "74D68DD5/1/58",
+  "74D68DD5/1/38",
+  "74D68DD5/1/44"
+ ],
+ "boss_squad": "74D68DD5/1/48",
+ "start_bubble": 10,
+ "beats": [
+  {
+   "name": "crota_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 10
+   },
+   "delay": 2.0,
+   "note": "s1: (phase05 m1: the Hive dome) (7EDBC161/32/24), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "crota_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "crota_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 10,
+       "pos": [
+        -794.17,
+        -411.95,
+        74.04
+       ],
+       "target": "7EDBC161/58/54"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 36
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 37
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    }
+   ]
+  },
+  {
+   "name": "crota_s1_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "7EDBC161/29/36",
+     "delay": 1.0
+    },
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "7EDBC161/29/37",
+     "delay": 1.0
+    },
+    {
+     "event": "beat",
+     "name": "crota_s1_shown",
+     "delay": 180
+    }
+   ],
+   "note": "s1 ends: trigger; trigger; fall-back 180 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "crota_s1_shown"
+  },
+  {
+   "name": "crota_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "crota_s1_done"
+   },
+   "delay": 1.0,
+   "note": "boss: (phase05 m2: kill Omnigul) (7EDBC161/32/27), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "crota_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1,
+      "marker": {
+       "bubble": 10,
+       "target": "74D68DD5/1/48"
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 48
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3130224",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 49
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 40
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2608520",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 41
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2673733",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "crota_boss_c1",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_shown"
+   },
+   "delay": 30.0,
+   "note": "story beat wc_wave1 (the story's delay 30.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 50
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3260650",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 51
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c2",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c1"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave2 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 42
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2738946",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 43
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2804159",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c3",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c2"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave3 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 52
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3391076",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 53
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 36
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2347668",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c4",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c3"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave4 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 45
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2934585",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2999798",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c5",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c4"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave5 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 54
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3521502",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 55
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 37
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2412881",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c6",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c5"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave6 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 56
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3651928",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 57
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3065011",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_c7",
+   "on": {
+    "event": "beat",
+    "name": "crota_boss_c6"
+   },
+   "delay": 60.0,
+   "note": "story beat wc_wave7 (the story's delay 60.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 58
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3782354",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 59
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 44
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2869372",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "unless": "crota_boss_done"
+  },
+  {
+   "name": "crota_boss_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "74D68DD5/2/49",
+     "member": "0x30",
+     "at_least": 1,
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "crota_boss_shown",
+     "delay": 1200
+    }
+   ],
+   "note": "boss ends: sense; fall-back 1200 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "crota_boss_shown"
+  }
+ ]
+}

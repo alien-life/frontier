@@ -1,0 +1,45 @@
+# XeniaDestiny M4 (2026-10-08, research/map/NOTES_M4.md): EARTH, EVERY NODE. play_x360.sh composes this file after the play layers (and after the
+# Crucible layer, settings_crucible_x360.txt, when that is on) and before the account lines. It makes the five story missions of the Old Russia
+# map and the Devils' Lair node launch their own content in the plain play session:
+#   A Guardian Rises 126/127, Restoration 128/129, The Dark Within 134/135, The Warmind 139/140, The Last Array 144/145, The Devils' Lair 234,
+#   and the nodes the 1.00 book also holds (The Will of Crota 346, the expansion rows 329-332 / 427-428).
+# Same form as settings_x360.txt: make_rules.py applies the lines in order and a line REPLACES the whole value of its key.
+#
+# The overlay (handlers/m4_earth_x360.py): the scenario directories of server/scenarios_earth/ (generated from the disc: research/map/m4/
+# make_earth_scenarios.py, slot lists checked against 49 live PS3 dumps), the missions' sandbox sections (server/scenarios_earth/sandbox_earth.json),
+# the stand-in for strike-family rows nobody serves, and the story progress (a mission's last beat records the completion; character flags 39
+# and 41 follow from it).
+bap-gateway.xdr_earth_overlay=["scenarios", "sandbox", "variants", "progress"]
+
+# X632 (2026-10-15): a strike's / mission's rewards over the post-game screen (its REWARDS column is the client's own, X618) and a boss drop lost because
+# the bucket and the vault are both full, on the notice hub (handlers/mission_notice_x360.py; off without xdr_notice, turn off with
+# --setting 'bap-gateway.xdr_mission_notice={"on": false}').
+bap-gateway.xdr_handlers+=["mission_notice_x360.py"]
+# PT9-C (the user, 2026-10-16: "we dont need to show 'loot dropped' banners - the game shows them on the side by default"): the STRIKE /
+# MISSION REWARDS, BOSS LOOT and LOOT LOST banners are off; the handler stays installed so --setting 'bap-gateway.xdr_mission_notice={"on": true}'
+# brings them back.
+bap-gateway.xdr_mission_notice={"on": false}
+
+# PT9-A (the user, 2026-10-16: "there is no darkness zones - I noticed in the nightfall I could just respawn"): darkness zones, the 1.00 hard-wipe
+# state (slot type 34) held by the host inside a zone (handlers/darkness_x360.py, zones in server/darkness/zones.json, research/playtest/NOTES_PT9A.md):
+# the Weekly Nightfall (every bubble; a wipe goes back to orbit), the Devils' Lair's bubbles 2, 19 and 21, the Restoration's hangar. A dead Guardian
+# waits for a revive; a solo death (or the whole fireteam) wipes. Patrol and rows no rule names are untouched. Off: --setting 'bap-gateway.xdr_darkness={"on": false}'.
+bap-gateway.xdr_handlers+=["darkness_x360.py"]
+bap-gateway.xdr_darkness={"file": "/rpcs3/XeniaDestiny/server/darkness/zones.json"}
+
+# Story progress (M5, user 2026-10-09: every node open from the start): "all" (default) = character flags 38-41 are set at once, so Restoration,
+# The Dark Within, The Warmind and The Last Array are all open from the start; completions are still recorded (m4_complete) in the account store.
+# "story" = the old gating (Restoration open from the start - character flag 38 is the Tower's, DIRECTOR_MAP 1 - The Dark Within and The Warmind
+# when Restoration is completed (flag 39), The Last Array when The Warmind is (flag 41, with the patrol's 40)); a list such as [126, 128] = those
+# missions count as completed. Switch back with --setting 'bap-gateway.xdr_earth_progress="story"'.
+bap-gateway.xdr_earth_progress="all"
+
+# The Devils' Lair (row 234) needs account flag B 12 and B 5 UNSET (every strike row negates B 5, DIRECTOR_MAP 1; the Crucible layer sets B 5 to keep the
+# strikes hidden). B 4 stays set: it keeps the raid rows (Vault of Glass 121-123, Crota's End 326-328) hidden. 165-167 are the licence nodes (the
+# server default, restated). The cost, measured by research/map/m4/director_check_m4.py: 55 rows outside the Earth book become visible, the strike
+# playlists and strikes of the Vanguard node among them; the "variants" feature gives the ones nobody serves the Devils' Lair as a stand-in.
+bap-gateway.ws_account_unlocks_b={"4": 2, "12": 2, "165": 2, "166": 2, "167": 2}
+
+# ---- BEGIN GENERATED: ws_loot_tables (research/map/m4/m4_build.py) ----
+bap-gateway.ws_loot_tables={"m4_mission_126":{"_what":"A Guardian Rises complete (XeniaDestiny M4; amounts made up; the 2015 manifest names no reward but the jumpship, which the starter loadout wears)","xp":300,"currency":{"index":899,"min":40,"max":90},"rolls":1,"drops":[{"weight":35,"_what":"nothing"},{"weight":50,"engram":"uncommon","second_set":true},{"weight":15,"engram":"rare","second_set":true}]},"m4_mission_128":{"_what":"Restoration complete: XP Bonus 1800 (the 2015 manifest's value for the normal row), Glimmer and an engram (made up)","xp":1800,"currency":{"index":899,"min":80,"max":160},"rolls":1,"drops":[{"weight":30,"_what":"nothing"},{"weight":45,"engram":"uncommon","second_set":true},{"weight":25,"engram":"rare","second_set":true}]},"m4_mission_134":{"_what":"The Dark Within complete: XP Bonus 1800 (2015 manifest), Glimmer, an engram (made up)","xp":1800,"currency":{"index":899,"min":80,"max":160},"rolls":1,"drops":[{"weight":30,"_what":"nothing"},{"weight":45,"engram":"uncommon","second_set":true},{"weight":25,"engram":"rare","second_set":true}]},"m4_mission_139":{"_what":"The Warmind complete: XP Bonus 1800 (2015 manifest), Glimmer, an engram (made up)","xp":1800,"currency":{"index":899,"min":80,"max":160},"rolls":1,"drops":[{"weight":30,"_what":"nothing"},{"weight":40,"engram":"uncommon","second_set":true},{"weight":30,"engram":"rare","second_set":true}]},"m4_mission_144":{"_what":"The Last Array complete: XP Bonus 1800 (2015 manifest; the heavy weapon upgrade it also lists is not modelled), Glimmer, an engram (made up)","xp":1800,"currency":{"index":899,"min":100,"max":200},"rolls":1,"drops":[{"weight":25,"_what":"nothing"},{"weight":30,"engram":"uncommon","second_set":true},{"weight":40,"engram":"rare","second_set":true},{"weight":5,"engram":"legendary","second_set":true}]},"m5_strike_234":{"_what":"The Devils' Lair complete (XeniaDestiny M5 W5; amounts made up: the 2015 strike reward is XP, Glimmer and engrams, plus the golden chest)","xp":2000,"currency":{"index":899,"min":150,"max":300},"rolls":1,"drops":[{"weight":22,"_what":"nothing"},{"weight":30,"engram":"uncommon","second_set":true},{"weight":40,"engram":"rare","second_set":true},{"weight":8,"engram":"legendary","second_set":true}]},"m5_strike_346":{"_what":"The Will of Crota complete (XeniaDestiny M5 W5; amounts made up; a level-26 strike in 2015)","xp":2500,"currency":{"index":899,"min":200,"max":350},"rolls":1,"drops":[{"weight":23,"_what":"nothing"},{"weight":25,"engram":"uncommon","second_set":true},{"weight":40,"engram":"rare","second_set":true},{"weight":12,"engram":"legendary","second_set":true}]}}
+# ---- END GENERATED ----

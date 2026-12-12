@@ -1,0 +1,355 @@
+{
+ "_comment": [
+  "RAID2-S (research/crota/NOTES_RAID7.md): the raid's sandbox sections, laid over the base sandbox by handlers/m4_earth_x360.py (xdr_earth_sandbox_extra, server/layers/moon_raid.txt). Written by research/crota/scripts/raid2s_scenarios.py. Order Sardok (act_moon_m6_reactor) -> Phogoth (moon_portal_2) -> Crota (act_moon_m4_uppercitadel). Loot tables by name (RAID2-L): raid_sardok, raid_phogoth, raid_princes, raid_crota, raid_adds; a table the loot file does not have falls back to the general squad_kill roll."
+ ],
+ "scenarios": {
+  "act_moon_m6_reactor": {
+   "strict_slots": true,
+   "on_leave": "clear",
+   "unit_budget": 30,
+   "bubbles": {
+    "8": {
+     "squads": [
+      {
+       "select": "879F48FA/1/26",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Sardok, Eye of Oryx (hive_knight_ultra 3000 hp), cell 80D4CF4D on lens_boss_spawn"
+      },
+      {
+       "select": "879F48FA/1/28",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Acolyte (125), cell 80D4CF4E near the mark (once)"
+      },
+      {
+       "select": "879F48FA/1/30",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Thrall (75), cell 80D4CF50 near the mark (once)"
+      },
+      {
+       "select": "879F48FA/1/20",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: Thrall (sq_foyer_thrall_a), cell 80D4CF47 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/9",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: Acolyte (sq_entry_trooper_a; Hallowed in sets 1-2), cell 80D4CF3D (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/16",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: Thrall (sq_storage_thrall_a), cell 80D4CF44 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/21",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Thrall (sq_foyer_thrall_b), cell 80D4CF48 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/23",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Knight 450 (sq_foyer_knight), cell 80D4CF4A (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/17",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Thrall (sq_storage_thrall_b), cell 80D4CF45 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/22",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Thrall (sq_foyer_thrall_c), cell 80D4CF49 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/10",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Acolyte (sq_entry_trooper_b; Hallowed in sets 1-2), cell 80D4CF3E (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "879F48FA/1/11",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Acolyte (sq_entry_trooper_c; Hallowed in sets 1-2), cell 80D4CF3F (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      }
+     ],
+     "delay": 8.0,
+     "respawn": "never",
+     "loot": {
+      "879F48FA/1/26": "raid_sardok",
+      "879F48FA/1/28": "raid_adds",
+      "879F48FA/1/30": "raid_adds",
+      "879F48FA/1/20": "raid_adds",
+      "879F48FA/1/9": "raid_adds",
+      "879F48FA/1/16": "raid_adds",
+      "879F48FA/1/21": "raid_adds",
+      "879F48FA/1/23": "raid_adds",
+      "879F48FA/1/17": "raid_adds",
+      "879F48FA/1/22": "raid_adds",
+      "879F48FA/1/10": "raid_adds",
+      "879F48FA/1/11": "raid_adds"
+     },
+     "_what": "RAID2-S: act_moon_m6_reactor bubble 8 (the lens, R1b): 12 squads / 12 units placed 8 s after the entry (boss, minions once, the adds at the marks A / B / C); nothing respawns by this section - the raid handler respawns the adds only (moon_beacons.json raid.phases[].adds)"
+    }
+   }
+  },
+  "moon_portal_2": {
+   "strict_slots": true,
+   "on_leave": "clear",
+   "unit_budget": 30,
+   "bubbles": {
+    "8": {
+     "squads": [
+      {
+       "select": "7AE7A451/1/4",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Phogoth, the Untamed (ogre ultra 18000 hp), cell 80D4D579 on lens_boss_spawn"
+      },
+      {
+       "select": "7AE7A451/1/8",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "3 Thrall (75), cell 80D4D57C 6-7.5 m W of the mark (once)"
+      },
+      {
+       "select": "7AE7A451/1/7",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Acolyte (125), cell 80D4D57B 4.5-7.5 m W, 6-9 m N (once)"
+      },
+      {
+       "select": "7AE7A451/1/27",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "Knight (450) + Cursed Thrall (150), cell 80D4D589 6 m W, 1.5 m N (once)"
+      },
+      {
+       "select": "7AE7A451/1/12",
+       "units": [
+        1,
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: 3 Thrall (sq_bossbattle_hive04), cell 80D4D57D (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "7AE7A451/1/21",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Thrall + Knight 450 (sq_bossbattle_reinf01_1st), cell 80D4D583 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "7AE7A451/1/19",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Acolyte (sq_bossbattle_snipers_reinf01), cell 80D4D581 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "7AE7A451/1/31",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Thrall + Wizard 250 (sq_bossbattle_reinf03_3rd), cell 80D4D58D (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "7AE7A451/1/20",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Acolyte (sq_bossbattle_snipers_reinf02), cell 80D4D582 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      }
+     ],
+     "delay": 8.0,
+     "respawn": "never",
+     "loot": {
+      "7AE7A451/1/4": "raid_phogoth",
+      "7AE7A451/1/8": "raid_adds",
+      "7AE7A451/1/7": "raid_adds",
+      "7AE7A451/1/27": "raid_adds",
+      "7AE7A451/1/12": "raid_adds",
+      "7AE7A451/1/21": "raid_adds",
+      "7AE7A451/1/19": "raid_adds",
+      "7AE7A451/1/31": "raid_adds",
+      "7AE7A451/1/20": "raid_adds",
+      "7AE7A451/1/33": "raid_adds"
+     },
+     "_what": "RAID2-S: moon_portal_2 bubble 8 (the lens, R1b): 9 squads / 16 units placed 8 s after the entry (boss, minions once, the adds at the marks A / B / C); nothing respawns by this section - the raid handler respawns the adds only (moon_beacons.json raid.phases[].adds); the five clones 7AE7A451/1/33 are placed by the raid's clones timer (RAID3-M)"
+    }
+   }
+  },
+  "act_moon_m4_uppercitadel": {
+   "strict_slots": true,
+   "on_leave": "clear",
+   "unit_budget": 30,
+   "bubbles": {
+    "8": {
+     "squads": [
+      {
+       "select": "502EF696/1/42",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "swordbearer Dakoor, Yul Prince (ultra 3400, cleaver), cell 80D4CA4C 6 m W / 6 m N of the mark"
+      },
+      {
+       "select": "502EF696/1/49",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "swordbearer Garok, Xol Prince (ultra 3400, cleaver), cell 80D4CA50 6 m W / 6 m S"
+      },
+      {
+       "select": "502EF696/1/16",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "Thrall (75) + Cursed Thrall (150), cell 80D4CA39 6 m W / 1.5 m N (once)"
+      },
+      {
+       "select": "502EF696/1/13",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "Hallowed Acolyte (300), cell 80D4CA37 4.5 m W / 9 m N (once)"
+      },
+      {
+       "select": "502EF696/1/24",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: 2 Thrall (sq_chainroom_wave0_melee3), cell 80D4CA41 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/18",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark A: Acolyte (sq_chainroom_support1), cell 80D4CA3B (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/22",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Thrall (sq_chainroom_wave0_melee1), cell 80D4CA3F (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/19",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Acolyte (sq_chainroom_support2), cell 80D4CA3C (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/23",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark B: Thrall (sq_chainroom_wave0_melee2), cell 80D4CA40 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/30",
+       "units": [
+        1,
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: 2 Acolyte (sq_chainroom_wave0_support2), cell 80D4CA45 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      },
+      {
+       "select": "502EF696/1/27",
+       "units": [
+        1
+       ],
+       "generation": 1,
+       "_what": "ADD at mark C: Thrall (sq_chainroom_wave0_melee4), cell 80D4CA42 (raid2s_edits); respawned 15 s after each wipe while the boss lives"
+      }
+     ],
+     "delay": 8.0,
+     "respawn": "never",
+     "loot": {
+      "502EF696/1/42": "raid_princes",
+      "502EF696/1/49": "raid_princes",
+      "502EF696/1/16": "raid_adds",
+      "502EF696/1/13": "raid_adds",
+      "502EF696/1/24": "raid_adds",
+      "502EF696/1/18": "raid_adds",
+      "502EF696/1/22": "raid_adds",
+      "502EF696/1/19": "raid_adds",
+      "502EF696/1/23": "raid_adds",
+      "502EF696/1/30": "raid_adds",
+      "502EF696/1/27": "raid_adds",
+      "502EF696/1/35": "raid_crota"
+     },
+     "_what": "RAID2-S: act_moon_m4_uppercitadel bubble 8 (the lens, R1b): 11 squads / 14 units placed 8 s after the entry (boss, minions once, the adds at the marks A / B / C); nothing respawns by this section - the raid handler respawns the adds only (moon_beacons.json raid.phases[].adds); Crota 502EF696/1/35 is placed by the princes' gate"
+    }
+   }
+  }
+ }
+}

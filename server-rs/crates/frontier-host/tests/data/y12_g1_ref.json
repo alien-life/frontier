@@ -1,0 +1,2446 @@
+{
+ "end_clear": {
+  "boss_slots": {
+   "array": "85639457/1/30",
+   "crota": "74D68DD5/1/48",
+   "rasputin": "60AA1F18/1/32"
+  },
+  "cases": [
+   {
+    "area": "array",
+    "boss": "85639457/1/30",
+    "cleared": [
+     [
+      8,
+      "end clear array"
+     ],
+     [
+      9,
+      "end clear array"
+     ]
+    ],
+    "due": [
+     "array",
+     [
+      8,
+      9
+     ],
+     "85639457/1/30"
+    ],
+    "due_ms": 2000,
+    "ends": [
+     "85639457/1/30"
+    ],
+    "scenario": "act_cosmo_m4_dome_c@cosmo",
+    "variant": "default"
+   },
+   {
+    "area": "crota",
+    "boss": "74D68DD5/1/48",
+    "cleared": [
+     [
+      10,
+      "end clear crota"
+     ]
+    ],
+    "due": [
+     "crota",
+     [
+      10
+     ],
+     "74D68DD5/2/59"
+    ],
+    "due_ms": 2000,
+    "ends": [
+     "74D68DD5/2/51",
+     "74D68DD5/2/53",
+     "74D68DD5/2/55",
+     "74D68DD5/2/57",
+     "74D68DD5/2/59"
+    ],
+    "scenario": "cosmo_portal_2@cosmo",
+    "variant": "default"
+   },
+   {
+    "area": "rasputin",
+    "boss": "60AA1F18/1/32",
+    "cleared": [
+     [
+      17,
+      "end clear rasputin"
+     ],
+     [
+      18,
+      "end clear rasputin"
+     ],
+     [
+      19,
+      "end clear rasputin"
+     ]
+    ],
+    "due": [
+     "rasputin",
+     [
+      17,
+      18,
+      19
+     ],
+     "60AA1F18/1/32"
+    ],
+    "due_ms": 2000,
+    "ends": [
+     "60AA1F18/1/32"
+    ],
+    "scenario": "act_cosmo_m6_rasputin@cosmo",
+    "variant": "default"
+   },
+   {
+    "area": "array",
+    "boss": "85639457/1/30",
+    "cleared": [
+     [
+      8,
+      "end clear array"
+     ],
+     [
+      9,
+      "end clear array"
+     ]
+    ],
+    "due": [
+     "array",
+     [
+      8,
+      9
+     ],
+     "85639457/1/30"
+    ],
+    "due_ms": 500,
+    "ends": [
+     "85639457/1/30"
+    ],
+    "scenario": "act_cosmo_m4_dome_c@cosmo",
+    "variant": "custom"
+   },
+   {
+    "area": "crota",
+    "boss": "74D68DD5/1/48",
+    "cleared": [
+     [
+      10,
+      "end clear crota"
+     ],
+     [
+      11,
+      "end clear crota"
+     ]
+    ],
+    "due": [
+     "crota",
+     [
+      10,
+      11
+     ],
+     "74D68DD5/2/59"
+    ],
+    "due_ms": 5000,
+    "ends": [
+     "74D68DD5/2/51",
+     "74D68DD5/2/53",
+     "74D68DD5/2/55",
+     "74D68DD5/2/57",
+     "74D68DD5/2/59"
+    ],
+    "scenario": "cosmo_portal_2@cosmo",
+    "variant": "custom"
+   },
+   {
+    "area": "rasputin",
+    "boss": "60AA1F18/1/32",
+    "cleared": [],
+    "due": null,
+    "due_ms": null,
+    "ends": [
+     "60AA1F18/1/32"
+    ],
+    "scenario": "act_cosmo_m6_rasputin@cosmo",
+    "variant": "custom"
+   },
+   {
+    "area": "array",
+    "boss": "85639457/1/30",
+    "cleared": [],
+    "due": null,
+    "due_ms": null,
+    "ends": [
+     "85639457/1/30"
+    ],
+    "scenario": "act_cosmo_m4_dome_c@cosmo",
+    "variant": "empty"
+   },
+   {
+    "area": "crota",
+    "boss": "74D68DD5/1/48",
+    "cleared": [],
+    "due": null,
+    "due_ms": null,
+    "ends": [
+     "74D68DD5/2/51",
+     "74D68DD5/2/53",
+     "74D68DD5/2/55",
+     "74D68DD5/2/57",
+     "74D68DD5/2/59"
+    ],
+    "scenario": "cosmo_portal_2@cosmo",
+    "variant": "empty"
+   },
+   {
+    "area": "rasputin",
+    "boss": "60AA1F18/1/32",
+    "cleared": [],
+    "due": null,
+    "due_ms": null,
+    "ends": [
+     "60AA1F18/1/32"
+    ],
+    "scenario": "act_cosmo_m6_rasputin@cosmo",
+    "variant": "empty"
+   },
+   {
+    "area": "array",
+    "boss": "85639457/1/30",
+    "cleared": [
+     [
+      8,
+      "end clear array"
+     ],
+     [
+      9,
+      "end clear array"
+     ]
+    ],
+    "due": [
+     "array",
+     [
+      8,
+      9
+     ],
+     "85639457/1/30"
+    ],
+    "due_ms": 3000,
+    "ends": [
+     "85639457/1/30"
+    ],
+    "scenario": "act_cosmo_m4_dome_c@cosmo",
+    "variant": "nobubbles"
+   },
+   {
+    "area": "crota",
+    "boss": "74D68DD5/1/48",
+    "cleared": [
+     [
+      10,
+      "end clear crota"
+     ]
+    ],
+    "due": [
+     "crota",
+     [
+      10
+     ],
+     "74D68DD5/2/59"
+    ],
+    "due_ms": 1250,
+    "ends": [
+     "74D68DD5/2/51",
+     "74D68DD5/2/53",
+     "74D68DD5/2/55",
+     "74D68DD5/2/57",
+     "74D68DD5/2/59"
+    ],
+    "scenario": "cosmo_portal_2@cosmo",
+    "variant": "nobubbles"
+   },
+   {
+    "area": "rasputin",
+    "boss": "60AA1F18/1/32",
+    "cleared": [
+     [
+      17,
+      "end clear rasputin"
+     ],
+     [
+      18,
+      "end clear rasputin"
+     ],
+     [
+      19,
+      "end clear rasputin"
+     ]
+    ],
+    "due": [
+     "rasputin",
+     [
+      17,
+      18,
+      19
+     ],
+     "60AA1F18/1/32"
+    ],
+    "due_ms": 2000,
+    "ends": [
+     "60AA1F18/1/32"
+    ],
+    "scenario": "act_cosmo_m6_rasputin@cosmo",
+    "variant": "nobubbles"
+   }
+  ],
+  "instance": {
+   "areas": [
+    "array",
+    "crota",
+    "rasputin"
+   ],
+   "areas_file": "/home/cats/Documents/Development/Destiny/XeniaDestiny/server/scenarios_roam/areas.json",
+   "auto_leave_s": 30.0,
+   "boss_actor_end": {
+    "74D68DD5/1/48": [
+     "74D68DD5/2/51",
+     "74D68DD5/2/53",
+     "74D68DD5/2/55",
+     "74D68DD5/2/57",
+     "74D68DD5/2/59"
+    ]
+   },
+   "boss_names": {
+    "array": "FALLEN CAPTAIN",
+    "command": "FALLEN SERVITOR",
+    "crota": "OMNIGUL",
+    "dome_c": "FALLEN CAPTAIN",
+    "rasputin": "ULTRA OGRE",
+    "refinery": "HIVE KNIGHT"
+   },
+   "boss_notice_delay_s": 4.0,
+   "boss_s": 20.0,
+   "boss_slain": true,
+   "extra_areas": {
+    "wall": {
+     "gateway": 3,
+     "guard": false,
+     "land": 14,
+     "min_level": 3,
+     "name": "THE WALL",
+     "row": 126,
+     "scenario": "act_cosmo_m0_highway@wall",
+     "start": 14
+    }
+   },
+   "inside": {
+    "array": [
+     8,
+     9
+    ],
+    "command": [
+     4,
+     15,
+     19
+    ],
+    "crota": [
+     10
+    ],
+    "dome_c": [
+     9
+    ],
+    "rasputin": [
+     17,
+     18,
+     19
+    ],
+    "refinery": [
+     13,
+     19
+    ]
+   },
+   "own_sections": [
+    "act_cosmo_m0_highway@wall"
+   ],
+   "patrol": "cosmo_patrols_1",
+   "respawn_inside": true
+  },
+  "variants": {
+   "custom": {
+    "array": {
+     "delay_s": 0.5
+    },
+    "crota": {
+     "bubbles": [
+      10,
+      11
+     ],
+     "delay_s": 5.0
+    },
+    "rasputin": {
+     "enabled": false
+    }
+   },
+   "default": null,
+   "empty": {},
+   "nobubbles": {
+    "array": {
+     "delay_s": 3
+    },
+    "crota": {
+     "delay_s": 1.25,
+     "enabled": true
+    },
+    "rasputin": {
+     "bubbles": []
+    }
+   }
+  }
+ },
+ "latent": {
+  "adds": {
+   "noadds": null,
+   "nosecs": {
+    "respawn_s": 15.0,
+    "slots": [
+     "7AE7A451/1/12"
+    ]
+   }
+  },
+  "cases": [
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/20"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/26"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/12"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/4"
+   }
+  ],
+  "world": {
+   "raid": {
+    "phases": [
+     {
+      "boss": "879F48FA/1/26",
+      "boss_name": "SARDOK",
+      "id": "noadds",
+      "label": "X",
+      "row": 177,
+      "scenario": "act_moon_m6_reactor"
+     },
+     {
+      "adds": {
+       "slots": [
+        "7AE7A451/1/12"
+       ]
+      },
+      "boss": "7AE7A451/1/4",
+      "boss_name": "PHOGOTH",
+      "id": "nosecs",
+      "label": "Y",
+      "row": 176,
+      "scenario": "moon_portal_2"
+     }
+    ]
+   }
+  }
+ },
+ "netops": [
+  {
+   "name": "shield",
+   "netops": true,
+   "scenario": "act_moon_m4_uppercitadel",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 3,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "hold",
+       "502EF696/1/35",
+       true,
+       "holder",
+       [
+        4
+       ]
+      ],
+      [
+       "watch",
+       "502EF696/1/35",
+       [
+        0.95,
+        0.9,
+        0.85,
+        0.8,
+        0.75,
+        0.7,
+        0.65,
+        0.6,
+        0.55,
+        0.5,
+        0.45,
+        0.4,
+        0.35,
+        0.3,
+        0.25,
+        0.2,
+        0.15,
+        0.1,
+        0.05
+       ],
+       true,
+       "holder"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "kind": "hit",
+       "type": 1
+      },
+      "op": "event",
+      "t": 100.5
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 101.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "attacker_xuid": "0009F10000000002",
+       "kind": "hit",
+       "type": 4
+      },
+      "op": "event",
+      "t": 101.5
+     }
+    },
+    {
+     "answer": "exposed",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_down"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_shield",
+       12.0,
+       false
+      ],
+      [
+       "raid_shield",
+       12.0,
+       false
+      ]
+     ],
+     "ops": [
+      [
+       "hold_update",
+       false
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 102.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "kind": "hit",
+       "type": 4
+      },
+      "op": "event",
+      "t": 103.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 110.0
+     }
+    },
+    {
+     "answer": "immune",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_up"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "hold_update",
+       true
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 114.5
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "crossed": 0.8,
+       "fraction": 0.8,
+       "kind": "health"
+      },
+      "op": "event",
+      "t": 115.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 115.2
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "crossed": 0.75,
+       "fraction": 0.75,
+       "kind": "health"
+      },
+      "op": "event",
+      "t": 116.5
+     }
+    },
+    {
+     "answer": "exposed",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_down"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_shield",
+       12.0,
+       false
+      ],
+      [
+       "raid_shield",
+       12.0,
+       false
+      ]
+     ],
+     "ops": [
+      [
+       "hold_update",
+       false
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 116.6
+     }
+    },
+    {
+     "answer": "immune",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_up"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "hold_update",
+       true
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 128.7
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 4,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "released",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_released"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_shield",
+       null,
+       true
+      ],
+      [
+       "raid_shield",
+       null,
+       true
+      ]
+     ],
+     "ops": [
+      [
+       "release"
+      ],
+      [
+       "unwatch",
+       "shield"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 130.0
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "hold",
+       "502EF696/1/35",
+       true,
+       "holder",
+       [
+        4
+       ]
+      ],
+      [
+       "watch",
+       "502EF696/1/35",
+       [
+        0.95,
+        0.9,
+        0.85,
+        0.8,
+        0.75,
+        0.7,
+        0.65,
+        0.6,
+        0.55,
+        0.5,
+        0.45,
+        0.4,
+        0.35,
+        0.3,
+        0.25,
+        0.2,
+        0.15,
+        0.1,
+        0.05
+       ],
+       true,
+       "holder"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 131.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "done",
+      "t": 140.0
+     }
+    },
+    {
+     "answer": "released",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_released"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_shield",
+       null,
+       true
+      ],
+      [
+       "raid_shield",
+       null,
+       true
+      ]
+     ],
+     "ops": [
+      [
+       "release"
+      ],
+      [
+       "unwatch",
+       "shield"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 140.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 141.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "shield_layer_off",
+   "netops": false,
+   "scenario": "act_moon_m4_uppercitadel",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 1,
+      "op": "place"
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "shield_off"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 101.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "done",
+      "t": 110.0
+     }
+    },
+    {
+     "answer": "released",
+     "logs": [
+      [
+       "raid_netops",
+       "shield_released"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_shield",
+       null,
+       true
+      ],
+      [
+       "raid_shield",
+       null,
+       true
+      ]
+     ],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 110.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "clones_health",
+   "netops": true,
+   "scenario": "moon_portal_2",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 1,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_clones",
+       "armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "health_watch"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "watch",
+       "7AE7A451/1/4",
+       [
+        0.5
+       ],
+       false,
+       null
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 101.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "kind": "death",
+       "local": false
+      },
+      "op": "event",
+      "t": 101.2
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "crossed": 0.5,
+       "fraction": 0.49,
+       "kind": "health"
+      },
+      "op": "event",
+      "t": 101.4
+     }
+    },
+    {
+     "answer": "spawned",
+     "logs": [
+      [
+       "raid_netops",
+       "health_not_local"
+      ],
+      [
+       "raid_netops",
+       "health_due"
+      ],
+      [
+       "raid_clones",
+       "spawn"
+      ],
+      [
+       "raid_clones",
+       "queued"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_clones",
+       90.0,
+       false
+      ],
+      [
+       "raid_clones",
+       90.0,
+       false
+      ]
+     ],
+     "ops": [
+      [
+       "unwatch",
+       "health"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 102.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 150.0
+     }
+    },
+    {
+     "answer": "wiped",
+     "logs": [
+      [
+       "raid_clones",
+       "wipe"
+      ],
+      [
+       "raid_restart",
+       "restart",
+       "clones:kill_then_restart"
+      ],
+      [
+       "raid_netops",
+       "wipe"
+      ],
+      [
+       "raid_clones",
+       "wipe_action"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "unwatch",
+       "health"
+      ],
+      [
+       "unwatch",
+       "health"
+      ],
+      [
+       "wipe",
+       2
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 193.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 194.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "clones_refused_grace",
+   "netops": true,
+   "scenario": "moon_portal_2",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 1,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_clones",
+       "armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "health_watch"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "watch",
+       "7AE7A451/1/4",
+       [
+        0.5
+       ],
+       false,
+       null
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 101.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "status",
+      "status": "refused"
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 105.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "health_fallback"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 112.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 113.0
+     }
+    },
+    {
+     "answer": "spawned",
+     "logs": [
+      [
+       "raid_clones",
+       "spawn"
+      ],
+      [
+       "raid_clones",
+       "queued"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_clones",
+       90.0,
+       false
+      ],
+      [
+       "raid_clones",
+       90.0,
+       false
+      ]
+     ],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 160.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "clones_watch_ended",
+   "netops": true,
+   "scenario": "moon_portal_2",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 1,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_clones",
+       "armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "health_watch"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "watch",
+       "7AE7A451/1/4",
+       [
+        0.5
+       ],
+       false,
+       null
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 101.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "status",
+      "status": "ended"
+     }
+    },
+    {
+     "answer": null,
+     "logs": [
+      [
+       "raid_netops",
+       "health_watch"
+      ]
+     ],
+     "notices": [],
+     "ops": [
+      [
+       "unwatch",
+       "health"
+      ],
+      [
+       "watch",
+       "7AE7A451/1/4",
+       [
+        0.5
+       ],
+       false,
+       null
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 102.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "ev": {
+       "kind": "death"
+      },
+      "op": "event",
+      "t": 102.5
+     }
+    },
+    {
+     "answer": "spawned",
+     "logs": [
+      [
+       "raid_netops",
+       "health_due"
+      ],
+      [
+       "raid_clones",
+       "spawn"
+      ],
+      [
+       "raid_clones",
+       "queued"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_clones",
+       90.0,
+       false
+      ],
+      [
+       "raid_clones",
+       90.0,
+       false
+      ]
+     ],
+     "ops": [
+      [
+       "unwatch",
+       "health"
+      ]
+     ],
+     "step": {
+      "op": "tick",
+      "t": 103.0
+     }
+    }
+   ]
+  },
+  {
+   "name": "clones_layer_off",
+   "netops": false,
+   "scenario": "moon_portal_2",
+   "steps": [
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "gen": 1,
+      "op": "place"
+     }
+    },
+    {
+     "answer": "armed",
+     "logs": [
+      [
+       "raid_clones",
+       "armed"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 100.0
+     }
+    },
+    {
+     "answer": null,
+     "logs": [],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 120.0
+     }
+    },
+    {
+     "answer": "spawned",
+     "logs": [
+      [
+       "raid_clones",
+       "spawn"
+      ],
+      [
+       "raid_clones",
+       "queued"
+      ]
+     ],
+     "notices": [
+      [
+       "raid_clones",
+       90.0,
+       false
+      ],
+      [
+       "raid_clones",
+       90.0,
+       false
+      ]
+     ],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 160.0
+     }
+    },
+    {
+     "answer": "wiped",
+     "logs": [
+      [
+       "raid_clones",
+       "wipe"
+      ],
+      [
+       "raid_restart",
+       "restart",
+       "clones"
+      ],
+      [
+       "raid_clones",
+       "wipe_action"
+      ]
+     ],
+     "notices": [],
+     "ops": [],
+     "step": {
+      "op": "tick",
+      "t": 250.0
+     }
+    }
+   ]
+  }
+ ],
+ "respawn": {
+  "base": {
+   "after": "wipe",
+   "seconds": 60.0
+  },
+  "cases": [
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/10",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/11",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/16",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/17",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/20",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/21",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/22",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/23",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/9",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/26",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/99",
+    "state": "live"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/10",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/11",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/16",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/17",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/20",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/21",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/22",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/23",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/9",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/26",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/99",
+    "state": "cleared"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/10",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/11",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/16",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/17",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/20",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/21",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/22",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/23",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/9",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/26",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/99",
+    "state": "none"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/10",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/11",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/16",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/17",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/20",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/21",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/22",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/23",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/9",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/26",
+    "state": "done"
+   },
+   {
+    "phase": "sardok",
+    "policy": null,
+    "scenario": "act_moon_m6_reactor",
+    "slot": "879F48FA/1/99",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/12",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/19",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/20",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/21",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/31",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/4",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/99",
+    "state": "live"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/12",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/19",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/20",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/21",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/31",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/4",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/99",
+    "state": "cleared"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/12",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/19",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/20",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/21",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/31",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/4",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/99",
+    "state": "none"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/12",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/19",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/20",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/21",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/31",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/4",
+    "state": "done"
+   },
+   {
+    "phase": "phogoth",
+    "policy": null,
+    "scenario": "moon_portal_2",
+    "slot": "7AE7A451/1/99",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/18",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/19",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/22",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/23",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/24",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/27",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": {
+     "after": "wipe",
+     "seconds": 15.0
+    },
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/30",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/35",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/99",
+    "state": "live"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/18",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/19",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/22",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/23",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/24",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/27",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/30",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/35",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/99",
+    "state": "cleared"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/18",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/19",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/22",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/23",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/24",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/27",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/30",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/35",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/99",
+    "state": "none"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/18",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/19",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/22",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/23",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/24",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/27",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/30",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/35",
+    "state": "done"
+   },
+   {
+    "phase": "crota",
+    "policy": null,
+    "scenario": "act_moon_m4_uppercitadel",
+    "slot": "502EF696/1/99",
+    "state": "done"
+   },
+   {
+    "phase": null,
+    "policy": {
+     "after": "wipe",
+     "seconds": 60.0
+    },
+    "scenario": "moon_patrols_1@moon",
+    "slot": "80D5E323/1/5",
+    "state": "live"
+   },
+   {
+    "phase": null,
+    "policy": {
+     "after": "wipe",
+     "seconds": 60.0
+    },
+    "scenario": "cosmo_patrols_1",
+    "slot": "80D5E323/1/5",
+    "state": "live"
+   }
+  ],
+  "phases": [
+   {
+    "adds": [
+     "879F48FA/1/10",
+     "879F48FA/1/11",
+     "879F48FA/1/16",
+     "879F48FA/1/17",
+     "879F48FA/1/20",
+     "879F48FA/1/21",
+     "879F48FA/1/22",
+     "879F48FA/1/23",
+     "879F48FA/1/9"
+    ],
+    "boss": "879F48FA/1/26",
+    "id": "sardok",
+    "other": "879F48FA/1/99",
+    "respawn_s": 15.0,
+    "scenario": "act_moon_m6_reactor"
+   },
+   {
+    "adds": [
+     "7AE7A451/1/12",
+     "7AE7A451/1/19",
+     "7AE7A451/1/20",
+     "7AE7A451/1/21",
+     "7AE7A451/1/31"
+    ],
+    "boss": "7AE7A451/1/4",
+    "id": "phogoth",
+    "other": "7AE7A451/1/99",
+    "respawn_s": 15.0,
+    "scenario": "moon_portal_2"
+   },
+   {
+    "adds": [
+     "502EF696/1/18",
+     "502EF696/1/19",
+     "502EF696/1/22",
+     "502EF696/1/23",
+     "502EF696/1/24",
+     "502EF696/1/27",
+     "502EF696/1/30"
+    ],
+    "boss": "502EF696/1/35",
+    "id": "crota",
+    "other": "502EF696/1/99",
+    "respawn_s": 15.0,
+    "scenario": "act_moon_m4_uppercitadel"
+   }
+  ]
+ }
+}

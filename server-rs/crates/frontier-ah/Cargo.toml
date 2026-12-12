@@ -1,0 +1,21 @@
+[package]
+name = "frontier-ah"
+description = "Activity-host messages of Destiny 1 build 41375 (envelope, kinds, client images and deltas, sensor rows, host bodies)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+thiserror.workspace = true
+# logform: the Python server's log form of a codec value (ah_client `value`)
+serde_json.workspace = true
+frontier-codec = { path = "../frontier-codec" }
+
+[dev-dependencies]
+serde_json.workspace = true
+flate2 = "1"

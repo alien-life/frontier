@@ -1,0 +1,1374 @@
+{
+ "chain_end": {
+  "log": [
+   {
+    "activity_time": 29,
+    "beat": "lifetime:chain_end",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808008A3",
+      "reset": true,
+      "slot": "0BADF00D/16/3",
+      "value": {
+       "0": 8,
+       "1": 1,
+       "12": 0,
+       "16": {
+        "0": 0
+       },
+       "2436": -1,
+       "2440": 2166136261,
+       "2444": 1,
+       "2448": 0.25,
+       "4": 0,
+       "8": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2980,
+    "who": "A"
+   }
+  ],
+  "loot": []
+ },
+ "kill_credit": {
+  "log": [
+   {
+    "bubble": 13,
+    "cleared": 1,
+    "generation": null,
+    "note": "ah_on_leave",
+    "skipped": null,
+    "slot": null,
+    "t": 10,
+    "who": "A"
+   },
+   {
+    "activity_time": 0,
+    "beat": "place:7556A7BB/1/3",
+    "event": "left",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 10,
+    "who": "A"
+   },
+   {
+    "activity_time": 9,
+    "beat": "sandbox:cosmo_patrols_1:7",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         2,
+         1
+        ]
+       },
+       "68": 1,
+       "72": 65222,
+       "92": 0,
+       "93": 0
+      }
+     },
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 1,
+       "72": 130435,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 980,
+    "who": "A"
+   },
+   {
+    "bubble": 7,
+    "cleared": null,
+    "generation": 2,
+    "note": "sandbox_respawn",
+    "skipped": null,
+    "slot": "D7F68DA0/1/1",
+    "t": 4100,
+    "who": "A"
+   },
+   {
+    "bubble": 7,
+    "cleared": null,
+    "generation": 2,
+    "note": "sandbox_respawn",
+    "skipped": null,
+    "slot": "D7F68DA0/1/2",
+    "t": 7000,
+    "who": "A"
+   }
+  ],
+  "loot": [
+   {
+    "character": 24,
+    "count": null,
+    "nonce": false,
+    "slot": null,
+    "source": "incident",
+    "t": 2100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": 1,
+    "nonce": false,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_kill",
+    "t": 2200,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 3000,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": 1,
+    "nonce": true,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_kill",
+    "t": 3100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 4000,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": 1,
+    "nonce": true,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_kill",
+    "t": 4100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": false,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_wiped",
+    "t": 4100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": null,
+    "nonce": false,
+    "slot": null,
+    "source": "incident",
+    "t": 5100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": 1,
+    "nonce": false,
+    "slot": null,
+    "source": "squad_kill",
+    "t": 6110,
+    "table": null,
+    "unclaimed": true
+   }
+  ]
+ },
+ "patrol": {
+  "log": [
+   {
+    "bubble": 13,
+    "cleared": 1,
+    "generation": null,
+    "note": "ah_on_leave",
+    "skipped": null,
+    "slot": null,
+    "t": 10,
+    "who": "A"
+   },
+   {
+    "activity_time": 0,
+    "beat": "place:7556A7BB/1/3",
+    "event": "left",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 10,
+    "who": "A"
+   },
+   {
+    "activity_time": 9,
+    "beat": "sandbox:cosmo_patrols_1:7",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         2,
+         1
+        ]
+       },
+       "68": 1,
+       "72": 65222,
+       "92": 0,
+       "93": 0
+      }
+     },
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 1,
+       "72": 130435,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 980,
+    "who": "A"
+   },
+   {
+    "activity_time": 19,
+    "beat": "pe_start",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808029A1",
+      "reset": true,
+      "slot": "D7F68DA0/5/1",
+      "value": {
+       "0": 19,
+       "36": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       },
+       "4": 1,
+       "8": {
+        "0": 0,
+        "4": []
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 1980,
+    "who": "A"
+   },
+   {
+    "activity_time": 34,
+    "beat": "pe_mid",
+    "event": "beat",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/2",
+      "value": {
+       "0": 3,
+       "704": -1
+      }
+     },
+     {
+      "auth": "808029A1",
+      "reset": true,
+      "slot": "D7F68DA0/5/1",
+      "value": {
+       "0": 19,
+       "36": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       },
+       "4": 2,
+       "8": {
+        "0": 0,
+        "4": []
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 3460,
+    "who": "A"
+   },
+   {
+    "bubble": 7,
+    "cleared": null,
+    "generation": 2,
+    "note": "sandbox_respawn",
+    "skipped": null,
+    "slot": "D7F68DA0/1/2",
+    "t": 5200,
+    "who": "A"
+   },
+   {
+    "activity_time": 56,
+    "beat": "pe_done",
+    "event": "squad_wiped",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/2",
+      "value": {
+       "0": 0,
+       "704": -1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 5690,
+    "who": "A"
+   },
+   {
+    "bubble": 7,
+    "cleared": 0,
+    "generation": null,
+    "note": "ah_on_leave",
+    "skipped": true,
+    "slot": null,
+    "t": 8010,
+    "who": "A"
+   },
+   {
+    "activity_time": 84,
+    "beat": "sandbox:cosmo_patrols_1:13",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         3
+        ]
+       },
+       "68": 1,
+       "72": 195723,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 8480,
+    "who": "A"
+   },
+   {
+    "bubble": 7,
+    "cleared": 2,
+    "generation": null,
+    "note": "ah_on_leave",
+    "skipped": null,
+    "slot": null,
+    "t": 9010,
+    "who": "F"
+   },
+   {
+    "activity_time": 90,
+    "beat": "place:D7F68DA0/1/1",
+    "event": "left",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         0,
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 9010,
+    "who": "F"
+   },
+   {
+    "activity_time": 90,
+    "beat": "place:D7F68DA0/1/2",
+    "event": "left",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 9020,
+    "who": "F"
+   },
+   {
+    "bubble": 13,
+    "cleared": 0,
+    "generation": null,
+    "note": "ah_on_leave",
+    "skipped": true,
+    "slot": null,
+    "t": 10010,
+    "who": "F"
+   },
+   {
+    "activity_time": 109,
+    "beat": "sandbox:cosmo_patrols_1:7",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         2,
+         1
+        ]
+       },
+       "68": 1,
+       "72": 65322,
+       "92": 0,
+       "93": 0
+      }
+     },
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 1,
+       "72": 130535,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 10980,
+    "who": "A"
+   }
+  ],
+  "loot": [
+   {
+    "character": 24,
+    "count": null,
+    "nonce": false,
+    "slot": null,
+    "source": "incident",
+    "t": 5100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": 1,
+    "nonce": false,
+    "slot": [
+     "D7F68DA0",
+     1,
+     2
+    ],
+    "source": "squad_kill",
+    "t": 5200,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": null,
+    "nonce": false,
+    "slot": [
+     "D7F68DA0",
+     1,
+     2
+    ],
+    "source": "squad_wiped",
+    "t": 5200,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": false,
+    "slot": null,
+    "source": "table",
+    "t": 5690,
+    "table": "pe_table",
+    "unclaimed": false
+   },
+   {
+    "character": 24,
+    "count": null,
+    "nonce": false,
+    "slot": null,
+    "source": "table",
+    "t": 5690,
+    "table": "pe_table",
+    "unclaimed": false
+   }
+  ]
+ },
+ "sandbox_ctl": {
+  "log": [
+   {
+    "activity_time": 4,
+    "beat": "w1",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         2
+        ]
+       },
+       "68": 1,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 480,
+    "who": "A"
+   },
+   {
+    "activity_time": 9,
+    "beat": "sandbox:cosmo_patrols_1:7",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         2,
+         1
+        ]
+       },
+       "68": 1,
+       "72": 65222,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 980,
+    "who": "A"
+   },
+   {
+    "activity_time": 20,
+    "beat": "objects:1",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808007D9",
+      "reset": true,
+      "slot": "D7F68DA0/4/9",
+      "value": {
+       "0": 1,
+       "16": {
+        "0": 0
+       },
+       "4": 1,
+       "8": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       }
+      }
+     },
+     {
+      "auth": "808007D9",
+      "reset": true,
+      "slot": "D7F68DA0/4/10",
+      "value": {
+       "0": 1,
+       "16": {
+        "0": 0
+       },
+       "4": 1,
+       "8": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2010,
+    "who": "A"
+   },
+   {
+    "activity_time": 22,
+    "beat": "devices:2",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808007D9",
+      "reset": true,
+      "slot": "D7F68DA0/4/9",
+      "value": {
+       "0": 1,
+       "16": {
+        "0": 1,
+        "16": [
+         {
+          "body": {
+           "0": 0,
+           "12": 0,
+           "16": 0,
+           "20": 0.0,
+           "24": 1,
+           "28": 0,
+           "32": 0.5,
+           "4": 0,
+           "8": 1.0
+          },
+          "definition": 2155882394
+         }
+        ]
+       },
+       "4": 1,
+       "8": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2210,
+    "who": "A"
+   },
+   {
+    "activity_time": 24,
+    "beat": "sequence:3",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808029A1",
+      "reset": true,
+      "slot": "D7F68DA0/5/1",
+      "value": {
+       "0": 24,
+       "36": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       },
+       "4": 1,
+       "8": {
+        "0": 0,
+        "4": []
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2410,
+    "who": "A"
+   },
+   {
+    "activity_time": 26,
+    "beat": "place:D7F68DA0/1/2",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         4
+        ]
+       },
+       "68": 2,
+       "72": 130452,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2610,
+    "who": "A"
+   },
+   {
+    "activity_time": 28,
+    "beat": "place:7556A7BB/1/3",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         2
+        ]
+       },
+       "68": 1,
+       "72": 195667,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2810,
+    "who": "A"
+   },
+   {
+    "activity_time": 40,
+    "beat": "objects:4",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808007D9",
+      "reset": true,
+      "slot": "D7F68DA0/4/9",
+      "value": {
+       "0": 2,
+       "16": {
+        "0": 0
+       },
+       "4": 0,
+       "8": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 4010,
+    "who": "A"
+   },
+   {
+    "activity_time": 42,
+    "beat": "place:7556A7BB/1/3",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 4210,
+    "who": "A"
+   },
+   {
+    "activity_time": 42,
+    "beat": "form:ambush:13:then1",
+    "event": "command",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "7556A7BB/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 1,
+       "72": 195681,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 4280,
+    "who": "A"
+   },
+   {
+    "activity_time": 50,
+    "beat": "place:D7F68DA0/1/1",
+    "event": "end_clear",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/1",
+      "value": {
+       "44": {
+        "0": 2,
+        "4": [
+         0,
+         0
+        ]
+       },
+       "68": 2,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 5010,
+    "who": "A"
+   },
+   {
+    "activity_time": 50,
+    "beat": "place:D7F68DA0/1/2",
+    "event": "end_clear",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/2",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         0
+        ]
+       },
+       "68": 3,
+       "92": 0,
+       "93": 0
+      }
+     }
+    ],
+    "sent": true,
+    "t": 5020,
+    "who": "A"
+   }
+  ],
+  "loot": []
+ },
+ "script_forms": {
+  "log": [
+   {
+    "activity_time": 9,
+    "beat": "c_show",
+    "event": "bubble",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/2",
+      "value": {
+       "0": 1,
+       "704": -1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 980,
+    "who": "A"
+   },
+   {
+    "activity_time": 14,
+    "beat": "c_repeat",
+    "event": "beat",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 1460,
+    "who": "A"
+   },
+   {
+    "activity_time": 26,
+    "beat": "c_all",
+    "event": "squad_kill",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/2",
+      "value": {
+       "0": 3,
+       "704": -1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2690,
+    "who": "A"
+   },
+   {
+    "activity_time": 29,
+    "beat": "c_timer",
+    "event": "timer",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/2",
+      "value": {
+       "0": 2,
+       "704": -1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 2980,
+    "who": "A"
+   },
+   {
+    "activity_time": 34,
+    "beat": "c_repeat",
+    "event": "repeat",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 2
+      }
+     }
+    ],
+    "sent": true,
+    "t": 3440,
+    "who": "A"
+   },
+   {
+    "activity_time": 36,
+    "beat": "c_nth",
+    "event": "squad_kill",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "80802A1B",
+      "reset": true,
+      "slot": "D7F68DA0/32/3",
+      "value": {
+       "0": 3,
+       "704": -1
+      }
+     }
+    ],
+    "sent": true,
+    "t": 3690,
+    "who": "A"
+   },
+   {
+    "activity_time": 41,
+    "beat": "c_wipe",
+    "event": "incident",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808029A1",
+      "reset": true,
+      "slot": "D7F68DA0/5/1",
+      "value": {
+       "0": 41,
+       "36": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       },
+       "4": 1,
+       "8": {
+        "0": 0,
+        "4": []
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 4190,
+    "who": "A"
+   },
+   {
+    "activity_time": 46,
+    "beat": "c_wipe",
+    "event": "incident",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "808029A1",
+      "reset": true,
+      "slot": "D7F68DA0/5/1",
+      "value": {
+       "0": 46,
+       "36": {
+        "0": 2166136261,
+        "4": -1,
+        "6": -1
+       },
+       "4": 1,
+       "8": {
+        "0": 0,
+        "4": []
+       }
+      }
+     }
+    ],
+    "sent": true,
+    "t": 4690,
+    "who": "A"
+   },
+   {
+    "activity_time": 54,
+    "beat": "c_repeat",
+    "event": "repeat",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 3
+      }
+     }
+    ],
+    "sent": true,
+    "t": 5430,
+    "who": "A"
+   },
+   {
+    "activity_time": 74,
+    "beat": "c_repeat",
+    "event": "repeat",
+    "note": "beat",
+    "problems": null,
+    "rows": [
+     {
+      "auth": "8080071E",
+      "reset": true,
+      "slot": "D7F68DA0/1/3",
+      "value": {
+       "44": {
+        "0": 1,
+        "4": [
+         1
+        ]
+       },
+       "68": 2
+      }
+     }
+    ],
+    "sent": true,
+    "t": 7410,
+    "who": "A"
+   }
+  ],
+  "loot": [
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 2100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": 1,
+    "nonce": true,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_kill",
+    "t": 2200,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 3100,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": 1,
+    "nonce": true,
+    "slot": [
+     "D7F68DA0",
+     1,
+     1
+    ],
+    "source": "squad_kill",
+    "t": 3200,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 4000,
+    "table": null,
+    "unclaimed": false
+   },
+   {
+    "character": 22,
+    "count": null,
+    "nonce": true,
+    "slot": null,
+    "source": "incident",
+    "t": 4500,
+    "table": null,
+    "unclaimed": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+# PT2-B layer (playtest 2026-10-13, PLAN_PT2 note 2; research/playtest/NOTES_PT2B.md): the light of the Lunar instance (activity 135, The Dark Within's
+# map as free roam). One RULE.KEY=JSON per line; `+=` merges. Compose AFTER the Cosmodrome layer, like cosmo_objects.txt:
+#   play_x360.sh ... --layer server/layers/cosmodrome.txt --layer server/layers/cosmo_light.txt
+# What it does (handlers/cosmo_light_x360.py; nothing is sent unless this layer is composed): the Breach (bubble 3) of every whole-map Cosmodrome
+# section that holds it (the patrol and the free-roam areas listed in scenarios_roam/cosmo_light.json) gets its light control switched on at the
+# bubble's entry (device 4E11EC55/4/0, o_breach_control, serial 1, value 1.0: the first mission's own `lights_on` row). Free roam never switches it,
+# so the Breach stays dark (VERIFIED: NOTES_PT2B). Not included: the first mission (row 126) and the hangar (tutorial only); see the data file.
+bap-gateway.xdr_handlers+=["cosmo_light_x360.py"]
+bap-gateway.xdr_cosmo_light={"features":["breach_lights"],"data":"/rpcs3/XeniaDestiny/server/scenarios_roam/cosmo_light.json"}

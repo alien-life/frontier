@@ -1,0 +1,2897 @@
+{
+ "bad": [],
+ "null": {
+  "0": 1,
+  "1": 0,
+  "2": 0,
+  "4": {
+   "0": 0,
+   "12": 0,
+   "16": 0,
+   "20": 0,
+   "24": 1.0,
+   "4": -2147483648,
+   "8": 2147483647
+  }
+ },
+ "rules": [
+  {
+   "bubbles": "all",
+   "enabled": true,
+   "id": "nightfall",
+   "native_timer": false,
+   "notice": "",
+   "respawn_delay_s": 3.0,
+   "respawn_kill": true,
+   "revive": true,
+   "revive_only": true,
+   "rows": [
+    10,
+    11,
+    12,
+    356,
+    359,
+    362,
+    365,
+    368,
+    371,
+    374,
+    377,
+    380,
+    383
+   ],
+   "scenario": "cosmo_portal_1",
+   "source": "the Weekly Nightfall (rows 10 / 11 / 12 = NIGHTFALL: THE DEVILS' LAIR's three difficulties, the map's featured week, research/nightfall/NOTES_NF6.md; the placeholders 356 .. 383 and the Devils' Lair's directory, research/nightfall/NOTES_NF3.md; the user's direction 2026-10-16: one darkness zone for the whole activity; the wiki: the Nightfall strike's team has to start the mission over; here the wipe goes back to orbit)",
+   "spawn_block": false,
+   "status": "INFERRED from the user's notes; the live check: research/playtest/NOTES_PT9A.md. NF-REV (the user 2026-10-25, prod: 'We should block respawning in the nightfall and force people to revive their teammates, if everyone in the fireteam dies, they are returned to orbit'; research/playtest/pt_20261025/NOTES_NFREV.md): revive (a teammate's revive, 1277, takes a member off the dead list - without it the host's death after a revive sent the whole fireteam to orbit) and respawn_kill (a downed member's own RESPAWN, 1325, is undone by the netops kill, RAID-DZ's lever) are on; the wipe stays orbit, for every member only when all are down",
+   "team_hold": false,
+   "wipe": "orbit",
+   "wipe_block": false
+  },
+  {
+   "bubbles": [
+    2,
+    19,
+    21
+   ],
+   "enabled": true,
+   "id": "lair_blast_arena",
+   "native_timer": false,
+   "notice": "",
+   "respawn_delay_s": 3.0,
+   "respawn_kill": false,
+   "revive": true,
+   "revive_only": false,
+   "rows": [
+    234
+   ],
+   "scenario": "cosmo_portal_1",
+   "source": "the Lair's own darkness bubbles: the 1.00 hard-wipe body is (+0 = 1, +1 = 1) in the captured host's rows of bubble 19 (11:05:22, 11:06:17), bubble 2 (11:23:08 .. 11:32:46; research/map/m5/e/cache/rows_105633_l1.json) and bubble 19 in session 221514 (22:35); bubble 20 (the start) shows (0,0) and (0,1) until 243 s. Bubble 21 is the Sepiks arena (the boss squad FE8501FA; research/map/m5/e/flow_lair.md) and was not reached by a capture: INFERRED",
+   "spawn_block": false,
+   "status": "VERIFIED for the flags in bubbles 2 and 19 (capture); INFERRED for bubble 21 (the arena) and for the in-place respawn",
+   "team_hold": false,
+   "wipe": "respawn",
+   "wipe_block": false
+  },
+  {
+   "bubbles": [
+    13
+   ],
+   "checkpoint": 7,
+   "enabled": true,
+   "id": "restoration_hangar",
+   "native_timer": false,
+   "notice": "",
+   "respawn_delay_s": 3.0,
+   "respawn_kill": false,
+   "revive": true,
+   "revive_only": false,
+   "rows": [
+    128
+   ],
+   "scenario": "act_cosmo_m0_5_hangar",
+   "source": "The Restoration's hangar: the capture 20260616-161919 link 2 (research/map/m5/b/cache/rows_restoration.json): (+0 = 1, +1 = 1) in bubble 7 from the hangar objective at 203.8 s and in bubble 13 from 247.7 s; the client logged 'enter darkness zone (no respawn)' at 16:33:30 (research/map/NOTES_M5B.md 1.2). The checkpoint is bubble 7 (the objective's bubble before the hangar): INFERRED",
+   "spawn_block": false,
+   "status": "VERIFIED for the flags (capture); the checkpoint and the transfer wipe are INFERRED and not run live",
+   "team_hold": false,
+   "wipe": "transfer",
+   "wipe_block": false
+  },
+  {
+   "bubbles": "all",
+   "enabled": true,
+   "group": "raid",
+   "id": "raid_sardok",
+   "native_timer": true,
+   "notice": "",
+   "respawn_delay_s": 6.0,
+   "respawn_kill": true,
+   "revive": true,
+   "revive_only": true,
+   "rows": [
+    177
+   ],
+   "scenario": "act_moon_m6_reactor",
+   "source": "RAID-DZ (the user 2026-10-24: 'disable player respawning ... it needs to be revive only'; research/crota/NOTES_RAIDDZ.md): the CHAMBER OF FLIES' first phase (server/instances/moon_beacons.json raid.phases sardok: act_moon_m6_reactor, row 177; the Hellmouth jump launches it). Every bubble of the phase is a zone: a death waits for a teammate's revive; the fireteam's wipe (or a solo death) restarts the encounter through the raid's own restart (instance_beacon_x360 raid_restart, the clone wipe's path), respawn_delay_s later, with the 1.00 hard-wipe countdown in the members' rows. Only with the raid layer (the seam is registered and on); bap-gateway.xdr_darkness+={\"raid\": false} turns the raid rules off",
+   "spawn_block": false,
+   "status": "RAID-DZ",
+   "team_hold": false,
+   "wipe": "raid",
+   "wipe_block": true
+  },
+  {
+   "bubbles": "all",
+   "enabled": true,
+   "group": "raid",
+   "id": "raid_phogoth",
+   "native_timer": true,
+   "notice": "",
+   "respawn_delay_s": 6.0,
+   "respawn_kill": true,
+   "revive": true,
+   "revive_only": true,
+   "rows": [
+    176
+   ],
+   "scenario": "moon_portal_2",
+   "source": "RAID-DZ: the second phase (raid.phases phogoth: moon_portal_2, row 176); the clone wipe (kill_then_restart) and this rule share ONE restart (instance_beacon_x360 raid_restart)",
+   "spawn_block": false,
+   "status": "RAID-DZ",
+   "team_hold": false,
+   "wipe": "raid",
+   "wipe_block": true
+  },
+  {
+   "bubbles": "all",
+   "enabled": true,
+   "group": "raid",
+   "id": "raid_crota",
+   "native_timer": true,
+   "notice": "",
+   "respawn_delay_s": 6.0,
+   "respawn_kill": true,
+   "revive": true,
+   "revive_only": true,
+   "rows": [
+    186
+   ],
+   "scenario": "act_moon_m4_uppercitadel",
+   "source": "RAID-DZ: the third phase (raid.phases crota: act_moon_m4_uppercitadel, row 186 - the princes, then Crota); the restart resets the princes' gate, Crota's shield / sword window and the boss",
+   "spawn_block": false,
+   "status": "RAID-DZ",
+   "team_hold": false,
+   "wipe": "raid",
+   "wipe_block": true
+  }
+ ],
+ "scenarios": [
+  {
+   "scenario": {
+    "bubble": 19,
+    "events": [
+     {
+      "bubble": 20,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 1
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 5
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 6
+     },
+     {
+      "do": "incident",
+      "ints": [
+       77
+      ],
+      "m": 0,
+      "names": [],
+      "t": 7
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 9
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 10
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 14
+     },
+     {
+      "do": "incident",
+      "ints": [
+       77
+      ],
+      "m": 0,
+      "names": [],
+      "t": 15
+     },
+     {
+      "bubble": 20,
+      "do": "snapshot",
+      "m": 0,
+      "t": 16
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 17
+     }
+    ],
+    "members": 1,
+    "name": "lair_solo_respawn",
+    "row": 234,
+    "scenario": "cosmo_portal_1",
+    "tod": 0.25
+   },
+   "trace": [
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ],
+    [
+     1.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     1.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     5.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena"
+      }
+     }
+    ],
+    [
+     5.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     5.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:spawn",
+      "rows": [
+       {
+        "args": {
+         "state": 3,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       },
+       {
+        "args": {
+         "a": 1,
+         "b": 1
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena",
+       "step": "spawn"
+      }
+     }
+    ],
+    [
+     5.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     6.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     6.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ],
+    [
+     7.0,
+     "log",
+     null,
+     "respawn_during_wipe"
+    ],
+    [
+     9.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     9.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     10.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena"
+      }
+     }
+    ],
+    [
+     10.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     10.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:spawn",
+      "rows": [
+       {
+        "args": {
+         "state": 3,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       },
+       {
+        "args": {
+         "a": 1,
+         "b": 1
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena",
+       "step": "spawn"
+      }
+     }
+    ],
+    [
+     10.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     14.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     16.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ],
+    [
+     17.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 21,
+    "events": [
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 3
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 4
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 5
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 40
+     }
+    ],
+    "members": 1,
+    "name": "nightfall_solo_orbit",
+    "row": 11,
+    "scenario": "cosmo_portal_1"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     3.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     3.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:orbit",
+      "rows": [
+       {
+        "args": {
+         "state": 8
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall",
+       "step": "orbit"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     4.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     4.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ],
+    [
+     40.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 13,
+    "events": [
+     {
+      "bubble": 13,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 2
+     },
+     {
+      "bubble": 13,
+      "do": "snapshot",
+      "m": 0,
+      "t": 3
+     },
+     {
+      "bubble": 13,
+      "do": "snapshot",
+      "m": 0,
+      "t": 8
+     },
+     {
+      "do": "incident",
+      "ints": [
+       77
+      ],
+      "m": 0,
+      "names": [],
+      "t": 9
+     },
+     {
+      "bubble": 13,
+      "do": "snapshot",
+      "m": 0,
+      "t": 10
+     }
+    ],
+    "members": 1,
+    "name": "restoration_transfer",
+    "row": 128,
+    "scenario": "act_cosmo_m0_5_hangar"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     2.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "transfer",
+       "rule": "restoration_hangar"
+      }
+     }
+    ],
+    [
+     2.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     2.0,
+     "order",
+     0,
+     {
+      "bubble": 7,
+      "delay": 3.0,
+      "settle": 2.0
+     }
+    ],
+    [
+     2.0,
+     "beat",
+     0,
+     {
+      "delay": 5.0,
+      "name": "darkness:spawn",
+      "rows": [
+       {
+        "args": {
+         "state": 3
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       },
+       {
+        "args": {
+         "a": 1,
+         "b": 1
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "transfer",
+       "rule": "restoration_hangar",
+       "step": "spawn"
+      }
+     }
+    ],
+    [
+     2.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     3.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ],
+    [
+     8.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     8.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     10.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 21,
+    "events": [
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 1,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 2
+     },
+     {
+      "do": "incident",
+      "ints": [
+       214,
+       758,
+       726,
+       972,
+       1277,
+       535
+      ],
+      "m": 0,
+      "names": [],
+      "t": 4
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 6
+     },
+     {
+      "do": "incident",
+      "ints": [
+       214,
+       1325,
+       77
+      ],
+      "m": 0,
+      "names": [],
+      "t": 8
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 9
+     },
+     {
+      "do": "incident",
+      "ints": [
+       1,
+       2
+      ],
+      "m": 1,
+      "names": [],
+      "t": 10
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 1,
+      "names": [],
+      "t": 12
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 13
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 1,
+      "t": 13
+     }
+    ],
+    "members": 2,
+    "name": "nightfall_team_revive_kill_wipe",
+    "row": 11,
+    "scenario": "cosmo_portal_1"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     1,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     2.0,
+     "log",
+     0,
+     "death"
+    ],
+    [
+     4.0,
+     "log",
+     0,
+     "revived"
+    ],
+    [
+     6.0,
+     "log",
+     0,
+     "death"
+    ],
+    [
+     8.0,
+     "log",
+     0,
+     "revived"
+    ],
+    [
+     8.0,
+     "kill_timer",
+     null,
+     {
+      "after_s": 0.5
+     }
+    ],
+    [
+     8.0,
+     "kill",
+     0,
+     {}
+    ],
+    [
+     8.0,
+     "log",
+     0,
+     "respawn_kill"
+    ],
+    [
+     9.0,
+     "log",
+     0,
+     "death"
+    ],
+    [
+     12.0,
+     "log",
+     1,
+     "death"
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "team_wipe"
+    ],
+    [
+     12.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall"
+      }
+     }
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     12.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:orbit",
+      "rows": [
+       {
+        "args": {
+         "state": 8
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall",
+       "step": "orbit"
+      }
+     }
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     12.0,
+     "beat",
+     1,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall"
+      }
+     }
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     12.0,
+     "beat",
+     1,
+     {
+      "delay": 3.0,
+      "name": "darkness:orbit",
+      "rows": [
+       {
+        "args": {
+         "state": 8
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall",
+       "step": "orbit"
+      }
+     }
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     13.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     13.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ],
+    [
+     13.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     13.0,
+     "snapshot",
+     1,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 19,
+    "events": [
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 1,
+      "names": [],
+      "t": 2
+     },
+     {
+      "do": "leave",
+      "m": 2,
+      "t": 3
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 0,
+      "t": 4
+     },
+     {
+      "bubble": 19,
+      "do": "snapshot",
+      "m": 1,
+      "t": 10
+     }
+    ],
+    "members": 3,
+    "name": "lair_team_leave",
+    "row": 234,
+    "scenario": "cosmo_portal_1",
+    "tod": 0.25
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     1.0,
+     "log",
+     0,
+     "death"
+    ],
+    [
+     2.0,
+     "log",
+     1,
+     "death"
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "team_wipe"
+    ],
+    [
+     3.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     3.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:spawn",
+      "rows": [
+       {
+        "args": {
+         "state": 3,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       },
+       {
+        "args": {
+         "a": 1,
+         "b": 1
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena",
+       "step": "spawn"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     3.0,
+     "beat",
+     1,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     3.0,
+     "beat",
+     1,
+     {
+      "delay": 3.0,
+      "name": "darkness:spawn",
+      "rows": [
+       {
+        "args": {
+         "state": 3,
+         "time_of_day": 0.25
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       },
+       {
+        "args": {
+         "a": 1,
+         "b": 1
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "respawn",
+       "rule": "lair_blast_arena",
+       "step": "spawn"
+      }
+     }
+    ],
+    [
+     3.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     4.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     4.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ],
+    [
+     10.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     10.0,
+     "snapshot",
+     1,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 8,
+    "events": [
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 1,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 2
+     },
+     {
+      "do": "incident",
+      "ints": [
+       99,
+       100
+      ],
+      "m": 0,
+      "names": [],
+      "t": 3
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 1,
+      "names": [],
+      "t": 4
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 5
+     },
+     {
+      "do": "incident",
+      "ints": [
+       77
+      ],
+      "m": 0,
+      "names": [],
+      "t": 6
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 1,
+      "t": 7
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 20
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 25
+     }
+    ],
+    "members": 2,
+    "name": "raid_team_wipe",
+    "row": 177,
+    "scenario": "act_moon_m6_reactor@177"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     1,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     2.0,
+     "log",
+     0,
+     "death"
+    ],
+    [
+     3.0,
+     "log",
+     0,
+     "down_incident"
+    ],
+    [
+     4.0,
+     "log",
+     1,
+     "death"
+    ],
+    [
+     4.0,
+     "log",
+     null,
+     "team_wipe"
+    ],
+    [
+     4.0,
+     "raid",
+     0,
+     {
+      "delay_s": 6.0,
+      "members": 2,
+      "notice": ""
+     }
+    ],
+    [
+     4.0,
+     "block",
+     0,
+     {
+      "on": true
+     }
+    ],
+    [
+     4.0,
+     "log",
+     0,
+     "spawn_block"
+    ],
+    [
+     4.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:consumed",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 1,
+         "m": 2,
+         "start": 1040,
+         "total": 60
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "dup": false,
+       "event": "darkness",
+       "kind": "raid",
+       "rule": "raid_sardok"
+      }
+     }
+    ],
+    [
+     4.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     4.0,
+     "block",
+     1,
+     {
+      "on": true
+     }
+    ],
+    [
+     4.0,
+     "log",
+     1,
+     "spawn_block"
+    ],
+    [
+     4.0,
+     "beat",
+     1,
+     {
+      "delay": 0.0,
+      "name": "darkness:consumed",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 1,
+         "m": 2,
+         "start": 1040,
+         "total": 60
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "dup": true,
+       "event": "darkness",
+       "kind": "raid",
+       "rule": "raid_sardok"
+      }
+     }
+    ],
+    [
+     4.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     5.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     5.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 1,
+         "12": 0,
+         "16": 60,
+         "20": 1040,
+         "24": 1.0,
+         "4": -630719940,
+         "8": 630720060
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     6.0,
+     "block",
+     0,
+     {
+      "on": false
+     }
+    ],
+    [
+     6.0,
+     "log",
+     0,
+     "spawn_block"
+    ],
+    [
+     6.0,
+     "log",
+     0,
+     "revived"
+    ],
+    [
+     6.0,
+     "log",
+     null,
+     "respawn_during_wipe"
+    ],
+    [
+     7.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     7.0,
+     "snapshot",
+     1,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 1,
+         "12": 0,
+         "16": 60,
+         "20": 1040,
+         "24": 1.0,
+         "4": -630719940,
+         "8": 630720060
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     20.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     20.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     25.0,
+     "log",
+     0,
+     "death"
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 8,
+    "events": [
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 2
+     }
+    ],
+    "members": 1,
+    "name": "raid_solo_no_layer",
+    "raid_layer": false,
+    "row": 177,
+    "scenario": "act_moon_m6_reactor@177"
+   },
+   "trace": [
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ],
+    [
+     2.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 8,
+    "events": [
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     }
+    ],
+    "members": 1,
+    "name": "raid_off_knob",
+    "raid": false,
+    "row": 177,
+    "scenario": "act_moon_m6_reactor@177"
+   },
+   "trace": [
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 21,
+    "events": [
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     },
+     {
+      "bubble": 21,
+      "do": "snapshot",
+      "m": 0,
+      "t": 2
+     }
+    ],
+    "members": 1,
+    "name": "nightfall_mark_off",
+    "revive_mark": false,
+    "row": 11,
+    "scenario": "cosmo_portal_1"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     1.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:hold",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 0
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       },
+       {
+        "args": {
+         "state": 0
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall"
+      }
+     }
+    ],
+    [
+     1.0,
+     "log",
+     null,
+     "death"
+    ],
+    [
+     1.0,
+     "beat",
+     0,
+     {
+      "delay": 3.0,
+      "name": "darkness:orbit",
+      "rows": [
+       {
+        "args": {
+         "state": 8
+        },
+        "builder": "lifetime",
+        "slot": {
+         "nth": 0,
+         "type": 16
+        }
+       }
+      ],
+      "why": {
+       "event": "darkness",
+       "kind": "orbit",
+       "rule": "nightfall",
+       "step": "orbit"
+      }
+     }
+    ],
+    [
+     1.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     2.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     2.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 0,
+        "2": 0,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 0
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 8,
+    "events": [
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 2
+     },
+     {
+      "bubble": 8,
+      "do": "snapshot",
+      "m": 0,
+      "t": 12
+     }
+    ],
+    "instance": true,
+    "members": 1,
+    "name": "raid_solo_wipe",
+    "row": 177,
+    "scenario": "act_moon_m6_reactor@177"
+   },
+   "trace": [
+    [
+     0.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     1.0,
+     "raid",
+     0,
+     {
+      "delay_s": 6.0,
+      "members": 1,
+      "notice": ""
+     }
+    ],
+    [
+     1.0,
+     "block",
+     0,
+     {
+      "on": true
+     }
+    ],
+    [
+     1.0,
+     "log",
+     0,
+     "spawn_block"
+    ],
+    [
+     1.0,
+     "beat",
+     0,
+     {
+      "delay": 0.0,
+      "name": "darkness:consumed",
+      "rows": [
+       {
+        "args": {
+         "a": 1,
+         "b": 1,
+         "m": 2,
+         "start": 1010,
+         "total": 60
+        },
+        "builder": "hard_wipe",
+        "slot": {
+         "nth": 0,
+         "type": 34
+        }
+       }
+      ],
+      "why": {
+       "dup": false,
+       "event": "darkness",
+       "kind": "raid",
+       "rule": "raid_sardok"
+      }
+     }
+    ],
+    [
+     1.0,
+     "log",
+     null,
+     "wipe"
+    ],
+    [
+     2.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     2.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 1,
+         "12": 0,
+         "16": 60,
+         "20": 1010,
+         "24": 1.0,
+         "4": -630719940,
+         "8": 630720060
+        }
+       }
+      ],
+      "life": 3
+     }
+    ],
+    [
+     12.0,
+     "log",
+     null,
+     "gate"
+    ],
+    [
+     12.0,
+     "snapshot",
+     0,
+     {
+      "hard": [
+       {
+        "0": 1,
+        "1": 1,
+        "2": 2,
+        "4": {
+         "0": 0,
+         "12": 0,
+         "16": 0,
+         "20": 0,
+         "24": 1.0,
+         "4": -2147483648,
+         "8": 2147483647
+        }
+       }
+      ],
+      "life": 3
+     }
+    ]
+   ]
+  },
+  {
+   "scenario": {
+    "bubble": 3,
+    "events": [
+     {
+      "bubble": 3,
+      "do": "snapshot",
+      "m": 0,
+      "t": 0
+     },
+     {
+      "do": "incident",
+      "ints": [
+       750
+      ],
+      "m": 0,
+      "names": [],
+      "t": 1
+     }
+    ],
+    "members": 1,
+    "name": "patrol_untouched",
+    "row": 0,
+    "scenario": "cosmo_patrols_1"
+   },
+   "trace": [
+    [
+     0.0,
+     "snapshot",
+     0,
+     {
+      "hard": [],
+      "life": 3
+     }
+    ]
+   ]
+  }
+ ],
+ "timer": {
+  "0": 1,
+  "12": 0,
+  "16": 60,
+  "20": 1234,
+  "24": 1.0,
+  "4": -630719940,
+  "8": 630720060
+ },
+ "zones": {
+  "_about": "PT9-A (2026-10-16, research/playtest/NOTES_PT9A.md): the darkness zones of the activities, read by handlers/darkness_x360.py. A zone is the 1.00 hard-wipe state (slot type 34, HardWipeGlobals, Auth 0x808004A4): inside a zone the host holds the body (+0 = 1, +1 = 1); a solo death then sends the hold (+0 = 1, +1 = 0, Lifetime 0) and, after respawn_delay_s, the wipe (orbit, or the spawn again at the checkpoint). Rules are matched by scenario name and activity row. A row or scenario that no rule names is left exactly as it was (patrol, the Tower, the raid until its rule is enabled). Bubbles: a list of bubble indices, or \"all\". Evidence per rule in source; INFERRED rules say so. The wipe kinds: orbit (Lifetime 8), respawn (the spawn again in the same bubble; the scripts reset the encounter), transfer (order to checkpoint, then the spawn), raid (RAID-DZ: the raid's own encounter restart, once per wipe, with the 1.00 countdown in the hard-wipe row; rules of \"group\": \"raid\" apply only with the raid layer and xdr_darkness raid not false).",
+  "rules": [
+   {
+    "bubbles": "all",
+    "enabled": true,
+    "id": "nightfall",
+    "respawn_delay_s": 3.0,
+    "respawn_kill": true,
+    "revive": true,
+    "rows": [
+     10,
+     11,
+     12,
+     356,
+     359,
+     362,
+     365,
+     368,
+     371,
+     374,
+     377,
+     380,
+     383
+    ],
+    "scenario": "cosmo_portal_1",
+    "source": "the Weekly Nightfall (rows 10 / 11 / 12 = NIGHTFALL: THE DEVILS' LAIR's three difficulties, the map's featured week, research/nightfall/NOTES_NF6.md; the placeholders 356 .. 383 and the Devils' Lair's directory, research/nightfall/NOTES_NF3.md; the user's direction 2026-10-16: one darkness zone for the whole activity; the wiki: the Nightfall strike's team has to start the mission over; here the wipe goes back to orbit)",
+    "status": "INFERRED from the user's notes; the live check: research/playtest/NOTES_PT9A.md. NF-REV (the user 2026-10-25, prod: 'We should block respawning in the nightfall and force people to revive their teammates, if everyone in the fireteam dies, they are returned to orbit'; research/playtest/pt_20261025/NOTES_NFREV.md): revive (a teammate's revive, 1277, takes a member off the dead list - without it the host's death after a revive sent the whole fireteam to orbit) and respawn_kill (a downed member's own RESPAWN, 1325, is undone by the netops kill, RAID-DZ's lever) are on; the wipe stays orbit, for every member only when all are down",
+    "wipe": "orbit"
+   },
+   {
+    "bubbles": [
+     2,
+     19,
+     21
+    ],
+    "enabled": true,
+    "id": "lair_blast_arena",
+    "respawn_delay_s": 3.0,
+    "revive": true,
+    "rows": [
+     234
+    ],
+    "scenario": "cosmo_portal_1",
+    "source": "the Lair's own darkness bubbles: the 1.00 hard-wipe body is (+0 = 1, +1 = 1) in the captured host's rows of bubble 19 (11:05:22, 11:06:17), bubble 2 (11:23:08 .. 11:32:46; research/map/m5/e/cache/rows_105633_l1.json) and bubble 19 in session 221514 (22:35); bubble 20 (the start) shows (0,0) and (0,1) until 243 s. Bubble 21 is the Sepiks arena (the boss squad FE8501FA; research/map/m5/e/flow_lair.md) and was not reached by a capture: INFERRED",
+    "status": "VERIFIED for the flags in bubbles 2 and 19 (capture); INFERRED for bubble 21 (the arena) and for the in-place respawn",
+    "wipe": "respawn"
+   },
+   {
+    "bubbles": [
+     13
+    ],
+    "checkpoint": 7,
+    "enabled": true,
+    "id": "restoration_hangar",
+    "respawn_delay_s": 3.0,
+    "revive": true,
+    "rows": [
+     128
+    ],
+    "scenario": "act_cosmo_m0_5_hangar",
+    "source": "The Restoration's hangar: the capture 20260616-161919 link 2 (research/map/m5/b/cache/rows_restoration.json): (+0 = 1, +1 = 1) in bubble 7 from the hangar objective at 203.8 s and in bubble 13 from 247.7 s; the client logged 'enter darkness zone (no respawn)' at 16:33:30 (research/map/NOTES_M5B.md 1.2). The checkpoint is bubble 7 (the objective's bubble before the hangar): INFERRED",
+    "status": "VERIFIED for the flags (capture); the checkpoint and the transfer wipe are INFERRED and not run live",
+    "wipe": "transfer"
+   },
+   {
+    "bubbles": [],
+    "enabled": false,
+    "id": "vault_of_glass",
+    "respawn_delay_s": 3.0,
+    "rows": [
+     122
+    ],
+    "scenario": "vault",
+    "source": "destiny_re/research/VAULT_OF_GLASS.md 1.2 and 1.5: Hard mode: no revival in darkness zones, the team stays dead until the phase is complete or a wipe (Destinypedia); normal: a teammate may revive, the wipe to the checkpoint when all are dead. The raid's bubbles and zones are not mapped to the server's scenarios yet",
+    "status": "OPEN: bubbles unknown; disabled",
+    "wipe": "respawn"
+   },
+   {
+    "bubbles": "all",
+    "enabled": true,
+    "group": "raid",
+    "id": "raid_sardok",
+    "notice": "",
+    "respawn_delay_s": 6.0,
+    "respawn_kill": true,
+    "rows": [
+     177
+    ],
+    "scenario": "act_moon_m6_reactor",
+    "source": "RAID-DZ (the user 2026-10-24: 'disable player respawning ... it needs to be revive only'; research/crota/NOTES_RAIDDZ.md): the CHAMBER OF FLIES' first phase (server/instances/moon_beacons.json raid.phases sardok: act_moon_m6_reactor, row 177; the Hellmouth jump launches it). Every bubble of the phase is a zone: a death waits for a teammate's revive; the fireteam's wipe (or a solo death) restarts the encounter through the raid's own restart (instance_beacon_x360 raid_restart, the clone wipe's path), respawn_delay_s later, with the 1.00 hard-wipe countdown in the members' rows. Only with the raid layer (the seam is registered and on); bap-gateway.xdr_darkness+={\"raid\": false} turns the raid rules off",
+    "status": "RAID-DZ",
+    "wipe": "raid",
+    "wipe_block": true
+   },
+   {
+    "bubbles": "all",
+    "enabled": true,
+    "group": "raid",
+    "id": "raid_phogoth",
+    "notice": "",
+    "respawn_delay_s": 6.0,
+    "respawn_kill": true,
+    "rows": [
+     176
+    ],
+    "scenario": "moon_portal_2",
+    "source": "RAID-DZ: the second phase (raid.phases phogoth: moon_portal_2, row 176); the clone wipe (kill_then_restart) and this rule share ONE restart (instance_beacon_x360 raid_restart)",
+    "status": "RAID-DZ",
+    "wipe": "raid",
+    "wipe_block": true
+   },
+   {
+    "bubbles": "all",
+    "enabled": true,
+    "group": "raid",
+    "id": "raid_crota",
+    "notice": "",
+    "respawn_delay_s": 6.0,
+    "respawn_kill": true,
+    "rows": [
+     186
+    ],
+    "scenario": "act_moon_m4_uppercitadel",
+    "source": "RAID-DZ: the third phase (raid.phases crota: act_moon_m4_uppercitadel, row 186 - the princes, then Crota); the restart resets the princes' gate, Crota's shield / sword window and the boss",
+    "status": "RAID-DZ",
+    "wipe": "raid",
+    "wipe_block": true
+   }
+  ]
+ }
+}

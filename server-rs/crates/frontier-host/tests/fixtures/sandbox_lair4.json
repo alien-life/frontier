@@ -1,0 +1,11 @@
+{
+  "_about": "LAIR-4 (tests/sandbox_overrides.rs): a sandbox section that sets the time of day (0.25, bubble 7 0.75) and arms bubble 7's triggers, for the fixture scenario cosmo_patrols_1 (tests/fixtures/scen/patrol). Synthetic.",
+  "scenarios": {
+    "cosmo_patrols_1": {
+      "time_of_day": 0.25,
+      "bubbles": {
+        "7": {"time_of_day": 0.75, "arm_triggers": true}
+      }
+    }
+  }
+}

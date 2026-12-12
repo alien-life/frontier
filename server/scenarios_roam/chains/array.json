@@ -1,0 +1,1814 @@
+{
+ "_comment": [
+  "array chain (act_cosmo_m4_dome_c, row 145), PT6-C1: written by research/playtest/pt6_c/gen_chains.py from research/playtest/pt6_c/specs/array.json - edit the spec.",
+  "The objectives' texts and markers are the story's own (flow bundle of the scenario; see the spec's text_source / basis per step). Each step ends on a client event; the fall-back is the step's safety_s after it is shown. The boss step's end sends no notice (the instance layer shows the boss-slain line).",
+  "Used by the roam variant only when tools/cosmo_build.py points ah_script_file at it (PT6-C phase 2); nothing reads this directory yet."
+ ],
+ "fill_hold": [
+  "85639457/1/11",
+  "85639457/1/12",
+  "85639457/1/13",
+  "85639457/1/17",
+  "85639457/1/18",
+  "85639457/1/19",
+  "85639457/1/22",
+  "85639457/1/24",
+  "85639457/1/25",
+  "85639457/1/27",
+  "85639457/1/29",
+  "85639457/1/30",
+  "85639457/1/32",
+  "85639457/1/34",
+  "85639457/1/36",
+  "85639457/1/38",
+  "85639457/1/43",
+  "85639457/1/44",
+  "85639457/1/46",
+  "85639457/1/47",
+  "85639457/1/49",
+  "85639457/1/50",
+  "85639457/1/51",
+  "85639457/1/53",
+  "85639457/1/55",
+  "85639457/1/57"
+ ],
+ "boss_squad": "85639457/1/30",
+ "start_bubble": 9,
+ "beats": [
+  {
+   "name": "array_s1_show",
+   "on": {
+    "event": "bubble",
+    "bubble": 9
+   },
+   "delay": 2.0,
+   "note": "s1: Find the Control Station (EAD551EB/32/7), state 1 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s1_shown",
+   "on": {
+    "event": "beat",
+    "name": "array_s1_show"
+   },
+   "delay": 2.0,
+   "note": "s1 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 29,
+      "index": 23
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 33,
+      "index": 81
+     },
+     "auth": "80800750",
+     "has_sense": false,
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x4": 1287431547
+         },
+         "definition": 2155874642
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 33,
+      "index": 82
+     },
+     "auth": "80800750",
+     "has_sense": false,
+     "value": {
+      "0x0": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x4": 1016583029
+         },
+         "definition": 2155874642
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 1
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 2
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 1,
+          "0x20": 1.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 3
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 0,
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 0,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 68
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 2,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 1,
+          "0x10": 0,
+          "0x4": {
+           "0x0": 2237895767,
+           "0x4": 33,
+           "0x6": 81
+          },
+          "0xC": 0
+         },
+         "definition": 2155880768
+        },
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 4,
+      "index": 69
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x10": {
+       "0x0": 2,
+       "0x10": [
+        {
+         "body": {
+          "0x0": 1,
+          "0x10": 0,
+          "0x4": {
+           "0x0": 2237895767,
+           "0x4": 33,
+           "0x6": 82
+          },
+          "0xC": 0
+         },
+         "definition": 2155880768
+        },
+        {
+         "body": {
+          "0x0": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 0,
+          "0x1C": 0,
+          "0x20": 0.0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0
+         },
+         "definition": 2155882394
+        }
+       ]
+      },
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 11
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+717343",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       3,
+       1
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 12
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+782556",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       5,
+       2
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s1_p1",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/70",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/13 from story beat a_b9_c when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+847769",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       6,
+       3
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 14
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p2",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/70",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/17 from story beat a_b9_c when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1108621",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p3",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/70",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/18 from story beat a_b9_c when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 18
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1173834",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p4",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/70",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/19 from story beat a_b9_c when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 19
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1239047",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       9,
+       7
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p5",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/72",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/22 from story beat a_b9_outdoor when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 22
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1434686",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       16,
+       12
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p6",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/72",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/24 from story beat a_b9_outdoor when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 24
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1565112",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       15,
+       13
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p7",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/72",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/25 from story beat a_b9_outdoor when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 25
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1630325",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       14,
+       11
+      ]
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p8",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/74",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/32 from story beat a_b9_ambush when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 32
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2086816",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 33
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p9",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/74",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/34 from story beat a_b9_ambush when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 34
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2217242",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 35
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_p10",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/28/74",
+     "member": "count",
+     "at_least": 1,
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 187.5
+    }
+   ],
+   "note": "85639457/1/36 from story beat a_b9_ambush when sense",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 36
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2347668",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       22,
+       21
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 2,
+      "index": 37
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s1_done",
+   "on": [
+    {
+     "event": "incident",
+     "match": "trigger",
+     "slot": "EAD551EB/29/23",
+     "delay": 9.0
+    },
+    {
+     "event": "beat",
+     "name": "array_s1_shown",
+     "delay": 375.0
+    }
+   ],
+   "note": "s1 ends: trigger; fall-back 375 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "array_s1_shown"
+  },
+  {
+   "name": "array_s2_show",
+   "on": {
+    "event": "beat",
+    "name": "array_s1_done"
+   },
+   "delay": 1.0,
+   "note": "s2: Secure the Array (EAD551EB/32/10), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_shown",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_show"
+   },
+   "delay": 2.0,
+   "note": "s2 shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c1",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_shown"
+   },
+   "delay": 35.2,
+   "note": "story beat a_w1 (the story's delay 35.2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 5,
+      "index": 67
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 43
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2804159",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 44
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2869372",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c2",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c1"
+   },
+   "delay": 4.2,
+   "note": "story beat a_w1b (the story's delay 4.2)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 53
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3456289",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       8,
+       5
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c3",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c2"
+   },
+   "delay": 22.5,
+   "note": "story beat a_w2 (the story's delay 22.5)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c4",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c3"
+   },
+   "delay": 4.3,
+   "note": "story beat a_w2b (the story's delay 4.3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2999798",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c5",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c4"
+   },
+   "delay": 2.0,
+   "note": "story beat a_w2c (the story's delay 2.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3065011",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       7,
+       4
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c6",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c5"
+   },
+   "delay": 3.3,
+   "note": "story beat a_w2d (the story's delay 3.3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 55
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3586715",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       4,
+       3
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c7",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c6"
+   },
+   "delay": 11.3,
+   "note": "story beat a_w3 (the story's delay 11.3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4,
+       4
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c8",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c7"
+   },
+   "delay": 3.6,
+   "note": "story beat a_w3b (the story's delay 3.6)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       5,
+       10
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       10,
+       6
+      ]
+     },
+     "reset": false
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 53
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": null,
+      "location": [
+       null,
+       5,
+       10
+      ]
+     },
+     "reset": false
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c9",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c8"
+   },
+   "delay": 18.0,
+   "note": "story beat a_w4 (the story's delay 18.0)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       6,
+       6
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c10",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c9"
+   },
+   "delay": 11.9,
+   "note": "story beat a_w4b (the story's delay 11.9)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 49
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3195437",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c11",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c10"
+   },
+   "delay": 3.3,
+   "note": "story beat a_w4c (the story's delay 3.3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 50
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3260650",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c12",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c11"
+   },
+   "delay": 2.8,
+   "note": "story beat a_w4d (the story's delay 2.8)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 51
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3325863",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       10,
+       6
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c13",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c12"
+   },
+   "delay": 1.8,
+   "note": "story beat a_w5 (the story's delay 1.8)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       8,
+       8
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       1,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_c14",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_c13"
+   },
+   "delay": 2.3,
+   "note": "story beat a_w5b (the story's delay 2.3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 57
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3717141",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 10
+       },
+       3,
+       1
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_s2_done",
+   "on": [
+    {
+     "event": "squad_wiped",
+     "slot": "85639457/1/57",
+     "delay": 1.5
+    },
+    {
+     "event": "beat",
+     "name": "array_s2_shown",
+     "delay": 240.0
+    }
+   ],
+   "note": "s2 ends: wiped; fall-back 240 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "array_s2_shown"
+  },
+  {
+   "name": "array_boss_show",
+   "on": {
+    "event": "beat",
+    "name": "array_s2_done"
+   },
+   "delay": 1.0,
+   "note": "boss: Eliminate the Fallen (EAD551EB/32/16), state 2 (the banner for the first step)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_boss_shown",
+   "on": {
+    "event": "beat",
+    "name": "array_boss_show"
+   },
+   "delay": 2.0,
+   "note": "boss shown (state 3)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 30
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1956390",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       18,
+       20
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 27
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       3,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1760751",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       21,
+       18
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "85639457",
+      "type": 1,
+      "index": 29
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       4
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1891177",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 2237895767,
+        "0x4": 3,
+        "0x6": 4
+       },
+       19,
+       17
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "array_boss_done",
+   "on": [
+    {
+     "event": "sense",
+     "slot": "85639457/1/30",
+     "member": "0x18.4",
+     "at_least": 2,
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "array_boss_shown",
+     "delay": 360
+    }
+   ],
+   "note": "boss ends: wiped; fall-back 360 s after shown",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "EAD551EB",
+      "type": 32,
+      "index": 16
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    }
+   ],
+   "requires": "array_boss_shown"
+  }
+ ]
+}

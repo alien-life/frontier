@@ -1,0 +1,15 @@
+# XeniaDestiny mp360 (W7): AUTOMATIC BOOST of every new character for the raid night (user decision 2026-10-07). A settings layer in the
+# form of destiny_re/play/server_settings.txt (RULE.KEY=JSON, later line wins); coop_x360.py adds it after the co-op rules unless --boost off.
+# Nothing here is new server code: the gateway already has the three settings below (destiny_re/server/README.md "Items, loadouts, loot"):
+#   ws_min_level     every character is raised to at least this level at its 501 (creation) and every 504 (select), never lowered
+#   ws_loadout_file  what a character owns and wears, per class (titan / hunter / warlock), a JSON file relative to destiny_re/
+#   ws_loadout_apply "new" = given once to a character that owns nothing yet (the first login of a new character); "merge" = also adds what
+#                    a changed file names to existing characters; "always" = replaces at every login
+#   ws_peer_level_min the level the family-0 gear block shows to the launch test (the raid node needs 27: F767)
+# Change the numbers here, or pass coop_x360.py --boost-level N --boost-kit <file> --boost off. The host can also hand out more at any time with
+# `xctl.sh sandbox level <n>` / `sandbox kit <name> equip`.
+bap-gateway.ws_level_progression="auto"
+bap-gateway.ws_min_level=20
+bap-gateway.ws_peer_level_min=30
+bap-gateway.ws_loadout_file="play/handover/loadouts/arsenal_a.json"
+bap-gateway.ws_loadout_apply="new"

@@ -1,0 +1,1901 @@
+{
+ "_comment": [
+  "XeniaDestiny V1 (tools/vog360/make_vault_sandbox.py, test): laid over the session's sandbox with `xdr_earth_sandbox_extra+=` (PLAN_LOOP C8); a section REPLACES the same scenario's section of an earlier file."
+ ],
+ "scenarios": {
+  "venus_raid_1": {
+   "arm_triggers": true,
+   "bubbles": {
+    "28": {
+     "squads": [
+      {
+       "select": "726E51DE/1/4",
+       "objective": "726E51DE/3/22",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard A (R242)"
+      },
+      {
+       "select": "726E51DE/1/5",
+       "objective": "726E51DE/3/24",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard B (R242)"
+      },
+      {
+       "select": "726E51DE/1/14",
+       "objective": "726E51DE/3/20",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "plate guard C (R242)"
+      },
+      {
+       "select": "726E51DE/1/37",
+       "objective": "726E51DE/3/38",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/39",
+       "objective": "726E51DE/3/40",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/41",
+       "objective": "726E51DE/3/42",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "_what": "ordinary Vex, as before"
+      },
+      {
+       "select": "726E51DE/1/6",
+       "objective": "726E51DE/3/20",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 6 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      },
+      {
+       "select": "726E51DE/1/8",
+       "objective": "726E51DE/3/24",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 8 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      },
+      {
+       "select": "726E51DE/1/10",
+       "objective": "726E51DE/3/22",
+       "i54": 1,
+       "task": 0,
+       "units": null,
+       "generation": 1,
+       "_what": "leader 10 placed with no cells and NO actor: no unit until the encounter sends its actor (R242)"
+      }
+     ],
+     "rows": [
+      {
+       "slot": "43E66B43/32/14",
+       "builder": "player_objective",
+       "args": {
+        "state": 3,
+        "players": -1
+       }
+      }
+     ],
+     "respawn": "never",
+     "delay": 3.0,
+     "encounter": {
+      "type": "spire",
+      "actor_death": true,
+      "plates": [
+       {
+        "monitor": "726E51DE/28/56",
+        "pillar": 0
+       },
+       {
+        "monitor": "726E51DE/28/57",
+        "pillar": 1
+       },
+       {
+        "monitor": "726E51DE/28/59",
+        "pillar": 2
+       }
+      ],
+      "_plates": "TEST MODE: /56 and /57 (the spawn) are plates A and B, plate C is the real /59 (walked to); the Praetorians walk to the real plates A / B / C.",
+      "pillars": [
+       {
+        "object": "726E51DE/4/23",
+        "objective": "726E51DE/3/22",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/10",
+         "actor": "726E51DE/2/11"
+        }
+       },
+       {
+        "object": "726E51DE/4/25",
+        "objective": "726E51DE/3/24",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/8",
+         "actor": "726E51DE/2/9"
+        }
+       },
+       {
+        "object": "726E51DE/4/21",
+        "objective": "726E51DE/3/20",
+        "task": 0,
+        "praetorian": {
+         "squad": "726E51DE/1/6",
+         "actor": "726E51DE/2/7"
+        }
+       }
+      ],
+      "_pillars": "H94 / F794 (leader + actor Praetorians on every pillar; the PS3 solo section used squad 35 with a cell for A): A = object 4/23, objective 3/22; B = 4/25, 3/24; C = 4/21, 3/20.",
+      "escorts": {
+       "squads": [
+        "726E51DE/1/4",
+        "726E51DE/1/5",
+        "726E51DE/1/14"
+       ],
+       "per_pillar": true,
+       "objective": "726E51DE/3/3",
+       "i54": 1,
+       "task": 0,
+       "units": [
+        2
+       ],
+       "every": 60
+      },
+      "capture": "timer",
+      "capture_after": 60,
+      "capture_penalty": 25,
+      "praetorian_every": 70,
+      "kill_confirm": 8,
+      "progress": {
+       "seconds": 200
+      },
+      "messages": {
+       "sequences": [
+        "F5138A0A/5/0",
+        "F5138A0A/5/1",
+        "F5138A0A/5/2",
+        "F5138A0A/5/3",
+        "F5138A0A/5/4",
+        "F5138A0A/5/5",
+        "F5138A0A/5/6",
+        "F5138A0A/5/7"
+       ],
+       "every": 10
+      },
+      "on_plate_sequences": [
+       "726E51DE/5/19"
+      ],
+      "praetorian_log_every": 10,
+      "spire_object": {
+       "object": "726E51DE/4/1",
+       "step": 10
+      },
+      "success": {
+       "sequence": null,
+       "off": [
+        "43E66B43/32/14"
+       ],
+       "on": [
+        "43E66B43/32/20"
+       ],
+       "devices": [
+        "726E51DE/4/0",
+        "726E51DE/4/2"
+       ],
+       "transfer": {
+        "bubble": 2,
+        "zone": "575C33A4",
+        "members": "all",
+        "delay": 6
+       }
+      },
+      "_success": "the gate: devices 726E51DE/4/0 (vex_infinity_portal_gate) and /4/2 open (W8-26b), 15 s later the host orders every member into the Vault's entrance cave, bubble 2 (R286): nothing in bubble 28 is a walkable entrance (W8-32)."
+     },
+     "_left_out": "R242: squads 31 / 33 / 35 (two-Praetorian cell squads, kind 80FFA301), the cloud squads 12 / 15 / 17 with their pilots 13 / 16 / 18 and the leaders' actors 7 / 9 / 11 at the start. V1: the pillars' Praetorians are the leaders 6 / 8 / 10 with their actors on every plate (team rules)."
+    },
+    "2": {
+     "rows": [
+      {
+       "slot": "2E7A352E/4/0",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      }
+     ]
+    },
+    "16": {
+     "rows": [
+      {
+       "slot": "EF7F392E/4/1",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      }
+     ],
+     "encounter": {
+      "type": "well",
+      "replace": true,
+      "solo": true,
+      "start_after": 3,
+      "restart_after": 8,
+      "kill_window": 3,
+      "wipe_confirm": 4.0,
+      "start": {
+       "incident": {
+        "trigger": "13DFFFBF/29/72"
+       },
+       "timeout": 45
+      },
+      "wipe": {
+       "transfer": {
+        "bubble": 16,
+        "zone": "8419B1D2",
+        "members": "all"
+       }
+      },
+      "phases": [
+       {
+        "name": "confluxes",
+        "sacrifice": {
+         "limit": 4,
+         "solo_limit": 8,
+         "per_conflux": true
+        },
+        "stages": [
+         {
+          "name": "middle",
+          "squads": [
+           {
+            "select": "13DFFFBF/1/1",
+            "objective": "13DFFFBF/3/0",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "middle",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/2",
+            "objective": "13DFFFBF/3/0",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "middle",
+            "arrive_s": 32
+           }
+          ],
+          "objectives": [
+           {
+            "slot": "13DFFFBF/3/0",
+            "tasks": [
+             0,
+             0
+            ],
+            "n": 1
+           }
+          ],
+          "legions": {
+           "after": 20,
+           "squads": [
+            {
+             "select": "13DFFFBF/1/21",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            },
+            {
+             "select": "13DFFFBF/1/22",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            }
+           ]
+          },
+          "pause": 4,
+          "rows": [
+           {
+            "slot": "43E66B43/32/11",
+            "builder": "player_objective",
+            "args": {
+             "state": 3,
+             "players": -1
+            }
+           }
+          ]
+         },
+         {
+          "name": "left and right",
+          "squads": [
+           {
+            "select": "13DFFFBF/1/3",
+            "objective": "13DFFFBF/3/57",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "left",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/4",
+            "objective": "13DFFFBF/3/57",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "left",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/5",
+            "objective": "13DFFFBF/3/59",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "right",
+            "arrive_s": 50
+           },
+           {
+            "select": "13DFFFBF/1/6",
+            "objective": "13DFFFBF/3/59",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "right",
+            "arrive_s": 50
+           }
+          ],
+          "objectives": [
+           {
+            "slot": "13DFFFBF/3/57",
+            "tasks": [
+             0,
+             0
+            ],
+            "n": 1
+           },
+           {
+            "slot": "13DFFFBF/3/59",
+            "tasks": [
+             0,
+             0
+            ],
+            "n": 1
+           }
+          ],
+          "legions": {
+           "after": 20,
+           "squads": [
+            {
+             "select": "13DFFFBF/1/23",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            },
+            {
+             "select": "13DFFFBF/1/25",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            },
+            {
+             "select": "13DFFFBF/1/26",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            }
+           ]
+          },
+          "pause": 4
+         },
+         {
+          "name": "all three",
+          "squads": [
+           {
+            "select": "13DFFFBF/1/7",
+            "objective": "13DFFFBF/3/0",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "middle",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/8",
+            "objective": "13DFFFBF/3/57",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "left",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/3",
+            "objective": "13DFFFBF/3/57",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "left",
+            "arrive_s": 32
+           },
+           {
+            "select": "13DFFFBF/1/5",
+            "objective": "13DFFFBF/3/59",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "right",
+            "arrive_s": 50
+           },
+           {
+            "select": "13DFFFBF/1/6",
+            "objective": "13DFFFBF/3/59",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "right",
+            "arrive_s": 50
+           },
+           {
+            "select": "13DFFFBF/1/4",
+            "objective": "13DFFFBF/3/59",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0,
+            "conflux": "right",
+            "arrive_s": 50
+           }
+          ],
+          "objectives": [
+           {
+            "slot": "13DFFFBF/3/63",
+            "tasks": [
+             0,
+             0
+            ],
+            "n": 1
+           }
+          ],
+          "legions": {
+           "after": 15,
+           "squads": [
+            {
+             "select": "13DFFFBF/1/27",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            },
+            {
+             "select": "13DFFFBF/1/28",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            },
+            {
+             "select": "13DFFFBF/1/30",
+             "objective": "13DFFFBF/3/63",
+             "units": [
+              2
+             ],
+             "i54": 1,
+             "task": 0
+            }
+           ]
+          },
+          "pause": 4
+         }
+        ],
+        "next_after": 4,
+        "success": {
+         "rows": [
+          {
+           "slot": "43E66B43/32/11",
+           "builder": "player_objective",
+           "args": {
+            "state": 0,
+            "players": -1
+           }
+          }
+         ]
+        }
+       },
+       {
+        "name": "oracles",
+        "stages": [
+         {
+          "name": "wave 1",
+          "squads": [],
+          "objects_on": [
+           "ECA3F46F/4/20",
+           "ECA3F46F/4/32",
+           "ECA3F46F/4/44"
+          ],
+          "watch": {
+           "objects": [
+            "ECA3F46F/4/20",
+            "ECA3F46F/4/32",
+            "ECA3F46F/4/44"
+           ],
+           "dead": {
+            "member": 4,
+            "equals": 0
+           }
+          },
+          "deadline": 15,
+          "solo_deadline": 40,
+          "pause": 4,
+          "curse": {
+           "objects": [],
+           "pairs": {
+            "ECA3F46F/4/20": "ECA3F46F/4/22",
+            "ECA3F46F/4/32": "ECA3F46F/4/34",
+            "ECA3F46F/4/44": "ECA3F46F/4/46"
+           },
+           "ritual_s": 6
+          }
+         },
+         {
+          "name": "wave 2",
+          "squads": [],
+          "objects_on": [
+           "ECA3F46F/4/24",
+           "ECA3F46F/4/36",
+           "ECA3F46F/4/40"
+          ],
+          "watch": {
+           "objects": [
+            "ECA3F46F/4/24",
+            "ECA3F46F/4/36",
+            "ECA3F46F/4/40"
+           ],
+           "dead": {
+            "member": 4,
+            "equals": 0
+           }
+          },
+          "deadline": 15,
+          "solo_deadline": 40,
+          "pause": 4,
+          "curse": {
+           "objects": [],
+           "pairs": {
+            "ECA3F46F/4/24": "ECA3F46F/4/26",
+            "ECA3F46F/4/36": "ECA3F46F/4/38",
+            "ECA3F46F/4/40": "ECA3F46F/4/42"
+           },
+           "ritual_s": 6
+          }
+         },
+         {
+          "name": "wave 3",
+          "squads": [],
+          "objects_on": [
+           "ECA3F46F/4/20",
+           "ECA3F46F/4/28",
+           "ECA3F46F/4/36",
+           "ECA3F46F/4/40",
+           "ECA3F46F/4/44"
+          ],
+          "watch": {
+           "objects": [
+            "ECA3F46F/4/20",
+            "ECA3F46F/4/28",
+            "ECA3F46F/4/36",
+            "ECA3F46F/4/40",
+            "ECA3F46F/4/44"
+           ],
+           "dead": {
+            "member": 4,
+            "equals": 0
+           }
+          },
+          "deadline": 15,
+          "solo_deadline": 40,
+          "pause": 4,
+          "curse": {
+           "objects": [],
+           "pairs": {
+            "ECA3F46F/4/20": "ECA3F46F/4/22",
+            "ECA3F46F/4/28": "ECA3F46F/4/30",
+            "ECA3F46F/4/36": "ECA3F46F/4/38",
+            "ECA3F46F/4/40": "ECA3F46F/4/42",
+            "ECA3F46F/4/44": "ECA3F46F/4/46"
+           },
+           "ritual_s": 6
+          }
+         },
+         {
+          "name": "wave 4",
+          "squads": [],
+          "objects_on": [
+           "ECA3F46F/4/24",
+           "ECA3F46F/4/28",
+           "ECA3F46F/4/32",
+           "ECA3F46F/4/40",
+           "ECA3F46F/4/44"
+          ],
+          "watch": {
+           "objects": [
+            "ECA3F46F/4/24",
+            "ECA3F46F/4/28",
+            "ECA3F46F/4/32",
+            "ECA3F46F/4/40",
+            "ECA3F46F/4/44"
+           ],
+           "dead": {
+            "member": 4,
+            "equals": 0
+           }
+          },
+          "deadline": 15,
+          "solo_deadline": 40,
+          "pause": 4,
+          "curse": {
+           "objects": [],
+           "pairs": {
+            "ECA3F46F/4/24": "ECA3F46F/4/26",
+            "ECA3F46F/4/28": "ECA3F46F/4/30",
+            "ECA3F46F/4/32": "ECA3F46F/4/34",
+            "ECA3F46F/4/40": "ECA3F46F/4/42",
+            "ECA3F46F/4/44": "ECA3F46F/4/46"
+           },
+           "ritual_s": 6
+          }
+         }
+        ],
+        "success": {
+         "loot": "vault:oracles",
+         "loot_to": "instance"
+        }
+       },
+       {
+        "name": "templar",
+        "kind": "templar",
+        "next_after": 6,
+        "relic": {
+         "objects": [
+          "13DFFFBF/4/69"
+         ],
+         "pickup": {
+          "object": "13DFFFBF/4/69",
+          "dead": {
+           "member": 4,
+           "equals": 0
+          }
+         },
+         "incident": {
+          "ints": [
+           94
+          ]
+         }
+        },
+        "actor": "C2611D12/2/14",
+        "bar": "C2611D12/38/76",
+        "fight": {
+         "first_cycle_s": 40,
+         "cycle_s": 50,
+         "cast_s": 12,
+         "solo_cast_s": 30,
+         "seed": 16,
+         "rings": [
+          {
+           "objects": [
+            "C2611D12/4/29",
+            "C2611D12/4/30",
+            "C2611D12/4/31"
+           ]
+          },
+          {
+           "objects": [
+            "C2611D12/4/33",
+            "C2611D12/4/34",
+            "C2611D12/4/35"
+           ]
+          },
+          {
+           "objects": [
+            "C2611D12/4/37",
+            "C2611D12/4/38",
+            "C2611D12/4/39"
+           ]
+          },
+          {
+           "objects": [
+            "C2611D12/4/41",
+            "C2611D12/4/42",
+            "C2611D12/4/43"
+           ]
+          },
+          {
+           "objects": [
+            "C2611D12/4/45",
+            "C2611D12/4/46",
+            "C2611D12/4/47"
+           ]
+          }
+         ],
+         "monitors": [
+          "C2611D12/28/80",
+          "C2611D12/28/81",
+          "C2611D12/28/82",
+          "C2611D12/28/83",
+          "C2611D12/28/84"
+         ],
+         "blocked": {
+          "squads": [
+           {
+            "select": "13DFFFBF/1/11",
+            "objective": "13DFFFBF/3/63",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0
+           },
+           {
+            "select": "13DFFFBF/1/42",
+            "objective": "13DFFFBF/3/63",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0
+           },
+           {
+            "select": "13DFFFBF/1/48",
+            "objective": "13DFFFBF/3/63",
+            "units": [
+             2
+            ],
+            "i54": 1,
+            "task": 0
+           }
+          ]
+         },
+         "oracles": {
+          "mode": "objects",
+          "spots": [
+           1,
+           2,
+           3,
+           4,
+           5,
+           6,
+           7
+          ],
+          "waves": [
+           3,
+           3,
+           5,
+           5,
+           7
+          ],
+          "deadline": 15,
+          "solo_deadline": 40,
+          "preview_s": 0,
+          "dead": {
+           "member": 4,
+           "equals": 0
+          },
+          "objects": {
+           "1": {
+            "oracle": "C2611D12/4/69",
+            "on": [
+             "C2611D12/4/69"
+            ]
+           },
+           "2": {
+            "oracle": "ECA3F46F/4/24",
+            "on": [
+             "ECA3F46F/4/24"
+            ]
+           },
+           "3": {
+            "oracle": "C2611D12/4/49",
+            "on": [
+             "C2611D12/4/49"
+            ]
+           },
+           "4": {
+            "oracle": "C2611D12/4/53",
+            "on": [
+             "C2611D12/4/53"
+            ]
+           },
+           "5": {
+            "oracle": "C2611D12/4/57",
+            "on": [
+             "C2611D12/4/57"
+            ]
+           },
+           "6": {
+            "oracle": "C2611D12/4/61",
+            "on": [
+             "C2611D12/4/61"
+            ]
+           },
+           "7": {
+            "oracle": "C2611D12/4/65",
+            "on": [
+             "C2611D12/4/65"
+            ]
+           }
+          },
+          "curse": {
+           "objects": [],
+           "pairs": {
+            "C2611D12/4/69": "C2611D12/4/71",
+            "ECA3F46F/4/24": "ECA3F46F/4/26",
+            "C2611D12/4/49": "C2611D12/4/51",
+            "C2611D12/4/53": "C2611D12/4/55",
+            "C2611D12/4/57": "C2611D12/4/59",
+            "C2611D12/4/61": "C2611D12/4/63",
+            "C2611D12/4/65": "C2611D12/4/67"
+           },
+           "ritual_s": 6
+          }
+         },
+         "enrage_s": 420,
+         "enraged": {
+          "cycle_s": 30,
+          "extra_oracles": 2
+         }
+        },
+        "success": {
+         "loot": "vault:templar",
+         "loot_to": "instance",
+         "rows": [
+          {
+           "object": "EF7F392E/4/1",
+           "exists": true
+          }
+         ],
+         "transfer": {
+          "bubble": 17,
+          "zone": "A3BE311F",
+          "members": "all",
+          "delay": 120
+         }
+        }
+       }
+      ]
+     },
+     "delay": 1.0
+    },
+    "17": {
+     "squads": [
+      {
+       "select": "DAFF45EA/1/27",
+       "objective": "DAFF45EA/3/29",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/34",
+       "objective": "DAFF45EA/3/36",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/41",
+       "objective": "DAFF45EA/3/43",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/49",
+       "objective": "DAFF45EA/3/48",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/55",
+       "objective": "DAFF45EA/3/57",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/63",
+       "objective": "DAFF45EA/3/62",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/69",
+       "objective": "DAFF45EA/3/71",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/76",
+       "objective": "DAFF45EA/3/78",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/83",
+       "objective": "DAFF45EA/3/85",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/90",
+       "objective": "DAFF45EA/3/92",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/97",
+       "objective": "DAFF45EA/3/99",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      },
+      {
+       "select": "DAFF45EA/1/104",
+       "objective": "DAFF45EA/3/106",
+       "units": [
+        2
+       ],
+       "generation": 1,
+       "i54": 1,
+       "task": 0
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "DAFF45EA/3/29",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/36",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/43",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/48",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/57",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/62",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/71",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/78",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/85",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/92",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/99",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "DAFF45EA/3/106",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "actors": [
+      {
+       "select": "all",
+       "generation": 1,
+       "spawn": true
+      }
+     ],
+     "rows": [
+      {
+       "slot": "DAFF45EA/4/1",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "DAFF45EA/4/2",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      }
+     ],
+     "respawn": "never",
+     "delay": 3.0,
+     "encounter": {
+      "type": "labyrinth",
+      "replace": true,
+      "deadline": 10,
+      "squads": [
+       {
+        "select": "DAFF45EA/1/27",
+        "objective": "DAFF45EA/3/29",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/34",
+        "objective": "DAFF45EA/3/36",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/41",
+        "objective": "DAFF45EA/3/43",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/49",
+        "objective": "DAFF45EA/3/48",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/55",
+        "objective": "DAFF45EA/3/57",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/63",
+        "objective": "DAFF45EA/3/62",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/69",
+        "objective": "DAFF45EA/3/71",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/76",
+        "objective": "DAFF45EA/3/78",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/83",
+        "objective": "DAFF45EA/3/85",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/90",
+        "objective": "DAFF45EA/3/92",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/97",
+        "objective": "DAFF45EA/3/99",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       },
+       {
+        "select": "DAFF45EA/1/104",
+        "objective": "DAFF45EA/3/106",
+        "units": [
+         2
+        ],
+        "generation": 1,
+        "i54": 1,
+        "task": 0
+       }
+      ],
+      "wipe": {
+       "transfer": {
+        "bubble": 17,
+        "zone": "A3BE311F",
+        "members": "all"
+       },
+       "regenerate": true
+      },
+      "exit": {
+       "monitor": "43E66B43/28/85",
+       "member": "all",
+       "at_least": 1,
+       "success": {
+        "transfer": {
+         "bubble": 18,
+         "zone": "E2207C3B",
+         "members": "all",
+         "delay": 4
+        },
+        "skip_transfer": {
+         "bubble": 18,
+         "zone": "D40694CE",
+         "members": "all",
+         "delay": 4
+        }
+       },
+       "checkpoint": "labyrinth"
+      },
+      "_about": "V3: the Gorgon's Gaze with the team rules (a sighting starts 10 s for that squad; ANY member's kill of the squad saves the team; else the team goes back to the ledge and the Gorgons are placed again) and the exit: every player inside the volume 43E66B43/28/83 ends it and orders the team to the jumping puzzle.",
+      "solo": true,
+      "solo_deadline": 20
+     }
+    },
+    "18": {
+     "rows": [
+      {
+       "slot": "40735C1F/4/0",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/1",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/2",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/3",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/4",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/5",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/6",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/7",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/8",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/9",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/10",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/11",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/12",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/13",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/14",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "40735C1F/4/15",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "E815DC7F/4/7",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "E815DC7F/4/8",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "E815DC7F/4/12",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      },
+      {
+       "slot": "E815DC7F/4/13",
+       "builder": "object",
+       "args": {
+        "exists": true,
+        "generation": 1
+       }
+      }
+     ],
+     "objectives": [
+      {
+       "slot": "E9B6F45D/3/3",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "E9B6F45D/3/4",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "E9B6F45D/3/5",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      },
+      {
+       "slot": "E9B6F45D/3/6",
+       "tasks": [
+        0,
+        0
+       ],
+       "n": 1
+      }
+     ],
+     "respawn": "never",
+     "delay": 3.0,
+     "encounter": {
+      "type": "atheon",
+      "replace": true,
+      "kill_confirm": 6,
+      "restart_after": 20,
+      "death_rule": "window",
+      "inside_fail": "return",
+      "start": {
+       "monitor": "E9B6F45D/28/111",
+       "member": "any",
+       "at_least": 1,
+       "delay": 3
+      },
+      "throne": {
+       "bubble": 18,
+       "zone": "3D67A168"
+      },
+      "boss": {
+       "squad": "E9B6F45D/1/8",
+       "actor": "E9B6F45D/2/9",
+       "objective": "E9B6F45D/3/3",
+       "i54": 1,
+       "task": 0
+      },
+      "waves": {
+       "first": 20,
+       "every": 40,
+       "cap": 8,
+       "per_wave": 2,
+       "squads": [
+        {
+         "select": "E9B6F45D/1/14",
+         "objective": "E9B6F45D/3/4",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        },
+        {
+         "select": "E9B6F45D/1/15",
+         "objective": "E9B6F45D/3/4",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        },
+        {
+         "select": "E9B6F45D/1/18",
+         "objective": "E9B6F45D/3/4",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        },
+        {
+         "select": "E9B6F45D/1/19",
+         "objective": "E9B6F45D/3/4",
+         "units": [
+          2
+         ],
+         "generation": 1,
+         "i54": 1,
+         "task": 0
+        }
+       ]
+      },
+      "teleport": {
+       "first": 60,
+       "every": 90,
+       "count": 3,
+       "rule": "random"
+      },
+      "portals": [
+       {
+        "name": "past",
+        "bubble": 18,
+        "zone": "811C9DC5",
+        "return": {
+         "bubble": 18,
+         "zone": "3D67A168"
+        },
+        "window": 20,
+        "solo_window": 45,
+        "limit": 170,
+        "solo_limit": 500,
+        "oracles": [
+         {
+          "select": "E9B6F45D/1/10",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/11",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/12",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/13",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/20",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/21",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/22",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         }
+        ]
+       },
+       {
+        "name": "future",
+        "bubble": 18,
+        "zone": "811C9DC5",
+        "return": {
+         "bubble": 18,
+         "zone": "3D67A168"
+        },
+        "window": 20,
+        "solo_window": 45,
+        "limit": 170,
+        "solo_limit": 500,
+        "oracles": [
+         {
+          "select": "E9B6F45D/1/10",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/11",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/12",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/13",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/20",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/21",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "E9B6F45D/1/22",
+          "objective": "E9B6F45D/3/6",
+          "units": [
+           1
+          ],
+          "generation": 1,
+          "i54": 1,
+          "task": 0
+         }
+        ],
+        "_about": "the east pocket (objective /3/5) shares the zone hash 811C9DC5 with the west one; until the point the client picks is understood both portals use the west pocket"
+       }
+      ],
+      "vengeance": {
+       "seconds": 30,
+       "solo_seconds": 45
+      },
+      "enrage": {
+       "warn": 900,
+       "at": 1000
+      },
+      "wipe": {
+       "transfer": {
+        "bubble": 18,
+        "zone": "D40694CE",
+        "members": "all"
+       }
+      },
+      "success": {
+       "loot": "vault:atheon",
+       "loot_to": "instance",
+       "mission_end": true,
+       "activity": 121,
+       "chain": {
+        "activity": 0,
+        "seconds": 12
+       }
+      },
+      "_about": "V3: Atheon, Time's Conflux (handlers/vault_atheon_x360.py class Atheon): Atheon = leader squad E9B6F45D/1/8 + actor /2/9 under the Throne objective /3/3; waves of stand-in squads; the timestream sends 3 random members (all in solo) into the pocket zone, the seven Oracle squads come one at a time there (kill window 20 s); all dead: back to the Throne and Time's Vengeance (30 s) - Atheon's death counts only then (an earlier one is rewound); enrage at 8 min wipes the team.",
+      "solo": true
+     }
+    }
+   },
+   "beats": [
+    {
+     "name": "vault_chest_1",
+     "on": {
+      "event": "incident",
+      "match": "interaction",
+      "bubble": 2
+     },
+     "loot": "vault:chest_1",
+     "loot_to": "self",
+     "once": true,
+     "delay": 0.3,
+     "bubble": 2,
+     "note": "V1 chest_1: an `interaction` incident in bubble 2, the 1st interaction of the bubble (hash not read yet), pays vault:chest_1 once per link (no weekly lock)"
+    },
+    {
+     "name": "well_venus_chest",
+     "on": {
+      "event": "incident",
+      "match": [
+       661,
+       860
+      ],
+      "bubble": 16
+     },
+     "loot": "vault:chest_venus",
+     "loot_to": "self",
+     "once": true,
+     "delay": 0.3,
+     "bubble": 16,
+     "note": "V2: the Venus chest (EF7F392E/4/1) opened: the incident ints [661, 860] in bubble 16 pays vault:chest_venus once per link (no weekly lock)"
+    },
+    {
+     "name": "v3_chest_gorgons_left",
+     "on": {
+      "event": "incident",
+      "match": "interaction",
+      "bubble": 17,
+      "nth": 1
+     },
+     "loot": "vault:chest_gorgons_left",
+     "loot_to": "self",
+     "once": true,
+     "delay": 0.3,
+     "bubble": 17,
+     "note": "V3: the left Gorgons' chest (object DAFF45EA/4/1): the 1st interaction in bubble 17 pays vault:chest_gorgons_left once per link (no weekly lock; the hash is read from the first opening)"
+    },
+    {
+     "name": "v3_chest_gorgons_right",
+     "on": {
+      "event": "incident",
+      "match": "interaction",
+      "bubble": 17,
+      "nth": 2
+     },
+     "loot": "vault:chest_gorgons_right",
+     "loot_to": "self",
+     "once": true,
+     "delay": 0.3,
+     "bubble": 17,
+     "note": "V3: the right Gorgons' chest (object DAFF45EA/4/2): the 2nd interaction in bubble 17 pays vault:chest_gorgons_right once per link (no weekly lock; the hash is read from the first opening)"
+    }
+   ],
+   "_about": "XeniaDestiny V1 (tools/vog360/make_vault_sandbox.py, mode test): the Vault of Glass section; bubble 28 = the Spire with the SOLO / accelerated rules, fragments merged from server/vault/frag_*.json. Generated - do not edit."
+  }
+ }
+}

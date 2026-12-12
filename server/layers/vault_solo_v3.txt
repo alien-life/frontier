@@ -1,0 +1,4 @@
+# V3 GORGONS AND ATHEON, the SOLO / accelerated TEST overlay (never a play default, PLAN_VOG360 4b): compose AFTER layers/vault_gorgons_atheon.txt (and vault_solo.txt).
+# One guardian is "the team": the Gorgon's Gaze deadline is 20 s, the whole team (the one player) goes into a portal, Atheon's death counts in any phase (`death_rule` "any"). The
+# fragments' own `solo` patches (shorter clocks) are inside the sandbox_vault_solo.json that V1's generator writes.
+bap-gateway.xdr_vault_v3+={"solo": true}

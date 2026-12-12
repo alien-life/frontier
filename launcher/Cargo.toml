@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+members = ["crates/frontier-proto", "crates/frontier-launcher", "crates/frontier-gateway"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+strip = true
+panic = "abort"

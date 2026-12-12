@@ -1,0 +1,7 @@
+/target/
+# Message corpora extracted from pulled server logs: real players' traffic. Local only, never committed.
+/corpus/
+# V3's replay run directories (recorded server output, real players' traffic): local only
+/replay_runs/
+# release builds from temporary worktrees (ARCHITECTURE section 7)
+/target-gate/

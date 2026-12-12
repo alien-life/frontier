@@ -1,0 +1,26 @@
+{
+ "_about": "A quick curve for testing the progression loop (R177): 110 experience to level 2, then 220 per level. With loot_tables.json's 22 experience per kill: 5 kills to level 2, the bar at 20 % per kill. Not for play.",
+ "steps": [
+  0,
+  110,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220,
+  220
+ ],
+ "repeat": false
+}

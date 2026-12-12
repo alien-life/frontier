@@ -1,0 +1,93 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "nightfall",
+  "about": "The Devils' Lair's Nightfall rows (10, 11, 12) pass the world transition's level test whatever the character's level (the launch screen already shows them; the server's permission test refused a level 20 character at row 12, reason 23).",
+  "layer": "server/layers/nightfall.txt",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "nightfall_level_gate",
+      "group": "nightfall",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x831AC150",
+          "orig": "7D8802A6",
+          "new": "4817AEB0"
+        },
+        {
+          "addr": "0x83327000",
+          "orig": "00000000",
+          "new": "2C05000A"
+        },
+        {
+          "addr": "0x83327004",
+          "orig": "00000000",
+          "new": "4182001C"
+        },
+        {
+          "addr": "0x83327008",
+          "orig": "00000000",
+          "new": "2C05000B"
+        },
+        {
+          "addr": "0x8332700C",
+          "orig": "00000000",
+          "new": "41820014"
+        },
+        {
+          "addr": "0x83327010",
+          "orig": "00000000",
+          "new": "2C05000C"
+        },
+        {
+          "addr": "0x83327014",
+          "orig": "00000000",
+          "new": "4182000C"
+        },
+        {
+          "addr": "0x83327018",
+          "orig": "00000000",
+          "new": "7D8802A6"
+        },
+        {
+          "addr": "0x8332701C",
+          "orig": "00000000",
+          "new": "4BE85138"
+        },
+        {
+          "addr": "0x83327020",
+          "orig": "00000000",
+          "new": "38600001"
+        },
+        {
+          "addr": "0x83327024",
+          "orig": "00000000",
+          "new": "4E800020"
+        }
+      ],
+      "from": {
+        "platform": "ps3",
+        "patch": "(none: the PS3 build has no such gate in this form)",
+        "addr": "0xB51C64",
+        "ref": "destiny_re/game/decomp/00B51C64_activity_level_ok.c; the world transition's call 0xB4F54C (sub_B4F494)"
+      },
+      "translated": {
+        "method": "code read of 0x831AC150 (the twin of sub_B51C64) and its callers 0x82820D40 / 0x831BAD3C; entry `mflr r12; bl 0x8312752C` as the cave's displaced words",
+        "confidence": 1.0
+      },
+      "status": "VERIFIED",
+      "evidence": [
+        "research/playtest/NOTES_PT9E.md (PT9E-1 .. PT9E-9)",
+        "research/playtest/pt9_e/test_nightfall_level_gate.py (22 / 22)",
+        "runs/20261016T082549Z-pt9e-a (patched: chain 12 -> 0x23 in activity 12, chain 264 -> reason 23)",
+        "runs/20261016T083008Z-pt9e-base (unpatched: chain 12 -> reason 23)",
+        "research/nightfall/NOTES_NF6.md (row 12 refused, run 20261016T080616Z-nf6j)"
+      ],
+      "notes": "Rows other than 10, 11, 12 keep the original test (no store, no stack, CR0 is the only change on their path). The bulk level bitmap (0x831AC3E8, the map builder) is NOT changed: see NOTES_PT9E Open."
+    }
+  ]
+}

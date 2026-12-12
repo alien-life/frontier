@@ -1,0 +1,73 @@
+{
+ "_about": "RAID2-S (research/crota/NOTES_RAID7.md): raid instance 3, the Sword of Crota phase (CROTA-R6: the princes, Merok shown as 'Crota'), served for director row 186 (its own mission's row 'The Sword of Crota', level 7, no matchmaking, character flag 54). Copied from research/crota/out/raid6/scenarios/act_moon_m4_uppercitadel by research/crota/scripts/raid2s_scenarios.py: activities [186]; start bubble 8 (64) at zone DC84314B = the lens entrance. The princes first; Crota (Merok) is placed by the server when both are dead (moon_beacons.json raid.phases[crota].gate). Needs crota-raid-2+r6.",
+ "name": "act_moon_m4_uppercitadel",
+ "activities": [
+  186
+ ],
+ "activity_checksum": "0CCDB14E",
+ "family_checksum": 0,
+ "bubble_states": [
+  -1,
+  0,
+  0,
+  0,
+  -1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "disc": {
+  "package": "0x2A6",
+  "tag": "80D4C039",
+  "connection_1_word": "23F7B323",
+  "map_index_of_bubble": [
+   null,
+   1,
+   2,
+   3,
+   null,
+   5,
+   6,
+   7,
+   4,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ "start_bubble": 64,
+ "start_basis": "RAID2-S: the raid's phase start (raid overlay crota-raid-2); see _about",
+ "start_zone": "DC84314B",
+ "bubble_names": {
+  "0": "abyss",
+  "1": "accelerator",
+  "2": "hellmouth",
+  "3": "launchtubes",
+  "4": "lens",
+  "5": "lowercitadel",
+  "6": "moonbase",
+  "7": "moonbay",
+  "8": "moonthrone -> lens with the Sword of Crota content (raid6 overlay)",
+  "9": "reactor",
+  "10": "selection",
+  "11": "strength",
+  "12": "uppercitadel",
+  "13": "wisdom",
+  "14": "wormway"
+ },
+ "public_bubbles": [
+  1,
+  2,
+  6
+ ]
+}

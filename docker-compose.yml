@@ -1,0 +1,98 @@
+# The Frontier, local singleplayer stack. Everything a player's machine reaches is published on 127.0.0.1 only; the game server
+# itself is not published at all (only the gateway talks to it).
+#
+# The Frontier Launcher carries this file and starts the stack by itself (docker compose up -d with the image of its own release).
+# From a source checkout, play.sh / play.bat do the same; add docker-compose.build.yml to build the image from this tree instead.
+
+# One fixed project name, so the launcher and a checkout in any folder run the same stack and keep the same saved characters.
+name: frontier
+
+x-frontier-image: &frontier-image
+  image: ${FRONTIER_IMAGE:-ghcr.io/alien-life/frontier-server:latest}
+
+# The game server and the gateway share one private network with fixed addresses, because the server believes a player's identity
+# line only when it comes from the gateway's address. If 10.253.36.0/28 is already used on your machine, set FRONTIER_SUBNET,
+# FRONTIER_SERVER_IP and FRONTIER_GATEWAY_IP together (for example in a .env file beside this one).
+networks:
+  frontier:
+    ipam:
+      config:
+        - subnet: ${FRONTIER_SUBNET:-10.253.36.0/28}
+
+services:
+  init:
+    <<: *frontier-image
+    entrypoint: ["/opt/frontier/docker/init.sh"]
+    network_mode: none
+    volumes:
+      - frontier_data:/data
+    restart: "no"
+
+  server:
+    <<: *frontier-image
+    container_name: frontier-server
+    restart: unless-stopped
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    networks:
+      frontier:
+        ipv4_address: ${FRONTIER_SERVER_IP:-10.253.36.2}
+    environment:
+      FRONTIER_BIND_ADDR: "0.0.0.0"
+      FRONTIER_NOTICE_PORT: "18090"
+      # The only address whose identity lines the server believes, and it refuses every connection without one
+      FRONTIER_GATEWAY_IP: ${FRONTIER_GATEWAY_IP:-10.253.36.3}
+      # Optional: extend the default prod layer list
+      # FRONTIER_EXTRA_LAYERS: "zone.txt"
+    volumes:
+      - frontier_data:/data
+
+  gateway:
+    <<: *frontier-image
+    container_name: frontier-gateway
+    restart: unless-stopped
+    entrypoint: ["/usr/bin/tini", "--", "/opt/frontier/docker/gateway-entrypoint.sh"]
+    healthcheck:
+      disable: true
+    depends_on:
+      init:
+        condition: service_completed_successfully
+      server:
+        condition: service_healthy
+    networks:
+      frontier:
+        ipv4_address: ${FRONTIER_GATEWAY_IP:-10.253.36.3}
+    ports:
+      - "127.0.0.1:${FRONTIER_GATEWAY_PORT:-18443}:18443/udp"
+    environment:
+      FRONTIER_UPSTREAM_HOST: ${FRONTIER_SERVER_IP:-10.253.36.2}
+      FRONTIER_GATEWAY_PORT: "18443"
+    volumes:
+      - frontier_data:/data
+
+  control:
+    <<: *frontier-image
+    container_name: frontier-control
+    restart: unless-stopped
+    entrypoint: ["/usr/bin/tini", "--", "python3", "/opt/frontier/docker/control.py"]
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8360/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${FRONTIER_CONTROL_PORT:-8360}:8360/tcp"
+    environment:
+      FRONTIER_PUBLIC_HOST: "127.0.0.1"
+      FRONTIER_CONTROL_PORT: "8360"
+      FRONTIER_PUBLIC_CONTROL_PORT: "${FRONTIER_CONTROL_PORT:-8360}"
+      FRONTIER_GATEWAY_PORT: "${FRONTIER_GATEWAY_PORT:-18443}"
+    volumes:
+      - frontier_data:/data
+
+volumes:
+  frontier_data:

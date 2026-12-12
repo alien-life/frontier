@@ -1,0 +1,99 @@
+{
+  "_about": "PT9-A (2026-10-16, research/playtest/NOTES_PT9A.md): the darkness zones of the activities, read by handlers/darkness_x360.py. A zone is the 1.00 hard-wipe state (slot type 34, HardWipeGlobals, Auth 0x808004A4): inside a zone the host holds the body (+0 = 1, +1 = 1); a solo death then sends the hold (+0 = 1, +1 = 0, Lifetime 0) and, after respawn_delay_s, the wipe (orbit, or the spawn again at the checkpoint). Rules are matched by scenario name and activity row. A row or scenario that no rule names is left exactly as it was (patrol, the Tower, the raid until its rule is enabled). Bubbles: a list of bubble indices, or \"all\". Evidence per rule in source; INFERRED rules say so. The wipe kinds: orbit (Lifetime 8), respawn (the spawn again in the same bubble; the scripts reset the encounter), transfer (order to checkpoint, then the spawn), raid (RAID-DZ: the raid's own encounter restart, once per wipe, with the 1.00 countdown in the hard-wipe row; rules of \"group\": \"raid\" apply only with the raid layer and xdr_darkness raid not false).",
+  "rules": [
+    {
+      "id": "nightfall",
+      "enabled": true,
+      "scenario": "cosmo_portal_1",
+      "rows": [10, 11, 12, 356, 359, 362, 365, 368, 371, 374, 377, 380, 383],
+      "bubbles": "all",
+      "wipe": "orbit",
+      "respawn_delay_s": 3.0,
+      "revive": true,
+      "respawn_kill": true,
+      "source": "the Weekly Nightfall (rows 10 / 11 / 12 = NIGHTFALL: THE DEVILS' LAIR's three difficulties, the map's featured week, research/nightfall/NOTES_NF6.md; the placeholders 356 .. 383 and the Devils' Lair's directory, research/nightfall/NOTES_NF3.md; the user's direction 2026-10-16: one darkness zone for the whole activity; the wiki: the Nightfall strike's team has to start the mission over; here the wipe goes back to orbit)",
+      "status": "INFERRED from the user's notes; the live check: research/playtest/NOTES_PT9A.md. NF-REV (the user 2026-10-25, prod: 'We should block respawning in the nightfall and force people to revive their teammates, if everyone in the fireteam dies, they are returned to orbit'; research/playtest/pt_20261025/NOTES_NFREV.md): revive (a teammate's revive, 1277, takes a member off the dead list - without it the host's death after a revive sent the whole fireteam to orbit) and respawn_kill (a downed member's own RESPAWN, 1325, is undone by the netops kill, RAID-DZ's lever) are on; the wipe stays orbit, for every member only when all are down"
+    },
+    {
+      "id": "lair_blast_arena",
+      "enabled": true,
+      "revive": true,
+      "scenario": "cosmo_portal_1",
+      "rows": [234],
+      "bubbles": [2, 19, 21],
+      "wipe": "respawn",
+      "respawn_delay_s": 3.0,
+      "source": "the Lair's own darkness bubbles: the 1.00 hard-wipe body is (+0 = 1, +1 = 1) in the captured host's rows of bubble 19 (11:05:22, 11:06:17), bubble 2 (11:23:08 .. 11:32:46; research/map/m5/e/cache/rows_105633_l1.json) and bubble 19 in session 221514 (22:35); bubble 20 (the start) shows (0,0) and (0,1) until 243 s. Bubble 21 is the Sepiks arena (the boss squad FE8501FA; research/map/m5/e/flow_lair.md) and was not reached by a capture: INFERRED",
+      "status": "VERIFIED for the flags in bubbles 2 and 19 (capture); INFERRED for bubble 21 (the arena) and for the in-place respawn"
+    },
+    {
+      "id": "restoration_hangar",
+      "enabled": true,
+      "revive": true,
+      "scenario": "act_cosmo_m0_5_hangar",
+      "rows": [128],
+      "bubbles": [13],
+      "wipe": "transfer",
+      "checkpoint": 7,
+      "respawn_delay_s": 3.0,
+      "source": "The Restoration's hangar: the capture 20260616-161919 link 2 (research/map/m5/b/cache/rows_restoration.json): (+0 = 1, +1 = 1) in bubble 7 from the hangar objective at 203.8 s and in bubble 13 from 247.7 s; the client logged 'enter darkness zone (no respawn)' at 16:33:30 (research/map/NOTES_M5B.md 1.2). The checkpoint is bubble 7 (the objective's bubble before the hangar): INFERRED",
+      "status": "VERIFIED for the flags (capture); the checkpoint and the transfer wipe are INFERRED and not run live"
+    },
+    {
+      "id": "vault_of_glass",
+      "enabled": false,
+      "scenario": "vault",
+      "rows": [122],
+      "bubbles": [],
+      "wipe": "respawn",
+      "respawn_delay_s": 3.0,
+      "source": "destiny_re/research/VAULT_OF_GLASS.md 1.2 and 1.5: Hard mode: no revival in darkness zones, the team stays dead until the phase is complete or a wipe (Destinypedia); normal: a teammate may revive, the wipe to the checkpoint when all are dead. The raid's bubbles and zones are not mapped to the server's scenarios yet",
+      "status": "OPEN: bubbles unknown; disabled"
+    },
+    {
+      "id": "raid_sardok",
+      "enabled": true,
+      "group": "raid",
+      "scenario": "act_moon_m6_reactor",
+      "rows": [177],
+      "bubbles": "all",
+      "wipe": "raid",
+      "respawn_delay_s": 6.0,
+      "notice": "",
+      "wipe_block": true,
+      "respawn_kill": true,
+      "source": "RAID-DZ (the user 2026-10-24: 'disable player respawning ... it needs to be revive only'; research/crota/NOTES_RAIDDZ.md): the CHAMBER OF FLIES' first phase (server/instances/moon_beacons.json raid.phases sardok: act_moon_m6_reactor, row 177; the Hellmouth jump launches it). Every bubble of the phase is a zone: a death waits for a teammate's revive; the fireteam's wipe (or a solo death) restarts the encounter through the raid's own restart (instance_beacon_x360 raid_restart, the clone wipe's path), respawn_delay_s later, with the 1.00 hard-wipe countdown in the members' rows. Only with the raid layer (the seam is registered and on); bap-gateway.xdr_darkness+={\"raid\": false} turns the raid rules off",
+      "status": "RAID-DZ"
+    },
+    {
+      "id": "raid_phogoth",
+      "enabled": true,
+      "group": "raid",
+      "scenario": "moon_portal_2",
+      "rows": [176],
+      "bubbles": "all",
+      "wipe": "raid",
+      "respawn_delay_s": 6.0,
+      "notice": "",
+      "wipe_block": true,
+      "respawn_kill": true,
+      "source": "RAID-DZ: the second phase (raid.phases phogoth: moon_portal_2, row 176); the clone wipe (kill_then_restart) and this rule share ONE restart (instance_beacon_x360 raid_restart)",
+      "status": "RAID-DZ"
+    },
+    {
+      "id": "raid_crota",
+      "enabled": true,
+      "group": "raid",
+      "scenario": "act_moon_m4_uppercitadel",
+      "rows": [186],
+      "bubbles": "all",
+      "wipe": "raid",
+      "respawn_delay_s": 6.0,
+      "notice": "",
+      "wipe_block": true,
+      "respawn_kill": true,
+      "source": "RAID-DZ: the third phase (raid.phases crota: act_moon_m4_uppercitadel, row 186 - the princes, then Crota); the restart resets the princes' gate, Crota's shield / sword window and the boss",
+      "status": "RAID-DZ"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[package]
+name = "frontier-world"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+frontier-codec = { path = "../frontier-codec" }
+frontier-shell = { path = "../frontier-shell" }
+frontier-actor = { path = "../frontier-actor" }
+# only for frontier_instance::WorldEvent (the event bus type, ARCHITECTURE 9.2); frontier-instance has no dependencies
+frontier-instance = { path = "../frontier-instance" }
+serde = { workspace = true }
+# float_roundtrip: state files carry Python floats (timestamps) that must survive a load / save bit for bit
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+# gamestate.auto_account_id / Account.add_character: ids from SHA-1 (the version frontier-connect already uses)
+sha1 = "0.11.0"
+# items.item_roll (G6): the stat-roll state of a maxed / earned item is sha256 of "iid:node" (the version the lock already holds)
+sha2 = "0.11.1"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["test-util"] }
+flate2 = "1.1.10"
+frontier-connect = { path = "../frontier-connect" }

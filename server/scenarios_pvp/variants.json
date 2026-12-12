@@ -1,0 +1,190 @@
+{
+ "_about": "playlist rows -> the PvP map the host serves (make_pvp_scenarios.py). File form of ah_activity_variants.",
+ "activities": {
+  "7": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_factory, pvp_moonbase"
+  },
+  "8": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_factory, pvp_moonbase"
+  },
+  "9": {
+   "scenario": "pvp_greenhouse",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_greenhouse, pvp_moonbase"
+  },
+  "44": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "45": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "46": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_cabal_camp, pvp_city_defense, pvp_factory, pvp_greenhouse, pvp_rooftops"
+  },
+  "47": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_rooftops"
+  },
+  "48": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "49": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "50": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_cabal_camp, pvp_city_defense, pvp_factory, pvp_greenhouse, pvp_rooftops"
+  },
+  "51": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_rooftops"
+  },
+  "52": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase"
+  },
+  "53": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_factory, pvp_greenhouse, pvp_moonbase, pvp_rooftops"
+  },
+  "54": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "55": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "56": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "57": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "292": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "293": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "294": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "295": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "296": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase"
+  },
+  "297": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "298": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "299": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "300": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "386": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist The Grand Arena: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "387": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Eternal War: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "388": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Executor's Challenge: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "389": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Dead Sectors: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "390": {
+   "scenario": "pvp_moonbase",
+   "start_bubble": 0,
+   "why": "playlist Machines of War: offers pvp_marsbattle, pvp_moonbase"
+  },
+  "391": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Iron Banner: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "392": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Ancient Relics: offers pvp_anomaly, pvp_cabal_camp, pvp_city_defense, pvp_colony_ship, pvp_factory, pvp_greenhouse, pvp_marsbattle, pvp_moonbase, pvp_rooftops, pvp_venus_hcc, pvp_vex_tube"
+  },
+  "393": {
+   "scenario": "pvp_vex_tube",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_vex_tube"
+  },
+  "394": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist Trials of Osiris: offers pvp_factory"
+  },
+  "465": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist None: offers pvp_factory"
+  },
+  "466": {
+   "scenario": "pvp_factory",
+   "start_bubble": 0,
+   "why": "playlist None: offers pvp_factory"
+  }
+ }
+}

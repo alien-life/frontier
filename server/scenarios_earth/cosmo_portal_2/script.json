@@ -1,0 +1,2952 @@
+{
+ "_comment": [
+  "The Will of Crota (row 346, scenario cosmo_portal_2), XeniaDestiny M5 (W5); written by research/map/m5/gen_cosmo_portal_2.py - edit the generator.",
+  "No capture exists: the objectives, triggers and squads are the disc's (flow bundle 7EDBC161), the order is Destinypedia's walkthrough.",
+  "Every beat that waits for a client report has a safety net of at least 90 s."
+ ],
+ "beats": [
+  {
+   "name": "wc_banner",
+   "on": {
+    "event": "spawn",
+    "bubble": 11
+   },
+   "delay": 2.0,
+   "note": "the Lair's pattern (capture 20260727-105633): objective 0 state 1 with the music sequence, 2 s later the full row",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 1,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 0
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o0_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_banner"
+   },
+   "delay": 2.1,
+   "note": "objective 0 shown; its player trigger 30 (bubble 11) armed",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 30
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o0_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o0_show"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/30"
+      }
+     ],
+     "delay": 0.3
+    },
+    {
+     "event": "bubble",
+     "bubble": 9,
+     "delay": 1.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o0_show",
+     "delay": 600
+    }
+   ],
+   "note": "the objective's trigger 30 (bubble 11), or entering the Fallen's bubble 9, or the safety net",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 0
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o1_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_o0_done"
+   },
+   "delay": 2.2,
+   "note": "objective 3 (phase01: the Terrestrial Complex) and the first line",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 1
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_trash_a",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "5485BB38/29/43"
+   },
+   "delay": 0.5,
+   "note": "the disc's pt_hivetrash01 (bubble 9): the first Fallen group (INFERRED: the trigger's name says Hive, the squads are Fallen trash)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 14
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+912982",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 15
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+978195",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 16
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1043408",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1108621",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_trash_b",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "5485BB38/29/44"
+   },
+   "delay": 0.5,
+   "note": "pt_hivetrash02: the second group with a Baron stand-in (sq_fallen_trash_boss01)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 18
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       1,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1173834",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 19
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1239047",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 20
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1304260",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 21
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1369473",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 11
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_line_40",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "7EDBC161/29/32"
+   },
+   "delay": 0.5,
+   "note": "the disc's pt_md_10_40 (bubble 9) plays the line md_010_40",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 2
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o1_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o1_show"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/31"
+      }
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "bubble",
+     "bubble": 9,
+     "delay": 40.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o1_show",
+     "delay": 600
+    }
+   ],
+   "note": "trigger 31 (phase01.pt_dome_c_central01, bubble 9: the complex's centre), or 40 s after entering bubble 9, or the safety net",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 3
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o2_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_o1_done"
+   },
+   "delay": 2.0,
+   "note": "objective 7 shown; the first major (major00) with its adds and the first ground squad",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 3
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 23
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1499899",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 12
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 25
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1630325",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 12
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 26
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1695538",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 12
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_major1",
+   "on": {
+    "event": "beat",
+    "name": "wc_o2_show"
+   },
+   "delay": 45.0,
+   "note": "the second major 45 s later (the disc's ap_kill_major01 / 02)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 24
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1565112",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 27
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1760751",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 28
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1825964",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_drop1",
+   "on": {
+    "event": "beat",
+    "name": "wc_major1"
+   },
+   "delay": 40.0,
+   "note": "reinforcements: the dropships' squads placed on the ground (carriers do not come out, F710)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 29
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1891177",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 30
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1956390",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_drop2",
+   "on": {
+    "event": "beat",
+    "name": "wc_drop1"
+   },
+   "delay": 45.0,
+   "rows": [
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 31
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2021603",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 32
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2086816",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_majors_dead",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "5485BB38/1/25"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "5485BB38/1/27"
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_major1",
+     "delay": 900
+    }
+   ],
+   "note": "both majors' squads wiped -> the line md_010_60, the scan trigger 33 armed, the end squad",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 4
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 33
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 1,
+      "index": 41
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2673733",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1418050360,
+        "0x4": 3,
+        "0x6": 13
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o2_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_majors_dead"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/33"
+      }
+     ],
+     "delay": 1.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_majors_dead",
+     "delay": 600
+    }
+   ],
+   "note": "the scan trigger 33 (phase02.pt_temp_scan_codes01: the Ghost's console) -> objective 7 off, objective 10 state 2, the doors (phase02.o_auto_door02, o_basement_door01) switched open (channel C 1.0, INFERRED like the first mission's gate)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 7
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 4,
+      "index": 6
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "5485BB38",
+      "type": 4,
+      "index": 0
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o3_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_o2_done"
+   },
+   "delay": 2.0,
+   "note": "objective 10 (phase03: the array centre -> the Jovian Complex)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 5
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o3_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o3_show"
+      },
+      {
+       "event": "bubble",
+       "bubble": 10
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o3_show"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/35"
+      }
+     ],
+     "delay": 0.5
+    },
+    {
+     "event": "beat",
+     "name": "wc_o3_show",
+     "delay": 300
+    }
+   ],
+   "note": "entering the Hive dome (bubble 10) or its trigger 35 (phase04.pt_strike2_phase04), or the safety net",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 10
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o4_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_o3_done"
+   },
+   "delay": 2.0,
+   "note": "objective 14 (phase04 m1) shown; the hillside Hive (an Ogre and troopers)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 36
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 29,
+      "index": 37
+     },
+     "builder": "trigger",
+     "args": {
+      "armed": true,
+      "since": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 7
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+456491",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 9
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+586917",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 13
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+847769",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 17
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1108621",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_ground",
+   "on": {
+    "event": "incident",
+    "match": "trigger",
+    "slot": "7EDBC161/29/35"
+   },
+   "delay": 1.0,
+   "note": "trigger 35: the Thrall groups of the dome's floor",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 21
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1369473",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 26
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+1695538",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 31
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       1,
+       1,
+       1,
+       1
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2021603",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 0
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o4_done",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/7"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/9"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/13"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/17"
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o4_show",
+     "delay": 900
+    }
+   ],
+   "note": "the hillside squads wiped (all four) -> objective 14 off, objective 17 (phase04 m2) state 2, a line",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 14
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 6
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o5_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_o4_done"
+   },
+   "delay": 2.0,
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_gate",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/21"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/26"
+      },
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/31"
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o5_show",
+     "delay": 240
+    }
+   ],
+   "note": "the ground Thralls wiped -> objective 17 off, objective 24 (phase05 m1: secure the dome) state 2, the dome gates and the arena doors open (X648: the arena doors had only a shut row, so the arena was never reachable; the roam section sends these rows on entering bubble 10)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 17
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 4,
+      "index": 13
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 4,
+      "index": 23
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 4,
+      "index": 21
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 4,
+      "index": 22
+     },
+     "auth": "808007D9",
+     "has_sense": true,
+     "value": {
+      "0x0": 1,
+      "0x4": 1,
+      "0x8": {
+       "0x0": 2166136261,
+       "0x4": -1,
+       "0x6": -1
+      },
+      "0x10": {
+       "0x0": 1,
+       "0x10": [
+        {
+         "definition": 2155882394,
+         "body": {
+          "0x0": 0,
+          "0x4": 0,
+          "0x8": 1.0,
+          "0xC": 0,
+          "0x10": 0,
+          "0x14": 0.0,
+          "0x18": 1,
+          "0x1C": 0,
+          "0x20": 1.0
+         }
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o6_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_gate"
+   },
+   "delay": 2.0,
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 7
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_arena",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o6_show"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/36"
+      }
+     ],
+     "delay": 1.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o6_show",
+     "delay": 300
+    }
+   ],
+   "note": "trigger 36 (phase05.obj trigger: the arena) -> objective 24 off, objective 27 (phase05 m2: kill the witch) state 2. X648: the arena doors stay open (the INFERRED shut behind the player is dropped: wc_wipe never reopened them, so a death locked the player out of the arena)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 24
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 2,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_o7_show",
+   "on": {
+    "event": "beat",
+    "name": "wc_arena"
+   },
+   "delay": 2.0,
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 3,
+      "players": -1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_boss",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o7_show"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "7EDBC161/29/37"
+      }
+     ],
+     "delay": 1.0
+    },
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_o7_show"
+      },
+      {
+       "event": "bubble",
+       "bubble": 10
+      }
+     ],
+     "delay": 60.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_boss_again"
+    }
+   ],
+   "note": "trigger 37 (phase05.pt_awaken_boss01): the witch (sq_bossbattle_boss01 with her actor __wizard01, X649) and two Knights",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 9
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 48
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3130224",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 49
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 40
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2608520",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 41
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2673733",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave1",
+   "on": [
+    {
+     "event": "beat",
+     "name": "wc_boss"
+    },
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_boss"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "74D68DD5/29/64"
+      }
+     ],
+     "delay": 0.5
+    }
+   ],
+   "delay": 30.0,
+   "note": "the witch's wave 1 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable); or the arena's trigger 64",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 50
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3260650",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 51
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave2",
+   "on": [
+    {
+     "event": "beat",
+     "name": "wc_wave1"
+    },
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "beat",
+       "name": "wc_boss"
+      },
+      {
+       "event": "incident",
+       "match": "trigger",
+       "slot": "74D68DD5/29/65"
+      }
+     ],
+     "delay": 0.5
+    }
+   ],
+   "delay": 60.0,
+   "note": "the witch's wave 2 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable); or the arena's trigger 65",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 42
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2738946",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 43
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2804159",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave3",
+   "on": {
+    "event": "beat",
+    "name": "wc_wave2"
+   },
+   "delay": 60.0,
+   "note": "the witch's wave 3 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 52
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3391076",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 53
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 36
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2347668",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave4",
+   "on": {
+    "event": "beat",
+    "name": "wc_wave3"
+   },
+   "delay": 60.0,
+   "note": "the witch's wave 4 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 45
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2934585",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2999798",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave5",
+   "on": {
+    "event": "beat",
+    "name": "wc_wave4"
+   },
+   "delay": 60.0,
+   "note": "the witch's wave 5 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 54
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3521502",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 55
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 37
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2412881",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave6",
+   "on": {
+    "event": "beat",
+    "name": "wc_wave5"
+   },
+   "delay": 60.0,
+   "note": "the witch's wave 6 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 56
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3651928",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 57
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3065011",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_wave7",
+   "on": {
+    "event": "beat",
+    "name": "wc_wave6"
+   },
+   "delay": 60.0,
+   "note": "the witch's wave 7 (a doppelganger / Knights / Hive): a clock after she wakes (her health is not readable)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 58
+     },
+     "builder": "squad",
+     "args": {
+      "counts": null,
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+3782354",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 59
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": true,
+      "generation": 1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2478094",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 44
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       2,
+       2
+      ],
+      "generation": 1,
+      "hold": 0,
+      "seed": "$time+2869372",
+      "x4c": 1,
+      "location": [
+       {
+        "0x0": 1960218069,
+        "0x4": 3,
+        "0x6": 1
+       },
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_boss_dead",
+   "on": [
+    {
+     "event": "all",
+     "of": [
+      {
+       "event": "squad_wiped",
+       "slot": "74D68DD5/1/48"
+      }
+     ],
+     "delay": 2.0
+    },
+    {
+     "event": "beat",
+     "name": "wc_o7_show",
+     "delay": 1200
+    }
+   ],
+   "note": "the witch's squad wiped -> objective 27 off, the closing line",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "7EDBC161",
+      "type": 32,
+      "index": 27
+     },
+     "builder": "player_objective",
+     "args": {
+      "state": 0,
+      "players": -1
+     }
+    },
+    {
+     "slot": {
+      "bundle": "63A7C9C8",
+      "type": 5,
+      "index": 8
+     },
+     "builder": "sequence",
+     "args": {
+      "start": "$time",
+      "serial": 1
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_wipe",
+   "on": {
+    "event": "incident",
+    "match": "player_death",
+    "bubble": 10,
+    "team": "all_down"
+   },
+   "delay": 1.0,
+   "note": "the wipe in the dome (solo: the player's death; a fireteam: the death that leaves every live member down, LAIR-1): the witch and her waves are taken back; trigger 37 or wc_boss_again (20 s later) starts the fight again",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 48
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 50
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 42
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 43
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 52
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 36
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 45
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 46
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 54
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 37
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 56
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 47
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 58
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 38
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 44
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 40
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 1,
+      "index": 41
+     },
+     "builder": "squad",
+     "args": {
+      "counts": [
+       0
+      ],
+      "generation": "$time",
+      "hold": 0
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 49
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 51
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 53
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 55
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 57
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    },
+    {
+     "slot": {
+      "bundle": "74D68DD5",
+      "type": 2,
+      "index": 59
+     },
+     "builder": "actor",
+     "args": {
+      "spawn": false,
+      "generation": "$time"
+     }
+    }
+   ],
+   "once": false
+  },
+  {
+   "name": "wc_boss_again",
+   "on": {
+    "event": "beat",
+    "name": "wc_wipe"
+   },
+   "delay": 20.0,
+   "note": "LAIR-1: 20 s after a wipe in the dome the witch is placed again (wc_boss follows this beat): trigger 37 is spent",
+   "rows": [],
+   "once": false,
+   "requires": [
+    "wc_o7_show"
+   ],
+   "unless": [
+    "wc_boss_dead"
+   ]
+  },
+  {
+   "name": "wc_end_outro",
+   "on": {
+    "event": "beat",
+    "name": "wc_boss_dead"
+   },
+   "delay": 8.0,
+   "rows": []
+  },
+  {
+   "name": "wc_end_success",
+   "on": {
+    "event": "beat",
+    "name": "wc_end_outro"
+   },
+   "delay": 3.0,
+   "note": "Lifetime 6 as in the first mission's capture (INFERRED: success), then 7 = post game",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 6
+     }
+    }
+   ]
+  },
+  {
+   "name": "wc_end_post",
+   "on": {
+    "event": "beat",
+    "name": "wc_end_success"
+   },
+   "delay": 1.0,
+   "note": "the strike is recorded as completed and its reward rolled (table m5_strike_346 of the settings layer)",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 7
+     }
+    }
+   ],
+   "loot": "m5_strike_346",
+   "m4_complete": {
+    "activity": 346,
+    "rows": [
+     346
+    ],
+    "name": "The Will of Crota"
+   }
+  },
+  {
+   "name": "wc_end_leave",
+   "on": {
+    "event": "beat",
+    "name": "wc_end_post"
+   },
+   "delay": 120.0,
+   "note": "safety net: Lifetime 8 two minutes after the post-game screen",
+   "rows": [
+    {
+     "slot": {
+      "bundle": "4786C0E0",
+      "type": 16,
+      "index": 3
+     },
+     "builder": "lifetime",
+     "args": {
+      "state": 8
+     }
+    }
+   ]
+  }
+ ]
+}

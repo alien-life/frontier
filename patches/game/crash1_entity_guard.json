@@ -1,0 +1,49 @@
+{
+ "format": "xdr-patch/1",
+ "build": 41375,
+ "platform": "x360",
+ "pkg": "entity_guard",
+ "about": "CRASH-1: the replication packet-notification guard. 0x82BF2770 (entity replication view, vtable 0x8204BF24 slot 14) walks a sent packet's entity records and looks each entity up by handle without checking that it still exists; a record of a deleted entity (slot word 0xFFFF, e.g. after a leaver purge) indexes slot -1 and faults at 0x82BF286C (staging crash report 20261023T182302Z). The guard sends such a record down the game's own 'no entity' path (0x82BF2B70, as for handle -1). No cave: mulli replaces the slwi/add/slwi pair that computed this[8]*40. research/playtest/pt_20261023/NOTES_CRASH1.md. CRASH-3 (the same file, second patch): the replication apply guard at 0x82B9A420 (research/playtest/pt_20261026/NOTES_CRASH3.md).",
+ "default_on": false,
+ "patches": [
+  {
+   "name": "crash1_entity_guard",
+   "group": "entity_guard",
+   "trigger": "boot",
+   "kind": "code",
+   "sites": [
+    {
+     "addr": "0x82BF2838",
+     "orig": "556a103a7e759b787d0b5214a0e9005c2b180000550a1838",
+     "new": "1d4b00287e759b78a0e9005c2887ffff2b18000041860324",
+     "notes_site": "slwi r10,r11,2 / mr r21,r19 / add r8,r11,r10 / lhz r7,92(r9) / cmplwi cr6,r24,0 / slwi r10,r8,3 -> mulli r10,r11,40 / mr r21,r19 / lhz r7,92(r9) / cmplwi cr1,r7,0xFFFF / cmplwi cr6,r24,0 / beq cr1,0x82BF2B70 (r8 is dead after 0x82BF284C; cr1 is volatile)"
+    }
+   ],
+   "status": "UNTESTED",
+   "evidence": [
+    "research/playtest/pt_20261023/NOTES_CRASH1.md CRASH1-2 (disassembly), CRASH1-6 (Unicorn: research/playtest/pt_20261023/crash1/test_crash1_guard.py, unpatched faults at 0x82BF286C like the staging dump, patched returns, live entity / handle -1 unchanged)"
+   ],
+   "notes": "One site, 24 bytes at 0x82BF2838. A record of a live entity takes exactly the old path (Unicorn: same memory, same calls). The sibling writer 0x82BF2178 (slot 3) indexes the same table but with handles from the live database iterator (0x82B965C0 / 0x82B98130), not from stored packet records: not guarded."
+  },
+  {
+   "name": "crash3_entity_apply_guard",
+   "group": "entity_guard",
+   "trigger": "boot",
+   "kind": "code",
+   "sites": [
+    {
+     "addr": "0x82B9A444",
+     "orig": "a17f002e7c641b78815f0008556906f6554b04be2b090000419a0064396b0010893f0030556a083c7d0b52145507083c7d27f1ae",
+     "new": "2883000041860078a17f002e7c641b78815f0008556906f6554b04be2b090000419a005c396b0010893f00301ceb00067d27f1ae",
+     "notes_site": "lhz r11,46(r31) / mr r4,r3 / lwz r10,8(r31) / rlwinm r9,r11,0,27,27 / clrlwi r11,r10,18 / cmplwi cr6,r9,0 / beq cr6,0x82B9A4C0 / addi r11,r11,16 / lbz r9,48(r31) / slwi r10,r11,1 / add r8,r11,r10 / slwi r7,r8,1 / stbx r9,r7,r30 -> cmplwi cr1,r3,0 / beq cr1,0x82B9A4C0 / (the same seven) / addi r11,r11,16 / lbz r9,48(r31) / mulli r7,r11,6 / stbx r9,r7,r30 (r8 and r10 are dead after 0x82B9A474 on every path: the callees 0x82B98080 / 0x82B99C08 read r3-r5 only; cr1 is volatile)"
+    }
+   ],
+   "status": "UNTESTED",
+   "evidence": [
+    "prod crash reports 20261026T193918Z, 20261026T193928Z, 20261026T194013Z: all three PC 0x82B9A47C, r3 = 0, r30 = 0x40A8B790, read of guest 0x1",
+    "research/playtest/pt_20261026/crash3/test_crash3_guard.py (Unicorn)"
+   ],
+   "notes": "0x82B9A420(db, record) is called per entity update record by the replication tick 0x82BFC170 (bl at 0x82BFC3E4). It looks the record's entity up by handle (0x824B1960(db, [record+8]), NULL when the handle's exists bit is clear) and, when the record's flag 0x10 is set, reads the entity's byte 1 without a NULL check: a peer's update of an entity this console no longer has (after a purge or a bubble transfer) faults at 0x82B9A47C. The guard returns through the function's own epilogue 0x82B9A4C0 (the path a record without flag 0x10 already takes) when the lookup is NULL."
+  }
+ ]
+}

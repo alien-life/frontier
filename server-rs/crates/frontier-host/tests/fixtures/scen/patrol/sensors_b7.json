@@ -1,0 +1,74 @@
+{
+"slots": [
+{
+"slot": 0,
+"bundle": "11110000",
+"type": 16,
+"index": 0,
+"bubble": -1,
+"record": true,
+"auth": "808008A3",
+"sense": null
+},
+{
+"slot": 1,
+"bundle": "11110000",
+"type": 12,
+"index": 1,
+"bubble": -1,
+"record": true,
+"auth": "808022A5",
+"sense": "80802C30"
+},
+{
+"slot": 2,
+"bundle": "11110000",
+"type": 12,
+"index": 2,
+"bubble": -1,
+"record": true,
+"auth": "808022A5",
+"sense": "80802C30"
+},
+{
+"slot": 3,
+"bundle": "11110000",
+"type": 58,
+"index": 3,
+"bubble": null,
+"record": true,
+"auth": null,
+"sense": null
+},
+{
+"slot": 4,
+"bundle": "22220007",
+"type": 1,
+"index": 4,
+"bubble": 7,
+"record": true,
+"auth": "8080071E",
+"sense": "80800357"
+},
+{
+"slot": 5,
+"bundle": "22220007",
+"type": 4,
+"index": 5,
+"bubble": 7,
+"record": true,
+"auth": "808007D9",
+"sense": "80800387"
+},
+{
+"slot": 6,
+"bundle": "22220007",
+"type": 32,
+"index": 7,
+"bubble": 7,
+"record": true,
+"auth": "80802A1B",
+"sense": null
+}
+]
+}

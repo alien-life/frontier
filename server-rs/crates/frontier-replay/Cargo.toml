@@ -1,0 +1,26 @@
+[package]
+name = "frontier-replay"
+description = "Replay of recorded server.jsonl sessions against a server, the Python-vs-Rust differential report and the load benchmark (ARCHITECTURE.md 9.3)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "frontier-replay"
+path = "src/main.rs"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true, features = ["process"] }
+# the pulled logs are partly gzip (server.jsonl.N.gz); the extracted corpus is written gzip (already in the lock via frontier-codec)
+flate2 = "1.1.10"
+frontier-connect = { path = "../frontier-connect" }
+frontier-ah = { path = "../frontier-ah" }
+frontier-codec = { path = "../frontier-codec" }

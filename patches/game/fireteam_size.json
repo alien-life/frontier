@@ -1,0 +1,51 @@
+{
+  "format": "xdr-patch/1",
+  "build": 41375,
+  "platform": "x360",
+  "pkg": "fireteam",
+  "about": "Fireteam of 8: the fireteam maximum (0x82724DB0) and the instance capacity (0x8242A198) of every activity row become 8 (rows of 1 and rows above 8 keep theirs).",
+  "layer": "server/layers/fireteam.txt",
+  "default_on": false,
+  "patches": [
+    {
+      "name": "fireteam_size_8",
+      "group": "fireteam",
+      "trigger": "boot",
+      "kind": "code",
+      "sites": [
+        {
+          "addr": "0x8332FE00",
+          "orig": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "new": "81630000806B00082F0300014C990020386000084E80002081630000386000142B0B00004D9A0020806B000C2F0300014C9900202F0300084C980020386000084E800020"
+        },
+        {
+          "addr": "0x82724DB0",
+          "orig": "81630000",
+          "new": "48C0B050"
+        },
+        {
+          "addr": "0x8242A198",
+          "orig": "81630000",
+          "new": "48F05C80"
+        }
+      ],
+      "from": {
+        "platform": "ps3",
+        "patch": "(none; the PS3 twin of the max getter is sub_40B938, of cap2 sub_40B790)",
+        "addr": "0x40B938",
+        "ref": "NOTES_FR4 FR4-7/11, FINDINGS X537"
+      },
+      "translated": {
+        "method": "hand (code read of both getters and the launch check 0x82821690)",
+        "confidence": 1.0,
+        "evidence": "tools/mp360/fireteam_pokes.py selftest (Unicorn on the image)"
+      },
+      "status": "INFERRED",
+      "evidence": [
+        "tools/mp360/fireteam_pokes.py selftest 22/22",
+        "server/tests/test_p9_fireteam.py"
+      ],
+      "notes": "Caves live in the zero padding at the end of the XEX CODE section (0x8332FE00..0x8332FE44). Side effect: every row reports a fireteam maximum of 8 (the Crucible's 6 and the raid's 6 too). Live effect on the published capacity word (S+0x28) is recorded in research/impl/p9/NOTES_P9.md."
+    }
+  ]
+}

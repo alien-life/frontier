@@ -1,0 +1,2 @@
+{"_about": "P7 fallback round (GAME_DESIGN 11b-6): The Grand Arena (Rumble, free for all, row 45) is served as the Crucible's Venus map. Used by server/layers/zone_round.txt; the format is that of server/scenarios_pvp/variants.json.",
+ "activities": {"45": {"scenario": "pvp_venus_hcc", "start_bubble": 0, "why": "P7 zone round: Venus map, the zone's extraction rules"}}}

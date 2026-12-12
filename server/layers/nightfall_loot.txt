@@ -1,0 +1,11 @@
+# NF-LOOT the Nightfall's completion reward (the user, 2026-10-25: "a 50% exotic engram chance on first completions, 5% on subsequent completions,
+# legendary engram drops at 100% on first completion, 10% on subsequent completions"). handlers/nightfall_loot_x360.py: a Nightfall row's
+# completion (THE DEVILS' LAIR launched from rows 10 / 11 / 12 or the placeholders 356 .. 383, layers/nightfall.txt; the script's lr_end_post beat)
+# gives every member of the instance two independent rolls on top of the Lair's own reward (m5_strike_234, unchanged): a legendary and an exotic
+# engram of the decodable second set. A character's first Nightfall completion of the weekly reset (Tuesday 17:00 UTC) rolls legendary 100 % /
+# exotic 50 %, later ones that week 10 % / 5 %. The record (first of the week, owed engrams) is nightfall_loot_<world>.json next to the world's
+# account file; the engrams go out on each member's own world link (the gear bucket, else LOST ITEMS at the Postmaster). The plain Lair and the
+# strike playlist rows get nothing extra. "reset": "never" makes the first completion the character's first ever.
+# Tests: server/tests/test_nightfall_loot.py. Needs nightfall.txt (the rows); harmless without it (no Nightfall row is launched).
+bap-gateway.xdr_handlers+=["nightfall_loot_x360.py"]
+bap-gateway.xdr_nightfall_loot={"enabled": true, "reset": "weekly", "first": {"legendary": 100.0, "exotic": 50.0}, "later": {"legendary": 10.0, "exotic": 5.0}}

@@ -1,0 +1,128 @@
+{
+ "settings": {
+  "xdr_cosmo": {
+   "features": [
+    "day_cycle"
+   ],
+   "day_cycle": {
+    "enabled": true,
+    "period_s": 2400.0,
+    "anchor": "wall",
+    "step": 0.0005,
+    "curve": [
+     [
+      0.0,
+      0.88
+     ],
+     [
+      0.2,
+      1.08
+     ],
+     [
+      0.3,
+      1.18
+     ],
+     [
+      0.9,
+      1.78
+     ],
+     [
+      1.0,
+      1.88
+     ]
+    ]
+   }
+  },
+  "xdr_day_cycle_scenarios": {
+   "moon_patrols_1": {
+    "pin_bubbles": [
+     7,
+     8
+    ]
+   }
+  }
+ },
+ "pin": 0.55,
+ "values": [
+  {
+   "wall": 1700000000.0,
+   "bubble": 3,
+   "value": 0.2135
+  },
+  {
+   "wall": 1700000000.0,
+   "bubble": 7,
+   "value": 0.55
+  },
+  {
+   "wall": 1700000000.0,
+   "bubble": 8,
+   "value": 0.55
+  },
+  {
+   "wall": 1700000000.0,
+   "bubble": 12,
+   "value": 0.2135
+  },
+  {
+   "wall": 1700000777.25,
+   "bubble": 3,
+   "value": 0.537
+  },
+  {
+   "wall": 1700000777.25,
+   "bubble": 7,
+   "value": 0.55
+  },
+  {
+   "wall": 1700000777.25,
+   "bubble": 8,
+   "value": 0.55
+  },
+  {
+   "wall": 1700000777.25,
+   "bubble": 12,
+   "value": 0.537
+  },
+  {
+   "wall": 1700001500.0,
+   "bubble": 3,
+   "value": 0.8385
+  },
+  {
+   "wall": 1700001500.0,
+   "bubble": 7,
+   "value": 0.55
+  },
+  {
+   "wall": 1700001500.0,
+   "bubble": 8,
+   "value": 0.55
+  },
+  {
+   "wall": 1700001500.0,
+   "bubble": 12,
+   "value": 0.8385
+  },
+  {
+   "wall": 1700002222.5,
+   "bubble": 3,
+   "value": 0.1395
+  },
+  {
+   "wall": 1700002222.5,
+   "bubble": 7,
+   "value": 0.55
+  },
+  {
+   "wall": 1700002222.5,
+   "bubble": 8,
+   "value": 0.55
+  },
+  {
+   "wall": 1700002222.5,
+   "bubble": 12,
+   "value": 0.1395
+  }
+ ]
+}

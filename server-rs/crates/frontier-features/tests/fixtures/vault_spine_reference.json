@@ -1,0 +1,339 @@
+{
+ "settings": {
+  "xdr_vault": {
+   "players": 6,
+   "checkpoints": [
+    {
+     "id": "spire_start",
+     "after_bubble": 28,
+     "bubble": 28
+    },
+    {
+     "id": "well",
+     "after_bubble": 99
+    }
+   ]
+  },
+  "xdr_vault_checkpoints": [
+   {
+    "id": "vault",
+    "after_beat": "spire:complete",
+    "bubble": 2,
+    "zone": "575C33A4",
+    "label": "the Spire is complete: the Vault is open"
+   },
+   {
+    "id": "well",
+    "after_bubble": 16,
+    "bubble": 16,
+    "zone": "8419B1D2",
+    "label": "the team has dropped into the Templar's Well"
+   },
+   {
+    "id": "oracles",
+    "after_beat": "stages:phase:oracles",
+    "bubble": 16,
+    "zone": "6BD11A08",
+    "label": "the Oracle phase is done (loot drop 1)"
+   },
+   {
+    "id": "labyrinth",
+    "after_beat": "labyrinth:exit",
+    "bubble": 18,
+    "zone": "E2207C3B",
+    "label": "the Labyrinth is crossed: the jumping puzzle"
+   },
+   {
+    "id": "throne",
+    "after_beat": "atheon:spawn",
+    "bubble": 18,
+    "zone": "3D67A168",
+    "label": "the team is in the Throne room and Atheon is up (the Gatekeeper is passed, not built)"
+   },
+   {
+    "id": "complete",
+    "after_beat": "atheon:complete",
+    "clear": true,
+    "label": "Atheon is dead: the run is over"
+   },
+   {
+    "id": "late",
+    "after_beat": "x",
+    "rank": 1
+   },
+   {
+    "no": "id"
+   }
+  ]
+ },
+ "combined": [
+  {
+   "id": "spire_start",
+   "after_bubble": 28,
+   "bubble": 28,
+   "rank": 0
+  },
+  {
+   "id": "well",
+   "after_bubble": 99,
+   "rank": 1
+  },
+  {
+   "id": "vault",
+   "after_beat": "spire:complete",
+   "bubble": 2,
+   "zone": "575C33A4",
+   "label": "the Spire is complete: the Vault is open",
+   "rank": 2
+  },
+  {
+   "id": "oracles",
+   "after_beat": "stages:phase:oracles",
+   "bubble": 16,
+   "zone": "6BD11A08",
+   "label": "the Oracle phase is done (loot drop 1)",
+   "rank": 3
+  },
+  {
+   "id": "labyrinth",
+   "after_beat": "labyrinth:exit",
+   "bubble": 18,
+   "zone": "E2207C3B",
+   "label": "the Labyrinth is crossed: the jumping puzzle",
+   "rank": 4
+  },
+  {
+   "id": "throne",
+   "after_beat": "atheon:spawn",
+   "bubble": 18,
+   "zone": "3D67A168",
+   "label": "the team is in the Throne room and Atheon is up (the Gatekeeper is passed, not built)",
+   "rank": 5
+  },
+  {
+   "id": "complete",
+   "after_beat": "atheon:complete",
+   "clear": true,
+   "label": "Atheon is dead: the run is over",
+   "rank": 6
+  },
+  {
+   "id": "late",
+   "after_beat": "x",
+   "rank": 1
+  }
+ ],
+ "matches": [
+  [
+   "beat",
+   "spire:complete",
+   [
+    "vault"
+   ]
+  ],
+  [
+   "beat",
+   "stages:phase:oracles",
+   [
+    "oracles"
+   ]
+  ],
+  [
+   "beat",
+   "labyrinth:exit",
+   [
+    "labyrinth"
+   ]
+  ],
+  [
+   "beat",
+   "atheon:complete",
+   [
+    "complete"
+   ]
+  ],
+  [
+   "beat",
+   "x",
+   [
+    "late"
+   ]
+  ],
+  [
+   "bubble",
+   16,
+   []
+  ],
+  [
+   "bubble",
+   28,
+   [
+    "spire_start"
+   ]
+  ],
+  [
+   "bubble",
+   99,
+   [
+    "well"
+   ]
+  ],
+  [
+   "bubble",
+   3,
+   []
+  ]
+ ],
+ "records": [
+  [
+   "vault",
+   "recorded",
+   {
+    "checkpoint": "vault",
+    "t": 1000.0,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     }
+    ]
+   },
+   "vault"
+  ],
+  [
+   "well",
+   "ignored",
+   {
+    "checkpoint": "vault",
+    "t": 1000.0,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     }
+    ]
+   },
+   "vault"
+  ],
+  [
+   "vault",
+   "ignored",
+   {
+    "checkpoint": "vault",
+    "t": 1000.0,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     }
+    ]
+   },
+   "vault"
+  ],
+  [
+   "late",
+   "ignored",
+   {
+    "checkpoint": "vault",
+    "t": 1000.0,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     }
+    ]
+   },
+   "vault"
+  ],
+  [
+   "oracles",
+   "recorded",
+   {
+    "checkpoint": "oracles",
+    "t": 1041.0,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     },
+     {
+      "id": "oracles",
+      "t": 1041.0
+     }
+    ]
+   },
+   "oracles"
+  ],
+  [
+   "labyrinth",
+   "recorded",
+   {
+    "checkpoint": "labyrinth",
+    "t": 1051.2,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     },
+     {
+      "id": "oracles",
+      "t": 1041.0
+     },
+     {
+      "id": "labyrinth",
+      "t": 1051.2
+     }
+    ]
+   },
+   "labyrinth"
+  ],
+  [
+   "throne",
+   "recorded",
+   {
+    "checkpoint": "throne",
+    "t": 1061.5,
+    "history": [
+     {
+      "id": "vault",
+      "t": 1000.0
+     },
+     {
+      "id": "oracles",
+      "t": 1041.0
+     },
+     {
+      "id": "labyrinth",
+      "t": 1051.2
+     },
+     {
+      "id": "throne",
+      "t": 1061.5
+     }
+    ]
+   },
+   "throne"
+  ],
+  [
+   "complete",
+   "cleared",
+   null,
+   null
+  ],
+  [
+   "well",
+   "recorded",
+   {
+    "checkpoint": "well",
+    "t": 1082.0,
+    "history": [
+     {
+      "id": "well",
+      "t": 1082.0
+     }
+    ]
+   },
+   "well"
+  ]
+ ]
+}

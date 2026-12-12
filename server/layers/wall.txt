@@ -1,0 +1,22 @@
+# WALL-B: THE WALL, the level 3 instance (research/npe/PLAN_WALL.md sections 8 / 9; research/npe/NOTES_WALL_B.md). OPT-IN: compose AFTER the Cosmodrome,
+# instance, fireteam and beacon layers (one RULE.KEY=JSON per line; `+=` is a shallow merge: a key of a += line replaces the same key):
+#   ... --layer server/layers/instance_fireteam.txt --layer server/layers/instance_beacons.txt --layer server/layers/wall.txt
+# Row 126 (A Guardian Rises' scenario act_cosmo_m0_highway) as a roam VARIANT, switched per launch by handlers/wall_x360.py: only a launch the patrol
+# beacon `wall` started gets the variant (section act_cosmo_m0_highway@wall, the chain server/scenarios_roam/chains/wall.json); every other launch of
+# row 126 (the first mission of a new character) keeps the story's own script. The beacon spots: server/instances/wall_beacons.json (the entry by the
+# Breach's north door until the user picks a spot; the exit there too, at the end of the route; the objective prompts OPEN THE GATE and ENTER THE WALL).
+# The Ghost light set of the variant section is in server/ghost_light_sets.json (act_cosmo_m0_highway@wall). Enemy levels come from the client overlay
+# (research/npe/wall/wall_overlay.py, REV wl2: hall 3, boss 5; without it level 1); the boss finale only for the consoles on overlay_consoles below
+# (staging names them in layers/wall_staging.txt).
+bap-gateway.xdr_handlers_early+=["wall_x360.py"]
+# WB-8: the BOSS (the Ultra Captain 5DFE907A/1/2, level 5, research/npe/NOTES_WALL_O.md) only for a fireteam whose EVERY console holds the Wall overlay:
+# overlay_consoles = their XUIDs (16 hex; "*" = every console, for a world that ships the overlay to all); everyone else gets the level-1 wave.
+bap-gateway.xdr_wall={"area":"wall","row":126,"auto_leave_s":30.0,"overlay_consoles":[]}
+bap-gateway.xdr_earth_sandbox_extra+=["/rpcs3/XeniaDestiny/server/scenarios_roam/wall/sandbox_wall.json"]
+# the instance layer: the Wall is an area of its own by its section (own_sections), with its return to patrol bubble 3 (the entry's bubble) and level 3
+bap-gateway.xdr_instance+={"own_sections":["act_cosmo_m0_highway@wall"],"extra_areas":{"wall":{"name":"THE WALL","scenario":"act_cosmo_m0_highway@wall","row":126,"start":14,"land":14,"gateway":3,"min_level":3,"guard":false}}}
+# the fireteam layer: the entry row, and row 126 counts as the Wall only for a variant launch (the story is no area)
+bap-gateway.xdr_fireteam_instance+={"entry_rows":{"wall":126},"variant_areas":["wall"]}
+bap-gateway.xdr_instance_beacon+={"extra_beacons_files":["/rpcs3/XeniaDestiny/server/instances/wall_beacons.json"]}
+# the rewards (handlers/wall_x360.py posts them per player at the finale's end): every clear 25 Vanguard rep + 150-250 Glimmer; the daily engram
+bap-gateway.ws_loot_tables+={"wall_clear":{"_what":"WALL-B: every clear of the Wall, per player: 25 Vanguard reputation (119; EVR-1's bronze event) + 150-250 Glimmer (899)","rolls":0,"drops":[],"drop":"inventory","xp":{"amount":25,"progression":119},"currency":{"index":899,"min":150,"max":250}},"wall_daily_engram":{"_what":"WALL-B: the Wall's daily engram, per character, its first clear after the daily reset (17:00 UTC): 15 % legendary, 75 % rare, 10 % uncommon, all second set (Rahool decodes them, FR23-E)","rolls":1,"drop":"inventory","ilvl_stage":"cosmo","xp":0,"drops":[{"weight":15.0,"engram":"legendary","kind":"any","second_set":true},{"weight":75.0,"engram":"rare","kind":"any","second_set":true},{"weight":10.0,"engram":"uncommon","kind":"any","second_set":true}]}}

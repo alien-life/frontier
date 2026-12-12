@@ -1,0 +1,71 @@
+i> 000073F4 XDR: release mode: every guest socket through the funnel at 127.0.0.1:63805/59460, udp port base 24000
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"","members":[]}
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000002","members":["0009F10000000002"]}
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000002","members":["0009F10000000002"]}
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000002","members":["0009F10000000002"]}
+i> 000070C4 XDR: notice where req=137303 ok=true pos=(-680.01,792.15,-1122.67) datum=0x43C26140 check=agree n=1253
+i> 000070C4 XDR: notice where req=137329 ok=true pos=(-680.40,794.18,-1122.67) datum=0x43C26140 check=agree n=1255
+i> 000070C4 XDR: notice where req=137635 ok=true pos=(-679.15,794.70,-1122.67) datum=0x43C26140 check=agree n=1277
+i> 000070C4 XDR: notice where req=137746 ok=true pos=(-679.49,794.44,-1122.67) datum=0x43C26140 check=agree n=1285
+i> 000070C4 XDR: notice where req=137760 ok=true pos=(-679.66,792.87,-1122.67) datum=0x43C26140 check=agree n=1286
+i> 000070C4 XDR: notice where req=137785 ok=true pos=(-679.47,791.18,-1122.67) datum=0x43C26140 check=agree n=1288
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000004","members":["0009F10000000004","0009F10000000002","0009F10000000005"]}
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000004","members":["0009F10000000004","0009F10000000002","0009F10000000005"]}
+i> F8000004 XDR: frames swaps 117001-126000: 9000 intervals, p50 33.5 ms, p95 36.0 ms, p99 37.5 ms, max 78.0 ms; >= 40 ms 21, >= 50 ms 9, >= 100 ms 0
+i> F8000004 XDR: vram swap 126000: heap 0 local 6540 / 11226 MB (size 11994), heap 1 171 / 103874 MB (size 65401); render targets 109 (4770 MB, 174 created, map 109, pending free 0, trimmed 65 / 2545 MB), textures 2793 (758 MB, vma 758 / 992 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 126001-135000: 9000 intervals, p50 33.5 ms, p95 36.0 ms, p99 38.0 ms, max 78.2 ms; >= 40 ms 29, >= 50 ms 14, >= 100 ms 0
+i> F8000004 XDR: vram swap 135000: heap 0 local 6701 / 11226 MB (size 11994), heap 1 171 / 103874 MB (size 65401); render targets 113 (4931 MB, 178 created, map 113, pending free 0, trimmed 65 / 2545 MB), textures 2204 (553 MB, vma 553 / 992 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 135001-144000: 9000 intervals, p50 33.5 ms, p95 35.5 ms, p99 36.5 ms, max 79.6 ms; >= 40 ms 16, >= 50 ms 11, >= 100 ms 0
+i> F8000004 XDR: vram swap 144000: heap 0 local 6782 / 11226 MB (size 11994), heap 1 171 / 103874 MB (size 65401); render targets 115 (5012 MB, 180 created, map 115, pending free 0, trimmed 65 / 2545 MB), textures 1184 (453 MB, vma 453 / 992 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 144001-153000: 9000 intervals, p50 33.5 ms, p95 36.0 ms, p99 37.5 ms, max 75.7 ms; >= 40 ms 19, >= 50 ms 9, >= 100 ms 0
+i> F8000004 XDR: vram swap 153000: heap 0 local 6782 / 11226 MB (size 11994), heap 1 171 / 103874 MB (size 65401); render targets 115 (5012 MB, 180 created, map 115, pending free 0, trimmed 65 / 2545 MB), textures 2985 (757 MB, vma 757 / 992 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 153001-162000: 9000 intervals, p50 33.5 ms, p95 36.0 ms, p99 37.5 ms, max 78.3 ms; >= 40 ms 22, >= 50 ms 11, >= 100 ms 0
+i> F8000004 XDR: vram swap 162000: heap 0 local 6822 / 11226 MB (size 11994), heap 1 171 / 103874 MB (size 65401); render targets 116 (5052 MB, 181 created, map 116, pending free 0, trimmed 65 / 2545 MB), textures 962 (455 MB, vma 455 / 992 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: frames swaps 162001-171000: 9000 intervals, p50 33.5 ms, p95 36.0 ms, p99 39.0 ms, max 88.7 ms; >= 40 ms 72, >= 50 ms 37, >= 100 ms 0
+i> F8000004 XDR: vram swap 171000: heap 0 local 6888 / 11226 MB (size 11994), heap 1 193 / 103874 MB (size 65401); render targets 124 (5373 MB, 189 created, map 124, pending free 0, trimmed 65 / 2545 MB), textures 1187 (497 MB, vma 497 / 736 MB), scaled resolve 128 MB (sparse, released 4, pending free 0), shared memory 292 MB
+i> F8000004 XDR: hitch 53 ms before swap 177787
+i> F8000004 XDR: hitch 76 ms before swap 178007
+i> F8000004 XDR: hitch 76 ms before swap 178034
+i> F8000004 XDR: hitch 63 ms before swap 178066
+i> F8000004 XDR: hitch 73 ms before swap 178186
+i> F8000004 XDR: hitch 55 ms before swap 178211
+i> F8000004 XDR: hitch 53 ms before swap 176173
+i> F8000004 XDR: hitch 61 ms before swap 176323
+i> F8000004 XDR: hitch 69 ms before swap 176355
+i> F80000E8 XDR: kbm: menu cursor gone
+i> F80000E8 XDR: kbm: in control (mouse look)
+i> F8000004 XDR: hitch 82 ms before swap 176361
+i> F8000004 XDR: vizstat frame 176400 viz 0 begins 1721 surveys 1721 killed 0 predicated 158 visible 158 skipped 0 hostq 4356 zpd 8712 zpd_end 4356 resolves 23754 rbk 7346 rbk_bytes 138748928 memexport 0
+i> F80000E8 XDR: kbm: menu cursor at 4293E0F0 (the mouse moves it directly)
+i> F80000E8 XDR: kbm: menu or no control (mouse moves the cursor)
+i> F8000004 XDR: hitch 53 ms before swap 176570
+i> F8000004 XDR: vizstat frame 176700 viz 0 begins 5107 surveys 5107 killed 0 predicated 2118 visible 2118 skipped 0 hostq 10741 zpd 21482 zpd_end 10741 resolves 24492 rbk 7952 rbk_bytes 141031424 memexport 0
+i> F8000004 XDR: hitch 59 ms before swap 176969
+i> F8000004 XDR: vizstat frame 177000 viz 0 begins 80 surveys 80 killed 0 predicated 45 visible 45 skipped 0 hostq 161 zpd 322 zpd_end 161 resolves 22180 rbk 7197 rbk_bytes 138903552 memexport 0
+i> F80000E8 XDR: kbm: menu cursor gone
+i> F80000E8 XDR: kbm: in control (mouse look)
+i> F8000004 XDR: hitch 84 ms before swap 177002
+i> F8000004 XDR: vizstat frame 177300 viz 0 begins 1454 surveys 1454 killed 0 predicated 723 visible 723 skipped 0 hostq 13026 zpd 26052 zpd_end 13026 resolves 26630 rbk 8504 rbk_bytes 140932096 memexport 0
+i> 000027BC XDR: kbm: mouse released (click into the window to capture it)
+i> 000027BC XDR: kbm: mouse captured (F9 releases it)
+i> F8000004 XDR: vizstat frame 177600 viz 0 begins 35 surveys 35 killed 0 predicated 2 visible 2 skipped 0 hostq 13827 zpd 27654 zpd_end 13827 resolves 32865 rbk 13560 rbk_bytes 184453632 memexport 0
+i> F80000E8 XDR: kbm: menu cursor at 42937530 (the mouse moves it directly)
+i> F80000E8 XDR: kbm: menu or no control (mouse moves the cursor)
+i> F8000004 XDR: hitch 53 ms before swap 177787
+i> F8000004 XDR: vizstat frame 177900 viz 0 begins 665 surveys 665 killed 0 predicated 118 visible 118 skipped 0 hostq 5163 zpd 10326 zpd_end 5163 resolves 29559 rbk 11867 rbk_bytes 173220352 memexport 0
+i> F80000E8 XDR: kbm: menu cursor gone
+i> F80000E8 XDR: kbm: in control (mouse look)
+i> F8000004 XDR: hitch 76 ms before swap 178007
+i> F80000E8 XDR: kbm: menu cursor at 42A9DAD0 (the mouse moves it directly)
+i> F80000E8 XDR: kbm: menu or no control (mouse moves the cursor)
+i> F8000004 XDR: hitch 76 ms before swap 178034
+i> F8000004 XDR: hitch 63 ms before swap 178066
+i> F80000E8 XDR: kbm: menu cursor gone
+i> F80000E8 XDR: kbm: in control (mouse look)
+i> F8000004 XDR: hitch 73 ms before swap 178186
+i> F80000E8 XDR: kbm: menu cursor at 42A9BCE0 (the mouse moves it directly)
+i> F8000004 XDR: vizstat frame 178200 viz 0 begins 112 surveys 112 killed 0 predicated 0 visible 0 skipped 0 hostq 1290 zpd 2580 zpd_end 1290 resolves 24875 rbk 8606 rbk_bytes 149979648 memexport 0
+i> F80000E8 XDR: kbm: menu or no control (mouse moves the cursor)
+i> F8000004 XDR: hitch 55 ms before swap 178211
+i> 000070C4 XDR: fireteam event {"event":"fireteam","leader":"0009F10000000002","members":["0009F10000000002"]}
+!> F80000F4 XDR: guest RtlRaiseException code A04D5357 flags 00000000 address 82CD7E98 params [] thread '' lr 82CD7F08

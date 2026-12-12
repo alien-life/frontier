@@ -1,0 +1,2627 @@
+{
+"module": "instance_fireteam_x360.py",
+"steps": [
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"mem": {
+"account": 2,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"solo": {
+"account": 5,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"bubble": null
+}
+},
+"leaders": [
+[
+2,
+1
+]
+],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "nowhere"
+},
+"res": {
+"ok": false,
+"why": "no_area",
+"area": "nowhere",
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000001",
+"fireteam_no_instance_",
+"NO INSTANCE HERE",
+"this beacon has no instance",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "no_area",
+"character_id": 11,
+"account_id": 1,
+"area": "nowhere",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "mem",
+"area": "crota"
+},
+"res": {
+"ok": false,
+"why": "not_leader",
+"area": "crota",
+"leader_of": 1,
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000002",
+"fireteam_only_the_fir",
+"ONLY THE FIRETEAM LEADER CAN START THIS",
+"the fireteam leader uses the beacon for the whole fireteam",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "not_leader",
+"character_id": 21,
+"account_id": 2,
+"area": "crota",
+"leader_of": 1,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "solo",
+"area": "crota"
+},
+"res": {
+"ok": false,
+"why": "leader_absent",
+"area": "crota",
+"state": "loading",
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000005",
+"fireteam_the_fireteam",
+"THE FIRETEAM LEADER IS NOT IN THE PATROL",
+"the leader has to be in the patrol to take the fireteam in",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "leader_absent",
+"character_id": 51,
+"account_id": 5,
+"area": "crota",
+"state": "loading",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"mem": {
+"account": 2,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [
+[
+2,
+1
+]
+],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "mem",
+"area": "crota"
+},
+"res": {
+"ok": false,
+"why": "leader_absent",
+"area": "crota",
+"leader_account_id": 1,
+"state": "leader_not_connected",
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000002",
+"fireteam_the_fireteam",
+"THE FIRETEAM LEADER IS NOT IN THE PATROL",
+"the leader has to be in the patrol to take the fireteam in",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "leader_absent",
+"character_id": 21,
+"account_id": 2,
+"area": "crota",
+"leader_account_id": 1,
+"state": "leader_not_connected",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "array"
+},
+"res": {
+"ok": false,
+"why": "already_inside",
+"area": "array",
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000001",
+"fireteam_you_are_alre",
+"YOU ARE ALREADY IN AN INSTANCE",
+"leave by the exit beacon first",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "already_inside",
+"character_id": 11,
+"account_id": 1,
+"area": "array",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "leave",
+"args": {
+"link": "lead",
+"as_leader": true
+},
+"res": {
+"ok": true,
+"as_leader": true,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "crota",
+"gateway": 9,
+"entry": null
+}
+],
+"present": []
+},
+"out": {
+"returns": [
+[
+1,
+"crota",
+9,
+null,
+"fireteam_leave"
+]
+],
+"logs": [
+{
+"what": "return",
+"area": "crota",
+"gateway": 9,
+"account_id": 1,
+"character_id": 11,
+"kind": "fireteam_leave",
+"entry": null,
+"player": "0009F10000000001",
+"hint": "PT5-D: the patrol chain for this link; the patrol launch goes back to the gateway (exact return)",
+"_event": "fireteam_instance"
+},
+{
+"what": "leave",
+"as_leader": true,
+"leader": 1,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "crota",
+"gateway": 9,
+"entry": null
+}
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"x": {
+"account": 7,
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "crota"
+},
+"res": {
+"ok": false,
+"why": "busy",
+"area": "crota",
+"row": 346,
+"others": [
+7
+],
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000001",
+"fireteam_another_fire",
+"ANOTHER FIRETEAM IS IN THIS INSTANCE",
+"a second fireteam cannot join a running instance",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "busy",
+"character_id": 11,
+"account_id": 1,
+"area": "crota",
+"row": 346,
+"others": [
+7
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"raw_cfg": {
+"xdr_beacon_own_copy": true,
+"ah_shared_instance": "activity",
+"ah_stranger_share_rows": [
+"pvp"
+]
+}
+},
+"x": {
+"account": 7,
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "crota"
+},
+"res": {
+"ok": true,
+"area": "crota",
+"row": 346,
+"leader": 1,
+"present": [
+1
+],
+"skipped": []
+},
+"out": {
+"logs": [
+{
+"what": "own_copy",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"others": [
+7
+],
+"how": "stranger split (ah_stranger_share_rows)",
+"hint": "PF2-5: xdr_beacon_own_copy: a stranger in the area's instance no longer locks this fireteam out",
+"_event": "fireteam_instance"
+},
+{
+"what": "enter",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"leader_character_id": 11,
+"present": [
+{
+"account_id": 1,
+"character_id": 11,
+"how": "self"
+}
+],
+"skipped": [],
+"max_m": null,
+"_event": "fireteam_instance"
+}
+],
+"requests": [
+[
+"0009F10000000001",
+"where",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "run_sched",
+"args": {},
+"res": 0,
+"out": {},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [
+[
+[
+"activity",
+346
+],
+[
+9
+]
+]
+],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "crota"
+},
+"res": {
+"ok": false,
+"why": "busy",
+"area": "crota",
+"row": 346,
+"others": [
+9
+],
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000001",
+"fireteam_another_fire",
+"ANOTHER FIRETEAM IS IN THIS INSTANCE",
+"a second fireteam cannot join a running instance",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "busy",
+"character_id": 11,
+"account_id": 1,
+"area": "crota",
+"row": 346,
+"others": [
+9
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"m2": {
+"account": 2,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"m3": {
+"account": 3,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"bubble": 5
+},
+"m4": {
+"account": 4,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"transferring": true
+},
+"str": {
+"account": 8,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [
+[
+2,
+1
+],
+[
+3,
+1
+],
+[
+4,
+1
+],
+[
+6,
+1
+]
+],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"max_m": 50.0
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "crota"
+},
+"res": {
+"ok": true,
+"area": "crota",
+"row": 346,
+"leader": 1,
+"present": [
+1,
+2,
+3
+],
+"skipped": [
+{
+"account_id": 4,
+"character_id": 41,
+"why": "transferring"
+},
+{
+"account_id": 6,
+"why": "not_connected"
+}
+]
+},
+"out": {
+"logs": [
+{
+"what": "enter",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"leader_character_id": 11,
+"present": [
+{
+"account_id": 1,
+"character_id": 11,
+"how": "self"
+},
+{
+"account_id": 2,
+"character_id": 21,
+"how": "family7"
+},
+{
+"account_id": 3,
+"character_id": 31,
+"how": "family7"
+}
+],
+"skipped": [
+{
+"account_id": 4,
+"character_id": 41,
+"why": "transferring"
+},
+{
+"account_id": 6,
+"why": "not_connected"
+}
+],
+"max_m": 50.0,
+"_event": "fireteam_instance"
+}
+],
+"requests": [
+[
+"0009F10000000001",
+"where",
+3.0
+],
+[
+"0009F10000000002",
+"where",
+3.0
+],
+[
+"0009F10000000003",
+"where",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "answer",
+"args": {
+"link": "lead",
+"point": [
+1.0,
+2.0,
+3.0
+]
+},
+"res": true,
+"out": {},
+"t": 100.0
+},
+{
+"op": "answer",
+"args": {
+"link": "m2",
+"point": null
+},
+"res": true,
+"out": {},
+"t": 100.0
+},
+{
+"op": "answer",
+"args": {
+"link": "m3",
+"point": [
+100.0,
+2.0,
+3.0
+]
+},
+"res": true,
+"out": {
+"logs": [
+{
+"what": "skipped",
+"at": "entry",
+"account_id": 3,
+"why": "too_far",
+"distance_m": 99.0,
+"max_m": 50.0,
+"_event": "fireteam_instance"
+},
+{
+"what": "issue",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"members": [
+1,
+2
+],
+"stagger_s": 1.0,
+"_event": "fireteam_instance"
+}
+],
+"sched": [
+0.0,
+1.0
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "m2",
+"kw": {
+"transferring": true
+}
+},
+{
+"op": "run_sched",
+"args": {},
+"res": 2,
+"out": {
+"chains": [
+[
+"11",
+[
+"346",
+"3"
+],
+"pt5d:enter:346:1",
+"pt5d_fireteam_enter"
+]
+],
+"logs": [
+{
+"what": "chain",
+"area": "crota",
+"row": 346,
+"account_id": 1,
+"character_id": 11,
+"serial": "pt5d:enter:346:1",
+"leader": 1,
+"entry": [
+1.0,
+2.0,
+3.0
+],
+"hint": "PT5-D: one chain per member (a chain moves one link); the instance is the activity's (ah_shared_instance)",
+"_event": "fireteam_instance"
+},
+{
+"what": "skipped",
+"at": "chain",
+"account_id": 2,
+"why": "transferring",
+"area": "crota",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "m2",
+"kw": {
+"transferring": false
+}
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+{
+"op": "mutate",
+"link": "m2",
+"kw": {
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+{
+"op": "leave",
+"args": {
+"link": "m2",
+"as_leader": true
+},
+"res": {
+"ok": false,
+"why": "not_leader",
+"leader_of": 1,
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000002",
+"fireteam_only_the_fir",
+"ONLY THE FIRETEAM LEADER CAN START THIS",
+"the fireteam leader uses the beacon for the whole fireteam",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "not_leader",
+"character_id": 21,
+"account_id": 2,
+"leader_of": 1,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "leave",
+"args": {
+"link": "lead",
+"as_leader": true
+},
+"res": {
+"ok": true,
+"as_leader": true,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "crota",
+"gateway": 9,
+"entry": [
+1.0,
+2.0,
+3.0
+]
+},
+{
+"account_id": 2,
+"character_id": 21,
+"area": "crota",
+"gateway": 9,
+"entry": null
+}
+],
+"present": []
+},
+"out": {
+"returns": [
+[
+1,
+"crota",
+9,
+[
+1.0,
+2.0,
+3.0
+],
+"fireteam_leave"
+],
+[
+2,
+"crota",
+9,
+null,
+"fireteam_leave"
+]
+],
+"logs": [
+{
+"what": "return",
+"area": "crota",
+"gateway": 9,
+"account_id": 1,
+"character_id": 11,
+"kind": "fireteam_leave",
+"entry": [
+1.0,
+2.0,
+3.0
+],
+"player": "0009F10000000001",
+"hint": "PT5-D: the patrol chain for this link; the patrol launch goes back to the gateway (exact return)",
+"_event": "fireteam_instance"
+},
+{
+"what": "return",
+"area": "crota",
+"gateway": 9,
+"account_id": 2,
+"character_id": 21,
+"kind": "fireteam_leave",
+"entry": null,
+"player": "0009F10000000002",
+"hint": "PT5-D: the patrol chain for this link; the patrol launch goes back to the gateway (exact return)",
+"_event": "fireteam_instance"
+},
+{
+"what": "leave",
+"as_leader": true,
+"leader": 1,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "crota",
+"gateway": 9,
+"entry": [
+1.0,
+2.0,
+3.0
+]
+},
+{
+"account_id": 2,
+"character_id": 21,
+"area": "crota",
+"gateway": 9,
+"entry": null
+}
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "m3",
+"kw": {
+"row": 346,
+"inst": [
+"activity",
+346
+]
+}
+},
+{
+"op": "leave",
+"args": {
+"link": "m3",
+"as_leader": false
+},
+"res": {
+"ok": true,
+"as_leader": false,
+"returned": [
+{
+"account_id": 3,
+"character_id": 31,
+"area": "crota",
+"gateway": 9,
+"entry": [
+100.0,
+2.0,
+3.0
+]
+}
+],
+"present": []
+},
+"out": {
+"returns": [
+[
+3,
+"crota",
+9,
+[
+100.0,
+2.0,
+3.0
+],
+"leave_alone"
+]
+],
+"logs": [
+{
+"what": "return",
+"area": "crota",
+"gateway": 9,
+"account_id": 3,
+"character_id": 31,
+"kind": "leave_alone",
+"entry": [
+100.0,
+2.0,
+3.0
+],
+"player": "0009F10000000003",
+"hint": "PT5-D: the patrol chain for this link; the patrol launch goes back to the gateway (exact return)",
+"_event": "fireteam_instance"
+},
+{
+"what": "leave",
+"as_leader": false,
+"leader": 1,
+"returned": [
+{
+"account_id": 3,
+"character_id": 31,
+"area": "crota",
+"gateway": 9,
+"entry": [
+100.0,
+2.0,
+3.0
+]
+}
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "leave",
+"args": {
+"link": "m4",
+"as_leader": false
+},
+"res": {
+"ok": false,
+"why": "not_inside",
+"as_leader": false,
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000004",
+"fireteam_you_are_not_",
+"YOU ARE NOT IN AN INSTANCE",
+"the exit beacon works inside an instance",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "not_inside",
+"character_id": 41,
+"account_id": 4,
+"as_leader": false,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 126,
+"inst": [
+"activity",
+126
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"entry_rows": {
+"wall": 126
+},
+"variant_areas": [
+"wall"
+]
+},
+"t": 100.0
+},
+{
+"op": "leave",
+"args": {
+"link": "lead",
+"as_leader": true
+},
+"res": {
+"ok": false,
+"why": "not_inside",
+"as_leader": true,
+"present": []
+},
+"out": {
+"notices": [
+[
+"0009F10000000001",
+"fireteam_you_are_not_",
+"YOU ARE NOT IN AN INSTANCE",
+"the exit beacon works inside an instance",
+4.0
+]
+],
+"logs": [
+{
+"what": "refused",
+"why": "not_inside",
+"character_id": 11,
+"account_id": 1,
+"as_leader": true,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"variant": "wall"
+}
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 126,
+"inst": [
+"activity",
+126
+],
+"variant": "wall"
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"entry_rows": {
+"wall": 126
+},
+"variant_areas": [
+"wall"
+]
+},
+"t": 100.0
+},
+{
+"op": "leave",
+"args": {
+"link": "lead",
+"as_leader": true
+},
+"res": {
+"ok": true,
+"as_leader": true,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "wall",
+"gateway": 4,
+"entry": null
+}
+],
+"present": []
+},
+"out": {
+"returns": [
+[
+1,
+"wall",
+4,
+null,
+"fireteam_leave"
+]
+],
+"logs": [
+{
+"what": "return",
+"area": "wall",
+"gateway": 4,
+"account_id": 1,
+"character_id": 11,
+"kind": "fireteam_leave",
+"entry": null,
+"player": "0009F10000000001",
+"hint": "PT5-D: the patrol chain for this link; the patrol launch goes back to the gateway (exact return)",
+"_event": "fireteam_instance"
+},
+{
+"what": "leave",
+"as_leader": true,
+"leader": 1,
+"returned": [
+{
+"account_id": 1,
+"character_id": 11,
+"area": "wall",
+"gateway": 4,
+"entry": null
+}
+],
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"chained": 346
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "enter",
+"args": {
+"link": "lead",
+"area": "crota"
+},
+"res": {
+"ok": true,
+"area": "crota",
+"row": 346,
+"leader": 1,
+"present": [
+1
+],
+"skipped": []
+},
+"out": {
+"logs": [
+{
+"what": "enter",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"leader_character_id": 11,
+"present": [
+{
+"account_id": 1,
+"character_id": 11,
+"how": "self"
+}
+],
+"skipped": [],
+"max_m": null,
+"_event": "fireteam_instance"
+}
+],
+"requests": [
+[
+"0009F10000000001",
+"where",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "answer",
+"args": {
+"link": "lead",
+"point": [
+0.0,
+0.0,
+0.0
+]
+},
+"res": true,
+"out": {
+"sched": [
+0.0
+],
+"logs": [
+{
+"what": "issue",
+"area": "crota",
+"row": 346,
+"leader": 1,
+"members": [
+1
+],
+"stagger_s": 1.0,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "run_sched",
+"args": {},
+"res": 1,
+"out": {
+"logs": [
+{
+"what": "rechain",
+"account_id": 1,
+"character_id": 11,
+"row": 346,
+"record_was_chained": 346,
+"hint": "ENTER-1: the record's chain mark of the lost launch was reset; this chain pushes the record again",
+"_event": "fireteam_instance"
+},
+{
+"what": "chain",
+"area": "crota",
+"row": 346,
+"account_id": 1,
+"character_id": 11,
+"serial": "pt5d:enter:346:2",
+"leader": 1,
+"entry": [
+0.0,
+0.0,
+0.0
+],
+"hint": "PT5-D: one chain per member (a chain moves one link); the instance is the activity's (ah_shared_instance)",
+"_event": "fireteam_instance"
+}
+],
+"chains": [
+[
+"11",
+[
+"346",
+"3"
+],
+"pt5d:enter:346:2",
+"pt5d_fireteam_enter"
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"m2": {
+"account": 2,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"str": {
+"account": 8,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [
+[
+2,
+1
+]
+],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"relaunch_after_s": 0,
+"lifetime_hold_s": 0
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:9",
+"seconds": "0.05",
+"activity": null
+},
+"res": null,
+"out": {
+"private_timers": [
+0.05
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 0.05,
+"parent": "pt5d:enter:346:9",
+"outsiders": [
+8
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "fire_private",
+"args": {},
+"res": 1,
+"out": {
+"logs": [
+{
+"what": "private_end",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"why": {
+"parent": "pt5d:enter:346:9",
+"outsiders": [
+8
+]
+},
+"rows": 1,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "m2",
+"parent": "beacon:enter:raid:186:4",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"private_timers": [
+3.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 3.0,
+"parent": "beacon:enter:raid:186:4",
+"outsiders": [
+8
+],
+"character_id": 21,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "m2",
+"kw": {
+"left": true
+}
+},
+{
+"op": "fire_private",
+"args": {},
+"res": 1,
+"out": {
+"logs": [
+{
+"what": "private_end",
+"sent": false,
+"why": "the link left first",
+"character_id": 21,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "mutate",
+"link": "m2",
+"kw": {
+"left": false
+}
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "mm_regroup:0:1",
+"seconds": "5",
+"activity": null
+},
+"res": null,
+"out": {
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+5.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt3c:leave_alone:5",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"m2": {
+"account": 2,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [
+[
+2,
+1
+]
+],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"relaunch_after_s": 0,
+"lifetime_hold_s": 0
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:10",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "enter1:retry:346:11",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"private_timers": [
+3.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 3.0,
+"parent": "enter1:retry:346:11",
+"outsiders": [
+1
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "st8:rescue:40:12",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"private_timers": [
+3.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 3.0,
+"parent": "st8:rescue:40:12",
+"outsiders": [
+1
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"str": {
+"account": 8,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"private_chain_end": false,
+"relaunch_after_s": 0,
+"lifetime_hold_s": 0
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:13",
+"seconds": "3",
+"activity": null
+},
+"res": null,
+"out": {
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 100.0
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:20",
+"seconds": "3",
+"activity": 346
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "tod",
+"args": {
+"link": "lead"
+},
+"res": null,
+"out": {
+"tod": [
+[
+"lead",
+"sent"
+]
+]
+},
+"t": 100.0
+},
+{
+"op": "clock",
+"dt": 3.5,
+"t": 103.5
+},
+{
+"op": "tod",
+"args": {
+"link": "lead"
+},
+"res": null,
+"out": {
+"logs": [
+{
+"what": "tod_held",
+"character_id": 11,
+"account_id": 1,
+"hint": "ENTER-1: no time-of-day Lifetime row (state 3) after this link's Lifetime 8 until it leaves (or the watch ends)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 103.5
+},
+{
+"op": "tod",
+"args": {
+"link": "lead"
+},
+"res": null,
+"out": {},
+"t": 103.5
+},
+{
+"op": "snap",
+"args": {
+"link": "lead"
+},
+"res": null,
+"out": {
+"logs": [
+{
+"what": "snapshot_held",
+"character_id": 11,
+"bubble": 7,
+"hint": "ENTER-1: this link's snapshot carries Lifetime state 8 (its launch is under way)",
+"_event": "fireteam_instance"
+}
+],
+"snap": [
+[
+"lead",
+8,
+8
+]
+]
+},
+"t": 103.5
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"left": true
+}
+},
+{
+"op": "clock",
+"dt": 8.0,
+"t": 111.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "taken",
+"out": {},
+"t": 111.5
+},
+{
+"op": "tod",
+"args": {
+"link": "lead"
+},
+"res": null,
+"out": {
+"tod": [
+[
+"lead",
+"sent"
+]
+]
+},
+"t": 111.5
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+],
+"chained": 346
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 111.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:21",
+"seconds": "3",
+"activity": 346
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 111.5
+},
+{
+"op": "clock",
+"dt": 11.0,
+"t": 122.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "relaunched",
+"out": {
+"chains": [
+[
+"11",
+[
+"346",
+"3"
+],
+"enter1:retry:346:3",
+"enter1_relaunch"
+]
+],
+"logs": [
+{
+"what": "relaunch",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"row": 346,
+"serial": "enter1:retry:346:3",
+"record_was_chained": 346,
+"why": "no leave 8.0 s after the Lifetime 8 (pt5d:enter:346:21)",
+"hint": "ENTER-1: the console did not take its launch; the chain once more (record reset, Lifetime 8 on this link only)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 122.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "enter1:retry:346:3",
+"seconds": "3",
+"activity": 346
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"private_timers": [
+3.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 3.0,
+"parent": "enter1:retry:346:3",
+"outsiders": [
+1
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 122.5
+},
+{
+"op": "fire_private",
+"args": {},
+"res": 1,
+"out": {
+"logs": [
+{
+"what": "private_end",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"why": {
+"parent": "enter1:retry:346:3",
+"outsiders": [
+1
+]
+},
+"rows": 1,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 122.5
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"left": true
+}
+},
+{
+"op": "clock",
+"dt": 11.0,
+"t": 133.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "taken",
+"out": {
+"logs": [
+{
+"what": "relaunch_ok",
+"character_id": 11,
+"account_id": 1,
+"row": 346,
+"tries": 1,
+"after_s": 8.0,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 133.5
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 133.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "beacon:enter:331:30",
+"seconds": "2",
+"activity": null
+},
+"res": null,
+"out": {
+"later": [
+10.0
+],
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+2.0
+]
+]
+},
+"t": 133.5
+},
+{
+"op": "clock",
+"dt": 10.0,
+"t": 143.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "relaunched",
+"out": {
+"chains": [
+[
+"11",
+[
+"331",
+"3"
+],
+"enter1:retry:331:4",
+"enter1_relaunch"
+]
+],
+"logs": [
+{
+"what": "relaunch",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"row": 331,
+"serial": "enter1:retry:331:4",
+"record_was_chained": null,
+"why": "no leave 8.0 s after the Lifetime 8 (beacon:enter:331:30)",
+"hint": "ENTER-1: the console did not take its launch; the chain once more (record reset, Lifetime 8 on this link only)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 143.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "enter1:retry:331:4",
+"seconds": "2",
+"activity": null
+},
+"res": null,
+"out": {
+"later": [
+10.0
+],
+"private_timers": [
+2.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 2.0,
+"parent": "enter1:retry:331:4",
+"outsiders": [
+1
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 143.5
+},
+{
+"op": "fire_private",
+"args": {},
+"res": 1,
+"out": {
+"logs": [
+{
+"what": "private_end",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"why": {
+"parent": "enter1:retry:331:4",
+"outsiders": [
+1
+]
+},
+"rows": 1,
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 143.5
+},
+{
+"op": "clock",
+"dt": 10.0,
+"t": 153.5
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"activity_record": {
+"chained": 331
+}
+}
+},
+{
+"op": "run_later",
+"args": {},
+"res": "gave_up",
+"out": {
+"logs": [
+{
+"what": "launch_lost",
+"character_id": 11,
+"account_id": 1,
+"row": 331,
+"parent": "enter1:retry:331:4",
+"tries": 1,
+"after_s": 8.0,
+"record_was_chained": 331,
+"hint": "ENTER-1: the console stayed in its activity after the Lifetime 8; nothing more is sent (the beacon's next hold enters again)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 153.5
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false
+},
+"t": 153.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:145:40",
+"seconds": "3",
+"activity": 145
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 153.5
+},
+{
+"op": "mutate",
+"link": "lead",
+"kw": {
+"client_busy": true
+}
+},
+{
+"op": "clock",
+"dt": 11.0,
+"t": 164.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "waiting",
+"out": {
+"logs": [
+{
+"what": "relaunch_wait",
+"character_id": 11,
+"account_id": 1,
+"row": 145,
+"hint": "ENTER-1: the console's own bubble transfer is under way: the relaunch waits for it (at most relaunch_settle_s)",
+"_event": "fireteam_instance"
+}
+],
+"later": [
+2.0
+]
+},
+"t": 164.5
+},
+{
+"op": "clock",
+"dt": 2.0,
+"t": 166.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "waiting",
+"out": {
+"later": [
+2.0
+]
+},
+"t": 166.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:145:41",
+"seconds": "3",
+"activity": 145
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"beats": [
+[
+"lead",
+"lifetime:chain_end",
+3.0
+]
+]
+},
+"t": 166.5
+},
+{
+"op": "clock",
+"dt": 2.0,
+"t": 168.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "stale",
+"out": {},
+"t": 168.5
+},
+{
+"op": "clock",
+"dt": 40.0,
+"t": 208.5
+},
+{
+"op": "run_later",
+"args": {},
+"res": "relaunched",
+"out": {
+"chains": [
+[
+"11",
+[
+"145",
+"3"
+],
+"enter1:retry:145:5",
+"enter1_relaunch"
+]
+],
+"logs": [
+{
+"what": "relaunch",
+"sent": true,
+"character_id": 11,
+"account_id": 1,
+"row": 145,
+"serial": "enter1:retry:145:5",
+"record_was_chained": null,
+"why": "no leave 39.0 s after the Lifetime 8 (pt5d:enter:145:41)",
+"hint": "ENTER-1: the console did not take its launch; the chain once more (record reset, Lifetime 8 on this link only)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 208.5
+},
+{
+"op": "world",
+"links": {
+"lead": {
+"account": 1,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+},
+"str": {
+"account": 8,
+"row": 40,
+"inst": [
+"activity",
+40
+]
+}
+},
+"leaders": [],
+"insts": [],
+"cfg": {
+"stagger_s": 1.0,
+"where_timeout_s": 3.0,
+"chain_s": 3.0,
+"refusal_s": 4.0,
+"session_fireteam": false,
+"test_drop_lifetime8": 1
+},
+"t": 208.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:50",
+"seconds": "3",
+"activity": 346
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"logs": [
+{
+"what": "test_drop",
+"serial": "pt5d:enter:346:50/end",
+"parent": "pt5d:enter:346:50",
+"left": 0,
+"hint": "ENTER-1 live test: this Lifetime 8 is not sent (a lost launch)",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 208.5
+},
+{
+"op": "chain_end",
+"args": {
+"link": "lead",
+"parent": "pt5d:enter:346:51",
+"seconds": "3",
+"activity": 346
+},
+"res": null,
+"out": {
+"later": [
+11.0
+],
+"private_timers": [
+3.0
+],
+"logs": [
+{
+"what": "private_end",
+"queued": true,
+"delay": 3.0,
+"parent": "pt5d:enter:346:51",
+"outsiders": [
+8
+],
+"character_id": 11,
+"hint": "BEACON_FT-9: the chain's Lifetime 8 on this link only; the strangers of the shared instance stay",
+"_event": "fireteam_instance"
+}
+]
+},
+"t": 208.5
+}
+]
+}

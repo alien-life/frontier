@@ -1,0 +1,9 @@
+# P7 ZONE FALLBACK ROUND (research/impl/p7/NOTES_P7.md; GAME_DESIGN 11b-6): if players cannot hurt each other in a patrol, the contested zone is a TIMED ROUND on the Crucible's Venus map
+# with the zone's extraction rules. Compose it OVER the Crucible layer (play_x360.sh --crucible on, or the PvP lane set), never alone: it needs the match engine and the PvP rows.
+#   play_x360.sh ... --layer server/layers/zone_round.txt
+# Row 45 (The Grand Arena, Rumble: free for all, every member its own faction) is served as pvp_venus_hcc. Entering the round stakes two blue engrams that the player CARRIES; a player
+# kill hands the victim's carried engrams to the killer; a death with no player killer (a fall, the world) destroys them; the match end (crucible_match_end), orbit and leaving extract and
+# roll the zone extraction table; a disconnect destroys.
+bap-gateway.ah_activity_variants="/rpcs3/XeniaDestiny/server/zone/variants_round.json"
+bap-gateway.xdr_handlers_early+=["zone_x360.py"]
+bap-gateway.xdr_zone={"faction": "static", "fair": "log", "state_file": "/rpcs3/XeniaDestiny/server/state/zone_state.json", "zones": {"venus_round": {"label": "THE SINK ROUND", "rows": [45], "stake": {"items": [1749, 1749], "cooldown_s": 600}, "extract": {"on_leave": "extract", "on_orbit": "extract", "on_disconnect": "destroy", "on_match_end": "extract", "min_items": 1, "reward_table": "fr2:zone_extract"}}}}

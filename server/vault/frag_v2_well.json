@@ -1,0 +1,729 @@
+{
+ "fragment": "v2_well",
+ "_what": "V2 (tools/vog360/well_fragment.py): bubble 16, the Templar's Well: the `well` encounter (handlers/vault_well_x360.py). GENERATED: do not edit, regenerate.",
+ "bubbles": {
+  "16": {
+   "encounter": {
+    "type": "well",
+    "replace": true,
+    "solo": false,
+    "start_after": 3,
+    "restart_after": 12,
+    "kill_window": 3,
+    "wipe_confirm": 4.0,
+    "start": {
+     "incident": {
+      "trigger": "13DFFFBF/29/72"
+     },
+     "timeout": 45
+    },
+    "wipe": {
+     "transfer": {
+      "bubble": 16,
+      "zone": "8419B1D2",
+      "members": "all"
+     }
+    },
+    "phases": [
+     {
+      "name": "confluxes",
+      "sacrifice": {
+       "limit": 4,
+       "solo_limit": 8,
+       "per_conflux": true
+      },
+      "stages": [
+       {
+        "name": "middle",
+        "squads": [
+         {
+          "select": "13DFFFBF/1/1",
+          "objective": "13DFFFBF/3/0",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "middle",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/2",
+          "objective": "13DFFFBF/3/0",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "middle",
+          "arrive_s": 32
+         }
+        ],
+        "objectives": [
+         {
+          "slot": "13DFFFBF/3/0",
+          "tasks": [
+           0,
+           0
+          ],
+          "n": 1
+         }
+        ],
+        "legions": {
+         "after": 20,
+         "squads": [
+          {
+           "select": "13DFFFBF/1/21",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          },
+          {
+           "select": "13DFFFBF/1/22",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          }
+         ]
+        },
+        "pause": 4,
+        "rows": [
+         {
+          "slot": "43E66B43/32/11",
+          "builder": "player_objective",
+          "args": {
+           "state": 3,
+           "players": -1
+          }
+         }
+        ]
+       },
+       {
+        "name": "left and right",
+        "squads": [
+         {
+          "select": "13DFFFBF/1/3",
+          "objective": "13DFFFBF/3/57",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "left",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/4",
+          "objective": "13DFFFBF/3/57",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "left",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/5",
+          "objective": "13DFFFBF/3/59",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "right",
+          "arrive_s": 50
+         },
+         {
+          "select": "13DFFFBF/1/6",
+          "objective": "13DFFFBF/3/59",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "right",
+          "arrive_s": 50
+         }
+        ],
+        "objectives": [
+         {
+          "slot": "13DFFFBF/3/57",
+          "tasks": [
+           0,
+           0
+          ],
+          "n": 1
+         },
+         {
+          "slot": "13DFFFBF/3/59",
+          "tasks": [
+           0,
+           0
+          ],
+          "n": 1
+         }
+        ],
+        "legions": {
+         "after": 20,
+         "squads": [
+          {
+           "select": "13DFFFBF/1/23",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          },
+          {
+           "select": "13DFFFBF/1/25",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          },
+          {
+           "select": "13DFFFBF/1/26",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          }
+         ]
+        },
+        "pause": 4
+       },
+       {
+        "name": "all three",
+        "squads": [
+         {
+          "select": "13DFFFBF/1/7",
+          "objective": "13DFFFBF/3/0",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "middle",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/8",
+          "objective": "13DFFFBF/3/57",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "left",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/3",
+          "objective": "13DFFFBF/3/57",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "left",
+          "arrive_s": 32
+         },
+         {
+          "select": "13DFFFBF/1/5",
+          "objective": "13DFFFBF/3/59",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "right",
+          "arrive_s": 50
+         },
+         {
+          "select": "13DFFFBF/1/6",
+          "objective": "13DFFFBF/3/59",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "right",
+          "arrive_s": 50
+         },
+         {
+          "select": "13DFFFBF/1/4",
+          "objective": "13DFFFBF/3/59",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0,
+          "conflux": "right",
+          "arrive_s": 50
+         }
+        ],
+        "objectives": [
+         {
+          "slot": "13DFFFBF/3/63",
+          "tasks": [
+           0,
+           0
+          ],
+          "n": 1
+         }
+        ],
+        "legions": {
+         "after": 15,
+         "squads": [
+          {
+           "select": "13DFFFBF/1/27",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          },
+          {
+           "select": "13DFFFBF/1/28",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          },
+          {
+           "select": "13DFFFBF/1/30",
+           "objective": "13DFFFBF/3/63",
+           "units": [
+            2
+           ],
+           "i54": 1,
+           "task": 0
+          }
+         ]
+        },
+        "pause": 4
+       }
+      ],
+      "next_after": 4,
+      "success": {
+       "rows": [
+        {
+         "slot": "43E66B43/32/11",
+         "builder": "player_objective",
+         "args": {
+          "state": 0,
+          "players": -1
+         }
+        }
+       ]
+      }
+     },
+     {
+      "name": "oracles",
+      "stages": [
+       {
+        "name": "wave 1",
+        "squads": [],
+        "objects_on": [
+         "ECA3F46F/4/20",
+         "ECA3F46F/4/32",
+         "ECA3F46F/4/44"
+        ],
+        "watch": {
+         "objects": [
+          "ECA3F46F/4/20",
+          "ECA3F46F/4/32",
+          "ECA3F46F/4/44"
+         ],
+         "dead": {
+          "member": 4,
+          "equals": 0
+         }
+        },
+        "deadline": 15,
+        "solo_deadline": 40,
+        "pause": 4,
+        "curse": {
+         "objects": [],
+         "pairs": {
+          "ECA3F46F/4/20": "ECA3F46F/4/22",
+          "ECA3F46F/4/32": "ECA3F46F/4/34",
+          "ECA3F46F/4/44": "ECA3F46F/4/46"
+         },
+         "ritual_s": 6
+        }
+       },
+       {
+        "name": "wave 2",
+        "squads": [],
+        "objects_on": [
+         "ECA3F46F/4/24",
+         "ECA3F46F/4/36",
+         "ECA3F46F/4/40"
+        ],
+        "watch": {
+         "objects": [
+          "ECA3F46F/4/24",
+          "ECA3F46F/4/36",
+          "ECA3F46F/4/40"
+         ],
+         "dead": {
+          "member": 4,
+          "equals": 0
+         }
+        },
+        "deadline": 15,
+        "solo_deadline": 40,
+        "pause": 4,
+        "curse": {
+         "objects": [],
+         "pairs": {
+          "ECA3F46F/4/24": "ECA3F46F/4/26",
+          "ECA3F46F/4/36": "ECA3F46F/4/38",
+          "ECA3F46F/4/40": "ECA3F46F/4/42"
+         },
+         "ritual_s": 6
+        }
+       },
+       {
+        "name": "wave 3",
+        "squads": [],
+        "objects_on": [
+         "ECA3F46F/4/20",
+         "ECA3F46F/4/28",
+         "ECA3F46F/4/36",
+         "ECA3F46F/4/40",
+         "ECA3F46F/4/44"
+        ],
+        "watch": {
+         "objects": [
+          "ECA3F46F/4/20",
+          "ECA3F46F/4/28",
+          "ECA3F46F/4/36",
+          "ECA3F46F/4/40",
+          "ECA3F46F/4/44"
+         ],
+         "dead": {
+          "member": 4,
+          "equals": 0
+         }
+        },
+        "deadline": 15,
+        "solo_deadline": 40,
+        "pause": 4,
+        "curse": {
+         "objects": [],
+         "pairs": {
+          "ECA3F46F/4/20": "ECA3F46F/4/22",
+          "ECA3F46F/4/28": "ECA3F46F/4/30",
+          "ECA3F46F/4/36": "ECA3F46F/4/38",
+          "ECA3F46F/4/40": "ECA3F46F/4/42",
+          "ECA3F46F/4/44": "ECA3F46F/4/46"
+         },
+         "ritual_s": 6
+        }
+       },
+       {
+        "name": "wave 4",
+        "squads": [],
+        "objects_on": [
+         "ECA3F46F/4/24",
+         "ECA3F46F/4/28",
+         "ECA3F46F/4/32",
+         "ECA3F46F/4/40",
+         "ECA3F46F/4/44"
+        ],
+        "watch": {
+         "objects": [
+          "ECA3F46F/4/24",
+          "ECA3F46F/4/28",
+          "ECA3F46F/4/32",
+          "ECA3F46F/4/40",
+          "ECA3F46F/4/44"
+         ],
+         "dead": {
+          "member": 4,
+          "equals": 0
+         }
+        },
+        "deadline": 15,
+        "solo_deadline": 40,
+        "pause": 4,
+        "curse": {
+         "objects": [],
+         "pairs": {
+          "ECA3F46F/4/24": "ECA3F46F/4/26",
+          "ECA3F46F/4/28": "ECA3F46F/4/30",
+          "ECA3F46F/4/32": "ECA3F46F/4/34",
+          "ECA3F46F/4/40": "ECA3F46F/4/42",
+          "ECA3F46F/4/44": "ECA3F46F/4/46"
+         },
+         "ritual_s": 6
+        }
+       }
+      ],
+      "success": {
+       "loot": "vault:oracles",
+       "loot_to": "instance"
+      }
+     },
+     {
+      "name": "templar",
+      "kind": "templar",
+      "next_after": 6,
+      "relic": {
+       "objects": [
+        "13DFFFBF/4/69"
+       ],
+       "pickup": {
+        "object": "13DFFFBF/4/69",
+        "dead": {
+         "member": 4,
+         "equals": 0
+        }
+       },
+       "incident": {
+        "ints": [
+         94
+        ]
+       }
+      },
+      "actor": "C2611D12/2/14",
+      "bar": "C2611D12/38/76",
+      "fight": {
+       "first_cycle_s": 40,
+       "cycle_s": 50,
+       "cast_s": 12,
+       "solo_cast_s": 30,
+       "seed": 16,
+       "rings": [
+        {
+         "objects": [
+          "C2611D12/4/29",
+          "C2611D12/4/30",
+          "C2611D12/4/31"
+         ]
+        },
+        {
+         "objects": [
+          "C2611D12/4/33",
+          "C2611D12/4/34",
+          "C2611D12/4/35"
+         ]
+        },
+        {
+         "objects": [
+          "C2611D12/4/37",
+          "C2611D12/4/38",
+          "C2611D12/4/39"
+         ]
+        },
+        {
+         "objects": [
+          "C2611D12/4/41",
+          "C2611D12/4/42",
+          "C2611D12/4/43"
+         ]
+        },
+        {
+         "objects": [
+          "C2611D12/4/45",
+          "C2611D12/4/46",
+          "C2611D12/4/47"
+         ]
+        }
+       ],
+       "monitors": [
+        "C2611D12/28/80",
+        "C2611D12/28/81",
+        "C2611D12/28/82",
+        "C2611D12/28/83",
+        "C2611D12/28/84"
+       ],
+       "blocked": {
+        "squads": [
+         {
+          "select": "13DFFFBF/1/11",
+          "objective": "13DFFFBF/3/63",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "13DFFFBF/1/42",
+          "objective": "13DFFFBF/3/63",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0
+         },
+         {
+          "select": "13DFFFBF/1/48",
+          "objective": "13DFFFBF/3/63",
+          "units": [
+           2
+          ],
+          "i54": 1,
+          "task": 0
+         }
+        ]
+       },
+       "oracles": {
+        "mode": "objects",
+        "spots": [
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7
+        ],
+        "waves": [
+         3,
+         3,
+         5,
+         5,
+         7
+        ],
+        "deadline": 15,
+        "solo_deadline": 40,
+        "preview_s": 0,
+        "dead": {
+         "member": 4,
+         "equals": 0
+        },
+        "objects": {
+         "1": {
+          "oracle": "C2611D12/4/69",
+          "on": [
+           "C2611D12/4/69"
+          ]
+         },
+         "2": {
+          "oracle": "ECA3F46F/4/24",
+          "on": [
+           "ECA3F46F/4/24"
+          ]
+         },
+         "3": {
+          "oracle": "C2611D12/4/49",
+          "on": [
+           "C2611D12/4/49"
+          ]
+         },
+         "4": {
+          "oracle": "C2611D12/4/53",
+          "on": [
+           "C2611D12/4/53"
+          ]
+         },
+         "5": {
+          "oracle": "C2611D12/4/57",
+          "on": [
+           "C2611D12/4/57"
+          ]
+         },
+         "6": {
+          "oracle": "C2611D12/4/61",
+          "on": [
+           "C2611D12/4/61"
+          ]
+         },
+         "7": {
+          "oracle": "C2611D12/4/65",
+          "on": [
+           "C2611D12/4/65"
+          ]
+         }
+        },
+        "curse": {
+         "objects": [],
+         "pairs": {
+          "C2611D12/4/69": "C2611D12/4/71",
+          "ECA3F46F/4/24": "ECA3F46F/4/26",
+          "C2611D12/4/49": "C2611D12/4/51",
+          "C2611D12/4/53": "C2611D12/4/55",
+          "C2611D12/4/57": "C2611D12/4/59",
+          "C2611D12/4/61": "C2611D12/4/63",
+          "C2611D12/4/65": "C2611D12/4/67"
+         },
+         "ritual_s": 6
+        }
+       },
+       "enrage_s": 420,
+       "enraged": {
+        "cycle_s": 30,
+        "extra_oracles": 2
+       }
+      },
+      "success": {
+       "loot": "vault:templar",
+       "loot_to": "instance",
+       "rows": [
+        {
+         "object": "EF7F392E/4/1",
+         "exists": true
+        }
+       ],
+       "transfer": {
+        "bubble": 17,
+        "zone": "A3BE311F",
+        "members": "all",
+        "delay": 120
+       }
+      }
+     }
+    ]
+   },
+   "delay": 1.0
+  }
+ },
+ "beats": [
+  {
+   "name": "well_venus_chest",
+   "on": {
+    "event": "incident",
+    "match": [
+     661,
+     860
+    ],
+    "bubble": 16
+   },
+   "loot": "vault:chest_venus",
+   "loot_to": "self",
+   "once": true,
+   "delay": 0.3,
+   "bubble": 16,
+   "note": "V2: the Venus chest (EF7F392E/4/1) opened: the incident ints [661, 860] in bubble 16 pays vault:chest_venus once per link (no weekly lock)"
+  }
+ ],
+ "solo": {
+  "bubbles": {
+   "16": {
+    "encounter": {
+     "solo": true,
+     "restart_after": 8
+    }
+   }
+  }
+ }
+}

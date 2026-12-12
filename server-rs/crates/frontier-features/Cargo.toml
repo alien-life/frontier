@@ -1,0 +1,17 @@
+[package]
+name = "frontier-features"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+frontier-instance = { path = "../frontier-instance" }
+# row values only (ARCHITECTURE 9.2): a type-38 actor command entry travels as the codec's Value::Command inside Record::Other
+frontier-codec = { path = "../frontier-codec" }
+# the content files (mission scripts, sandbox documents, sensor dumps, rows files) are JSON, read once into Arc snapshots
+serde_json = { workspace = true }

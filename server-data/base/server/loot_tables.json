@@ -1,0 +1,563 @@
+{
+ "tables": {
+  "manual": {
+   "_what": "the loot cache: Glimmer and the class's special weapon",
+   "currency": {
+    "index": 899,
+    "min": 50,
+    "max": 150
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 3166,
+     "classes": [
+      "titan",
+      "warlock"
+     ],
+     "equip_if_empty": true
+    },
+    {
+     "weight": 1,
+     "index": 3167,
+     "classes": [
+      "hunter"
+     ],
+     "equip_if_empty": true
+    }
+   ]
+  },
+  "rifle": {
+   "_what": "the rifle that leans on the crate",
+   "drops": [
+    {
+     "weight": 1,
+     "index": 3159,
+     "equip_if_empty": true
+    }
+   ]
+  },
+  "squad_kill": {
+   "_what": "one unit of a squad died (any squad without a table of its own)",
+   "xp": 22,
+   "currency": {
+    "index": 899,
+    "min": 3,
+    "max": 9
+   },
+   "drop": "world",
+   "drops": [
+    {
+     "weight": 70,
+     "_what": "nothing"
+    },
+    {
+     "weight": 29,
+     "engram": "uncommon",
+     "second_set": true
+    },
+    {
+     "weight": 1,
+     "engram": "rare",
+     "second_set": true
+    }
+   ]
+  },
+  "kill_dreg": {
+   "_what": "a Dreg (the weakest Fallen)",
+   "xp": 22,
+   "currency": {
+    "index": 899,
+    "min": 3,
+    "max": 9
+   },
+   "drop": "world",
+   "drops": [
+    {
+     "weight": 75,
+     "_what": "nothing"
+    },
+    {
+     "weight": 25,
+     "engram": "uncommon",
+     "second_set": true
+    }
+   ]
+  },
+  "kill_vandal": {
+   "_what": "a Vandal",
+   "xp": 40,
+   "currency": {
+    "index": 899,
+    "min": 8,
+    "max": 15
+   },
+   "drop": "world",
+   "drops": [
+    {
+     "weight": 65,
+     "_what": "nothing"
+    },
+    {
+     "weight": 32,
+     "engram": "uncommon",
+     "second_set": true
+    },
+    {
+     "weight": 3,
+     "engram": "rare",
+     "second_set": true
+    }
+   ]
+  },
+  "kill_shank": {
+   "_what": "a Shank (drone)",
+   "xp": 15,
+   "currency": {
+    "index": 899,
+    "min": 1,
+    "max": 5
+   },
+   "drop": "world",
+   "drops": [
+    {
+     "weight": 85,
+     "_what": "nothing"
+    },
+    {
+     "weight": 15,
+     "engram": "uncommon",
+     "second_set": true
+    }
+   ]
+  },
+  "kill_captain": {
+   "_what": "a Captain (major)",
+   "xp": 120,
+   "currency": {
+    "index": 899,
+    "min": 25,
+    "max": 60
+   },
+   "drop": "world",
+   "drops": [
+    {
+     "weight": 30,
+     "_what": "nothing"
+    },
+    {
+     "weight": 40,
+     "engram": "uncommon",
+     "second_set": true
+    },
+    {
+     "weight": 25,
+     "engram": "rare",
+     "second_set": true
+    },
+    {
+     "weight": 5,
+     "engram": "legendary",
+     "second_set": true
+    }
+   ]
+  },
+  "kill_boss": {
+   "_what": "a strike boss (e.g. Sepiks Prime): always a Legendary engram, plus a roll of the rest",
+   "xp": 1500,
+   "currency": {
+    "index": 899,
+    "min": 150,
+    "max": 300
+   },
+   "drop": "world",
+   "rolls": 2,
+   "drops": [
+    {
+     "weight": 1,
+     "engram": "legendary",
+     "second_set": true
+    }
+   ]
+  },
+  "event_complete": {
+   "_what": "a public event completed (the beat that ends it, e.g. the Steppes' Defeat Extraction Crews)",
+   "xp": 1000,
+   "currency": {
+    "index": 899,
+    "min": 60,
+    "max": 120
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 25,
+     "_what": "nothing"
+    },
+    {
+     "weight": 45,
+     "engram": "uncommon",
+     "second_set": true
+    },
+    {
+     "weight": 25,
+     "engram": "rare",
+     "second_set": true
+    },
+    {
+     "weight": 5,
+     "engram": "legendary",
+     "second_set": true
+    }
+   ]
+  },
+  "beacon_complete": {
+   "_what": "a patrol beacon (mission) completed (the beat that ends it)",
+   "xp": 300,
+   "currency": {
+    "index": 899,
+    "min": 20,
+    "max": 40
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 55,
+     "_what": "nothing"
+    },
+    {
+     "weight": 35,
+     "engram": "uncommon",
+     "second_set": true
+    },
+    {
+     "weight": 10,
+     "engram": "rare",
+     "second_set": true
+    }
+   ]
+  },
+  "dismantle:weapon:common": {
+   "_what": "a common weapon dismantled: Glimmer only (amount made up)",
+   "currency": {
+    "index": 899,
+    "min": 5,
+    "max": 15
+   }
+  },
+  "dismantle:weapon:uncommon": {
+   "_what": "an uncommon weapon: 1 Weapon Parts + Glimmer (amount made up)",
+   "currency": {
+    "index": 1652,
+    "min": 1,
+    "max": 1
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 899,
+     "quantity": [
+      10,
+      25
+     ]
+    }
+   ]
+  },
+  "dismantle:weapon:rare": {
+   "_what": "a rare weapon: 2-3 Weapon Parts + Glimmer (amount made up)",
+   "currency": {
+    "index": 1652,
+    "min": 2,
+    "max": 3
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 899,
+     "quantity": [
+      15,
+      35
+     ]
+    }
+   ]
+  },
+  "dismantle:weapon:legendary": {
+   "_what": "a legendary weapon: 2-3 Weapon Parts and a chance (made up: 50 %) of Ascendant Energy",
+   "currency": {
+    "index": 1652,
+    "min": 2,
+    "max": 3
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 50,
+     "_what": "nothing"
+    },
+    {
+     "weight": 50,
+     "index": 1654,
+     "quantity": 1
+    }
+   ]
+  },
+  "dismantle:weapon:exotic": {
+   "_what": "an exotic weapon: 2-3 Weapon Parts and a chance (made up: 50 %) of Ascendant Energy (no Exotic Shards before 1 Dec 2014)",
+   "currency": {
+    "index": 1652,
+    "min": 2,
+    "max": 3
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 50,
+     "_what": "nothing"
+    },
+    {
+     "weight": 50,
+     "index": 1654,
+     "quantity": 1
+    }
+   ]
+  },
+  "dismantle:armour:common": {
+   "_what": "a common armour piece: Glimmer only (amount made up)",
+   "currency": {
+    "index": 899,
+    "min": 5,
+    "max": 15
+   }
+  },
+  "dismantle:armour:uncommon": {
+   "_what": "an uncommon armour piece: 1 class material + Glimmer (amount made up)",
+   "currency": {
+    "index": 899,
+    "min": 10,
+    "max": 25
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 1649,
+     "quantity": 1,
+     "classes": [
+      "titan"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1650,
+     "quantity": 1,
+     "classes": [
+      "hunter"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1651,
+     "quantity": 1,
+     "classes": [
+      "warlock"
+     ]
+    }
+   ]
+  },
+  "dismantle:armour:rare": {
+   "_what": "a rare armour piece: 2-3 class material + Glimmer (amount made up)",
+   "currency": {
+    "index": 899,
+    "min": 15,
+    "max": 35
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 1649,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "titan"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1650,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "hunter"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1651,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "warlock"
+     ]
+    }
+   ]
+  },
+  "dismantle:armour:legendary": {
+   "_what": "a legendary armour piece: 2 Ascendant Shards + 2-3 class material",
+   "currency": {
+    "index": 1653,
+    "min": 2,
+    "max": 2
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 1649,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "titan"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1650,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "hunter"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1651,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "warlock"
+     ]
+    }
+   ]
+  },
+  "dismantle:armour:exotic": {
+   "_what": "an exotic armour piece: 2 Ascendant Shards (as legendary; research: 'same') + 2-3 class material",
+   "currency": {
+    "index": 1653,
+    "min": 2,
+    "max": 2
+   },
+   "rolls": 1,
+   "drops": [
+    {
+     "weight": 1,
+     "index": 1649,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "titan"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1650,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "hunter"
+     ]
+    },
+    {
+     "weight": 1,
+     "index": 1651,
+     "quantity": [
+      2,
+      3
+     ],
+     "classes": [
+      "warlock"
+     ]
+    }
+   ]
+  }
+ },
+ "items": {
+  "899": {
+   "name": "item_899"
+  },
+  "3159": {
+   "name": "item_3159"
+  },
+  "3166": {
+   "name": "item_3166"
+  },
+  "3167": {
+   "name": "item_3167"
+  },
+  "1652": {
+   "name": "item_1652",
+   "instanced": false
+  },
+  "1653": {
+   "name": "item_1653",
+   "instanced": false
+  },
+  "1654": {
+   "name": "item_1654",
+   "instanced": false
+  },
+  "1649": {
+   "name": "item_1649",
+   "instanced": false
+  },
+  "1650": {
+   "name": "item_1650",
+   "instanced": false
+  },
+  "1651": {
+   "name": "item_1651",
+   "instanced": false
+  }
+ },
+ "kinds": {
+  "dreg": {
+   "kill": "kill_dreg"
+  },
+  "vandal": {
+   "kill": "kill_vandal"
+  },
+  "shank": {
+   "kill": "kill_shank"
+  },
+  "captain": {
+   "kill": "kill_captain"
+  },
+  "boss": {
+   "kill": "kill_boss"
+  }
+ },
+ "squads": {
+  "FC0E45A3/1/28": {
+   "kind": "dreg"
+  }
+ }
+}

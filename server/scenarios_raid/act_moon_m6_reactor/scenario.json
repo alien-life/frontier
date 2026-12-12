@@ -1,0 +1,73 @@
+{
+ "_about": "RAID2-S (research/crota/NOTES_RAID7.md): raid instance 1 of the user's raid (RAID_DESIGN.md section 6: Sardok first), the Shrine of Oryx phase, served for director row 177 ('The Dark Beyond', level 9, no matchmaking, character flag 40). Copied from research/crota/out/raid3/scenarios/act_moon_m6_reactor (CROTA-R3) by research/crota/scripts/raid2s_scenarios.py: activities [177]; start bubble 7 (handle 56) at zone 411AE8CC = the abyss: under the raid overlay crota-raid-2 (raid_overlay.py + raid2s_edits.py) act_moon_m6_reactor's bubble 7 streams map 0 (the abyss) and zone 411AE8CC stands on the user's abyss entry facing the light; crossing into the light moves the fireteam to bubble 8 zone DC84314B (the lens entrance), where Sardok and the adds are placed. Meaningless without that overlay (no zone 411AE8CC in a stock bubble 7: the arrival watch sends the console back).",
+ "name": "act_moon_m6_reactor",
+ "activities": [
+  177
+ ],
+ "activity_checksum": "12874800",
+ "family_checksum": 0,
+ "bubble_states": [
+  -1,
+  0,
+  0,
+  0,
+  -1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "disc": {
+  "package": "0x2A6",
+  "tag": "80D4C068",
+  "connection_1_word": "23F7B323",
+  "map_index_of_bubble": [
+   null,
+   1,
+   2,
+   3,
+   null,
+   5,
+   6,
+   0,
+   4,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ "start_bubble": 56,
+ "start_basis": "RAID2-S: the raid's phase start (raid overlay crota-raid-2); see _about",
+ "start_zone": "411AE8CC",
+ "bubble_names": {
+  "0": "abyss",
+  "1": "accelerator",
+  "2": "hellmouth",
+  "3": "launchtubes",
+  "4": "lens",
+  "5": "lowercitadel",
+  "6": "moonbase",
+  "7": "moonbay -> abyss (map 0, the raid overlay's start slice)",
+  "8": "moonthrone -> lens with reactor's content (raid3 overlay)",
+  "9": "reactor",
+  "10": "selection",
+  "11": "strength",
+  "12": "uppercitadel",
+  "13": "wisdom",
+  "14": "wormway"
+ },
+ "public_bubbles": [
+  1,
+  2,
+  6
+ ]
+}

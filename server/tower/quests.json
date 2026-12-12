@@ -1,0 +1,894 @@
+{
+ "_about": "P2 TOWER: the six disc exotic quests derived from the shells and the vendors' offers by tools/tower_make_data.py (do not edit)",
+ "class_missive": {
+  "0": 1431,
+  "1": 1432,
+  "2": 1433
+ },
+ "quests": {
+  "fate_of_all_fools": {
+   "name": "Fate of All Fools",
+   "exotic": 2078,
+   "first": 1451,
+   "classes": [
+    0,
+    1
+   ],
+   "starts": [
+    {
+     "missive": 1431,
+     "vendor": 8,
+     "offer": 10,
+     "category": 14,
+     "class": 0
+    },
+    {
+     "missive": 1432,
+     "vendor": 8,
+     "offer": 11,
+     "category": 15,
+     "class": 1
+    }
+   ],
+   "vendors": [
+    8
+   ],
+   "steps": [
+    {
+     "item": 1451,
+     "name": "An Unknown Patron",
+     "kind": "counter",
+     "target": 5,
+     "next": 1452,
+     "events": [
+      {
+       "kind": "pvp_match",
+       "won": true
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "5 won Crucible matches"
+    },
+    {
+     "item": 1452,
+     "name": "An Invitation",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 8,
+      "offer": 12,
+      "category": 0,
+      "gives": 1453
+     }
+    },
+    {
+     "item": 1453,
+     "name": "The First Test",
+     "kind": "counter",
+     "target": 20,
+     "next": 1454,
+     "events": [
+      {
+       "kind": "pvp_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "20 Crucible kills"
+    },
+    {
+     "item": 1454,
+     "name": "The First Test - Completed",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 8,
+      "offer": 13,
+      "category": 1,
+      "gives": 1455
+     }
+    },
+    {
+     "item": 1455,
+     "name": "The Second Test",
+     "kind": "counter",
+     "target": 25,
+     "next": 1456,
+     "events": [
+      {
+       "kind": "pvp_match",
+       "won": true
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "25 won Crucible matches"
+    },
+    {
+     "item": 1456,
+     "name": "The Second Test - Completed",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 8,
+      "offer": 14,
+      "category": 2,
+      "gives": 1457
+     }
+    },
+    {
+     "item": 1457,
+     "name": "The Third Test",
+     "kind": "counter",
+     "target": 500,
+     "next": 1458,
+     "events": [
+      {
+       "kind": "pvp_kill"
+      }
+     ],
+     "per_event": 10,
+     "approximate": true,
+     "goal": "50 Crucible kills (the shell counts 500; disc: kills, headshots and ... with scout rifles)"
+    },
+    {
+     "item": 1458,
+     "name": "The Third Test - Completed",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 8,
+      "offer": 15,
+      "category": 3,
+      "gives": 2078
+     }
+    }
+   ],
+   "final": {
+    "vendor": 8,
+    "offer": 15,
+    "category": 3,
+    "gives": 2078
+   }
+  },
+  "bad_juju": {
+   "name": "Bad Juju",
+   "exotic": 2073,
+   "first": 1441,
+   "classes": [
+    0,
+    1
+   ],
+   "starts": [
+    {
+     "missive": 1431,
+     "vendor": 8,
+     "offer": 6,
+     "category": 14,
+     "class": 0
+    },
+    {
+     "missive": 1432,
+     "vendor": 8,
+     "offer": 7,
+     "category": 15,
+     "class": 1
+    }
+   ],
+   "vendors": [
+    8,
+    12,
+    26
+   ],
+   "steps": [
+    {
+     "item": 1441,
+     "name": "Toland's Legacy",
+     "kind": "counter",
+     "target": 1,
+     "next": 1442,
+     "events": [
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      },
+      {
+       "kind": "activity_complete"
+      }
+     ],
+     "per_event": 1,
+     "approximate": true,
+     "goal": "1 area boss, public event or finished activity"
+    },
+    {
+     "item": 1442,
+     "name": "Toland's Journal [Fragmented]",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 2,
+      "category": 1,
+      "gives": 1443
+     }
+    },
+    {
+     "item": 1443,
+     "name": "Toland's Journal [Fragmented]",
+     "kind": "counter",
+     "target": 25,
+     "next": 1444,
+     "events": [
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      },
+      {
+       "kind": "activity_complete"
+      }
+     ],
+     "per_event": 5,
+     "approximate": true,
+     "goal": "5 area bosses, public events or finished activities (the shell counts 25; disc: completing Strikes)"
+    },
+    {
+     "item": 1444,
+     "name": "Toland's Journal [Encrypted]",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 3,
+      "category": 2,
+      "gives": 1445
+     }
+    },
+    {
+     "item": 1445,
+     "name": "Toland's Journal [Decrypted]",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 13,
+      "category": 5,
+      "gives": 1446
+     }
+    },
+    {
+     "item": 1446,
+     "name": "Black Market Coupon",
+     "kind": "counter",
+     "target": 1,
+     "next": 1448,
+     "events": [
+      {
+       "kind": "vendor_buy",
+       "vendor": 6,
+       "item": 1447
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "buy the Darkness-infused weapon frame from Xur (1 Strange Coin; disc: Obtain a darkness infused weapon frame from Xur)"
+    },
+    {
+     "item": 1448,
+     "name": "Darkness-infused weapon frame",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 14,
+      "category": 6,
+      "gives": 1449
+     }
+    },
+    {
+     "item": 1449,
+     "name": "Darkness-infused Pulse Rifle",
+     "kind": "counter",
+     "target": 10000,
+     "next": 1450,
+     "events": [
+      {
+       "kind": "pvp_kill"
+      }
+     ],
+     "per_event": 250,
+     "approximate": false,
+     "goal": "40 Crucible kills (the shell counts 10000; disc: Defeat Guardians in the Crucible)"
+    },
+    {
+     "item": 1450,
+     "name": "Sated Pulse Rifle",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 15,
+      "category": 7,
+      "gives": 2073
+     }
+    }
+   ],
+   "final": {
+    "vendor": 26,
+    "offer": 15,
+    "category": 7,
+    "gives": 2073
+   }
+  },
+  "invective": {
+   "name": "Invective",
+   "exotic": 2079,
+   "first": 1459,
+   "classes": [
+    1,
+    2
+   ],
+   "starts": [
+    {
+     "missive": 1432,
+     "vendor": 8,
+     "offer": 8,
+     "category": 15,
+     "class": 1
+    },
+    {
+     "missive": 1433,
+     "vendor": 8,
+     "offer": 9,
+     "category": 16,
+     "class": 2
+    }
+   ],
+   "vendors": [
+    8,
+    12
+   ],
+   "steps": [
+    {
+     "item": 1459,
+     "name": "A Dubious Task",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 4,
+      "category": 3,
+      "gives": 1460
+     }
+    },
+    {
+     "item": 1460,
+     "name": "A request from Ikora Part I",
+     "kind": "counter",
+     "target": 5,
+     "next": 1461,
+     "events": [
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      },
+      {
+       "kind": "activity_complete"
+      }
+     ],
+     "per_event": 1,
+     "approximate": true,
+     "goal": "5 area bosses, public events or finished activities"
+    },
+    {
+     "item": 1461,
+     "name": "A request from Ikora - Completed",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 5,
+      "category": 4,
+      "gives": 1462
+     }
+    },
+    {
+     "item": 1462,
+     "name": "A request from Ikora Part II",
+     "kind": "counter",
+     "target": 25,
+     "next": 1463,
+     "events": [
+      {
+       "kind": "pvp_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "25 Crucible kills"
+    },
+    {
+     "item": 1463,
+     "name": "A request from Ikora II - Completed",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 6,
+      "category": 5,
+      "gives": 1464
+     }
+    },
+    {
+     "item": 1464,
+     "name": "A request from Ikora Part III",
+     "kind": "counter",
+     "target": 1,
+     "next": 1465,
+     "events": [
+      {
+       "kind": "boss_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "1 area boss"
+    },
+    {
+     "item": 1465,
+     "name": "A Clot of Darkness",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 7,
+      "category": 6,
+      "gives": 1466
+     }
+    },
+    {
+     "item": 1466,
+     "name": "Invective [Uncharged]",
+     "kind": "counter",
+     "target": 1,
+     "next": 1468,
+     "events": [
+      {
+       "kind": "vendor_buy",
+       "vendor": 26,
+       "item": 1467
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "buy the Golden Age Shotgun Magazine from the Gunsmith (50 Special Ammo Synthesis; disc: purchase a component)"
+    },
+    {
+     "item": 1468,
+     "name": "Invective [Charged]",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 8,
+      "category": 7,
+      "gives": 2079
+     }
+    }
+   ],
+   "final": {
+    "vendor": 12,
+    "offer": 8,
+    "category": 7,
+    "gives": 2079
+   }
+  },
+  "super_good_advice": {
+   "name": "Super Good Advice",
+   "exotic": 2072,
+   "first": 1434,
+   "classes": [
+    0,
+    2
+   ],
+   "starts": [
+    {
+     "missive": 1431,
+     "vendor": 8,
+     "offer": 4,
+     "category": 14,
+     "class": 0
+    },
+    {
+     "missive": 1433,
+     "vendor": 8,
+     "offer": 5,
+     "category": 16,
+     "class": 2
+    }
+   ],
+   "vendors": [
+    8,
+    26
+   ],
+   "steps": [
+    {
+     "item": 1434,
+     "name": "A Voice in the Wilderness",
+     "kind": "counter",
+     "target": 1,
+     "next": 1436,
+     "events": [
+      {
+       "kind": "cave_window",
+       "state": "open"
+      },
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "a loot-cave window, a public event or an area boss"
+    },
+    {
+     "item": 1436,
+     "name": "A Recalcitrant Gun",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 11,
+      "category": 3,
+      "gives": 1437
+     }
+    },
+    {
+     "item": 1437,
+     "name": "A Mournful Gun",
+     "kind": "counter",
+     "target": 1,
+     "next": 1439,
+     "events": [
+      {
+       "kind": "vendor_buy",
+       "vendor": 6,
+       "item": 1438
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "buy the Pristine Golden Age Ammunition Module from Xur (1 Strange Coin; disc: acquire a module from Xur)"
+    },
+    {
+     "item": 1439,
+     "name": "A pleased Machine Gun frame.",
+     "kind": "counter",
+     "target": 500,
+     "next": 1440,
+     "events": [
+      {
+       "kind": "pve_kill"
+      }
+     ],
+     "per_event": 10,
+     "approximate": true,
+     "goal": "50 kills (the shell counts 500; disc: Kill enemies with Machine Guns; the weapon is not known to the server)"
+    },
+    {
+     "item": 1440,
+     "name": "An Enthusiastic Gun",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 12,
+      "category": 4,
+      "gives": 2072
+     }
+    }
+   ],
+   "final": {
+    "vendor": 26,
+    "offer": 12,
+    "category": 4,
+    "gives": 2072
+   }
+  },
+  "thorn": {
+   "name": "Thorn",
+   "exotic": 2069,
+   "first": 1422,
+   "classes": [
+    1,
+    2
+   ],
+   "starts": [
+    {
+     "missive": 1432,
+     "vendor": 8,
+     "offer": 2,
+     "category": 15,
+     "class": 1
+    },
+    {
+     "missive": 1433,
+     "vendor": 8,
+     "offer": 3,
+     "category": 16,
+     "class": 2
+    }
+   ],
+   "vendors": [
+    8,
+    12,
+    30
+   ],
+   "steps": [
+    {
+     "item": 1422,
+     "name": "A Light in the Dark",
+     "kind": "counter",
+     "target": 1,
+     "next": 1423,
+     "events": [
+      {
+       "kind": "boss_kill"
+      },
+      {
+       "kind": "activity_complete"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "1 area boss or finished activity"
+    },
+    {
+     "item": 1423,
+     "name": "Depleted Hand Cannon",
+     "kind": "counter",
+     "target": 500,
+     "next": 1425,
+     "events": [
+      {
+       "kind": "pve_kill",
+       "race": "hive"
+      }
+     ],
+     "per_event": 10,
+     "approximate": false,
+     "goal": "50 Hive kills (the shell counts 500; disc: Harvest the energies of Hive)"
+    },
+    {
+     "item": 1425,
+     "name": "Corrupted Hand Cannon",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 30,
+      "offer": 2,
+      "category": 1,
+      "gives": 1426
+     }
+    },
+    {
+     "item": 1426,
+     "name": "Corrupted Hand Cannon",
+     "kind": "counter",
+     "target": 1,
+     "next": 1428,
+     "events": [
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "a public event or an area boss"
+    },
+    {
+     "item": 1428,
+     "name": "Corrupted Hand Cannon",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 12,
+      "offer": 1,
+      "category": 0,
+      "gives": 1429
+     }
+    },
+    {
+     "item": 1429,
+     "name": "Corrupted Thorn",
+     "kind": "counter",
+     "target": 1,
+     "next": 1430,
+     "events": [
+      {
+       "kind": "boss_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "1 area boss"
+    },
+    {
+     "item": 1430,
+     "name": "Unbound Thorn",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 30,
+      "offer": 3,
+      "category": 3,
+      "gives": 2069
+     }
+    }
+   ],
+   "final": {
+    "vendor": 30,
+    "offer": 3,
+    "category": 3,
+    "gives": 2069
+   }
+  },
+  "pocket_infinity": {
+   "name": "Pocket Infinity",
+   "exotic": 2066,
+   "first": 1413,
+   "classes": [
+    0,
+    2
+   ],
+   "starts": [
+    {
+     "missive": 1431,
+     "vendor": 8,
+     "offer": 0,
+     "category": 14,
+     "class": 0
+    },
+    {
+     "missive": 1433,
+     "vendor": 8,
+     "offer": 1,
+     "category": 16,
+     "class": 2
+    }
+   ],
+   "vendors": [
+    8,
+    26,
+    30
+   ],
+   "steps": [
+    {
+     "item": 1413,
+     "name": "Shattered Memory Fragment",
+     "kind": "counter",
+     "target": 1,
+     "next": 1414,
+     "events": [
+      {
+       "kind": "cave_window",
+       "state": "open"
+      },
+      {
+       "kind": "public_event",
+       "result": "complete"
+      },
+      {
+       "kind": "boss_kill"
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "a loot-cave window, a public event or an area boss"
+    },
+    {
+     "item": 1414,
+     "name": "Damaged Ghost",
+     "kind": "counter",
+     "target": 1,
+     "next": 1415,
+     "events": [
+      {
+       "kind": "boss_kill",
+       "scenario": {
+        "contains": "venus"
+       }
+      }
+     ],
+     "per_event": 1,
+     "approximate": false,
+     "goal": "1 area boss on Venus"
+    },
+    {
+     "item": 1415,
+     "name": "Restored Ghost",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 30,
+      "offer": 0,
+      "category": 0,
+      "gives": 1416
+     }
+    },
+    {
+     "item": 1416,
+     "name": "Fusion Rifle Schematics",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 8,
+      "category": 0,
+      "gives": 1417
+     }
+    },
+    {
+     "item": 1417,
+     "name": "Depleted Exotic Weapon Core",
+     "kind": "counter",
+     "target": 10,
+     "next": 1419,
+     "events": [
+      {
+       "kind": "dismantle",
+       "item_kind": "weapon",
+       "tier": [
+        "rare",
+        "legendary",
+        "exotic"
+       ]
+      }
+     ],
+     "per_event": 1,
+     "approximate": true,
+     "goal": "dismantle 10 Rare or better weapons"
+    },
+    {
+     "item": 1419,
+     "name": "Charged Exotic Weapon Core",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 9,
+      "category": 1,
+      "gives": 1420
+     }
+    },
+    {
+     "item": 1420,
+     "name": "Unstable Prototype Fusion Rifle Frame",
+     "kind": "counter",
+     "target": 200,
+     "next": 1421,
+     "events": [
+      {
+       "kind": "pve_kill"
+      }
+     ],
+     "per_event": 5,
+     "approximate": false,
+     "goal": "40 kills (the shell counts 200; disc: kills in a Weekly Nightfall until the rifle stabilizes)"
+    },
+    {
+     "item": 1421,
+     "name": "Stabilized Prototype",
+     "kind": "carrier",
+     "handin": {
+      "vendor": 26,
+      "offer": 10,
+      "category": 2,
+      "gives": 2066
+     }
+    }
+   ],
+   "final": {
+    "vendor": 26,
+    "offer": 10,
+    "category": 2,
+    "gives": 2066
+   }
+  }
+ }
+}

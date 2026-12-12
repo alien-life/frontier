@@ -1,0 +1,31 @@
+# Server settings added by `play.sh --activity patrol` after server_settings.txt and sandbox_settings.txt
+# (tester-2, 2026-10-03; FINDINGS F447-F449, run H33b). Same format: RULE.KEY=JSON per line.
+
+# The director lists Patrol Cosmodrome ("EXPLORE COSMODROME", activity 40) only with the all-activities
+# flag AND the character's unlock flag 40 (node n118). This replaces the default {"489": 2}, so the
+# character lands in orbit after login instead of in the first mission's opening clip.
+bap-gateway.ws_all_activities=true
+# Flag 38 shows the Tower on the director (tester-2, F650; the Tower loads since R160.3, F672-F674). Flags 455 (ship) and 458 (sparrow) unlock the character screen's lower page (tester-2, F650); flags 459-461 unlock the character screen's heavy / primary / special weapon frames (tester-2, F604; orchestrator 2026-10-04).
+bap-gateway.ws_character_unlocks={"38": 2, "40": 2, "455": 2, "458": 2, "459": 2, "460": 2, "461": 2}
+
+# Scenarios by name: play/handover/scenarios/a40/ holds the patrol's checksum (transition.json, taken
+# in run H33b), the slot list of bubble 7 (sensors_b7.json) and scenario.json (cosmo_patrols_1, start
+# bubble 7 = handle 56, time of day 0.55). The first mission (activity 126) still uses the files of
+# server_settings.txt: no directory claims it.
+bap-gateway.ah_scenarios_dir="play/handover/scenarios"
+
+# Units: play/sandbox_patrol.json populates all 13 patrol bubbles with a slot list (World agent, H55 / F658):
+# ground squads drawn at random per visit, taken back when you leave a bubble, Walkers in bubbles 2 and 12,
+# a Hive ambush in 19; it keeps the first mission's lights / gate. The Tower's hangar / courtyard gets its people
+# (22 NPCs and two walkers, F679 / F686). No bubble-change limit with the claims on (server_settings.txt, F684).
+bap-gateway.ah_sandbox_file="play/sandbox_patrol.json"
+
+# Loot: the shipped tables - a kill rolls `squad_kill` (experience, a little Glimmer, sometimes an
+# engram dropped in the world where the unit died: "drop": "world", server/README.md "Drops").
+bap-gateway.ws_loot_file="server/loot_tables.json"
+
+# The Tower (orchestrator item 7; game-modding R128.4 / F614): a launch of activity 0 sends the scenario name
+# city_tower_default1 (the disc's first Tower scenario). Its bubble table and checksum are not known yet, so the first
+# launch reports an activity checksum mismatch; take `tools/sensor_dump.py --transition` during that launch (connect
+# states 30-32) into play/handover/scenarios/city_tower_default1/transition.json, and the next launch uses it.
+bap-gateway.ah_scenario_by_activity={"0": "city_tower_default1"}

@@ -1,0 +1,57 @@
+# THE FRONTIER game server in Rust (research/server_rs/PLAN_SERVER_RS.md; design and ownership: ARCHITECTURE.md).
+# Its own workspace, apart from launcher/ (the launcher and gateway builds stay untouched).
+[workspace]
+resolver = "2"
+members = [
+    "crates/frontier-actor",
+    "crates/frontier-connect",
+    "crates/frontier-codec",
+    "crates/frontier-ah",
+    "crates/frontier-instance",
+    "crates/frontier-shell",
+    "crates/frontier-server",
+    "crates/frontier-host",
+    "crates/frontier-replay",
+    "crates/frontier-world",
+    "crates/frontier-features",
+    "crates/frontier-social",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+rust-version = "1.85"
+
+# The common set (versions as the launcher workspace uses them). A crate's own special dependencies (aes-gcm, ...) go in that
+# crate's Cargo.toml, not here: this file is shared by every owner.
+[workspace.dependencies]
+bytes = "1.12.1"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+tokio = { version = "1.53.3", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros", "signal"] }
+tokio-util = { version = "0.7", features = ["time"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["json", "env-filter"] }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# Disk (2026-10-28: the shared target dir reached 26 GB and the disk 100 %): debug builds keep line tables only and no
+# incremental cache; tests and backtraces still work.
+[profile.dev]
+debug = "line-tables-only"
+incremental = false
+
+[profile.test]
+debug = "line-tables-only"
+incremental = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 4
+debug = 1
+panic = "unwind"            # an instance actor's panic is caught and ends that instance only

@@ -1,0 +1,713 @@
+{
+ "config_of": [
+  [
+   null,
+   null
+  ],
+  [
+   true,
+   {
+    "area": "wall",
+    "row": 126,
+    "variant": {
+     "scenario": "act_cosmo_m0_highway",
+     "sandbox": "act_cosmo_m0_highway@wall",
+     "start_bubble": 112,
+     "start_zone": "EAEC2335",
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall.json"
+     }
+    },
+    "pending_ttl_s": 240.0,
+    "overlay_consoles": [],
+    "boss_variant": {
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall_boss.json",
+      "ah_sensors_file": [
+       "/rpcs3/XeniaDestiny/server/scenarios_roam/wall/overlay/sensors_b{bubble}.json",
+       "/rpcs3/XeniaDestiny/server/scenarios_earth/act_cosmo_m0_highway/sensors_b{bubble}.json"
+      ]
+     }
+    },
+    "complete_beat": "wall_boss_done",
+    "complete_title": "INSTANCE COMPLETE",
+    "complete_sub": "RETURNING TO THE COSMODROME",
+    "beacon_sub": "LEAVE AT THE BEACON",
+    "auto_leave_s": 30.0,
+    "notice_delay_s": 4.0,
+    "clear_table": "wall_clear",
+    "daily_table": "wall_daily_engram",
+    "daily_hour": 17,
+    "reward_notice": true,
+    "reward_title": "THE WALL",
+    "reward_sub_daily": "An engram (daily), Vanguard reputation and Glimmer",
+    "reward_sub": "Vanguard reputation and Glimmer (the engram again after the daily reset)"
+   }
+  ],
+  [
+   {
+    "enabled": false
+   },
+   null
+  ],
+  [
+   {
+    "area": "wall",
+    "row": 126,
+    "auto_leave_s": 30.0,
+    "overlay_consoles": []
+   },
+   {
+    "area": "wall",
+    "row": 126,
+    "variant": {
+     "scenario": "act_cosmo_m0_highway",
+     "sandbox": "act_cosmo_m0_highway@wall",
+     "start_bubble": 112,
+     "start_zone": "EAEC2335",
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall.json"
+     }
+    },
+    "pending_ttl_s": 240.0,
+    "overlay_consoles": [],
+    "boss_variant": {
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall_boss.json",
+      "ah_sensors_file": [
+       "/rpcs3/XeniaDestiny/server/scenarios_roam/wall/overlay/sensors_b{bubble}.json",
+       "/rpcs3/XeniaDestiny/server/scenarios_earth/act_cosmo_m0_highway/sensors_b{bubble}.json"
+      ]
+     }
+    },
+    "complete_beat": "wall_boss_done",
+    "complete_title": "INSTANCE COMPLETE",
+    "complete_sub": "RETURNING TO THE COSMODROME",
+    "beacon_sub": "LEAVE AT THE BEACON",
+    "auto_leave_s": 30.0,
+    "notice_delay_s": 4.0,
+    "clear_table": "wall_clear",
+    "daily_table": "wall_daily_engram",
+    "daily_hour": 17,
+    "reward_notice": true,
+    "reward_title": "THE WALL",
+    "reward_sub_daily": "An engram (daily), Vanguard reputation and Glimmer",
+    "reward_sub": "Vanguard reputation and Glimmer (the engram again after the daily reset)"
+   }
+  ],
+  [
+   {
+    "row": "126",
+    "_note": "x",
+    "variant": {
+     "start_zone": "AAAA0000"
+    },
+    "boss_variant": {
+     "start_bubble": 3
+    },
+    "auto_leave_s": 0
+   },
+   {
+    "area": "wall",
+    "row": 126,
+    "variant": {
+     "scenario": "act_cosmo_m0_highway",
+     "sandbox": "act_cosmo_m0_highway@wall",
+     "start_bubble": 112,
+     "start_zone": "AAAA0000",
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall.json"
+     }
+    },
+    "pending_ttl_s": 240.0,
+    "overlay_consoles": [],
+    "boss_variant": {
+     "settings": {
+      "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall_boss.json",
+      "ah_sensors_file": [
+       "/rpcs3/XeniaDestiny/server/scenarios_roam/wall/overlay/sensors_b{bubble}.json",
+       "/rpcs3/XeniaDestiny/server/scenarios_earth/act_cosmo_m0_highway/sensors_b{bubble}.json"
+      ]
+     },
+     "start_bubble": 3
+    },
+    "complete_beat": "wall_boss_done",
+    "complete_title": "INSTANCE COMPLETE",
+    "complete_sub": "RETURNING TO THE COSMODROME",
+    "beacon_sub": "LEAVE AT THE BEACON",
+    "auto_leave_s": 0,
+    "notice_delay_s": 4.0,
+    "clear_table": "wall_clear",
+    "daily_table": "wall_daily_engram",
+    "daily_hour": 17,
+    "reward_notice": true,
+    "reward_title": "THE WALL",
+    "reward_sub_daily": "An engram (daily), Vanguard reputation and Glimmer",
+    "reward_sub": "Vanguard reputation and Glimmer (the engram again after the daily reset)"
+   }
+  ]
+ ],
+ "marks": [
+  [
+   1761670000.0,
+   "mark",
+   "wall",
+   [
+    [
+     501,
+     "0009F10000000009"
+    ],
+    [
+     502,
+     "0009F1000000000A"
+    ]
+   ],
+   2,
+   {
+    "00000000000001f5": true,
+    "00000000000001f6": true
+   }
+  ],
+  [
+   1761670000.0,
+   "decide",
+   501,
+   126,
+   true,
+   true,
+   true
+  ],
+  [
+   1761670000.0,
+   "decide",
+   501,
+   126,
+   false,
+   false,
+   true
+  ],
+  [
+   1761670000.0,
+   "decide",
+   502,
+   40,
+   false,
+   false,
+   false
+  ],
+  [
+   1761670000.0,
+   "decide",
+   502,
+   126,
+   true,
+   true,
+   true
+  ],
+  [
+   1761670000.0,
+   "mark",
+   "wall",
+   [
+    [
+     503,
+     "0009F10000000009"
+    ],
+    [
+     504,
+     "0009F1000000000B"
+    ]
+   ],
+   2,
+   {
+    "00000000000001f7": false,
+    "00000000000001f8": false
+   }
+  ],
+  [
+   1761670000.0,
+   "mark",
+   "cave",
+   [
+    [
+     505,
+     "0009F10000000009"
+    ]
+   ],
+   0,
+   {
+    "00000000000001f7": false,
+    "00000000000001f8": false
+   }
+  ],
+  [
+   1761670241.0,
+   "decide",
+   503,
+   126,
+   false,
+   false,
+   true
+  ],
+  [
+   1761670241.0,
+   "mark",
+   "wall",
+   [
+    [
+     506,
+     "0009F1000000000A"
+    ]
+   ],
+   1,
+   {
+    "00000000000001fa": true
+   }
+  ],
+  [
+   1761670251.0,
+   "decide",
+   504,
+   126,
+   false,
+   false,
+   true
+  ],
+  [
+   1761670251.0,
+   "decide",
+   506,
+   126,
+   true,
+   true,
+   true
+  ],
+  [
+   1761670251.0,
+   "mark",
+   "wall",
+   [],
+   0,
+   {}
+  ]
+ ],
+ "variant_of": [
+  {
+   "scenario": "act_cosmo_m0_highway",
+   "sandbox": "act_cosmo_m0_highway@wall",
+   "start_bubble": 112,
+   "start_zone": "EAEC2335",
+   "settings": {
+    "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall.json"
+   }
+  },
+  {
+   "scenario": "act_cosmo_m0_highway",
+   "sandbox": "act_cosmo_m0_highway@wall",
+   "start_bubble": 112,
+   "start_zone": "EAEC2335",
+   "settings": {
+    "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall_boss.json",
+    "ah_sensors_file": [
+     "/rpcs3/XeniaDestiny/server/scenarios_roam/wall/overlay/sensors_b{bubble}.json",
+     "/rpcs3/XeniaDestiny/server/scenarios_earth/act_cosmo_m0_highway/sensors_b{bubble}.json"
+    ]
+   }
+  }
+ ],
+ "with_variant": {
+  "x": 1,
+  "ah_activity_variants": {
+   "40": {
+    "sandbox": "p"
+   },
+   "126": {
+    "scenario": "act_cosmo_m0_highway",
+    "sandbox": "act_cosmo_m0_highway@wall",
+    "start_bubble": 112,
+    "start_zone": "EAEC2335",
+    "settings": {
+     "ah_script_file": "/rpcs3/XeniaDestiny/server/scenarios_roam/chains/wall_boss.json",
+     "ah_sensors_file": [
+      "/rpcs3/XeniaDestiny/server/scenarios_roam/wall/overlay/sensors_b{bubble}.json",
+      "/rpcs3/XeniaDestiny/server/scenarios_earth/act_cosmo_m0_highway/sensors_b{bubble}.json"
+     ]
+    }
+   }
+  }
+ },
+ "daily_reset": [
+  [
+   1761670000.0,
+   17,
+   1761584400
+  ],
+  [
+   1761670000.0,
+   0,
+   1761609600
+  ],
+  [
+   1761670000.0,
+   23,
+   1761606000
+  ],
+  [
+   1761384880.0,
+   17,
+   1761325200
+  ],
+  [
+   1761384880.0,
+   0,
+   1761350400
+  ],
+  [
+   1761384880.0,
+   23,
+   1761346800
+  ],
+  [
+   1761669900.0,
+   17,
+   1761584400
+  ],
+  [
+   1761669900.0,
+   0,
+   1761609600
+  ],
+  [
+   1761669900.0,
+   23,
+   1761606000
+  ],
+  [
+   1761668064.0,
+   17,
+   1761584400
+  ],
+  [
+   1761668064.0,
+   0,
+   1761609600
+  ],
+  [
+   1761668064.0,
+   23,
+   1761606000
+  ],
+  [
+   1700000000.5,
+   17,
+   1699981200
+  ],
+  [
+   1700000000.5,
+   0,
+   1699920000
+  ],
+  [
+   1700000000.5,
+   23,
+   1699916400
+  ]
+ ],
+ "rewards_for": [
+  [
+   1761670251.0,
+   {
+    "tables": [
+     "wall_clear",
+     "wall_daily_engram"
+    ],
+    "daily": true,
+    "day": 1761584400
+   },
+   {
+    "day": 1761584400,
+    "clears": 1,
+    "last": 1761670251
+   }
+  ],
+  [
+   1761670851.0,
+   {
+    "tables": [
+     "wall_clear",
+     "wall_daily_engram"
+    ],
+    "daily": true,
+    "day": 1761670800
+   },
+   {
+    "day": 1761670800,
+    "clears": 2,
+    "last": 1761670851
+   }
+  ],
+  [
+   1761674451.0,
+   {
+    "tables": [
+     "wall_clear"
+    ],
+    "daily": false,
+    "day": 1761670800
+   },
+   {
+    "day": 1761670800,
+    "clears": 3,
+    "last": 1761674451
+   }
+  ],
+  [
+   1761760851.0,
+   {
+    "tables": [
+     "wall_clear",
+     "wall_daily_engram"
+    ],
+    "daily": true,
+    "day": 1761757200
+   },
+   {
+    "day": 1761757200,
+    "clears": 4,
+    "last": 1761760851
+   }
+  ],
+  [
+   1761760881.0,
+   {
+    "tables": [
+     "wall_clear"
+    ],
+    "daily": false,
+    "day": 1761757200
+   },
+   {
+    "day": 1761757200,
+    "clears": 5,
+    "last": 1761760881
+   }
+  ]
+ ],
+ "complete": [
+  {
+   "name": "auto",
+   "auto_leave_s": 30.0,
+   "reward_notice": true,
+   "trace": [
+    [
+     "post",
+     800,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "post",
+     800,
+     "wall_daily_engram",
+     "wall_complete"
+    ],
+    [
+     "post",
+     801,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "post",
+     802,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "post",
+     802,
+     "wall_daily_engram",
+     "wall_complete"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     800,
+     "slain",
+     "INSTANCE COMPLETE",
+     "RETURNING TO THE COSMODROME",
+     30.0,
+     30.0,
+     "world"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     801,
+     "slain",
+     "INSTANCE COMPLETE",
+     "RETURNING TO THE COSMODROME",
+     30.0,
+     30.0,
+     "world"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     802,
+     "slain",
+     "INSTANCE COMPLETE",
+     "RETURNING TO THE COSMODROME",
+     30.0,
+     30.0,
+     "world"
+    ],
+    [
+     "at",
+     12.0
+    ],
+    [
+     "notice",
+     800,
+     "mission_rewards",
+     "THE WALL",
+     "An engram (daily), Vanguard reputation and Glimmer",
+     null,
+     6.0,
+     "reward"
+    ],
+    [
+     "at",
+     12.0
+    ],
+    [
+     "notice",
+     801,
+     "mission_rewards",
+     "THE WALL",
+     "Vanguard reputation and Glimmer (the engram again after the daily reset)",
+     null,
+     6.0,
+     "reward"
+    ],
+    [
+     "at",
+     12.0
+    ],
+    [
+     "notice",
+     802,
+     "mission_rewards",
+     "THE WALL",
+     "An engram (daily), Vanguard reputation and Glimmer",
+     null,
+     6.0,
+     "reward"
+    ],
+    [
+     "at",
+     34.0
+    ],
+    [
+     "auto_leave",
+     800,
+     "wall"
+    ],
+    [
+     "at",
+     34.0
+    ],
+    [
+     "auto_leave",
+     801,
+     "wall"
+    ],
+    [
+     "at",
+     34.0
+    ],
+    [
+     "auto_leave",
+     802,
+     "wall"
+    ]
+   ]
+  },
+  {
+   "name": "beacon",
+   "auto_leave_s": 0.0,
+   "reward_notice": false,
+   "trace": [
+    [
+     "post",
+     800,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "post",
+     801,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "post",
+     802,
+     "wall_clear",
+     "wall_complete"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     800,
+     "slain",
+     "INSTANCE COMPLETE",
+     "LEAVE AT THE BEACON",
+     null,
+     12.0,
+     "world"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     801,
+     "slain",
+     "INSTANCE COMPLETE",
+     "LEAVE AT THE BEACON",
+     null,
+     12.0,
+     "world"
+    ],
+    [
+     "at",
+     4.0
+    ],
+    [
+     "notice",
+     802,
+     "slain",
+     "INSTANCE COMPLETE",
+     "LEAVE AT THE BEACON",
+     null,
+     12.0,
+     "world"
+    ]
+   ]
+  }
+ ]
+}

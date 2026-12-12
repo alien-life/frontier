@@ -1,0 +1,14 @@
+# CH-1 CHAT layer (research/chat/PLAN_CHAT.md, research/chat/NOTES_CHAT_S.md; server/handlers/chat_x360.py): the in-game text chat's server
+# half - instance / fireteam / global lines on the notice link, only to Xenia clients whose hello names the "chat" cap (a client without it
+# gets nothing and changes nothing). Needs the notice hub (instance.txt's bap-gateway.xdr_notice). Compose after instance.txt, and after
+# instance_fireteam.txt / roster.txt / admin.txt when those run (their fireteam rules and names are used; admin.txt gives the commands
+# mute / unmute / mutes / chatlog / chatsay through tools/world_admin.py):
+#   --layer server/layers/instance.txt [--layer server/layers/instance_fireteam.txt] [--layer server/layers/roster.txt]
+#   [--layer server/layers/admin.txt] --layer server/layers/chat.txt
+# Rate limits are generous (the user, 2026-10-25): a burst of 10 lines, then one every 1.5 s; the same text more than 3 times in 30 s is
+# refused. Mutes (admin) persist next to the world's account file (accounts<sfx>.json -> chat_mutes<sfx>.json); every line goes to the
+# server log (`chat`) and to chat<sfx>/<UTC date>.jsonl beside it, kept 14 days. Fireteam: the console's own view (SA2 "fireteam" cap,
+# op watch), else the server's (family 7, published 702 sessions), else the last one seen (10 min). Instance chat in the Crucible holds
+# both teams (one activity-host instance per match).
+bap-gateway.xdr_handlers+=["chat_x360.py"]
+bap-gateway.xdr_chat={"channels": ["instance", "fireteam", "global"], "burst": 10, "refill_s": 1.5, "dup_max": 3, "dup_window_s": 30, "max_chars": 200, "max_raw": 2000, "history_n": 30, "history_window_s": 1800, "state_push_s": 30, "mute_default_min": 60, "log_days": 14, "fireteam_watch": true, "fireteam_keep_s": 600}

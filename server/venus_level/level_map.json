@@ -1,0 +1,407 @@
+{
+ "_about": "L1 frontier levels (loop workflow, 2026-10-11): the Venus patrol's enemy levels at 20-30 by area, derived by tools/venus_level_map.py from the offline census of the 202 squads (research/impl/p6/p6_census_offline_cells.json) and the disc's level table (tag 0x80FF5507, package 0x3FA entry 5383, records {key, scope, f32 level} from +0x20). `by_key` is the new level of the 30 keys the patrol's squads use; every other record is left as the disc has it (the raid's own keys 037938DF 0483DB73 9556F999 AE54646E D74C0B84 are 27-30). `areas` gives each area's band and the old -> new ladder inside it. Numbers are PROPOSAL (GAME_DESIGN 4; PLAN_LOOP L1 item 2). Delivered by the content overlay (tools/venus_level_prepare.py), not by the boot cave (tools/venus_level_cave.py implements the older +12 rule of server/venus_level/level_map_plus12.json).",
+ "by_key": {
+  "0F20DB28": {
+   "bubbles": [
+    15
+   ],
+   "new": 23.0,
+   "old": 12.0,
+   "squads": 4
+  },
+  "0F68B457": {
+   "bubbles": [
+    4
+   ],
+   "new": 25.0,
+   "old": 12.0,
+   "squads": 18
+  },
+  "13FA6956": {
+   "bubbles": [
+    10
+   ],
+   "new": 22.0,
+   "old": 12.0,
+   "squads": 9
+  },
+  "18D033AE": {
+   "bubbles": [
+    4
+   ],
+   "new": 27.0,
+   "old": 14.0,
+   "squads": 9
+  },
+  "1AD5E415": {
+   "bubbles": [
+    15
+   ],
+   "new": 21.0,
+   "old": 10.0,
+   "squads": 7
+  },
+  "2642B9DC": {
+   "bubbles": [
+    9
+   ],
+   "new": 26.0,
+   "old": 11.0,
+   "squads": 7
+  },
+  "2B0497A7": {
+   "bubbles": [
+    5
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 5
+  },
+  "365FBB52": {
+   "bubbles": [
+    10
+   ],
+   "new": 22.0,
+   "old": 12.0,
+   "squads": 1
+  },
+  "3905A673": {
+   "bubbles": [
+    23
+   ],
+   "new": 24.0,
+   "old": 11.0,
+   "squads": 6
+  },
+  "3D06F231": {
+   "bubbles": [
+    13
+   ],
+   "new": 25.0,
+   "old": 12.0,
+   "squads": 4
+  },
+  "5AEB75F8": {
+   "bubbles": [
+    9
+   ],
+   "new": 28.0,
+   "old": 12.0,
+   "squads": 3
+  },
+  "66D09E68": {
+   "bubbles": [
+    9,
+    10
+   ],
+   "new": 22.0,
+   "old": 14.0,
+   "squads": 2
+  },
+  "66D09E6E": {
+   "bubbles": [
+    9
+   ],
+   "new": 28.0,
+   "old": 12.0,
+   "squads": 1
+  },
+  "66D09E6F": {
+   "bubbles": [
+    9
+   ],
+   "new": 29.0,
+   "old": 13.0,
+   "squads": 1
+  },
+  "6796A864": {
+   "bubbles": [
+    12
+   ],
+   "new": 30.0,
+   "old": 22.0,
+   "squads": 8
+  },
+  "69D0A325": {
+   "bubbles": [
+    4
+   ],
+   "new": 28.0,
+   "old": 20.0,
+   "squads": 1
+  },
+  "73EDB4E0": {
+   "bubbles": [
+    6
+   ],
+   "new": 24.0,
+   "old": 11.0,
+   "squads": 8
+  },
+  "7E6C4219": {
+   "bubbles": [
+    9
+   ],
+   "new": 29.0,
+   "old": 13.0,
+   "squads": 1
+  },
+  "7F10DA56": {
+   "bubbles": [
+    4
+   ],
+   "new": 26.0,
+   "old": 13.0,
+   "squads": 2
+  },
+  "8865F2D7": {
+   "bubbles": [
+    4
+   ],
+   "new": 26.0,
+   "old": 13.0,
+   "squads": 12
+  },
+  "9E5CD0CF": {
+   "bubbles": [
+    8
+   ],
+   "new": 23.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "C23547E1": {
+   "bubbles": [
+    10
+   ],
+   "new": 20.0,
+   "old": 10.0,
+   "squads": 9
+  },
+  "C3EBD61C": {
+   "bubbles": [
+    20
+   ],
+   "new": 23.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "D0D37FAF": {
+   "bubbles": [
+    10
+   ],
+   "new": 20.0,
+   "old": 10.0,
+   "squads": 12
+  },
+  "DE8CDE2F": {
+   "bubbles": [
+    10
+   ],
+   "new": 21.0,
+   "old": 11.0,
+   "squads": 13
+  },
+  "DEA676B5": {
+   "bubbles": [
+    0
+   ],
+   "new": 24.0,
+   "old": 11.0,
+   "squads": 8
+  },
+  "E2FA37F1": {
+   "bubbles": [
+    15
+   ],
+   "new": 22.0,
+   "old": 11.0,
+   "squads": 10
+  },
+  "EE38FD63": {
+   "bubbles": [
+    21
+   ],
+   "new": 23.0,
+   "old": 10.0,
+   "squads": 10
+  },
+  "F9934702": {
+   "bubbles": [
+    7
+   ],
+   "new": 26.0,
+   "old": 14.0,
+   "squads": 10
+  },
+  "FA6D5564": {
+   "bubbles": [
+    9
+   ],
+   "new": 26.0,
+   "old": 11.0,
+   "squads": 1
+  }
+ },
+ "areas": {
+  "Ishtar Cliffs": {
+   "bubbles": [
+    10
+   ],
+   "band": [
+    20,
+    22
+   ],
+   "ladder": {
+    "10": 20.0,
+    "11": 21.0,
+    "12": 22.0
+   },
+   "keys": [
+    "13FA6956",
+    "365FBB52",
+    "66D09E68",
+    "C23547E1",
+    "D0D37FAF",
+    "DE8CDE2F"
+   ]
+  },
+  "Ishtar Commons": {
+   "bubbles": [
+    15
+   ],
+   "band": [
+    21,
+    23
+   ],
+   "ladder": {
+    "10": 21.0,
+    "11": 22.0,
+    "12": 23.0
+   },
+   "keys": [
+    "0F20DB28",
+    "1AD5E415",
+    "E2FA37F1"
+   ]
+  },
+  "The Shattered Coast": {
+   "bubbles": [
+    20
+   ],
+   "band": [
+    22,
+    24
+   ],
+   "ladder": {
+    "10": 23.0
+   },
+   "keys": [
+    "C3EBD61C"
+   ]
+  },
+  "Mission areas": {
+   "bubbles": [
+    0,
+    5,
+    6,
+    7,
+    8,
+    13,
+    21,
+    23
+   ],
+   "band": [
+    23,
+    26
+   ],
+   "ladder": {
+    "10": 23.0,
+    "11": 24.0,
+    "12": 25.0,
+    "14": 26.0
+   },
+   "keys": [
+    "2B0497A7",
+    "3905A673",
+    "3D06F231",
+    "73EDB4E0",
+    "9E5CD0CF",
+    "DEA676B5",
+    "EE38FD63",
+    "F9934702"
+   ]
+  },
+  "The Citadel": {
+   "bubbles": [
+    4
+   ],
+   "band": [
+    25,
+    27
+   ],
+   "ladder": {
+    "12": 25.0,
+    "13": 26.0,
+    "14": 27.0
+   },
+   "keys": [
+    "0F68B457",
+    "18D033AE",
+    "69D0A325",
+    "7F10DA56",
+    "8865F2D7"
+   ]
+  },
+  "Ember Caves": {
+   "bubbles": [
+    9
+   ],
+   "band": [
+    26,
+    29
+   ],
+   "ladder": {
+    "11": 26.0,
+    "12": 28.0,
+    "13": 29.0
+   },
+   "keys": [
+    "2642B9DC",
+    "5AEB75F8",
+    "66D09E68",
+    "66D09E6E",
+    "66D09E6F",
+    "7E6C4219",
+    "FA6D5564"
+   ]
+  },
+  "The Juncture": {
+   "bubbles": [
+    12
+   ],
+   "band": [
+    30,
+    30
+   ],
+   "ladder": {
+    "22": 30.0
+   },
+   "keys": [
+    "6796A864"
+   ]
+  }
+ },
+ "fixed": {
+  "69D0A325": "the Citadel's bridge guardians stand above the area's band (the disc has them at 20, eight above their area)",
+  "66D09E68": "shared by bubbles 9 and 10: the Cliffs' value (the top of the Cliffs' band)"
+ },
+ "table": {
+  "class": "808008B9",
+  "entry": 5383,
+  "handle": "80FF5507",
+  "package": "3FA",
+  "records": 79,
+  "scope_none": "811C9DC5"
+ }
+}

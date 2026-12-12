@@ -1,0 +1,17 @@
+{
+ "_comment": [
+  "Patrol Cosmodrome (cosmo_patrols_1), bubble 7: the live group host's start form (research F453 / F454 / R75), placed in",
+  "the bubble's first snapshot - squads D7F68DA0/1/17, 35, 43 with their AI objective (3/20, 3/36, 3/44), +0x4C 1,",
+  "the +0x54 / task pair, generation 1, seed = slot index x 65213 + activity time, hold 0; squads 31 and 47 assigned to",
+  "3/32 and 3/48 without units; the five objectives' rows at n = 1. Every other squad of the bubble stays idle.",
+  "Use: --server-rule-set 'bap-gateway.ah_sandbox_file=\"server/sandbox_patrol_start.json\"' (or, in a running session,",
+  "python3 destiny_re/server/sandbox_ctl.py spawn 7 start). UNVERIFIED: whether these units engage is H35 (b)."
+ ],
+ "scenarios": {
+  "cosmo_patrols_1": {
+   "bubbles": {
+    "7": {"form": "start"}
+   }
+  }
+ }
+}

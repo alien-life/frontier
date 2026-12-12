@@ -1,0 +1,47 @@
+{
+"extra": [
+"sandbox_tower_x360.json",
+"scenarios_dest/sandbox_venus.json",
+"scenarios_roam/sandbox_roam.json",
+"vault/sandbox_vault.json",
+"scenarios_moon/sandbox_moon.json",
+"scenarios_raid/sandbox_raid.json",
+"scenarios_roam/wall/sandbox_wall.json"
+],
+"scenarios": {
+"act_cosmo_m0_5_hangar": "eb8ece2a7add9e7d",
+"act_cosmo_m0_highway": "84caa6606e3e183c",
+"act_cosmo_m0_highway@wall": "3e70f1ce77f269e3",
+"act_cosmo_m1_dome_a": "27caa70d64740361",
+"act_cosmo_m2_dome_c": "4ca0ac1c7366321b",
+"act_cosmo_m2_dome_c@cosmo": "10bb63603474c9d5",
+"act_cosmo_m4_dome_c": "b80fe606d4c340c5",
+"act_cosmo_m4_dome_c@cosmo": "13d399ba022d9c06",
+"act_cosmo_m5_refinery": "ebdda9e64a9eb605",
+"act_cosmo_m5_refinery@cosmo": "bdce4ef23ff83cbd",
+"act_cosmo_m6_rasputin": "18e02dfb49803983",
+"act_cosmo_m6_rasputin@cosmo": "cbc786a3209a34b2",
+"act_cosmo_m7_command": "41651b73bd2e8a9b",
+"act_cosmo_m7_command@cosmo": "6939787d1509c7db",
+"act_moon_m4_uppercitadel": "317f175382fbb394",
+"act_moon_m6_reactor": "93cf1b69d2d721d1",
+"city_tower_default1": "8de6d4ca967d6b2d",
+"cosmo_patrols_1": "90aba73aee679916",
+"cosmo_patrols_1#cosmo": "26be0defdde56647",
+"cosmo_portal_1": "73c7ac718ddd63c9",
+"cosmo_portal_2": "04c278402acef5e0",
+"cosmo_portal_2@cosmo": "3412a486563d8f96",
+"moon_patrols_1": "783e98da60cd3024",
+"moon_portal_2": "45650a7cd3586a03",
+"venus_patrols_1": "0d03620515b1ecd8",
+"venus_raid_1": "b9b5909207925ebf"
+},
+"tables": {
+"content": "5b9bc4ba528108e4",
+"default_units": "dc72d61a20e83324",
+"forms": "2fd0ca4f2289e1cb",
+"kinds": "5b9bc4ba528108e4",
+"loot": "5b9bc4ba528108e4",
+"squads": "5b9bc4ba528108e4"
+}
+}
