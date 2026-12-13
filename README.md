@@ -6,6 +6,10 @@ An independent, event-driven Rust game server, QUIC gateway, and cross-platform 
 > **What is and isn't here.** Original server, gateway and launcher source code, plus the data the server needs to run: numeric tables, ids and layouts derived from the game's files, recorded world-state captures, and client patch definitions. There are no game binaries, disc images, firmware, art, audio, video or string tables. Item, place and character names appear where the server refers to them (loot tables, quest rules, test fixtures, comments). The launcher carries the public Xbox 360 retail XEX key that every Xbox 360 emulator ships; nothing here is specific to a console or an account. You must supply your own legally owned Xbox 360 disc image (`.iso`).
 >
 > This project is not affiliated with or endorsed by Bungie, Activision, Microsoft or Sony.
+>
+
+### Support
+Join the discord for support :) -- https://discord.gg/maFsFAfqnY
 
 ## Quickstart (Singleplayer)
 
